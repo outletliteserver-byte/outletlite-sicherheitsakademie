@@ -4900,5 +4900,2550 @@
       1,
       3
     ]
+  },
+  {
+    "id": "SK-R02-0130",
+    "section": "r02",
+    "topic": "Vertragsabschluss",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Handwerksbetrieb legt einem Kunden ein schriftliches Angebot mit einer Annahmefrist vor. Welche Feststellung ist korrekt?",
+      "options": [
+        "Ein Angebot muss so bestimmt sein, dass der andere es nur noch annehmen muss; bis zum Fristablauf ist der Antragende gebunden.",
+        "Erfüllungsgehilfen haften nie für den Schuldner.",
+        "Ein Formmangel führt immer zur Nichtigkeit des ganzen Vertrags.",
+        "Verbraucher haben kein Recht auf Widerruf im Fernabsatz."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Ein Angebot muss so bestimmt sein, dass der andere es nur noch annehmen muss; bis zum Fristablauf ist der Antragende gebunden. Rechtsgrundlage: § 145 BGB.",
+      "ref": "§ 145 BGB"
+    },
+    "ar": {
+      "q": "تقدم ورشة حرفية إلى عميل عرضاً كتابياً مع مهلة للقبول. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "يجب أن يكون العرض محدداً بحيث لا يبقى للطرف الآخر سوى القبول, ويبقى مقدم العرض ملتزماً حتى انتهاء المهلة.",
+        "الأشخاص المساعدون في التنفيذ لا يسألون أبداً عن المدين.",
+        "العيب في الشكل يؤدي دائماً إلى بطلان العقد كله.",
+        "ليس للمستهلك حق الرجوع في البيع عن بُعد."
+      ],
+      "explanation": "الصحيح: يجب أن يكون العرض محدداً بحيث لا يبقى للطرف الآخر سوى القبول, ويبقى مقدم العرض ملتزماً حتى انتهاء المهلة. الأساس القانوني: § 145 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R02-0131",
+    "section": "r02",
+    "topic": "Vertragsabschluss",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Kunde bestellt vier Stühle, der Händler antwortet, es würden fünf geliefert. Welche Aussage trifft zu?",
+      "options": [
+        "Ein Vertrag kommt nur durch notarielle Beurkundung zustande.",
+        "Minderjährige können ohne Zustimmung ihrer Eltern jeden Vertrag schließen.",
+        "Eine Willenserklärung kann nicht angefochten werden.",
+        "Eine Annahme unter Änderungen gilt als neues Angebot; der Vertrag entsteht erst mit der Zustimmung des Kunden."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Eine Annahme unter Änderungen gilt als neues Angebot; der Vertrag entsteht erst mit der Zustimmung des Kunden. Rechtsgrundlage: § 150 Abs. 2 BGB.",
+      "ref": "§ 150 Abs. 2 BGB"
+    },
+    "ar": {
+      "q": "يطلب عميل أربعة كراسي فيرد التاجر بأنه سيسلّم خمسة. ما الحكم الصحيح؟",
+      "options": [
+        "ينشأ العقد فقط بالتوثيق لدى كاتب العدل.",
+        "القاصر يجوز له إبرام أي عقد دون موافقة والديه.",
+        "لا يمكن الطعن في التصريح بالإرادة.",
+        "القبول مع تعديلات يُعد عرضاً جديداً, ولا ينشأ العقد إلا بموافقة العميل."
+      ],
+      "explanation": "الصحيح: القبول مع تعديلات يُعد عرضاً جديداً, ولا ينشأ العقد إلا بموافقة العميل. الأساس القانوني: § 150 Abs. 2 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R02-0132",
+    "section": "r02",
+    "topic": "Vertragsabschluss",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Handwerksbetrieb legt einem Kunden ein schriftliches Angebot mit einer Annahmefrist vor. Fall 2: Ein Kunde bestellt vier Stühle, der Händler antwortet, es würden fünf geliefert. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Eine Annahme unter Änderungen gilt als neues Angebot; der Vertrag entsteht erst mit der Zustimmung des Kunden.",
+        "Die Schriftform ist für jeden Vertrag gesetzlich vorgeschrieben.",
+        "Ein Angebot muss so bestimmt sein, dass der andere es nur noch annehmen muss; bis zum Fristablauf ist der Antragende gebunden.",
+        "Ein Kaufvertrag über ein Grundstück ist formfrei gültig."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Ein Angebot muss so bestimmt sein, dass der andere es nur noch annehmen muss; bis zum Fristablauf ist der Antragende gebunden. Und: Eine Annahme unter Änderungen gilt als neues Angebot; der Vertrag entsteht erst mit der Zustimmung des Kunden. Rechtsgrundlage: § 145 BGB.",
+      "ref": "§ 145 BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: تقدم ورشة حرفية إلى عميل عرضاً كتابياً مع مهلة للقبول. الحالة 2: يطلب عميل أربعة كراسي فيرد التاجر بأنه سيسلّم خمسة. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "القبول مع تعديلات يُعد عرضاً جديداً, ولا ينشأ العقد إلا بموافقة العميل.",
+        "الشكل الكتابي مفروض قانوناً على كل عقد.",
+        "يجب أن يكون العرض محدداً بحيث لا يبقى للطرف الآخر سوى القبول, ويبقى مقدم العرض ملتزماً حتى انتهاء المهلة.",
+        "عقد بيع العقار صحيح دون أي شكل."
+      ],
+      "explanation": "الصحيح عبارتان: يجب أن يكون العرض محدداً بحيث لا يبقى للطرف الآخر سوى القبول, ويبقى مقدم العرض ملتزماً حتى انتهاء المهلة. وأيضاً: القبول مع تعديلات يُعد عرضاً جديداً, ولا ينشأ العقد إلا بموافقة العميل. الأساس القانوني: § 145 BGB.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R02-0133",
+    "section": "r02",
+    "topic": "Vertragsabschluss",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Angebot wird innerhalb der gesetzten Frist nicht angenommen und läuft ab. Was gilt in dieser Situation?",
+      "options": [
+        "Der Widerruf eines Verbrauchervertrags ist jederzeit ohne Frist möglich.",
+        "Der Antrag erlischt mit dem Ablauf der Frist; eine spätere Annahme ist unwirksam.",
+        "Eine Vollmacht kann nur mündlich erteilt werden.",
+        "Schadensersatz setzt immer einen Straftatbestand voraus."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Der Antrag erlischt mit dem Ablauf der Frist; eine spätere Annahme ist unwirksam. Rechtsgrundlage: § 146 BGB.",
+      "ref": "§ 146 BGB"
+    },
+    "ar": {
+      "q": "لا يُقبل عرض خلال المهلة المحددة وينتهي أجلها. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الرجوع عن عقد المستهلك ممكن في أي وقت دون مهلة.",
+        "يسقط العرض بانتهاء المهلة, والقبول المتأخر غير نافذ.",
+        "التوكيل لا يجوز إعطاؤه إلا شفهياً.",
+        "التعويض عن الضرر يفترض دائماً وجود جريمة."
+      ],
+      "explanation": "الصحيح: يسقط العرض بانتهاء المهلة, والقبول المتأخر غير نافذ. الأساس القانوني: § 146 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R02-0134",
+    "section": "r02",
+    "topic": "Vertragsabschluss",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Zwei Kaufleute einigen sich telefonisch und verabreden ausdrücklich eine notarielle Beurkundung. Welche Antwort ist zutreffend?",
+      "options": [
+        "Ist eine Beurkundung verabredet, ist der Vertrag im Zweifel erst mit der Beurkundung geschlossen.",
+        "Eine Mahnung ist bei Verzug stets entbehrlich.",
+        "Der Verzug beginnt ohne Mahnung immer sofort.",
+        "AGB gelten nur für Kaufleute untereinander."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Ist eine Beurkundung verabredet, ist der Vertrag im Zweifel erst mit der Beurkundung geschlossen. Rechtsgrundlage: § 154 Abs. 2 BGB.",
+      "ref": "§ 154 Abs. 2 BGB"
+    },
+    "ar": {
+      "q": "يتفق تاجران هاتفياً ويشترطان صراحة توثيقاً رسمياً. أي إجابة هي الصحيحة؟",
+      "options": [
+        "إذا اشترط التوثيق الرسمي فلا يُعد العقد منعقداً في الغالب إلا به.",
+        "الإنذار غير لازم أبداً في حالة التأخر.",
+        "التأخر يبدأ فوراً دون إنذار في كل الحالات.",
+        "الشروط العامة تنطبق فقط بين التجار."
+      ],
+      "explanation": "الصحيح: إذا اشترط التوثيق الرسمي فلا يُعد العقد منعقداً في الغالب إلا به. الأساس القانوني: § 154 Abs. 2 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R02-0135",
+    "section": "r02",
+    "topic": "Vertragsabschluss",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Angebot wird innerhalb der gesetzten Frist nicht angenommen und läuft ab. Fall 2: Zwei Kaufleute einigen sich telefonisch und verabreden ausdrücklich eine notarielle Beurkundung. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Ein Vertrag ist nur gültig, wenn beide Parteien unterschreiben.",
+        "Ist eine Beurkundung verabredet, ist der Vertrag im Zweifel erst mit der Beurkundung geschlossen.",
+        "Die Anfechtung wegen Irrtums ist zeitlich unbegrenzt möglich.",
+        "Der Antrag erlischt mit dem Ablauf der Frist; eine spätere Annahme ist unwirksam."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Der Antrag erlischt mit dem Ablauf der Frist; eine spätere Annahme ist unwirksam. Und: Ist eine Beurkundung verabredet, ist der Vertrag im Zweifel erst mit der Beurkundung geschlossen. Rechtsgrundlage: § 146 BGB.",
+      "ref": "§ 146 BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: لا يُقبل عرض خلال المهلة المحددة وينتهي أجلها. الحالة 2: يتفق تاجران هاتفياً ويشترطان صراحة توثيقاً رسمياً. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "العقد صحيح فقط إذا وقّع الطرفان معاً.",
+        "إذا اشترط التوثيق الرسمي فلا يُعد العقد منعقداً في الغالب إلا به.",
+        "الطعن بسبب الغلط ممكن دون أي حد زمني.",
+        "يسقط العرض بانتهاء المهلة, والقبول المتأخر غير نافذ."
+      ],
+      "explanation": "الصحيح عبارتان: يسقط العرض بانتهاء المهلة, والقبول المتأخر غير نافذ. وأيضاً: إذا اشترط التوثيق الرسمي فلا يُعد العقد منعقداً في الغالب إلا به. الأساس القانوني: § 146 BGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R02-0136",
+    "section": "r02",
+    "topic": "Willenserklärung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Angebot geht bei einem geschäftsunfähigen Erwachsenen ein, dessen Betreuer nichts davon erfährt. Welche Feststellung ist korrekt?",
+      "options": [
+        "Erfüllungsgehilfen haften nie für den Schuldner.",
+        "Ein Formmangel führt immer zur Nichtigkeit des ganzen Vertrags.",
+        "Der Zugang an einen Geschäftsunfähigen ist unwirksam; die Erklärung muss dem gesetzlichen Vertreter zugehen.",
+        "Verbraucher haben kein Recht auf Widerruf im Fernabsatz."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Der Zugang an einen Geschäftsunfähigen ist unwirksam; die Erklärung muss dem gesetzlichen Vertreter zugehen. Rechtsgrundlage: § 131 BGB.",
+      "ref": "§ 131 BGB"
+    },
+    "ar": {
+      "q": "يصل عرض إلى شخص راشد فاقد الأهلية دون أن يعلم وصيه بذلك. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "الأشخاص المساعدون في التنفيذ لا يسألون أبداً عن المدين.",
+        "العيب في الشكل يؤدي دائماً إلى بطلان العقد كله.",
+        "تبليغ فاقد الأهلية غير نافذ, ويجب أن يصل التصريح إلى الممثل القانوني.",
+        "ليس للمستهلك حق الرجوع في البيع عن بُعد."
+      ],
+      "explanation": "الصحيح: تبليغ فاقد الأهلية غير نافذ, ويجب أن يصل التصريح إلى الممثل القانوني. الأساس القانوني: § 131 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R02-0137",
+    "section": "r02",
+    "topic": "Willenserklärung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Kunde widerruft seine Bestellung, der Widerruf erreicht den Händler vor der Bestellung. Welche Aussage trifft zu?",
+      "options": [
+        "Ein Vertrag kommt nur durch notarielle Beurkundung zustande.",
+        "Der Widerruf wird wirksam, wenn er vor oder gleichzeitig mit der Erklärung zugeht.",
+        "Minderjährige können ohne Zustimmung ihrer Eltern jeden Vertrag schließen.",
+        "Eine Willenserklärung kann nicht angefochten werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Der Widerruf wird wirksam, wenn er vor oder gleichzeitig mit der Erklärung zugeht. Rechtsgrundlage: § 130 Abs. 2 BGB.",
+      "ref": "§ 130 Abs. 2 BGB"
+    },
+    "ar": {
+      "q": "يتراجع عميل عن طلبه ويصل التراجع إلى التاجر قبل الطلب. ما الحكم الصحيح؟",
+      "options": [
+        "ينشأ العقد فقط بالتوثيق لدى كاتب العدل.",
+        "يصبح التراجع نافذاً إذا وصل قبل التصريح أو في الوقت نفسه.",
+        "القاصر يجوز له إبرام أي عقد دون موافقة والديه.",
+        "لا يمكن الطعن في التصريح بالإرادة."
+      ],
+      "explanation": "الصحيح: يصبح التراجع نافذاً إذا وصل قبل التصريح أو في الوقت نفسه. الأساس القانوني: § 130 Abs. 2 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R02-0138",
+    "section": "r02",
+    "topic": "Willenserklärung",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Angebot geht bei einem geschäftsunfähigen Erwachsenen ein, dessen Betreuer nichts davon erfährt. Fall 2: Ein Kunde widerruft seine Bestellung, der Widerruf erreicht den Händler vor der Bestellung. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Der Zugang an einen Geschäftsunfähigen ist unwirksam; die Erklärung muss dem gesetzlichen Vertreter zugehen.",
+        "Die Schriftform ist für jeden Vertrag gesetzlich vorgeschrieben.",
+        "Der Widerruf wird wirksam, wenn er vor oder gleichzeitig mit der Erklärung zugeht.",
+        "Ein Kaufvertrag über ein Grundstück ist formfrei gültig."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Der Zugang an einen Geschäftsunfähigen ist unwirksam; die Erklärung muss dem gesetzlichen Vertreter zugehen. Und: Der Widerruf wird wirksam, wenn er vor oder gleichzeitig mit der Erklärung zugeht. Rechtsgrundlage: § 131 BGB.",
+      "ref": "§ 131 BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يصل عرض إلى شخص راشد فاقد الأهلية دون أن يعلم وصيه بذلك. الحالة 2: يتراجع عميل عن طلبه ويصل التراجع إلى التاجر قبل الطلب. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "تبليغ فاقد الأهلية غير نافذ, ويجب أن يصل التصريح إلى الممثل القانوني.",
+        "الشكل الكتابي مفروض قانوناً على كل عقد.",
+        "يصبح التراجع نافذاً إذا وصل قبل التصريح أو في الوقت نفسه.",
+        "عقد بيع العقار صحيح دون أي شكل."
+      ],
+      "explanation": "الصحيح عبارتان: تبليغ فاقد الأهلية غير نافذ, ويجب أن يصل التصريح إلى الممثل القانوني. وأيضاً: يصبح التراجع نافذاً إذا وصل قبل التصريح أو في الوقت نفسه. الأساس القانوني: § 131 BGB.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R02-0139",
+    "section": "r02",
+    "topic": "Willenserklärung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Käufer ficht wegen eines Irrtums an, dem Verkäufer sind dadurch Kosten entstanden. Was gilt in dieser Situation?",
+      "options": [
+        "Der Widerruf eines Verbrauchervertrags ist jederzeit ohne Frist möglich.",
+        "Eine Vollmacht kann nur mündlich erteilt werden.",
+        "Schadensersatz setzt immer einen Straftatbestand voraus.",
+        "Bei der Anfechtung wegen Irrtums muss der Anfechtende dem anderen den Schaden ersetzen, den dieser auf die Gültigkeit vertraut hat."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Bei der Anfechtung wegen Irrtums muss der Anfechtende dem anderen den Schaden ersetzen, den dieser auf die Gültigkeit vertraut hat. Rechtsgrundlage: § 122 BGB.",
+      "ref": "§ 122 BGB"
+    },
+    "ar": {
+      "q": "يطعن مشترٍ بسبب غلط وتنشأ للتاجر تكاليف نتيجة ذلك. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الرجوع عن عقد المستهلك ممكن في أي وقت دون مهلة.",
+        "التوكيل لا يجوز إعطاؤه إلا شفهياً.",
+        "التعويض عن الضرر يفترض دائماً وجود جريمة.",
+        "عند الطعن بسبب الغلط يجب على الطاعن تعويض الطرف الآخر عن الضرر الذي وثق فيه بصحة التصريح."
+      ],
+      "explanation": "الصحيح: عند الطعن بسبب الغلط يجب على الطاعن تعويض الطرف الآخر عن الضرر الذي وثق فيه بصحة التصريح. الأساس القانوني: § 122 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R02-0140",
+    "section": "r02",
+    "topic": "Willenserklärung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Verkäufer irrt sich über die Herkunft und Qualität einer Ware, die er als Markenware anbietet. Welche Antwort ist zutreffend?",
+      "options": [
+        "Eine Mahnung ist bei Verzug stets entbehrlich.",
+        "Der Verzug beginnt ohne Mahnung immer sofort.",
+        "Ein Irrtum über verkehrswesentliche Eigenschaften der Sache berechtigt ebenfalls zur Anfechtung.",
+        "AGB gelten nur für Kaufleute untereinander."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Ein Irrtum über verkehrswesentliche Eigenschaften der Sache berechtigt ebenfalls zur Anfechtung. Rechtsgrundlage: § 119 Abs. 2 BGB.",
+      "ref": "§ 119 Abs. 2 BGB"
+    },
+    "ar": {
+      "q": "يخطئ بائع في منشأ بضاعة وجودتها يعرضها كبضاعة أصلية. أي إجابة هي الصحيحة؟",
+      "options": [
+        "الإنذار غير لازم أبداً في حالة التأخر.",
+        "التأخر يبدأ فوراً دون إنذار في كل الحالات.",
+        "الغلط في صفات الشيء الجوهرية تجارياً يبيح الطعن أيضاً.",
+        "الشروط العامة تنطبق فقط بين التجار."
+      ],
+      "explanation": "الصحيح: الغلط في صفات الشيء الجوهرية تجارياً يبيح الطعن أيضاً. الأساس القانوني: § 119 Abs. 2 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R02-0141",
+    "section": "r02",
+    "topic": "Willenserklärung",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Käufer ficht wegen eines Irrtums an, dem Verkäufer sind dadurch Kosten entstanden. Fall 2: Ein Verkäufer irrt sich über die Herkunft und Qualität einer Ware, die er als Markenware anbietet. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Ein Vertrag ist nur gültig, wenn beide Parteien unterschreiben.",
+        "Bei der Anfechtung wegen Irrtums muss der Anfechtende dem anderen den Schaden ersetzen, den dieser auf die Gültigkeit vertraut hat.",
+        "Die Anfechtung wegen Irrtums ist zeitlich unbegrenzt möglich.",
+        "Ein Irrtum über verkehrswesentliche Eigenschaften der Sache berechtigt ebenfalls zur Anfechtung."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Bei der Anfechtung wegen Irrtums muss der Anfechtende dem anderen den Schaden ersetzen, den dieser auf die Gültigkeit vertraut hat. Und: Ein Irrtum über verkehrswesentliche Eigenschaften der Sache berechtigt ebenfalls zur Anfechtung. Rechtsgrundlage: § 122 BGB.",
+      "ref": "§ 122 BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يطعن مشترٍ بسبب غلط وتنشأ للتاجر تكاليف نتيجة ذلك. الحالة 2: يخطئ بائع في منشأ بضاعة وجودتها يعرضها كبضاعة أصلية. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "العقد صحيح فقط إذا وقّع الطرفان معاً.",
+        "عند الطعن بسبب الغلط يجب على الطاعن تعويض الطرف الآخر عن الضرر الذي وثق فيه بصحة التصريح.",
+        "الطعن بسبب الغلط ممكن دون أي حد زمني.",
+        "الغلط في صفات الشيء الجوهرية تجارياً يبيح الطعن أيضاً."
+      ],
+      "explanation": "الصحيح عبارتان: عند الطعن بسبب الغلط يجب على الطاعن تعويض الطرف الآخر عن الضرر الذي وثق فيه بصحة التصريح. وأيضاً: الغلط في صفات الشيء الجوهرية تجارياً يبيح الطعن أيضاً. الأساس القانوني: § 122 BGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R02-0142",
+    "section": "r02",
+    "topic": "Geschäftsfähigkeit",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Mann unterschreibt einen Vertrag, während er wegen starker Trunkenheit das Bewusstsein verliert. Welche Feststellung ist korrekt?",
+      "options": [
+        "Eine Willenserklärung, die im Zustand der Bewusstlosigkeit abgegeben wird, ist nichtig.",
+        "Erfüllungsgehilfen haften nie für den Schuldner.",
+        "Ein Formmangel führt immer zur Nichtigkeit des ganzen Vertrags.",
+        "Verbraucher haben kein Recht auf Widerruf im Fernabsatz."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Eine Willenserklärung, die im Zustand der Bewusstlosigkeit abgegeben wird, ist nichtig. Rechtsgrundlage: § 105 Abs. 1 BGB.",
+      "ref": "§ 105 Abs. 1 BGB"
+    },
+    "ar": {
+      "q": "يوقّع رجل عقداً بينما يفقد وعيه بسبب سكر شديد. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "التصريح الصادر في حالة فقدان الوعي باطل.",
+        "الأشخاص المساعدون في التنفيذ لا يسألون أبداً عن المدين.",
+        "العيب في الشكل يؤدي دائماً إلى بطلان العقد كله.",
+        "ليس للمستهلك حق الرجوع في البيع عن بُعد."
+      ],
+      "explanation": "الصحيح: التصريح الصادر في حالة فقدان الوعي باطل. الأساس القانوني: § 105 Abs. 1 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R02-0143",
+    "section": "r02",
+    "topic": "Geschäftsfähigkeit",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein geschäftsunfähiger Rentner kauft im Supermarkt Brot und Milch mit Kleingeld. Welche Aussage trifft zu?",
+      "options": [
+        "Ein Vertrag kommt nur durch notarielle Beurkundung zustande.",
+        "Minderjährige können ohne Zustimmung ihrer Eltern jeden Vertrag schließen.",
+        "Eine Willenserklärung kann nicht angefochten werden.",
+        "Geschäfte des täglichen Lebens, die mit geringwertigen Mitteln bewirkt werden, gelten auch für Geschäftsunfähige als wirksam."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Geschäfte des täglichen Lebens, die mit geringwertigen Mitteln bewirkt werden, gelten auch für Geschäftsunfähige als wirksam. Rechtsgrundlage: § 105a BGB.",
+      "ref": "§ 105a BGB"
+    },
+    "ar": {
+      "q": "يشتري متقاعد فاقد الأهلية خبزاً وحليباً من متجر بمال قليل. ما الحكم الصحيح؟",
+      "options": [
+        "ينشأ العقد فقط بالتوثيق لدى كاتب العدل.",
+        "القاصر يجوز له إبرام أي عقد دون موافقة والديه.",
+        "لا يمكن الطعن في التصريح بالإرادة.",
+        "تصرفات الحياة اليومية التي تُنجز بمبالغ زهيدة تُعد نافذة حتى لفاقد الأهلية."
+      ],
+      "explanation": "الصحيح: تصرفات الحياة اليومية التي تُنجز بمبالغ زهيدة تُعد نافذة حتى لفاقد الأهلية. الأساس القانوني: § 105a BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R02-0144",
+    "section": "r02",
+    "topic": "Geschäftsfähigkeit",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Mann unterschreibt einen Vertrag, während er wegen starker Trunkenheit das Bewusstsein verliert. Fall 2: Ein geschäftsunfähiger Rentner kauft im Supermarkt Brot und Milch mit Kleingeld. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Geschäfte des täglichen Lebens, die mit geringwertigen Mitteln bewirkt werden, gelten auch für Geschäftsunfähige als wirksam.",
+        "Die Schriftform ist für jeden Vertrag gesetzlich vorgeschrieben.",
+        "Eine Willenserklärung, die im Zustand der Bewusstlosigkeit abgegeben wird, ist nichtig.",
+        "Ein Kaufvertrag über ein Grundstück ist formfrei gültig."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Eine Willenserklärung, die im Zustand der Bewusstlosigkeit abgegeben wird, ist nichtig. Und: Geschäfte des täglichen Lebens, die mit geringwertigen Mitteln bewirkt werden, gelten auch für Geschäftsunfähige als wirksam. Rechtsgrundlage: § 105 Abs. 1 BGB.",
+      "ref": "§ 105 Abs. 1 BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يوقّع رجل عقداً بينما يفقد وعيه بسبب سكر شديد. الحالة 2: يشتري متقاعد فاقد الأهلية خبزاً وحليباً من متجر بمال قليل. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "تصرفات الحياة اليومية التي تُنجز بمبالغ زهيدة تُعد نافذة حتى لفاقد الأهلية.",
+        "الشكل الكتابي مفروض قانوناً على كل عقد.",
+        "التصريح الصادر في حالة فقدان الوعي باطل.",
+        "عقد بيع العقار صحيح دون أي شكل."
+      ],
+      "explanation": "الصحيح عبارتان: التصريح الصادر في حالة فقدان الوعي باطل. وأيضاً: تصرفات الحياة اليومية التي تُنجز بمبالغ زهيدة تُعد نافذة حتى لفاقد الأهلية. الأساس القانوني: § 105 Abs. 1 BGB.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R02-0145",
+    "section": "r02",
+    "topic": "Geschäftsfähigkeit",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Minderjähriger kündigt ohne Wissen seiner Eltern seine Mitgliedschaft im Fitnessstudio. Was gilt in dieser Situation?",
+      "options": [
+        "Der Widerruf eines Verbrauchervertrags ist jederzeit ohne Frist möglich.",
+        "Ein einseitiges Rechtsgeschäft, das der Minderjährige ohne Einwilligung vornimmt, ist unwirksam.",
+        "Eine Vollmacht kann nur mündlich erteilt werden.",
+        "Schadensersatz setzt immer einen Straftatbestand voraus."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Ein einseitiges Rechtsgeschäft, das der Minderjährige ohne Einwilligung vornimmt, ist unwirksam. Rechtsgrundlage: § 111 BGB.",
+      "ref": "§ 111 BGB"
+    },
+    "ar": {
+      "q": "ينهي قاصر عضويته في صالة رياضية دون علم والديه. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الرجوع عن عقد المستهلك ممكن في أي وقت دون مهلة.",
+        "التصرف القانوني الأحادي الذي يجريه القاصر دون إذن غير نافذ.",
+        "التوكيل لا يجوز إعطاؤه إلا شفهياً.",
+        "التعويض عن الضرر يفترض دائماً وجود جريمة."
+      ],
+      "explanation": "الصحيح: التصرف القانوني الأحادي الذي يجريه القاصر دون إذن غير نافذ. الأساس القانوني: § 111 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R02-0146",
+    "section": "r02",
+    "topic": "Geschäftsfähigkeit",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Der gesetzliche Vertreter eines Minderjährigen will einen geschlossenen Vertrag nicht genehmigen. Welche Antwort ist zutreffend?",
+      "options": [
+        "Der andere Teil kann den Vertreter zur Erklärung über die Genehmigung auffordern; Schweigen gilt nach Ablauf der Frist als Verweigerung.",
+        "Eine Mahnung ist bei Verzug stets entbehrlich.",
+        "Der Verzug beginnt ohne Mahnung immer sofort.",
+        "AGB gelten nur für Kaufleute untereinander."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Der andere Teil kann den Vertreter zur Erklärung über die Genehmigung auffordern; Schweigen gilt nach Ablauf der Frist als Verweigerung. Rechtsgrundlage: § 108 Abs. 2 BGB.",
+      "ref": "§ 108 Abs. 2 BGB"
+    },
+    "ar": {
+      "q": "لا يريد الممثل القانوني لقاصر الموافقة على عقد أُبرم. أي إجابة هي الصحيحة؟",
+      "options": [
+        "يمكن للطرف الآخر مطالبة الممثل بإبداء موقفه, ويُعد السكوت بعد انتهاء المهلة رفضاً.",
+        "الإنذار غير لازم أبداً في حالة التأخر.",
+        "التأخر يبدأ فوراً دون إنذار في كل الحالات.",
+        "الشروط العامة تنطبق فقط بين التجار."
+      ],
+      "explanation": "الصحيح: يمكن للطرف الآخر مطالبة الممثل بإبداء موقفه, ويُعد السكوت بعد انتهاء المهلة رفضاً. الأساس القانوني: § 108 Abs. 2 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R02-0147",
+    "section": "r02",
+    "topic": "Geschäftsfähigkeit",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Minderjähriger kündigt ohne Wissen seiner Eltern seine Mitgliedschaft im Fitnessstudio. Fall 2: Der gesetzliche Vertreter eines Minderjährigen will einen geschlossenen Vertrag nicht genehmigen. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Ein Vertrag ist nur gültig, wenn beide Parteien unterschreiben.",
+        "Der andere Teil kann den Vertreter zur Erklärung über die Genehmigung auffordern; Schweigen gilt nach Ablauf der Frist als Verweigerung.",
+        "Die Anfechtung wegen Irrtums ist zeitlich unbegrenzt möglich.",
+        "Ein einseitiges Rechtsgeschäft, das der Minderjährige ohne Einwilligung vornimmt, ist unwirksam."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Ein einseitiges Rechtsgeschäft, das der Minderjährige ohne Einwilligung vornimmt, ist unwirksam. Und: Der andere Teil kann den Vertreter zur Erklärung über die Genehmigung auffordern; Schweigen gilt nach Ablauf der Frist als Verweigerung. Rechtsgrundlage: § 111 BGB.",
+      "ref": "§ 111 BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: ينهي قاصر عضويته في صالة رياضية دون علم والديه. الحالة 2: لا يريد الممثل القانوني لقاصر الموافقة على عقد أُبرم. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "العقد صحيح فقط إذا وقّع الطرفان معاً.",
+        "يمكن للطرف الآخر مطالبة الممثل بإبداء موقفه, ويُعد السكوت بعد انتهاء المهلة رفضاً.",
+        "الطعن بسبب الغلط ممكن دون أي حد زمني.",
+        "التصرف القانوني الأحادي الذي يجريه القاصر دون إذن غير نافذ."
+      ],
+      "explanation": "الصحيح عبارتان: التصرف القانوني الأحادي الذي يجريه القاصر دون إذن غير نافذ. وأيضاً: يمكن للطرف الآخر مطالبة الممثل بإبداء موقفه, ويُعد السكوت بعد انتهاء المهلة رفضاً. الأساس القانوني: § 111 BGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R02-0148",
+    "section": "r02",
+    "topic": "Stellvertretung",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Vertreter handelt auf Grund einer Vollmacht, die ihm persönlich erteilt wurde. Welche Feststellung ist korrekt?",
+      "options": [
+        "Erfüllungsgehilfen haften nie für den Schuldner.",
+        "Ein Formmangel führt immer zur Nichtigkeit des ganzen Vertrags.",
+        "Die Vollmacht bleibt wirksam, bis der Bevollmächtigte von ihrem Erlöschen Kenntnis erlangt oder es kennen muss.",
+        "Verbraucher haben kein Recht auf Widerruf im Fernabsatz."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Die Vollmacht bleibt wirksam, bis der Bevollmächtigte von ihrem Erlöschen Kenntnis erlangt oder es kennen muss. Rechtsgrundlage: § 170 BGB.",
+      "ref": "§ 170 BGB"
+    },
+    "ar": {
+      "q": "يتصرف ممثل بموجب توكيل مُنح له شخصياً. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "الأشخاص المساعدون في التنفيذ لا يسألون أبداً عن المدين.",
+        "العيب في الشكل يؤدي دائماً إلى بطلان العقد كله.",
+        "يبقى التوكيل نافذاً حتى يعلم الوكيل بانتهائه أو يجب عليه أن يعلم.",
+        "ليس للمستهلك حق الرجوع في البيع عن بُعد."
+      ],
+      "explanation": "الصحيح: يبقى التوكيل نافذاً حتى يعلم الوكيل بانتهائه أو يجب عليه أن يعلم. الأساس القانوني: § 170 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R02-0149",
+    "section": "r02",
+    "topic": "Stellvertretung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Angestellter bestellt Ware, ohne zu erkennen zu geben, für welche Firma er handelt. Welche Aussage trifft zu?",
+      "options": [
+        "Ein Vertrag kommt nur durch notarielle Beurkundung zustande.",
+        "Tritt der Wille, im fremden Namen zu handeln, nicht erkennbar hervor, kommt der Vertrag mit dem Handelnden selbst zustande.",
+        "Minderjährige können ohne Zustimmung ihrer Eltern jeden Vertrag schließen.",
+        "Eine Willenserklärung kann nicht angefochten werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Tritt der Wille, im fremden Namen zu handeln, nicht erkennbar hervor, kommt der Vertrag mit dem Handelnden selbst zustande. Rechtsgrundlage: § 164 Abs. 2 BGB.",
+      "ref": "§ 164 Abs. 2 BGB"
+    },
+    "ar": {
+      "q": "يطلب موظف بضاعة دون أن يبيّن الشركة التي يتصرف لحسابها. ما الحكم الصحيح؟",
+      "options": [
+        "ينشأ العقد فقط بالتوثيق لدى كاتب العدل.",
+        "إذا لم تظهر إرادة التصرف باسم الغير بوضوح ينعقد العقد مع المتصرف نفسه.",
+        "القاصر يجوز له إبرام أي عقد دون موافقة والديه.",
+        "لا يمكن الطعن في التصريح بالإرادة."
+      ],
+      "explanation": "الصحيح: إذا لم تظهر إرادة التصرف باسم الغير بوضوح ينعقد العقد مع المتصرف نفسه. الأساس القانوني: § 164 Abs. 2 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R02-0150",
+    "section": "r02",
+    "topic": "Stellvertretung",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Vertreter handelt auf Grund einer Vollmacht, die ihm persönlich erteilt wurde. Fall 2: Ein Angestellter bestellt Ware, ohne zu erkennen zu geben, für welche Firma er handelt. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Die Vollmacht bleibt wirksam, bis der Bevollmächtigte von ihrem Erlöschen Kenntnis erlangt oder es kennen muss.",
+        "Die Schriftform ist für jeden Vertrag gesetzlich vorgeschrieben.",
+        "Tritt der Wille, im fremden Namen zu handeln, nicht erkennbar hervor, kommt der Vertrag mit dem Handelnden selbst zustande.",
+        "Ein Kaufvertrag über ein Grundstück ist formfrei gültig."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Die Vollmacht bleibt wirksam, bis der Bevollmächtigte von ihrem Erlöschen Kenntnis erlangt oder es kennen muss. Und: Tritt der Wille, im fremden Namen zu handeln, nicht erkennbar hervor, kommt der Vertrag mit dem Handelnden selbst zustande. Rechtsgrundlage: § 170 BGB.",
+      "ref": "§ 170 BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يتصرف ممثل بموجب توكيل مُنح له شخصياً. الحالة 2: يطلب موظف بضاعة دون أن يبيّن الشركة التي يتصرف لحسابها. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "يبقى التوكيل نافذاً حتى يعلم الوكيل بانتهائه أو يجب عليه أن يعلم.",
+        "الشكل الكتابي مفروض قانوناً على كل عقد.",
+        "إذا لم تظهر إرادة التصرف باسم الغير بوضوح ينعقد العقد مع المتصرف نفسه.",
+        "عقد بيع العقار صحيح دون أي شكل."
+      ],
+      "explanation": "الصحيح عبارتان: يبقى التوكيل نافذاً حتى يعلم الوكيل بانتهائه أو يجب عليه أن يعلم. وأيضاً: إذا لم تظهر إرادة التصرف باسم الغير بوضوح ينعقد العقد مع المتصرف نفسه. الأساس القانوني: § 170 BGB.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R02-0151",
+    "section": "r02",
+    "topic": "Stellvertretung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Bevollmächtigter kündigt mündlich, ohne die Vollmachtsurkunde vorzulegen; der Empfänger weist die Kündigung sofort zurück. Was gilt in dieser Situation?",
+      "options": [
+        "Der Widerruf eines Verbrauchervertrags ist jederzeit ohne Frist möglich.",
+        "Eine Vollmacht kann nur mündlich erteilt werden.",
+        "Schadensersatz setzt immer einen Straftatbestand voraus.",
+        "Ein einseitiges Rechtsgeschäft des Bevollmächtigten ist unwirksam, wenn er keine Vollmachtsurkunde vorlegt und der andere es unverzüglich zurückweist."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Ein einseitiges Rechtsgeschäft des Bevollmächtigten ist unwirksam, wenn er keine Vollmachtsurkunde vorlegt und der andere es unverzüglich zurückweist. Rechtsgrundlage: § 174 BGB.",
+      "ref": "§ 174 BGB"
+    },
+    "ar": {
+      "q": "ينهي وكيل عقداً شفهياً دون تقديم وثيقة التوكيل فيرفض المتلقي الإنهاء فوراً. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الرجوع عن عقد المستهلك ممكن في أي وقت دون مهلة.",
+        "التوكيل لا يجوز إعطاؤه إلا شفهياً.",
+        "التعويض عن الضرر يفترض دائماً وجود جريمة.",
+        "التصرف الأحادي للوكيل غير نافذ إذا لم يقدم وثيقة التوكيل ورفضه الطرف الآخر فوراً."
+      ],
+      "explanation": "الصحيح: التصرف الأحادي للوكيل غير نافذ إذا لم يقدم وثيقة التوكيل ورفضه الطرف الآخر فوراً. الأساس القانوني: § 174 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R02-0152",
+    "section": "r02",
+    "topic": "Stellvertretung",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Vertreter handelt streng nach Weisung des Vertretenen, der einen Mangel der Sache kannte. Welche Antwort ist zutreffend?",
+      "options": [
+        "Eine Mahnung ist bei Verzug stets entbehrlich.",
+        "Der Verzug beginnt ohne Mahnung immer sofort.",
+        "Handelt der Vertreter nach Weisung, kommt es auf die Kenntnis des Vertretenen an.",
+        "AGB gelten nur für Kaufleute untereinander."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Handelt der Vertreter nach Weisung, kommt es auf die Kenntnis des Vertretenen an. Rechtsgrundlage: § 166 Abs. 2 BGB.",
+      "ref": "§ 166 Abs. 2 BGB"
+    },
+    "ar": {
+      "q": "يتصرف ممثل وفق تعليمات صارمة من الأصيل الذي كان يعلم بعيب الشيء. أي إجابة هي الصحيحة؟",
+      "options": [
+        "الإنذار غير لازم أبداً في حالة التأخر.",
+        "التأخر يبدأ فوراً دون إنذار في كل الحالات.",
+        "إذا تصرف الممثل وفق التعليمات يُعتد بعلم الأصيل.",
+        "الشروط العامة تنطبق فقط بين التجار."
+      ],
+      "explanation": "الصحيح: إذا تصرف الممثل وفق التعليمات يُعتد بعلم الأصيل. الأساس القانوني: § 166 Abs. 2 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R02-0153",
+    "section": "r02",
+    "topic": "Stellvertretung",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Bevollmächtigter kündigt mündlich, ohne die Vollmachtsurkunde vorzulegen; der Empfänger weist … Fall 2: Ein Vertreter handelt streng nach Weisung des Vertretenen, der einen Mangel der Sache kannte. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Ein Vertrag ist nur gültig, wenn beide Parteien unterschreiben.",
+        "Ein einseitiges Rechtsgeschäft des Bevollmächtigten ist unwirksam, wenn er keine Vollmachtsurkunde vorlegt und der andere es unverzüglich zurückweist.",
+        "Die Anfechtung wegen Irrtums ist zeitlich unbegrenzt möglich.",
+        "Handelt der Vertreter nach Weisung, kommt es auf die Kenntnis des Vertretenen an."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Ein einseitiges Rechtsgeschäft des Bevollmächtigten ist unwirksam, wenn er keine Vollmachtsurkunde vorlegt und der andere es unverzüglich zurückweist. Und: Handelt der Vertreter nach Weisung, kommt es auf die Kenntnis des Vertretenen an. Rechtsgrundlage: § 174 BGB.",
+      "ref": "§ 174 BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: ينهي وكيل عقداً شفهياً دون تقديم وثيقة التوكيل فيرفض المتلقي الإنهاء فوراً. الحالة 2: يتصرف ممثل وفق تعليمات صارمة من الأصيل الذي كان يعلم بعيب الشيء. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "العقد صحيح فقط إذا وقّع الطرفان معاً.",
+        "التصرف الأحادي للوكيل غير نافذ إذا لم يقدم وثيقة التوكيل ورفضه الطرف الآخر فوراً.",
+        "الطعن بسبب الغلط ممكن دون أي حد زمني.",
+        "إذا تصرف الممثل وفق التعليمات يُعتد بعلم الأصيل."
+      ],
+      "explanation": "الصحيح عبارتان: التصرف الأحادي للوكيل غير نافذ إذا لم يقدم وثيقة التوكيل ورفضه الطرف الآخر فوراً. وأيضاً: إذا تصرف الممثل وفق التعليمات يُعتد بعلم الأصيل. الأساس القانوني: § 174 BGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R02-0154",
+    "section": "r02",
+    "topic": "Verjährung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Geschädigter erfährt erst zwei Jahre nach dem Vorfall, wer den Schaden verursacht hat. Welche Feststellung ist korrekt?",
+      "options": [
+        "Die Verjährung beginnt mit dem Schluss des Jahres, in dem der Anspruch entstanden ist und der Gläubiger Kenntnis erlangt.",
+        "Erfüllungsgehilfen haften nie für den Schuldner.",
+        "Ein Formmangel führt immer zur Nichtigkeit des ganzen Vertrags.",
+        "Verbraucher haben kein Recht auf Widerruf im Fernabsatz."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Die Verjährung beginnt mit dem Schluss des Jahres, in dem der Anspruch entstanden ist und der Gläubiger Kenntnis erlangt. Rechtsgrundlage: § 199 BGB.",
+      "ref": "§ 199 BGB"
+    },
+    "ar": {
+      "q": "يعلم متضرر بعد سنتين من الحادث فقط من تسبب في الضرر. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "يبدأ التقادم بنهاية السنة التي نشأ فيها الحق وعلم به الدائن.",
+        "الأشخاص المساعدون في التنفيذ لا يسألون أبداً عن المدين.",
+        "العيب في الشكل يؤدي دائماً إلى بطلان العقد كله.",
+        "ليس للمستهلك حق الرجوع في البيع عن بُعد."
+      ],
+      "explanation": "الصحيح: يبدأ التقادم بنهاية السنة التي نشأ فيها الحق وعلم به الدائن. الأساس القانوني: § 199 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R02-0155",
+    "section": "r02",
+    "topic": "Verjährung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Schuldner wird nach Ablauf der Verjährungsfrist auf Zahlung verklagt. Welche Aussage trifft zu?",
+      "options": [
+        "Ein Vertrag kommt nur durch notarielle Beurkundung zustande.",
+        "Minderjährige können ohne Zustimmung ihrer Eltern jeden Vertrag schließen.",
+        "Eine Willenserklärung kann nicht angefochten werden.",
+        "Der Schuldner kann die Leistung verweigern, wenn er sich auf die Verjährung beruft; das Recht selbst erlischt nicht."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Der Schuldner kann die Leistung verweigern, wenn er sich auf die Verjährung beruft; das Recht selbst erlischt nicht. Rechtsgrundlage: § 214 BGB.",
+      "ref": "§ 214 BGB"
+    },
+    "ar": {
+      "q": "يُقاضى مدين بعد انتهاء مدة التقادم للمطالبة بالدفع. ما الحكم الصحيح؟",
+      "options": [
+        "ينشأ العقد فقط بالتوثيق لدى كاتب العدل.",
+        "القاصر يجوز له إبرام أي عقد دون موافقة والديه.",
+        "لا يمكن الطعن في التصريح بالإرادة.",
+        "يجوز للمدين رفض الأداء إذا تمسك بالتقادم, والحق نفسه لا يسقط."
+      ],
+      "explanation": "الصحيح: يجوز للمدين رفض الأداء إذا تمسك بالتقادم, والحق نفسه لا يسقط. الأساس القانوني: § 214 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R02-0156",
+    "section": "r02",
+    "topic": "Verjährung",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Geschädigter erfährt erst zwei Jahre nach dem Vorfall, wer den Schaden verursacht hat. Fall 2: Ein Schuldner wird nach Ablauf der Verjährungsfrist auf Zahlung verklagt. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Der Schuldner kann die Leistung verweigern, wenn er sich auf die Verjährung beruft; das Recht selbst erlischt nicht.",
+        "Die Schriftform ist für jeden Vertrag gesetzlich vorgeschrieben.",
+        "Die Verjährung beginnt mit dem Schluss des Jahres, in dem der Anspruch entstanden ist und der Gläubiger Kenntnis erlangt.",
+        "Ein Kaufvertrag über ein Grundstück ist formfrei gültig."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Die Verjährung beginnt mit dem Schluss des Jahres, in dem der Anspruch entstanden ist und der Gläubiger Kenntnis erlangt. Und: Der Schuldner kann die Leistung verweigern, wenn er sich auf die Verjährung beruft; das Recht selbst erlischt nicht. Rechtsgrundlage: § 199 BGB.",
+      "ref": "§ 199 BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يعلم متضرر بعد سنتين من الحادث فقط من تسبب في الضرر. الحالة 2: يُقاضى مدين بعد انتهاء مدة التقادم للمطالبة بالدفع. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "يجوز للمدين رفض الأداء إذا تمسك بالتقادم, والحق نفسه لا يسقط.",
+        "الشكل الكتابي مفروض قانوناً على كل عقد.",
+        "يبدأ التقادم بنهاية السنة التي نشأ فيها الحق وعلم به الدائن.",
+        "عقد بيع العقار صحيح دون أي شكل."
+      ],
+      "explanation": "الصحيح عبارتان: يبدأ التقادم بنهاية السنة التي نشأ فيها الحق وعلم به الدائن. وأيضاً: يجوز للمدين رفض الأداء إذا تمسك بالتقادم, والحق نفسه لا يسقط. الأساس القانوني: § 199 BGB.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R02-0157",
+    "section": "r02",
+    "topic": "Verjährung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Gläubiger und Schuldner verhandeln monatelang über die Höhe der Forderung. Was gilt in dieser Situation?",
+      "options": [
+        "Der Widerruf eines Verbrauchervertrags ist jederzeit ohne Frist möglich.",
+        "Solange Verhandlungen über den Anspruch schweben, ist die Verjährung gehemmt.",
+        "Eine Vollmacht kann nur mündlich erteilt werden.",
+        "Schadensersatz setzt immer einen Straftatbestand voraus."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Solange Verhandlungen über den Anspruch schweben, ist die Verjährung gehemmt. Rechtsgrundlage: § 203 BGB.",
+      "ref": "§ 203 BGB"
+    },
+    "ar": {
+      "q": "يتفاوض دائن ومدين لأشهر حول مبلغ المطالبة. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الرجوع عن عقد المستهلك ممكن في أي وقت دون مهلة.",
+        "ما دامت المفاوضات حول الحق جارية يكون التقادم موقوفاً.",
+        "التوكيل لا يجوز إعطاؤه إلا شفهياً.",
+        "التعويض عن الضرر يفترض دائماً وجود جريمة."
+      ],
+      "explanation": "الصحيح: ما دامت المفاوضات حول الحق جارية يكون التقادم موقوفاً. الأساس القانوني: § 203 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R02-0158",
+    "section": "r02",
+    "topic": "Schuldrecht allgemein",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Zwei Firmen wollen eine dauerhafte Lieferbeziehung begründen. Welche Antwort ist zutreffend?",
+      "options": [
+        "Zur Begründung einer Schuldverbindlichkeit ist ein Vertrag erforderlich, soweit das Gesetz nichts anderes bestimmt.",
+        "Eine Mahnung ist bei Verzug stets entbehrlich.",
+        "Der Verzug beginnt ohne Mahnung immer sofort.",
+        "AGB gelten nur für Kaufleute untereinander."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Zur Begründung einer Schuldverbindlichkeit ist ein Vertrag erforderlich, soweit das Gesetz nichts anderes bestimmt. Rechtsgrundlage: § 311 Abs. 1 BGB.",
+      "ref": "§ 311 Abs. 1 BGB"
+    },
+    "ar": {
+      "q": "تريد شركتان إقامة علاقة توريد دائمة. أي إجابة هي الصحيحة؟",
+      "options": [
+        "لإنشاء التزام تعاقدي يلزم عقد ما لم ينص القانون على غير ذلك.",
+        "الإنذار غير لازم أبداً في حالة التأخر.",
+        "التأخر يبدأ فوراً دون إنذار في كل الحالات.",
+        "الشروط العامة تنطبق فقط بين التجار."
+      ],
+      "explanation": "الصحيح: لإنشاء التزام تعاقدي يلزم عقد ما لم ينص القانون على غير ذلك. الأساس القانوني: § 311 Abs. 1 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R02-0159",
+    "section": "r02",
+    "topic": "Verjährung",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Gläubiger und Schuldner verhandeln monatelang über die Höhe der Forderung. Fall 2: Zwei Firmen wollen eine dauerhafte Lieferbeziehung begründen. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Ein Vertrag ist nur gültig, wenn beide Parteien unterschreiben.",
+        "Zur Begründung einer Schuldverbindlichkeit ist ein Vertrag erforderlich, soweit das Gesetz nichts anderes bestimmt.",
+        "Die Anfechtung wegen Irrtums ist zeitlich unbegrenzt möglich.",
+        "Solange Verhandlungen über den Anspruch schweben, ist die Verjährung gehemmt."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Solange Verhandlungen über den Anspruch schweben, ist die Verjährung gehemmt. Und: Zur Begründung einer Schuldverbindlichkeit ist ein Vertrag erforderlich, soweit das Gesetz nichts anderes bestimmt. Rechtsgrundlage: § 203 BGB.",
+      "ref": "§ 203 BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يتفاوض دائن ومدين لأشهر حول مبلغ المطالبة. الحالة 2: تريد شركتان إقامة علاقة توريد دائمة. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "العقد صحيح فقط إذا وقّع الطرفان معاً.",
+        "لإنشاء التزام تعاقدي يلزم عقد ما لم ينص القانون على غير ذلك.",
+        "الطعن بسبب الغلط ممكن دون أي حد زمني.",
+        "ما دامت المفاوضات حول الحق جارية يكون التقادم موقوفاً."
+      ],
+      "explanation": "الصحيح عبارتان: ما دامت المفاوضات حول الحق جارية يكون التقادم موقوفاً. وأيضاً: لإنشاء التزام تعاقدي يلزم عقد ما لم ينص القانون على غير ذلك. الأساس القانوني: § 203 BGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R02-0160",
+    "section": "r02",
+    "topic": "Schuldrecht allgemein",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Kunde überweist den vollständigen Rechnungsbetrag an den Verkäufer. Welche Feststellung ist korrekt?",
+      "options": [
+        "Erfüllungsgehilfen haften nie für den Schuldner.",
+        "Ein Formmangel führt immer zur Nichtigkeit des ganzen Vertrags.",
+        "Die Schuld erlischt, wenn die geschuldete Leistung an den Gläubiger bewirkt wird.",
+        "Verbraucher haben kein Recht auf Widerruf im Fernabsatz."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Die Schuld erlischt, wenn die geschuldete Leistung an den Gläubiger bewirkt wird. Rechtsgrundlage: § 362 BGB.",
+      "ref": "§ 362 BGB"
+    },
+    "ar": {
+      "q": "يحوّل عميل مبلغ الفاتورة كاملاً إلى البائع. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "الأشخاص المساعدون في التنفيذ لا يسألون أبداً عن المدين.",
+        "العيب في الشكل يؤدي دائماً إلى بطلان العقد كله.",
+        "ينقضي الالتزام إذا نُفذ الأداء المستحق لصالح الدائن.",
+        "ليس للمستهلك حق الرجوع في البيع عن بُعد."
+      ],
+      "explanation": "الصحيح: ينقضي الالتزام إذا نُفذ الأداء المستحق لصالح الدائن. الأساس القانوني: § 362 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R02-0161",
+    "section": "r02",
+    "topic": "Leistungsstörungen",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Dienstleister verletzt eine Pflicht und behauptet, ihn treffe kein Verschulden. Welche Aussage trifft zu?",
+      "options": [
+        "Ein Vertrag kommt nur durch notarielle Beurkundung zustande.",
+        "Der Schuldner muss beweisen, dass er die Pflichtverletzung nicht zu vertreten hat, sonst haftet er auf Schadensersatz.",
+        "Minderjährige können ohne Zustimmung ihrer Eltern jeden Vertrag schließen.",
+        "Eine Willenserklärung kann nicht angefochten werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Der Schuldner muss beweisen, dass er die Pflichtverletzung nicht zu vertreten hat, sonst haftet er auf Schadensersatz. Rechtsgrundlage: § 280 Abs. 1 Satz 2 BGB.",
+      "ref": "§ 280 Abs. 1 Satz 2 BGB"
+    },
+    "ar": {
+      "q": "يخالف مقدم خدمة واجباً ويدّعي أنه لا يتحمل خطأً. ما الحكم الصحيح؟",
+      "options": [
+        "ينشأ العقد فقط بالتوثيق لدى كاتب العدل.",
+        "على المدين إثبات أنه لم يكن مسؤولاً عن الإخلال, وإلا لزمه التعويض.",
+        "القاصر يجوز له إبرام أي عقد دون موافقة والديه.",
+        "لا يمكن الطعن في التصريح بالإرادة."
+      ],
+      "explanation": "الصحيح: على المدين إثبات أنه لم يكن مسؤولاً عن الإخلال, وإلا لزمه التعويض. الأساس القانوني: § 280 Abs. 1 Satz 2 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R02-0162",
+    "section": "r02",
+    "topic": "Schuldrecht allgemein",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Kunde überweist den vollständigen Rechnungsbetrag an den Verkäufer. Fall 2: Ein Dienstleister verletzt eine Pflicht und behauptet, ihn treffe kein Verschulden. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Die Schuld erlischt, wenn die geschuldete Leistung an den Gläubiger bewirkt wird.",
+        "Die Schriftform ist für jeden Vertrag gesetzlich vorgeschrieben.",
+        "Der Schuldner muss beweisen, dass er die Pflichtverletzung nicht zu vertreten hat, sonst haftet er auf Schadensersatz.",
+        "Ein Kaufvertrag über ein Grundstück ist formfrei gültig."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Die Schuld erlischt, wenn die geschuldete Leistung an den Gläubiger bewirkt wird. Und: Der Schuldner muss beweisen, dass er die Pflichtverletzung nicht zu vertreten hat, sonst haftet er auf Schadensersatz. Rechtsgrundlage: § 362 BGB.",
+      "ref": "§ 362 BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يحوّل عميل مبلغ الفاتورة كاملاً إلى البائع. الحالة 2: يخالف مقدم خدمة واجباً ويدّعي أنه لا يتحمل خطأً. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "ينقضي الالتزام إذا نُفذ الأداء المستحق لصالح الدائن.",
+        "الشكل الكتابي مفروض قانوناً على كل عقد.",
+        "على المدين إثبات أنه لم يكن مسؤولاً عن الإخلال, وإلا لزمه التعويض.",
+        "عقد بيع العقار صحيح دون أي شكل."
+      ],
+      "explanation": "الصحيح عبارتان: ينقضي الالتزام إذا نُفذ الأداء المستحق لصالح الدائن. وأيضاً: على المدين إثبات أنه لم يكن مسؤولاً عن الإخلال, وإلا لزمه التعويض. الأساس القانوني: § 362 BGB.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R02-0163",
+    "section": "r02",
+    "topic": "Leistungsstörungen",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Der Verkäufer liefert eine mangelhafte Ware, der Käufer setzt eine Frist zur Nachbesserung. Was gilt in dieser Situation?",
+      "options": [
+        "Der Widerruf eines Verbrauchervertrags ist jederzeit ohne Frist möglich.",
+        "Eine Vollmacht kann nur mündlich erteilt werden.",
+        "Schadensersatz setzt immer einen Straftatbestand voraus.",
+        "Nach erfolglosem Ablauf der Frist kann der Käufer Schadensersatz statt der Leistung verlangen."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Nach erfolglosem Ablauf der Frist kann der Käufer Schadensersatz statt der Leistung verlangen. Rechtsgrundlage: § 281 BGB.",
+      "ref": "§ 281 BGB"
+    },
+    "ar": {
+      "q": "يسلّم بائع بضاعة معيبة فيحدد المشتري مهلة للإصلاح. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الرجوع عن عقد المستهلك ممكن في أي وقت دون مهلة.",
+        "التوكيل لا يجوز إعطاؤه إلا شفهياً.",
+        "التعويض عن الضرر يفترض دائماً وجود جريمة.",
+        "بعد انتهاء المهلة دون نتيجة يمكن للمشتري طلب التعويض بدلاً من الأداء."
+      ],
+      "explanation": "الصحيح: بعد انتهاء المهلة دون نتيجة يمكن للمشتري طلب التعويض بدلاً من الأداء. الأساس القانوني: § 281 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R02-0164",
+    "section": "r02",
+    "topic": "Leistungsstörungen",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Die verkaufte Maschine verbrennt durch Zufall, der Verkäufer erhält dafür eine Versicherungssumme. Welche Antwort ist zutreffend?",
+      "options": [
+        "Eine Mahnung ist bei Verzug stets entbehrlich.",
+        "Der Verzug beginnt ohne Mahnung immer sofort.",
+        "Erlangt der Schuldner für den geschuldeten Gegenstand einen Ersatz, kann der Gläubiger Herausgabe dieses Ersatzes verlangen.",
+        "AGB gelten nur für Kaufleute untereinander."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Erlangt der Schuldner für den geschuldeten Gegenstand einen Ersatz, kann der Gläubiger Herausgabe dieses Ersatzes verlangen. Rechtsgrundlage: § 285 BGB.",
+      "ref": "§ 285 BGB"
+    },
+    "ar": {
+      "q": "تحترق الآلة المبيعة بالمصادفة ويحصل البائع على مبلغ تأمين. أي إجابة هي الصحيحة؟",
+      "options": [
+        "الإنذار غير لازم أبداً في حالة التأخر.",
+        "التأخر يبدأ فوراً دون إنذار في كل الحالات.",
+        "إذا حصل المدين على بديل عن الشيء المستحق جاز للدائن طلب تسليم هذا البديل.",
+        "الشروط العامة تنطبق فقط بين التجار."
+      ],
+      "explanation": "الصحيح: إذا حصل المدين على بديل عن الشيء المستحق جاز للدائن طلب تسليم هذا البديل. الأساس القانوني: § 285 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R02-0165",
+    "section": "r02",
+    "topic": "Leistungsstörungen",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Der Verkäufer liefert eine mangelhafte Ware, der Käufer setzt eine Frist zur Nachbesserung. Fall 2: Die verkaufte Maschine verbrennt durch Zufall, der Verkäufer erhält dafür eine Versicherungssumme. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Ein Vertrag ist nur gültig, wenn beide Parteien unterschreiben.",
+        "Nach erfolglosem Ablauf der Frist kann der Käufer Schadensersatz statt der Leistung verlangen.",
+        "Die Anfechtung wegen Irrtums ist zeitlich unbegrenzt möglich.",
+        "Erlangt der Schuldner für den geschuldeten Gegenstand einen Ersatz, kann der Gläubiger Herausgabe dieses Ersatzes verlangen."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Nach erfolglosem Ablauf der Frist kann der Käufer Schadensersatz statt der Leistung verlangen. Und: Erlangt der Schuldner für den geschuldeten Gegenstand einen Ersatz, kann der Gläubiger Herausgabe dieses Ersatzes verlangen. Rechtsgrundlage: § 281 BGB.",
+      "ref": "§ 281 BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يسلّم بائع بضاعة معيبة فيحدد المشتري مهلة للإصلاح. الحالة 2: تحترق الآلة المبيعة بالمصادفة ويحصل البائع على مبلغ تأمين. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "العقد صحيح فقط إذا وقّع الطرفان معاً.",
+        "بعد انتهاء المهلة دون نتيجة يمكن للمشتري طلب التعويض بدلاً من الأداء.",
+        "الطعن بسبب الغلط ممكن دون أي حد زمني.",
+        "إذا حصل المدين على بديل عن الشيء المستحق جاز للدائن طلب تسليم هذا البديل."
+      ],
+      "explanation": "الصحيح عبارتان: بعد انتهاء المهلة دون نتيجة يمكن للمشتري طلب التعويض بدلاً من الأداء. وأيضاً: إذا حصل المدين على بديل عن الشيء المستحق جاز للدائن طلب تسليم هذا البديل. الأساس القانوني: § 281 BGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R02-0166",
+    "section": "r02",
+    "topic": "Leistungsstörungen",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Die Energiekosten steigen so stark, dass ein langfristiger Vertrag für eine Partei unzumutbar wird. Welche Feststellung ist korrekt?",
+      "options": [
+        "Bei einer schwerwiegenden Veränderung der Umstände kann eine Anpassung des Vertrags verlangt werden.",
+        "Erfüllungsgehilfen haften nie für den Schuldner.",
+        "Ein Formmangel führt immer zur Nichtigkeit des ganzen Vertrags.",
+        "Verbraucher haben kein Recht auf Widerruf im Fernabsatz."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Bei einer schwerwiegenden Veränderung der Umstände kann eine Anpassung des Vertrags verlangt werden. Rechtsgrundlage: § 313 BGB.",
+      "ref": "§ 313 BGB"
+    },
+    "ar": {
+      "q": "ترتفع تكاليف الطاقة بشدة بحيث يصبح عقد طويل الأجل غير محتمل لأحد الطرفين. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "عند تغير جوهري في الظروف يمكن طلب تعديل العقد.",
+        "الأشخاص المساعدون في التنفيذ لا يسألون أبداً عن المدين.",
+        "العيب في الشكل يؤدي دائماً إلى بطلان العقد كله.",
+        "ليس للمستهلك حق الرجوع في البيع عن بُعد."
+      ],
+      "explanation": "الصحيح: عند تغير جوهري في الظروف يمكن طلب تعديل العقد. الأساس القانوني: § 313 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R02-0167",
+    "section": "r02",
+    "topic": "Leistungsstörungen",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Der Verkäufer soll liefern, der Käufer hat den Kaufpreis noch nicht gezahlt. Welche Aussage trifft zu?",
+      "options": [
+        "Ein Vertrag kommt nur durch notarielle Beurkundung zustande.",
+        "Minderjährige können ohne Zustimmung ihrer Eltern jeden Vertrag schließen.",
+        "Eine Willenserklärung kann nicht angefochten werden.",
+        "Bei einem gegenseitigen Vertrag kann die Leistung verweigert werden, bis die Gegenleistung bewirkt oder angeboten wird."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Bei einem gegenseitigen Vertrag kann die Leistung verweigert werden, bis die Gegenleistung bewirkt oder angeboten wird. Rechtsgrundlage: § 320 BGB.",
+      "ref": "§ 320 BGB"
+    },
+    "ar": {
+      "q": "يجب على البائع التسليم ولم يدفع المشتري الثمن بعد. ما الحكم الصحيح؟",
+      "options": [
+        "ينشأ العقد فقط بالتوثيق لدى كاتب العدل.",
+        "القاصر يجوز له إبرام أي عقد دون موافقة والديه.",
+        "لا يمكن الطعن في التصريح بالإرادة.",
+        "في العقد المتبادل يجوز حجب الأداء حتى يُنفذ المقابل أو يُعرض."
+      ],
+      "explanation": "الصحيح: في العقد المتبادل يجوز حجب الأداء حتى يُنفذ المقابل أو يُعرض. الأساس القانوني: § 320 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R02-0168",
+    "section": "r02",
+    "topic": "Leistungsstörungen",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Die Energiekosten steigen so stark, dass ein langfristiger Vertrag für eine Partei unzumutbar wird. Fall 2: Der Verkäufer soll liefern, der Käufer hat den Kaufpreis noch nicht gezahlt. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Bei einem gegenseitigen Vertrag kann die Leistung verweigert werden, bis die Gegenleistung bewirkt oder angeboten wird.",
+        "Die Schriftform ist für jeden Vertrag gesetzlich vorgeschrieben.",
+        "Bei einer schwerwiegenden Veränderung der Umstände kann eine Anpassung des Vertrags verlangt werden.",
+        "Ein Kaufvertrag über ein Grundstück ist formfrei gültig."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Bei einer schwerwiegenden Veränderung der Umstände kann eine Anpassung des Vertrags verlangt werden. Und: Bei einem gegenseitigen Vertrag kann die Leistung verweigert werden, bis die Gegenleistung bewirkt oder angeboten wird. Rechtsgrundlage: § 313 BGB.",
+      "ref": "§ 313 BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: ترتفع تكاليف الطاقة بشدة بحيث يصبح عقد طويل الأجل غير محتمل لأحد الطرفين. الحالة 2: يجب على البائع التسليم ولم يدفع المشتري الثمن بعد. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "في العقد المتبادل يجوز حجب الأداء حتى يُنفذ المقابل أو يُعرض.",
+        "الشكل الكتابي مفروض قانوناً على كل عقد.",
+        "عند تغير جوهري في الظروف يمكن طلب تعديل العقد.",
+        "عقد بيع العقار صحيح دون أي شكل."
+      ],
+      "explanation": "الصحيح عبارتان: عند تغير جوهري في الظروف يمكن طلب تعديل العقد. وأيضاً: في العقد المتبادل يجوز حجب الأداء حتى يُنفذ المقابل أو يُعرض. الأساس القانوني: § 313 BGB.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R02-0169",
+    "section": "r02",
+    "topic": "Leistungsstörungen",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Händler übergibt die Ware einem Spediteur, der sie auf dem Transport beschädigt. Was gilt in dieser Situation?",
+      "options": [
+        "Der Widerruf eines Verbrauchervertrags ist jederzeit ohne Frist möglich.",
+        "Beim Versendungskauf geht die Preisgefahr auf den Käufer über, sobald der Verkäufer die Sache dem Transporteur ausliefert.",
+        "Eine Vollmacht kann nur mündlich erteilt werden.",
+        "Schadensersatz setzt immer einen Straftatbestand voraus."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Beim Versendungskauf geht die Preisgefahr auf den Käufer über, sobald der Verkäufer die Sache dem Transporteur ausliefert. Rechtsgrundlage: § 447 BGB.",
+      "ref": "§ 447 BGB"
+    },
+    "ar": {
+      "q": "يسلّم تاجر البضاعة إلى شركة نقل تتلفها أثناء النقل. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الرجوع عن عقد المستهلك ممكن في أي وقت دون مهلة.",
+        "في البيع بالإرسال ينتقل خطر الثمن إلى المشتري بمجرد تسليم البائع الشيء لشركة النقل.",
+        "التوكيل لا يجوز إعطاؤه إلا شفهياً.",
+        "التعويض عن الضرر يفترض دائماً وجود جريمة."
+      ],
+      "explanation": "الصحيح: في البيع بالإرسال ينتقل خطر الثمن إلى المشتري بمجرد تسليم البائع الشيء لشركة النقل. الأساس القانوني: § 447 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R02-0170",
+    "section": "r02",
+    "topic": "Kaufrecht",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Käufer erwirbt eine Maschine, an der noch ein Pfandrecht des Lieferanten besteht. Welche Antwort ist zutreffend?",
+      "options": [
+        "Ein Rechtsmangel liegt vor, wenn Dritte an der Sache Rechte geltend machen können.",
+        "Eine Mahnung ist bei Verzug stets entbehrlich.",
+        "Der Verzug beginnt ohne Mahnung immer sofort.",
+        "AGB gelten nur für Kaufleute untereinander."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Ein Rechtsmangel liegt vor, wenn Dritte an der Sache Rechte geltend machen können. Rechtsgrundlage: § 435 BGB.",
+      "ref": "§ 435 BGB"
+    },
+    "ar": {
+      "q": "يشتري شخص آلة ما زال عليها حق رهن للمورّد. أي إجابة هي الصحيحة؟",
+      "options": [
+        "يوجد عيب قانوني إذا كان بإمكان الغير إثبات حقوق على الشيء.",
+        "الإنذار غير لازم أبداً في حالة التأخر.",
+        "التأخر يبدأ فوراً دون إنذار في كل الحالات.",
+        "الشروط العامة تنطبق فقط بين التجار."
+      ],
+      "explanation": "الصحيح: يوجد عيب قانوني إذا كان بإمكان الغير إثبات حقوق على الشيء. الأساس القانوني: § 435 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R02-0171",
+    "section": "r02",
+    "topic": "Leistungsstörungen",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Händler übergibt die Ware einem Spediteur, der sie auf dem Transport beschädigt. Fall 2: Ein Käufer erwirbt eine Maschine, an der noch ein Pfandrecht des Lieferanten besteht. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Ein Vertrag ist nur gültig, wenn beide Parteien unterschreiben.",
+        "Ein Rechtsmangel liegt vor, wenn Dritte an der Sache Rechte geltend machen können.",
+        "Die Anfechtung wegen Irrtums ist zeitlich unbegrenzt möglich.",
+        "Beim Versendungskauf geht die Preisgefahr auf den Käufer über, sobald der Verkäufer die Sache dem Transporteur ausliefert."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Beim Versendungskauf geht die Preisgefahr auf den Käufer über, sobald der Verkäufer die Sache dem Transporteur ausliefert. Und: Ein Rechtsmangel liegt vor, wenn Dritte an der Sache Rechte geltend machen können. Rechtsgrundlage: § 447 BGB.",
+      "ref": "§ 447 BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يسلّم تاجر البضاعة إلى شركة نقل تتلفها أثناء النقل. الحالة 2: يشتري شخص آلة ما زال عليها حق رهن للمورّد. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "العقد صحيح فقط إذا وقّع الطرفان معاً.",
+        "يوجد عيب قانوني إذا كان بإمكان الغير إثبات حقوق على الشيء.",
+        "الطعن بسبب الغلط ممكن دون أي حد زمني.",
+        "في البيع بالإرسال ينتقل خطر الثمن إلى المشتري بمجرد تسليم البائع الشيء لشركة النقل."
+      ],
+      "explanation": "الصحيح عبارتان: في البيع بالإرسال ينتقل خطر الثمن إلى المشتري بمجرد تسليم البائع الشيء لشركة النقل. وأيضاً: يوجد عيب قانوني إذا كان بإمكان الغير إثبات حقوق على الشيء. الأساس القانوني: § 447 BGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R02-0172",
+    "section": "r02",
+    "topic": "Kaufrecht",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Wegen eines Kratzers am Gerät will der Käufer weniger zahlen. Welche Feststellung ist korrekt?",
+      "options": [
+        "Erfüllungsgehilfen haften nie für den Schuldner.",
+        "Ein Formmangel führt immer zur Nichtigkeit des ganzen Vertrags.",
+        "Bei der Minderung wird der Kaufpreis im Verhältnis des Wertes der mangelfreien zur mangelhaften Sache herabgesetzt.",
+        "Verbraucher haben kein Recht auf Widerruf im Fernabsatz."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Bei der Minderung wird der Kaufpreis im Verhältnis des Wertes der mangelfreien zur mangelhaften Sache herabgesetzt. Rechtsgrundlage: § 441 BGB.",
+      "ref": "§ 441 BGB"
+    },
+    "ar": {
+      "q": "بسبب خدش في الجهاز يريد المشتري دفع مبلغ أقل. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "الأشخاص المساعدون في التنفيذ لا يسألون أبداً عن المدين.",
+        "العيب في الشكل يؤدي دائماً إلى بطلان العقد كله.",
+        "عند تخفيض الثمن يُخفَّض بنسبة قيمة الشيء السليم إلى الشيء المعيب.",
+        "ليس للمستهلك حق الرجوع في البيع عن بُعد."
+      ],
+      "explanation": "الصحيح: عند تخفيض الثمن يُخفَّض بنسبة قيمة الشيء السليم إلى الشيء المعيب. الأساس القانوني: § 441 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R02-0173",
+    "section": "r02",
+    "topic": "Kaufrecht",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Kunde nimmt die Ware mit, kurz danach wird sie bei ihm durch einen Wasserschaden zerstört. Welche Aussage trifft zu?",
+      "options": [
+        "Ein Vertrag kommt nur durch notarielle Beurkundung zustande.",
+        "Mit der Übergabe geht die Gefahr des zufälligen Untergangs auf den Käufer über.",
+        "Minderjährige können ohne Zustimmung ihrer Eltern jeden Vertrag schließen.",
+        "Eine Willenserklärung kann nicht angefochten werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Mit der Übergabe geht die Gefahr des zufälligen Untergangs auf den Käufer über. Rechtsgrundlage: § 446 BGB.",
+      "ref": "§ 446 BGB"
+    },
+    "ar": {
+      "q": "يأخذ عميل البضاعة ثم تتلف عنده بعد قليل بسبب تسرب ماء. ما الحكم الصحيح؟",
+      "options": [
+        "ينشأ العقد فقط بالتوثيق لدى كاتب العدل.",
+        "ينتقل خطر الهلاك العرضي إلى المشتري عند التسليم.",
+        "القاصر يجوز له إبرام أي عقد دون موافقة والديه.",
+        "لا يمكن الطعن في التصريح بالإرادة."
+      ],
+      "explanation": "الصحيح: ينتقل خطر الهلاك العرضي إلى المشتري عند التسليم. الأساس القانوني: § 446 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R02-0174",
+    "section": "r02",
+    "topic": "Kaufrecht",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Wegen eines Kratzers am Gerät will der Käufer weniger zahlen. Fall 2: Ein Kunde nimmt die Ware mit, kurz danach wird sie bei ihm durch einen Wasserschaden zerstört. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Bei der Minderung wird der Kaufpreis im Verhältnis des Wertes der mangelfreien zur mangelhaften Sache herabgesetzt.",
+        "Die Schriftform ist für jeden Vertrag gesetzlich vorgeschrieben.",
+        "Mit der Übergabe geht die Gefahr des zufälligen Untergangs auf den Käufer über.",
+        "Ein Kaufvertrag über ein Grundstück ist formfrei gültig."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Bei der Minderung wird der Kaufpreis im Verhältnis des Wertes der mangelfreien zur mangelhaften Sache herabgesetzt. Und: Mit der Übergabe geht die Gefahr des zufälligen Untergangs auf den Käufer über. Rechtsgrundlage: § 441 BGB.",
+      "ref": "§ 441 BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: بسبب خدش في الجهاز يريد المشتري دفع مبلغ أقل. الحالة 2: يأخذ عميل البضاعة ثم تتلف عنده بعد قليل بسبب تسرب ماء. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "عند تخفيض الثمن يُخفَّض بنسبة قيمة الشيء السليم إلى الشيء المعيب.",
+        "الشكل الكتابي مفروض قانوناً على كل عقد.",
+        "ينتقل خطر الهلاك العرضي إلى المشتري عند التسليم.",
+        "عقد بيع العقار صحيح دون أي شكل."
+      ],
+      "explanation": "الصحيح عبارتان: عند تخفيض الثمن يُخفَّض بنسبة قيمة الشيء السليم إلى الشيء المعيب. وأيضاً: ينتقل خطر الهلاك العرضي إلى المشتري عند التسليم. الأساس القانوني: § 441 BGB.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R02-0175",
+    "section": "r02",
+    "topic": "Kaufrecht",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Verbraucher meldet ein Jahr nach dem Kauf einen Defekt, der schon bei der Übergabe vorhanden gewesen sein könnte. Was gilt in dieser Situation?",
+      "options": [
+        "Der Widerruf eines Verbrauchervertrags ist jederzeit ohne Frist möglich.",
+        "Eine Vollmacht kann nur mündlich erteilt werden.",
+        "Schadensersatz setzt immer einen Straftatbestand voraus.",
+        "Beim Verbrauchsgüterkauf wird innerhalb eines Jahres nach Übergabe vermutet, dass der Mangel bereits bei Übergabe vorlag."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Beim Verbrauchsgüterkauf wird innerhalb eines Jahres nach Übergabe vermutet, dass der Mangel bereits bei Übergabe vorlag. Rechtsgrundlage: § 477 BGB.",
+      "ref": "§ 477 BGB"
+    },
+    "ar": {
+      "q": "يبلغ مستهلك عن عيب بعد سنة من الشراء قد يكون موجوداً عند التسليم. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الرجوع عن عقد المستهلك ممكن في أي وقت دون مهلة.",
+        "التوكيل لا يجوز إعطاؤه إلا شفهياً.",
+        "التعويض عن الضرر يفترض دائماً وجود جريمة.",
+        "في بيع المستهلك يُفترض خلال سنة من التسليم أن العيب كان موجوداً عند التسليم."
+      ],
+      "explanation": "الصحيح: في بيع المستهلك يُفترض خلال سنة من التسليم أن العيب كان موجوداً عند التسليم. الأساس القانوني: § 477 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R02-0176",
+    "section": "r02",
+    "topic": "Kaufrecht",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Händler will im Vertrag mit einem Privatkunden jede Mängelhaftung ausschließen. Welche Antwort ist zutreffend?",
+      "options": [
+        "Eine Mahnung ist bei Verzug stets entbehrlich.",
+        "Der Verzug beginnt ohne Mahnung immer sofort.",
+        "Beim Verbrauchsgüterkauf kann die Haftung für Mängel nicht vollständig abbedungen werden.",
+        "AGB gelten nur für Kaufleute untereinander."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Beim Verbrauchsgüterkauf kann die Haftung für Mängel nicht vollständig abbedungen werden. Rechtsgrundlage: § 475 BGB.",
+      "ref": "§ 475 BGB"
+    },
+    "ar": {
+      "q": "يريد تاجر استبعاد أي مسؤولية عن العيوب في عقد مع عميل خاص. أي إجابة هي الصحيحة؟",
+      "options": [
+        "الإنذار غير لازم أبداً في حالة التأخر.",
+        "التأخر يبدأ فوراً دون إنذار في كل الحالات.",
+        "في بيع المستهلك لا يمكن استبعاد المسؤولية عن العيوب بالكامل.",
+        "الشروط العامة تنطبق فقط بين التجار."
+      ],
+      "explanation": "الصحيح: في بيع المستهلك لا يمكن استبعاد المسؤولية عن العيوب بالكامل. الأساس القانوني: § 475 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R02-0177",
+    "section": "r02",
+    "topic": "Kaufrecht",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Verbraucher meldet ein Jahr nach dem Kauf einen Defekt, der schon bei der Übergabe vorhanden … Fall 2: Ein Händler will im Vertrag mit einem Privatkunden jede Mängelhaftung ausschließen. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Ein Vertrag ist nur gültig, wenn beide Parteien unterschreiben.",
+        "Beim Verbrauchsgüterkauf wird innerhalb eines Jahres nach Übergabe vermutet, dass der Mangel bereits bei Übergabe vorlag.",
+        "Die Anfechtung wegen Irrtums ist zeitlich unbegrenzt möglich.",
+        "Beim Verbrauchsgüterkauf kann die Haftung für Mängel nicht vollständig abbedungen werden."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Beim Verbrauchsgüterkauf wird innerhalb eines Jahres nach Übergabe vermutet, dass der Mangel bereits bei Übergabe vorlag. Und: Beim Verbrauchsgüterkauf kann die Haftung für Mängel nicht vollständig abbedungen werden. Rechtsgrundlage: § 477 BGB.",
+      "ref": "§ 477 BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يبلغ مستهلك عن عيب بعد سنة من الشراء قد يكون موجوداً عند التسليم. الحالة 2: يريد تاجر استبعاد أي مسؤولية عن العيوب في عقد مع عميل خاص. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "العقد صحيح فقط إذا وقّع الطرفان معاً.",
+        "في بيع المستهلك يُفترض خلال سنة من التسليم أن العيب كان موجوداً عند التسليم.",
+        "الطعن بسبب الغلط ممكن دون أي حد زمني.",
+        "في بيع المستهلك لا يمكن استبعاد المسؤولية عن العيوب بالكامل."
+      ],
+      "explanation": "الصحيح عبارتان: في بيع المستهلك يُفترض خلال سنة من التسليم أن العيب كان موجوداً عند التسليم. وأيضاً: في بيع المستهلك لا يمكن استبعاد المسؤولية عن العيوب بالكامل. الأساس القانوني: § 477 BGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R02-0178",
+    "section": "r02",
+    "topic": "AGB",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Fitnessstudio legt neuen Mitgliedern ein Formular mit Bedingungen vor, ohne darauf hinzuweisen. Welche Feststellung ist korrekt?",
+      "options": [
+        "AGB werden nur Vertragsbestandteil, wenn der Verwender ausdrücklich hinweist und die Möglichkeit zur Kenntnisnahme verschafft.",
+        "Erfüllungsgehilfen haften nie für den Schuldner.",
+        "Ein Formmangel führt immer zur Nichtigkeit des ganzen Vertrags.",
+        "Verbraucher haben kein Recht auf Widerruf im Fernabsatz."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: AGB werden nur Vertragsbestandteil, wenn der Verwender ausdrücklich hinweist und die Möglichkeit zur Kenntnisnahme verschafft. Rechtsgrundlage: § 305 Abs. 2 BGB.",
+      "ref": "§ 305 Abs. 2 BGB"
+    },
+    "ar": {
+      "q": "تقدم صالة رياضية لنزلاء جدد نموذجاً بشروط دون الإشارة إليه. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "لا تصبح الشروط العامة جزءاً من العقد إلا إذا أشار إليها المستخدم صراحة وأتاح فرصة الاطلاع.",
+        "الأشخاص المساعدون في التنفيذ لا يسألون أبداً عن المدين.",
+        "العيب في الشكل يؤدي دائماً إلى بطلان العقد كله.",
+        "ليس للمستهلك حق الرجوع في البيع عن بُعد."
+      ],
+      "explanation": "الصحيح: لا تصبح الشروط العامة جزءاً من العقد إلا إذا أشار إليها المستخدم صراحة وأتاح فرصة الاطلاع. الأساس القانوني: § 305 Abs. 2 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R02-0179",
+    "section": "r02",
+    "topic": "AGB",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Eine Klausel in den Bedingungen schließt die Haftung für Personenschäden aus. Welche Aussage trifft zu?",
+      "options": [
+        "Ein Vertrag kommt nur durch notarielle Beurkundung zustande.",
+        "Minderjährige können ohne Zustimmung ihrer Eltern jeden Vertrag schließen.",
+        "Eine Willenserklärung kann nicht angefochten werden.",
+        "Ein Ausschluss der Haftung für Schäden aus der Verletzung von Leben, Körper oder Gesundheit ist unwirksam."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Ein Ausschluss der Haftung für Schäden aus der Verletzung von Leben, Körper oder Gesundheit ist unwirksam. Rechtsgrundlage: § 309 Nr. 7 BGB.",
+      "ref": "§ 309 Nr. 7 BGB"
+    },
+    "ar": {
+      "q": "بند في الشروط يستبعد المسؤولية عن الأضرار الجسمانية. ما الحكم الصحيح؟",
+      "options": [
+        "ينشأ العقد فقط بالتوثيق لدى كاتب العدل.",
+        "القاصر يجوز له إبرام أي عقد دون موافقة والديه.",
+        "لا يمكن الطعن في التصريح بالإرادة.",
+        "استبعاد المسؤولية عن الأذى في الحياة أو الجسم أو الصحة باطل."
+      ],
+      "explanation": "الصحيح: استبعاد المسؤولية عن الأذى في الحياة أو الجسم أو الصحة باطل. الأساس القانوني: § 309 Nr. 7 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R02-0180",
+    "section": "r02",
+    "topic": "AGB",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Fitnessstudio legt neuen Mitgliedern ein Formular mit Bedingungen vor, ohne darauf hinzuweisen. Fall 2: Eine Klausel in den Bedingungen schließt die Haftung für Personenschäden aus. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Ein Ausschluss der Haftung für Schäden aus der Verletzung von Leben, Körper oder Gesundheit ist unwirksam.",
+        "Die Schriftform ist für jeden Vertrag gesetzlich vorgeschrieben.",
+        "AGB werden nur Vertragsbestandteil, wenn der Verwender ausdrücklich hinweist und die Möglichkeit zur Kenntnisnahme verschafft.",
+        "Ein Kaufvertrag über ein Grundstück ist formfrei gültig."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: AGB werden nur Vertragsbestandteil, wenn der Verwender ausdrücklich hinweist und die Möglichkeit zur Kenntnisnahme verschafft. Und: Ein Ausschluss der Haftung für Schäden aus der Verletzung von Leben, Körper oder Gesundheit ist unwirksam. Rechtsgrundlage: § 305 Abs. 2 BGB.",
+      "ref": "§ 305 Abs. 2 BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: تقدم صالة رياضية لنزلاء جدد نموذجاً بشروط دون الإشارة إليه. الحالة 2: بند في الشروط يستبعد المسؤولية عن الأضرار الجسمانية. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "استبعاد المسؤولية عن الأذى في الحياة أو الجسم أو الصحة باطل.",
+        "الشكل الكتابي مفروض قانوناً على كل عقد.",
+        "لا تصبح الشروط العامة جزءاً من العقد إلا إذا أشار إليها المستخدم صراحة وأتاح فرصة الاطلاع.",
+        "عقد بيع العقار صحيح دون أي شكل."
+      ],
+      "explanation": "الصحيح عبارتان: لا تصبح الشروط العامة جزءاً من العقد إلا إذا أشار إليها المستخدم صراحة وأتاح فرصة الاطلاع. وأيضاً: استبعاد المسؤولية عن الأذى في الحياة أو الجسم أو الصحة باطل. الأساس القانوني: § 305 Abs. 2 BGB.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R02-0181",
+    "section": "r02",
+    "topic": "AGB",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Eine Klausel über eine überhöhte Bearbeitungsgebühr ist unwirksam, den Vertrag wollen beide Parteien fortsetzen. Was gilt in dieser Situation?",
+      "options": [
+        "Der Widerruf eines Verbrauchervertrags ist jederzeit ohne Frist möglich.",
+        "Die Unwirksamkeit einer Klausel lässt den Vertrag im Übrigen bestehen; an ihre Stelle tritt die gesetzliche Regelung.",
+        "Eine Vollmacht kann nur mündlich erteilt werden.",
+        "Schadensersatz setzt immer einen Straftatbestand voraus."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Die Unwirksamkeit einer Klausel lässt den Vertrag im Übrigen bestehen; an ihre Stelle tritt die gesetzliche Regelung. Rechtsgrundlage: § 306 BGB.",
+      "ref": "§ 306 BGB"
+    },
+    "ar": {
+      "q": "بند برسوم معالجة مبالغ فيها باطل ويريد الطرفان مواصلة العقد. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الرجوع عن عقد المستهلك ممكن في أي وقت دون مهلة.",
+        "بطلان بند لا يبطل العقد في باقيه, ويحل الحكم القانوني محل البند.",
+        "التوكيل لا يجوز إعطاؤه إلا شفهياً.",
+        "التعويض عن الضرر يفترض دائماً وجود جريمة."
+      ],
+      "explanation": "الصحيح: بطلان بند لا يبطل العقد في باقيه, ويحل الحكم القانوني محل البند. الأساس القانوني: § 306 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R02-0182",
+    "section": "r02",
+    "topic": "Verbraucherschutz",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Onlineshop klärt den Kunden nicht über sein Widerrufsrecht auf. Welche Antwort ist zutreffend?",
+      "options": [
+        "Ohne ordnungsgemäße Belehrung verlängert sich die Widerrufsfrist; der Unternehmer trägt die Folgen.",
+        "Eine Mahnung ist bei Verzug stets entbehrlich.",
+        "Der Verzug beginnt ohne Mahnung immer sofort.",
+        "AGB gelten nur für Kaufleute untereinander."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Ohne ordnungsgemäße Belehrung verlängert sich die Widerrufsfrist; der Unternehmer trägt die Folgen. Rechtsgrundlage: § 356 Abs. 3 BGB.",
+      "ref": "§ 356 Abs. 3 BGB"
+    },
+    "ar": {
+      "q": "لا يوضح متجر إلكتروني للعميل حقه في التراجع. أي إجابة هي الصحيحة؟",
+      "options": [
+        "دون إرشاد صحيح تُمدد مهلة التراجع ويتحمل صاحب النشاط النتائج.",
+        "الإنذار غير لازم أبداً في حالة التأخر.",
+        "التأخر يبدأ فوراً دون إنذار في كل الحالات.",
+        "الشروط العامة تنطبق فقط بين التجار."
+      ],
+      "explanation": "الصحيح: دون إرشاد صحيح تُمدد مهلة التراجع ويتحمل صاحب النشاط النتائج. الأساس القانوني: § 356 Abs. 3 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R02-0183",
+    "section": "r02",
+    "topic": "AGB",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Eine Klausel über eine überhöhte Bearbeitungsgebühr ist unwirksam, den Vertrag wollen beide … Fall 2: Ein Onlineshop klärt den Kunden nicht über sein Widerrufsrecht auf. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Ein Vertrag ist nur gültig, wenn beide Parteien unterschreiben.",
+        "Ohne ordnungsgemäße Belehrung verlängert sich die Widerrufsfrist; der Unternehmer trägt die Folgen.",
+        "Die Anfechtung wegen Irrtums ist zeitlich unbegrenzt möglich.",
+        "Die Unwirksamkeit einer Klausel lässt den Vertrag im Übrigen bestehen; an ihre Stelle tritt die gesetzliche Regelung."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Die Unwirksamkeit einer Klausel lässt den Vertrag im Übrigen bestehen; an ihre Stelle tritt die gesetzliche Regelung. Und: Ohne ordnungsgemäße Belehrung verlängert sich die Widerrufsfrist; der Unternehmer trägt die Folgen. Rechtsgrundlage: § 306 BGB.",
+      "ref": "§ 306 BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: بند برسوم معالجة مبالغ فيها باطل ويريد الطرفان مواصلة العقد. الحالة 2: لا يوضح متجر إلكتروني للعميل حقه في التراجع. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "العقد صحيح فقط إذا وقّع الطرفان معاً.",
+        "دون إرشاد صحيح تُمدد مهلة التراجع ويتحمل صاحب النشاط النتائج.",
+        "الطعن بسبب الغلط ممكن دون أي حد زمني.",
+        "بطلان بند لا يبطل العقد في باقيه, ويحل الحكم القانوني محل البند."
+      ],
+      "explanation": "الصحيح عبارتان: بطلان بند لا يبطل العقد في باقيه, ويحل الحكم القانوني محل البند. وأيضاً: دون إرشاد صحيح تُمدد مهلة التراجع ويتحمل صاحب النشاط النتائج. الأساس القانوني: § 306 BGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R02-0184",
+    "section": "r02",
+    "topic": "Verbraucherschutz",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Eine Kundin widerruft ihren Onlinekauf am zehnten Tag ohne Begründung. Welche Feststellung ist korrekt?",
+      "options": [
+        "Erfüllungsgehilfen haften nie für den Schuldner.",
+        "Ein Formmangel führt immer zur Nichtigkeit des ganzen Vertrags.",
+        "Der Widerruf ist innerhalb von vierzehn Tagen ohne Begründung möglich und muss gegenüber dem Unternehmer erklärt werden.",
+        "Verbraucher haben kein Recht auf Widerruf im Fernabsatz."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Der Widerruf ist innerhalb von vierzehn Tagen ohne Begründung möglich und muss gegenüber dem Unternehmer erklärt werden. Rechtsgrundlage: § 355 BGB.",
+      "ref": "§ 355 BGB"
+    },
+    "ar": {
+      "q": "تتراجع عميلة عن شرائها الإلكتروني في اليوم العاشر دون سبب. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "الأشخاص المساعدون في التنفيذ لا يسألون أبداً عن المدين.",
+        "العيب في الشكل يؤدي دائماً إلى بطلان العقد كله.",
+        "التراجع ممكن خلال أربعة عشر يوماً دون سبب ويجب أن يُصرح به تجاه صاحب النشاط.",
+        "ليس للمستهلك حق الرجوع في البيع عن بُعد."
+      ],
+      "explanation": "الصحيح: التراجع ممكن خلال أربعة عشر يوماً دون سبب ويجب أن يُصرح به تجاه صاحب النشاط. الأساس القانوني: § 355 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R02-0185",
+    "section": "r02",
+    "topic": "Verbraucherschutz",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Händler erstattet nach dem Widerruf nur den halben Kaufpreis. Welche Aussage trifft zu?",
+      "options": [
+        "Ein Vertrag kommt nur durch notarielle Beurkundung zustande.",
+        "Der Unternehmer muss die erhaltenen Zahlungen vollständig erstatten; unzulässige Abzüge sind unwirksam.",
+        "Minderjährige können ohne Zustimmung ihrer Eltern jeden Vertrag schließen.",
+        "Eine Willenserklärung kann nicht angefochten werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Der Unternehmer muss die erhaltenen Zahlungen vollständig erstatten; unzulässige Abzüge sind unwirksam. Rechtsgrundlage: § 357 Abs. 1 BGB.",
+      "ref": "§ 357 Abs. 1 BGB"
+    },
+    "ar": {
+      "q": "لا يعيد تاجر بعد التراجع سوى نصف الثمن. ما الحكم الصحيح؟",
+      "options": [
+        "ينشأ العقد فقط بالتوثيق لدى كاتب العدل.",
+        "على صاحب النشاط إعادة المدفوعات كاملة, والخصومات غير الجائزة باطلة.",
+        "القاصر يجوز له إبرام أي عقد دون موافقة والديه.",
+        "لا يمكن الطعن في التصريح بالإرادة."
+      ],
+      "explanation": "الصحيح: على صاحب النشاط إعادة المدفوعات كاملة, والخصومات غير الجائزة باطلة. الأساس القانوني: § 357 Abs. 1 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R02-0186",
+    "section": "r02",
+    "topic": "Verbraucherschutz",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Eine Kundin widerruft ihren Onlinekauf am zehnten Tag ohne Begründung. Fall 2: Ein Händler erstattet nach dem Widerruf nur den halben Kaufpreis. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Der Widerruf ist innerhalb von vierzehn Tagen ohne Begründung möglich und muss gegenüber dem Unternehmer erklärt werden.",
+        "Die Schriftform ist für jeden Vertrag gesetzlich vorgeschrieben.",
+        "Der Unternehmer muss die erhaltenen Zahlungen vollständig erstatten; unzulässige Abzüge sind unwirksam.",
+        "Ein Kaufvertrag über ein Grundstück ist formfrei gültig."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Der Widerruf ist innerhalb von vierzehn Tagen ohne Begründung möglich und muss gegenüber dem Unternehmer erklärt werden. Und: Der Unternehmer muss die erhaltenen Zahlungen vollständig erstatten; unzulässige Abzüge sind unwirksam. Rechtsgrundlage: § 355 BGB.",
+      "ref": "§ 355 BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: تتراجع عميلة عن شرائها الإلكتروني في اليوم العاشر دون سبب. الحالة 2: لا يعيد تاجر بعد التراجع سوى نصف الثمن. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "التراجع ممكن خلال أربعة عشر يوماً دون سبب ويجب أن يُصرح به تجاه صاحب النشاط.",
+        "الشكل الكتابي مفروض قانوناً على كل عقد.",
+        "على صاحب النشاط إعادة المدفوعات كاملة, والخصومات غير الجائزة باطلة.",
+        "عقد بيع العقار صحيح دون أي شكل."
+      ],
+      "explanation": "الصحيح عبارتان: التراجع ممكن خلال أربعة عشر يوماً دون سبب ويجب أن يُصرح به تجاه صاحب النشاط. وأيضاً: على صاحب النشاط إعادة المدفوعات كاملة, والخصومات غير الجائزة باطلة. الأساس القانوني: § 355 BGB.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R02-0187",
+    "section": "r02",
+    "topic": "Weitere Schuldverhältnisse",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Nachbar löscht während der Abwesenheit des Eigentümers einen Brand im Garten. Was gilt in dieser Situation?",
+      "options": [
+        "Der Widerruf eines Verbrauchervertrags ist jederzeit ohne Frist möglich.",
+        "Eine Vollmacht kann nur mündlich erteilt werden.",
+        "Schadensersatz setzt immer einen Straftatbestand voraus.",
+        "Wer ein Geschäft für einen anderen besorgt, ohne von ihm beauftragt zu sein, handelt als Geschäftsführer ohne Auftrag."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Wer ein Geschäft für einen anderen besorgt, ohne von ihm beauftragt zu sein, handelt als Geschäftsführer ohne Auftrag. Rechtsgrundlage: § 677 BGB.",
+      "ref": "§ 677 BGB"
+    },
+    "ar": {
+      "q": "يطفئ جار حريقاً في حديقة الغائب. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الرجوع عن عقد المستهلك ممكن في أي وقت دون مهلة.",
+        "التوكيل لا يجوز إعطاؤه إلا شفهياً.",
+        "التعويض عن الضرر يفترض دائماً وجود جريمة.",
+        "من يتولى أمراً لشخص آخر دون تكليف منه يتصرف كمدير أعمال بلا وكالة."
+      ],
+      "explanation": "الصحيح: من يتولى أمراً لشخص آخر دون تكليف منه يتصرف كمدير أعمال بلا وكالة. الأساس القانوني: § 677 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R02-0188",
+    "section": "r02",
+    "topic": "Weitere Schuldverhältnisse",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Der helfende Nachbar verlangt Ersatz für den verbrauchten Feuerlöscher. Welche Antwort ist zutreffend?",
+      "options": [
+        "Eine Mahnung ist bei Verzug stets entbehrlich.",
+        "Der Verzug beginnt ohne Mahnung immer sofort.",
+        "Aufwendungsersatz kann verlangt werden, wenn die Geschäftsführung dem Interesse und dem wirklichen Willen des Geschäftsherrn entspricht.",
+        "AGB gelten nur für Kaufleute untereinander."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Aufwendungsersatz kann verlangt werden, wenn die Geschäftsführung dem Interesse und dem wirklichen Willen des Geschäftsherrn entspricht. Rechtsgrundlage: § 683 BGB.",
+      "ref": "§ 683 BGB"
+    },
+    "ar": {
+      "q": "يطالب الجار المساعد بتعويض عن طفاية الحريق المستهلكة. أي إجابة هي الصحيحة؟",
+      "options": [
+        "الإنذار غير لازم أبداً في حالة التأخر.",
+        "التأخر يبدأ فوراً دون إنذار في كل الحالات.",
+        "يمكن طلب تعويض النفقات إذا كانت إدارة العمل توافق مصلحة صاحب الشأن وإرادته الحقيقية.",
+        "الشروط العامة تنطبق فقط بين التجار."
+      ],
+      "explanation": "الصحيح: يمكن طلب تعويض النفقات إذا كانت إدارة العمل توافق مصلحة صاحب الشأن وإرادته الحقيقية. الأساس القانوني: § 683 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R02-0189",
+    "section": "r02",
+    "topic": "Weitere Schuldverhältnisse",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Nachbar löscht während der Abwesenheit des Eigentümers einen Brand im Garten. Fall 2: Der helfende Nachbar verlangt Ersatz für den verbrauchten Feuerlöscher. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Ein Vertrag ist nur gültig, wenn beide Parteien unterschreiben.",
+        "Wer ein Geschäft für einen anderen besorgt, ohne von ihm beauftragt zu sein, handelt als Geschäftsführer ohne Auftrag.",
+        "Die Anfechtung wegen Irrtums ist zeitlich unbegrenzt möglich.",
+        "Aufwendungsersatz kann verlangt werden, wenn die Geschäftsführung dem Interesse und dem wirklichen Willen des Geschäftsherrn entspricht."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Wer ein Geschäft für einen anderen besorgt, ohne von ihm beauftragt zu sein, handelt als Geschäftsführer ohne Auftrag. Und: Aufwendungsersatz kann verlangt werden, wenn die Geschäftsführung dem Interesse und dem wirklichen Willen des Geschäftsherrn entspricht. Rechtsgrundlage: § 677 BGB.",
+      "ref": "§ 677 BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يطفئ جار حريقاً في حديقة الغائب. الحالة 2: يطالب الجار المساعد بتعويض عن طفاية الحريق المستهلكة. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "العقد صحيح فقط إذا وقّع الطرفان معاً.",
+        "من يتولى أمراً لشخص آخر دون تكليف منه يتصرف كمدير أعمال بلا وكالة.",
+        "الطعن بسبب الغلط ممكن دون أي حد زمني.",
+        "يمكن طلب تعويض النفقات إذا كانت إدارة العمل توافق مصلحة صاحب الشأن وإرادته الحقيقية."
+      ],
+      "explanation": "الصحيح عبارتان: من يتولى أمراً لشخص آخر دون تكليف منه يتصرف كمدير أعمال بلا وكالة. وأيضاً: يمكن طلب تعويض النفقات إذا كانت إدارة العمل توافق مصلحة صاحب الشأن وإرادته الحقيقية. الأساس القانوني: § 677 BGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R02-0190",
+    "section": "r02",
+    "topic": "Weitere Schuldverhältnisse",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Der Geschäftsführer ohne Auftrag erfährt, dass der Eigentümer die Hilfe ausdrücklich ablehnt, und macht weiter. Welche Feststellung ist korrekt?",
+      "options": [
+        "Er muss den erklärten Willen des Geschäftsherrn beachten und darf gegen ihn nicht fortfahren.",
+        "Erfüllungsgehilfen haften nie für den Schuldner.",
+        "Ein Formmangel führt immer zur Nichtigkeit des ganzen Vertrags.",
+        "Verbraucher haben kein Recht auf Widerruf im Fernabsatz."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Er muss den erklärten Willen des Geschäftsherrn beachten und darf gegen ihn nicht fortfahren. Rechtsgrundlage: § 681 BGB.",
+      "ref": "§ 681 BGB"
+    },
+    "ar": {
+      "q": "يعلم مدير الأعمال بلا وكالة أن المالك يرفض المساعدة صراحة ويستمر. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "عليه مراعاة إرادة صاحب الشأن المعلنة ولا يجوز له الاستمرار ضدها.",
+        "الأشخاص المساعدون في التنفيذ لا يسألون أبداً عن المدين.",
+        "العيب في الشكل يؤدي دائماً إلى بطلان العقد كله.",
+        "ليس للمستهلك حق الرجوع في البيع عن بُعد."
+      ],
+      "explanation": "الصحيح: عليه مراعاة إرادة صاحب الشأن المعلنة ولا يجوز له الاستمرار ضدها. الأساس القانوني: § 681 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R02-0191",
+    "section": "r02",
+    "topic": "Weitere Schuldverhältnisse",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Bürge zahlt die Schuld des Hauptschuldners vollständig. Welche Aussage trifft zu?",
+      "options": [
+        "Ein Vertrag kommt nur durch notarielle Beurkundung zustande.",
+        "Minderjährige können ohne Zustimmung ihrer Eltern jeden Vertrag schließen.",
+        "Eine Willenserklärung kann nicht angefochten werden.",
+        "Die Forderung des Gläubigers geht auf den Bürgen über, soweit er den Gläubiger befriedigt."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Die Forderung des Gläubigers geht auf den Bürgen über, soweit er den Gläubiger befriedigt. Rechtsgrundlage: § 774 BGB.",
+      "ref": "§ 774 BGB"
+    },
+    "ar": {
+      "q": "يدفع كفيل دين المدين الأصلي بالكامل. ما الحكم الصحيح؟",
+      "options": [
+        "ينشأ العقد فقط بالتوثيق لدى كاتب العدل.",
+        "القاصر يجوز له إبرام أي عقد دون موافقة والديه.",
+        "لا يمكن الطعن في التصريح بالإرادة.",
+        "تنتقل مطالبة الدائن إلى الكفيل بمقدار ما سدده للدائن."
+      ],
+      "explanation": "الصحيح: تنتقل مطالبة الدائن إلى الكفيل بمقدار ما سدده للدائن. الأساس القانوني: § 774 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R02-0192",
+    "section": "r02",
+    "topic": "Weitere Schuldverhältnisse",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Der Geschäftsführer ohne Auftrag erfährt, dass der Eigentümer die Hilfe ausdrücklich ablehnt, und … Fall 2: Ein Bürge zahlt die Schuld des Hauptschuldners vollständig. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Die Forderung des Gläubigers geht auf den Bürgen über, soweit er den Gläubiger befriedigt.",
+        "Die Schriftform ist für jeden Vertrag gesetzlich vorgeschrieben.",
+        "Er muss den erklärten Willen des Geschäftsherrn beachten und darf gegen ihn nicht fortfahren.",
+        "Ein Kaufvertrag über ein Grundstück ist formfrei gültig."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Er muss den erklärten Willen des Geschäftsherrn beachten und darf gegen ihn nicht fortfahren. Und: Die Forderung des Gläubigers geht auf den Bürgen über, soweit er den Gläubiger befriedigt. Rechtsgrundlage: § 681 BGB.",
+      "ref": "§ 681 BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يعلم مدير الأعمال بلا وكالة أن المالك يرفض المساعدة صراحة ويستمر. الحالة 2: يدفع كفيل دين المدين الأصلي بالكامل. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "تنتقل مطالبة الدائن إلى الكفيل بمقدار ما سدده للدائن.",
+        "الشكل الكتابي مفروض قانوناً على كل عقد.",
+        "عليه مراعاة إرادة صاحب الشأن المعلنة ولا يجوز له الاستمرار ضدها.",
+        "عقد بيع العقار صحيح دون أي شكل."
+      ],
+      "explanation": "الصحيح عبارتان: عليه مراعاة إرادة صاحب الشأن المعلنة ولا يجوز له الاستمرار ضدها. وأيضاً: تنتقل مطالبة الدائن إلى الكفيل بمقدار ما سدده للدائن. الأساس القانوني: § 681 BGB.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R02-0193",
+    "section": "r02",
+    "topic": "Weitere Schuldverhältnisse",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Wer ohne Rechtsgrund Geld erhalten hat, hat es für eine Reise ausgegeben. Was gilt in dieser Situation?",
+      "options": [
+        "Der Widerruf eines Verbrauchervertrags ist jederzeit ohne Frist möglich.",
+        "Die Herausgabepflicht umfasst auch gezogene Nutzungen; soweit keine Bereicherung mehr vorhanden ist, entfällt sie.",
+        "Eine Vollmacht kann nur mündlich erteilt werden.",
+        "Schadensersatz setzt immer einen Straftatbestand voraus."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Die Herausgabepflicht umfasst auch gezogene Nutzungen; soweit keine Bereicherung mehr vorhanden ist, entfällt sie. Rechtsgrundlage: § 818 BGB.",
+      "ref": "§ 818 BGB"
+    },
+    "ar": {
+      "q": "من حصل على مال دون أساس قانوني أنفقه على رحلة. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الرجوع عن عقد المستهلك ممكن في أي وقت دون مهلة.",
+        "يشمل واجب الإعادة الثمار المحصلة, ويسقط بقدر ما لم تبقَ أي زيادة.",
+        "التوكيل لا يجوز إعطاؤه إلا شفهياً.",
+        "التعويض عن الضرر يفترض دائماً وجود جريمة."
+      ],
+      "explanation": "الصحيح: يشمل واجب الإعادة الثمار المحصلة, ويسقط بقدر ما لم تبقَ أي زيادة. الأساس القانوني: § 818 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R02-0194",
+    "section": "r02",
+    "topic": "Weitere Schuldverhältnisse",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Eine Wachfirma setzt einen Mitarbeiter dauerhaft in einem Objekt ein und erteilt ihm täglich Weisungen. Welche Antwort ist zutreffend?",
+      "options": [
+        "Ist der Dienstverpflichtete in die Arbeitsorganisation eingegliedert und weisungsgebunden, liegt ein Arbeitsvertrag vor.",
+        "Eine Mahnung ist bei Verzug stets entbehrlich.",
+        "Der Verzug beginnt ohne Mahnung immer sofort.",
+        "AGB gelten nur für Kaufleute untereinander."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Ist der Dienstverpflichtete in die Arbeitsorganisation eingegliedert und weisungsgebunden, liegt ein Arbeitsvertrag vor. Rechtsgrundlage: § 611a BGB.",
+      "ref": "§ 611a BGB"
+    },
+    "ar": {
+      "q": "تشغّل شركة حراسة موظفاً بشكل دائم في منشأة وتعطيه تعليمات يومية. أي إجابة هي الصحيحة؟",
+      "options": [
+        "إذا كان مقدم الخدمة مندمجاً في تنظيم العمل وخاضعاً للتعليمات وُجد عقد عمل.",
+        "الإنذار غير لازم أبداً في حالة التأخر.",
+        "التأخر يبدأ فوراً دون إنذار في كل الحالات.",
+        "الشروط العامة تنطبق فقط بين التجار."
+      ],
+      "explanation": "الصحيح: إذا كان مقدم الخدمة مندمجاً في تنظيم العمل وخاضعاً للتعليمات وُجد عقد عمل. الأساس القانوني: § 611a BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R02-0195",
+    "section": "r02",
+    "topic": "Weitere Schuldverhältnisse",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Wer ohne Rechtsgrund Geld erhalten hat, hat es für eine Reise ausgegeben. Fall 2: Eine Wachfirma setzt einen Mitarbeiter dauerhaft in einem Objekt ein und erteilt ihm täglich … Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Ein Vertrag ist nur gültig, wenn beide Parteien unterschreiben.",
+        "Ist der Dienstverpflichtete in die Arbeitsorganisation eingegliedert und weisungsgebunden, liegt ein Arbeitsvertrag vor.",
+        "Die Anfechtung wegen Irrtums ist zeitlich unbegrenzt möglich.",
+        "Die Herausgabepflicht umfasst auch gezogene Nutzungen; soweit keine Bereicherung mehr vorhanden ist, entfällt sie."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Die Herausgabepflicht umfasst auch gezogene Nutzungen; soweit keine Bereicherung mehr vorhanden ist, entfällt sie. Und: Ist der Dienstverpflichtete in die Arbeitsorganisation eingegliedert und weisungsgebunden, liegt ein Arbeitsvertrag vor. Rechtsgrundlage: § 818 BGB.",
+      "ref": "§ 818 BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: من حصل على مال دون أساس قانوني أنفقه على رحلة. الحالة 2: تشغّل شركة حراسة موظفاً بشكل دائم في منشأة وتعطيه تعليمات يومية. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "العقد صحيح فقط إذا وقّع الطرفان معاً.",
+        "إذا كان مقدم الخدمة مندمجاً في تنظيم العمل وخاضعاً للتعليمات وُجد عقد عمل.",
+        "الطعن بسبب الغلط ممكن دون أي حد زمني.",
+        "يشمل واجب الإعادة الثمار المحصلة, ويسقط بقدر ما لم تبقَ أي زيادة."
+      ],
+      "explanation": "الصحيح عبارتان: يشمل واجب الإعادة الثمار المحصلة, ويسقط بقدر ما لم تبقَ أي زيادة. وأيضاً: إذا كان مقدم الخدمة مندمجاً في تنظيم العمل وخاضعاً للتعليمات وُجد عقد عمل. الأساس القانوني: § 818 BGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R02-0196",
+    "section": "r02",
+    "topic": "Weitere Schuldverhältnisse",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Handwerker repariert ein Tor, ohne vorher über den Preis zu sprechen. Welche Feststellung ist korrekt?",
+      "options": [
+        "Erfüllungsgehilfen haften nie für den Schuldner.",
+        "Ein Formmangel führt immer zur Nichtigkeit des ganzen Vertrags.",
+        "Eine Vergütung gilt als stillschweigend vereinbart, wenn die Herstellung nur gegen Vergütung zu erwarten ist.",
+        "Verbraucher haben kein Recht auf Widerruf im Fernabsatz."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Eine Vergütung gilt als stillschweigend vereinbart, wenn die Herstellung nur gegen Vergütung zu erwarten ist. Rechtsgrundlage: § 632 BGB.",
+      "ref": "§ 632 BGB"
+    },
+    "ar": {
+      "q": "يصلح حرفي بوابة دون التحدث عن الثمن مسبقاً. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "الأشخاص المساعدون في التنفيذ لا يسألون أبداً عن المدين.",
+        "العيب في الشكل يؤدي دائماً إلى بطلان العقد كله.",
+        "يُعد الأجر متفقاً عليه ضمناً إذا كان لا يُتوقع تنفيذ العمل إلا مقابل أجر.",
+        "ليس للمستهلك حق الرجوع في البيع عن بُعد."
+      ],
+      "explanation": "الصحيح: يُعد الأجر متفقاً عليه ضمناً إذا كان لا يُتوقع تنفيذ العمل إلا مقابل أجر. الأساس القانوني: § 632 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
   }
 ]

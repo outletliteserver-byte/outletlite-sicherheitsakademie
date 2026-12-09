@@ -161,3 +161,93 @@ Ein Sicherheitsmitarbeiter beschuldigt einen Unschuldigen einer Straftat. :: ي�
 Ein Täter verbreitet eine unwahre Tatsache über einen Kollegen. :: ينشر فاعل حقيقة غير صحيحة عن زميل. :: Verleumdung ist die Verbreitung einer unwahren Tatsache, die den Betroffenen verächtlich macht. :: الافتراء هو نشر حقيقة غير صحيحة تجعل الشخص موضع احتقار.
 @Straftaten gegen die Allgemeinheit|2|§ 303c StGB
 Ein Täter verändert fremde Daten. :: يغيّر فاعل بيانات الغير. :: Datenveränderung ist die rechtswidrige Löschung, Unterdrückung oder Veränderung von Daten. :: تغيير البيانات هو الحذف أو الكبت أو التعديل غير المشروع للبيانات.
+@Grundlagen der Strafbarkeit|1|§ 12 StGB
+Ein Beschuldigter erfährt, dass ihm eine Freiheitsstrafe von mindestens einem Jahr droht, und fragt nach der Einordnung. :: يعلم متهم أن عقوبة السجن المهددة له لا تقل عن سنة ويسأل عن تصنيف الفعل. :: Verbrechen sind Taten, die mit Freiheitsstrafe von mindestens einem Jahr bedroht sind, alle übrigen sind Vergehen. :: الجنايات هي الأفعال المعاقب عليها بالسجن سنة على الأقل, وما عداها جنح.
+@Grundlagen der Strafbarkeit|1|§ 19 StGB
+Ein zwölfjähriger Junge zündet in einer Garage Papier an und richtet dabei Sachschaden an. :: يشعل صبي في الثانية عشرة النار في أوراق داخل مرآب ويتسبب في تلف ممتلكات. :: Wer bei der Tat noch nicht vierzehn Jahre alt ist, handelt schuldunfähig und kann nicht bestraft werden. :: من لم يبلغ الرابعة عشرة عند ارتكاب الفعل يعد غير مسؤول جنائياً ولا يمكن معاقبته.
+@Grundlagen der Strafbarkeit|1|§ 25 Abs. 2 StGB
+Drei Männer brechen gemeinsam in einen Kiosk ein und teilen die Beute anschließend unter sich auf. :: يقتحم ثلاثة رجال كشكاً معاً ويقتسمون الغنيمة بعد ذلك بينهم. :: Mittäter ist, wer die Straftat gemeinschaftlich mit einem anderen begeht. :: الشريك في الفعل هو من يرتكب الجريمة بشكل مشترك مع شخص آخر.
+@Grundlagen der Strafbarkeit|1|§ 212 StGB
+Ein Mann stößt sein Opfer bei einem Streit die Treppe hinunter, wobei der Mann stirbt. :: يدفع رجل خصمه على الدرج أثناء شجار فيموت الرجل. :: Totschlag begeht, wer einen Menschen tötet, ohne ein Mordmerkmal zu erfüllen. :: يرتكب القتل العمد البسيط من يقتل إنساناً دون تحقق صفة من صفات القتل المشدد.
+@Grundlagen der Strafbarkeit|1|§ 222 StGB
+Ein Fahrer übersieht beim Abbiegen einen Fußgänger, der an den Verletzungen stirbt. :: لا ينتبه سائق عند الانعطاف إلى مارة يتوفى متأثراً بجراحه. :: Fahrlässige Tötung begeht, wer durch Fahrlässigkeit den Tod eines anderen Menschen verursacht. :: يرتكب القتل بالإهمال من يتسبب بإهماله في موت إنسان آخر.
+@Grundlagen der Strafbarkeit|1|§ 229 StGB
+Ein Monteur lässt eine schwere Platte fallen, die einen Kollegen am Fuß verletzt. :: يسقط فني لوحاً ثقيلاً يصيب زميلاً في قدمه. :: Fahrlässige Körperverletzung liegt vor, wenn der Täter die Körperverletzung nicht vorsätzlich herbeiführt. :: الإيذاء بالإهمال موجود إذا لم يتسبب الفاعل في الإيذاء بقصد.
+@Grundlagen der Strafbarkeit|1|§ 186 StGB
+Ein Nachbar behauptet im Treppenhaus, ein anderer Bewohner sei ein verurteilter Betrüger. :: يدعي جار في بئر السلم أن ساكناً آخر محتال محكوم عليه. :: Üble Nachrede begeht, wer eine Tatsache behauptet, die den Betroffenen herabsetzt, wenn sie nicht erweislich wahr ist. :: يرتكب القذف من يدعي واقعة تنتقص من قدر الشخص إذا لم تثبت صحتها.
+@Grundlagen der Strafbarkeit|1|§ 145 StGB
+Ein Jugendlicher ruft aus Spaß die Feuerwehr und meldet einen Brand, der nicht existiert. :: يتصل شاب برقم الإطفاء بدافع المزاح ويبلغ عن حريق غير موجود. :: Missbrauch von Notrufen begeht, wer absichtlich oder wissentlich Notrufe missbraucht. :: من يستخدم نداء الطوارئ عمداً أو عن علم استخداماً سيئاً يرتكب إساءة استخدام نداء الطوارئ.
+@Grundlagen der Strafbarkeit|1|§ 247 StGB
+Ein Sohn entwendet aus der Wohnung seiner Mutter Bargeld aus der Schublade. :: يأخذ ابن نقداً من درج في شقة والدته. :: Ist der Täter ein Angehöriger des Verletzten, so ist die Tat nur auf Antrag strafbar. :: إذا كان الفاعل من أقارب المجني عليه فلا يعاقب الفعل إلا بناء على طلب.
+@Grundlagen der Strafbarkeit|1|§ 248a StGB
+Ein Kunde nimmt eine Packung Kaffee im Wert von vier Euro mit, ohne zu bezahlen. :: يأخذ عميل علبة قهوة بقيمة أربعة يورو دون دفع. :: Der Diebstahl geringwertiger Sachen wird grundsätzlich nur auf Antrag verfolgt. :: سرقة الأشياء ضئيلة القيمة لا تلاحق مبدئياً إلا بناء على طلب.
+@Grundlagen der Strafbarkeit|1|§ 265a StGB
+Ein Mann fährt schwarz mit der Straßenbahn und lacht dabei über die Kontrolleure. :: يستخدم رجل الترام دون تذكرة ويضحك على المراقبين. :: Das Erschleichen von Leistungen ist strafbar, wenn der Täter das Entgelt nicht entrichten will. :: الحصول على الخدمات بالتحايل معاقب عليه إذا كان الفاعل لا يريد دفع المقابل.
+@Delikte gegen Personen und Allgemeinheit|2|§ 201a StGB
+Ein Mitarbeiter filmt heimlich eine Kollegin in der Umkleidekabine und zeigt das Video weiteren Personen. :: يصوّر موظف زميلة سراً في غرفة تغيير الملابس ويعرض المقطع على أشخاص آخرين. :: Unbefugte Bildaufnahmen aus dem höchstpersönlichen Lebensbereich und deren Verbreitung sind strafbar. :: التصوير غير المصرح به من المجال الشخصي المحمي ونشره معاقب عليهما.
+@Delikte gegen Personen und Allgemeinheit|2|§ 203 StGB
+Eine Arzthelferin erzählt in einem Café, an welcher Krankheit ein namentlich bekannter Patient leidet. :: تحكي مساعدة طبيب في مقهى عن مرض يعاني منه مريض معروف بالاسم. :: Wer ein fremdes Geheimnis offenbart, das ihm in seiner Berufsstellung anvertraut wurde, macht sich strafbar. :: من يفشي سراً للغير اؤتمن عليه بسبب مهنته يرتكب فعلاً معاقباً عليه.
+@Delikte gegen Personen und Allgemeinheit|2|§ 138 StGB
+Ein Zeuge erfährt glaubhaft, dass ein Bekannter einen bewaffneten Raubüberfall vorbereitet, und schweigt. :: يعلم شاهد بشكل موثوق أن معارفه يحضر لعملية سطو مسلح ويبقى صامتاً. :: Wer von der Planung bestimmter schwerer Straftaten weiß und nicht rechtzeitig Anzeige erstattet, kann bestraft werden. :: من يعلم بتخطيط جرائم خطيرة معينة ولا يبلغ في الوقت المناسب يمكن معاقبته.
+@Delikte gegen Personen und Allgemeinheit|2|§ 126 StGB
+Ein Anrufer kündigt an, in einem Einkaufszentrum eine Bombe zu zünden. :: يعلن متصل أنه سيفجر قنبلة في مركز تجاري. :: Die Androhung einer schweren Straftat, die den öffentlichen Frieden stört, ist strafbar. :: التهديد بجريمة خطيرة يزعزع السلم العام معاقب عليه.
+@Delikte gegen Personen und Allgemeinheit|2|§ 228 StGB
+Zwei Männer vereinbaren ein Boxduell und einer erleidet dabei einen Kieferbruch. :: يتفق رجلان على مبارزة ملاكمة ويصاب أحدهما بكسر في الفك. :: Eine Körperverletzung mit Einwilligung ist nur rechtswidrig, wenn sie gegen die guten Sitten verstößt. :: الإيذاء بموافقة المجني عليه لا يكون غير مشروع إلا إذا خالف الآداب العامة.
+@Delikte gegen Personen und Allgemeinheit|2|§ 221 StGB
+Ein Sicherheitsmitarbeiter legt ein bewusstloses Unfallopfer in eine dunkle Ecke und geht weiter. :: يضع موظف أمن مصاباً فاقد الوعي في زاوية مظلمة ويتابع طريقه. :: Aussetzung begeht, wer einen Menschen in hilflose Lage bringt oder ihn in einer solchen Lage im Stich lässt. :: يرتكب الترك في وضع خطير من يضع إنساناً في حالة عجز أو يتركه في تلك الحالة.
+@Delikte gegen Personen und Allgemeinheit|2|§ 225 StGB
+Eine Pflegekraft vernachlässigt eine hilflose Bewohnerin über Wochen und lässt sie ohne Essen. :: تهمل مقدمة رعاية مقيمة عاجزة أسابيع وتتركها دون طعام. :: Misshandlung von Schutzbefohlenen erfasst das Quälen oder Vernachlässigen hilfloser Personen, die der Fürsorge unterstehen. :: إساءة معالجة من هم تحت الرعاية تشمل تعذيب أو إهمال أشخاص عاجزين يخضعون للرعاية.
+@Delikte gegen Personen und Allgemeinheit|2|§ 306d StGB
+Ein Lagerarbeiter wirft achtlos eine Zigarette in einen Papierstapel, wodurch eine Halle in Brand gerät. :: يرمي عامل مستودع سيجارة دون انتباه في كومة أوراق فتشب النار في قاعة. :: Fahrlässige Brandstiftung begeht, wer eine Brandgefahr fahrlässig verursacht. :: يرتكب الحريق بالإهمال من يتسبب بإهماله في خطر حريق.
+@Delikte gegen Personen und Allgemeinheit|2|§ 315b StGB
+Ein Randalierer wirft Steine von einer Brücke auf vorbeifahrende Autos. :: يرمي مخرب حجارة من جسر على سيارات عابرة. :: Ein gefährlicher Eingriff in den Straßenverkehr liegt vor, wenn der Täter die Sicherheit des Verkehrs beeinträchtigt und andere gefährdet. :: التدخل الخطير في حركة المرور موجود إذا أضر الفاعل بسلامة المرور وعرض الآخرين للخطر.
+@Delikte gegen Personen und Allgemeinheit|2|§ 250 StGB
+Ein Räuber bedroht den Kassierer mit einer Pistole und erbeutet die Tageseinnahmen. :: يهدد سارق أمين الصندوق بمسدس ويستولي على إيرادات اليوم. :: Ein schwerer Raub liegt vor, wenn der Täter einen anderen mit einer Waffe oder einem gefährlichen Werkzeug bedroht. :: السطو المشدد موجود إذا هدد الفاعل غيره بسلاح أو أداة خطيرة.
+@Delikte gegen Personen und Allgemeinheit|2|§ 260 StGB
+Ein Händler kauft regelmäßig gestohlene Werkzeuge auf und verkauft sie mit Gewinn weiter. :: يشتري تاجر أدوات مسروقة بانتظام ويعيد بيعها بربح. :: Gewerbsmäßige Hehlerei begeht, wer sich aus der Hehlerei eine fortlaufende Einnahmequelle verschafft. :: يرتكب ترويج المسروقات بشكل مهني من يجعل منه مصدر دخل متكرر.
+@Versicherungsbetrug und Unterschlagung|2|§ 265 StGB
+Ein Autobesitzer meldet sein Fahrzeug als gestohlen, obwohl er es selbst in einer Tiefgarage versteckt hat. :: يبلغ مالك سيارة عن سرقتها رغم أنه أخفاها بنفسه في مرآب تحت الأرض. :: Versicherungsbetrug begeht, wer eine Versicherung über den Eintritt eines Schadens täuscht. :: يرتكب الاحتيال على التأمين من يضلل شركة التأمين بشأن وقوع ضرر.
+@Versicherungsbetrug und Unterschlagung|2|§ 266a StGB
+Ein Gastwirt behält die Sozialversicherungsbeiträge seiner Angestellten für sich ein. :: يحتفظ صاحب مطعم باشتراكات التأمين الاجتماعي لموظفيه لنفسه. :: Das Vorenthalten von Arbeitsentgelt ist strafbar, wenn der Arbeitgeber die Beiträge nicht abführt. :: حجب اشتراكات التأمين معاقب عليه إذا لم يورد صاحب العمل الاشتراكات.
+@Versicherungsbetrug und Unterschlagung|2|§ 274 StGB
+Ein Schuldner vernichtet den Schuldschein, um seine Zahlungspflicht zu bestreiten. :: يتلف مدين سند الدين لينكر التزامه بالدفع. :: Urkundenunterdrückung begeht, wer eine Urkunde zerstört oder unterdrückt, um einem anderen Nachteil zuzufügt. :: إخفاء الوثائق يرتكبه من يتلف وثيقة oder يحجبها لإلحاق ضرر بالغير.
+@Versicherungsbetrug und Unterschlagung|2|§ 281 StGB
+Ein Mann benutzt den Personalausweis seines Bruders, um ein Konto zu eröffnen. :: يستخدم رجل بطاقة هوية أخيه لفتح حساب. :: Der Missbrauch von Ausweispapieren ist strafbar, wenn der Täter ein für einen anderen ausgestelltes Papier gebraucht. :: إساءة استخدام وثائق الهوية معاقب عليها إذا استخدم الفاعل وثيقة صادرة لشخص آخر.
+@Versicherungsbetrug und Unterschlagung|2|§ 291 StGB
+Ein Vermieter nutzt die Wohnungsnot einer Familie aus und verlangt die dreifache Miete. :: يستغل مؤجر حاجة عائلة ملحة للسكن ويطلب ثلاثة أضعاف الإيجار. :: Wucher begeht, wer eine Zwangslage ausbeutet und sich Leistungen versprechen lässt, die in auffälligem Missverhältnis stehen. :: يرتكب الربا من يستغل حاجة ملحة ويحصل على أداءات غير متكافئة بشكل لافت.
+@Versicherungsbetrug und Unterschlagung|2|§ 29 StGB
+Ein Gehilfe behauptet, er dürfe nicht bestraft werden, weil der Haupttäter freigesprochen wurde. :: يدعي مساعد أنه لا يجوز معاقبته لأن الفاعل الأصلي بُرئ. :: Jeder Beteiligte wird nach seiner eigenen Schuld bestraft, unabhängig von der Schuld der anderen. :: يعاقب كل شريك حسب ذنبه الخاص بغض النظر عن ذنب الآخرين.
+@Versicherungsbetrug und Unterschlagung|2|§ 14 StGB
+Ein Geschäftsführer eines Sicherheitsdienstes handelt für die GmbH und verstößt dabei selbst gegen eine Strafnorm. :: يتصرف مدير شركة أمن لحساب الشركة ويخالف بنفسه نصاً عقابياً. :: Wer als vertretungsberechtigtes Organ einer juristischen Person handelt, wird bei Straftaten wie ein Täter behandelt. :: من يتصرف كعضو مخول بالتمثيل في شخص اعتباري يعامل في الجرائم كفاعل.
+@Versicherungsbetrug und Unterschlagung|2|§ 18 StGB
+Ein Schläger verletzt sein Opfer leicht, das später an einer unerkannten Vorerkrankung stirbt. :: يجرح معتدٍ ضحيته جرحاً بسيطاً تتوفى لاحقاً بسبب مرض سابق غير معروف. :: Für eine besondere Folge der Tat haftet der Täter nur, wenn er sie wenigstens fahrlässig verursacht hat. :: لا يسأل الفاعل عن نتيجة خاصة للجريمة إلا إذا تسبب فيها على الأقل بإهمال.
+@Versicherungsbetrug und Unterschlagung|2|§ 23 Abs. 2 StGB
+Ein Täter hat einen Einbruch begonnen, ist aber an der Alarmanlage gescheitert. :: بدأ الجاني اقتحاماً لكنه فشل بسبب جهاز الإنذار. :: Der Versuch kann milder bestraft werden als die vollendete Tat. :: يمكن أن يعاقب على الشروع بعقوبة أخف من الجريمة التامة.
+@Versicherungsbetrug und Unterschlagung|2|§ 40 StGB
+Ein Gericht verhängt gegen einen Ersttäter eine Geldstrafe wegen Körperverletzung. :: تفرض محكمة على مرتكب لأول مرة غرامة مالية بسبب إصابة بدنية. :: Die Geldstrafe beträgt mindestens fünf und höchstens dreihundertsechzig Tagessätze. :: تكون الغرامة المالية خمس حصص يومية على الأقل وثلاثمئة وستين حصة على الأكثر.
+@Versicherungsbetrug und Unterschlagung|2|§ 43 StGB
+Ein Verurteilter zahlt seine Geldstrafe nicht und muss deshalb eine Ersatzstrafe verbüßen. :: لا يسدد محكوم عليه غرامته المالية ولذلك يجب أن يقضي عقوبة بديلة. :: Eine uneinbringliche Geldstrafe wird in Ersatzfreiheitsstrafe umgewandelt. :: الغرامة المالية غير القابلة للتحصيل تُحول إلى حرية بديلة.
+@Bewährung und Maßregeln|2|§ 56 StGB
+Ein Angeklagter ist zu acht Monaten Freiheitsstrafe verurteilt, und das Gericht prüft eine Aussetzung. :: يُحكم على متهم بثمانية أشهر سجن وتدرس المحكمة تعليق التنفيذ. :: Bei einer Freiheitsstrafe bis zu einem Jahr kann die Vollstreckung zur Bewährung ausgesetzt werden. :: في حالة السجن حتى سنة واحدة يمكن تعليق التنفيذ مع الاختبار.
+@Bewährung und Maßregeln|2|§ 69 StGB
+Ein Fahrer verursacht unter Alkoholeinfluss einen Unfall mit Personenschaden. :: يتسبب سائق تحت تأثير الكحول في حادث مع إصابات. :: Begeht jemand eine Straftat beim Führen eines Kraftfahrzeugs, kann ihm die Fahrerlaubnis entzogen werden. :: إذا ارتكب شخص جريمة أثناء قيادة مركبة يمكن سحب رخصة القيادة منه.
+@Bewährung und Maßregeln|2|§ 73 StGB
+Ein Betrüger hat von seinem Opfer 20000 Euro erlangt, die ihm nun entzogen werden sollen. :: حصل محتال من ضحيته على 20000 يورو ويراد الآن مصادرتها. :: Gegenstände, die durch eine Straftat erlangt wurden, können eingezogen werden. :: الأشياء التي تم الحصول عليها بجريمة يمكن مصادرتها.
+@Bewährung und Maßregeln|2|§ 31 StGB
+Zwei Männer verabreden einen Einbruch, doch einer sagt vor der Tat endgültig ab und verhindert sie. :: يتفق رجلان على اقتحام لكن أحدهما ينسحب نهائياً قبل الفعل ويمنعه. :: Wer sich freiwillig von der Verabredung einer Straftat zurückzieht und die Tat verhindert, wird nicht bestraft. :: من يعدل طوعاً عن الاتفاق على جريمة ويمنع وقوعها لا يعاقب.
+@Bewährung und Maßregeln|3|§ 24 Abs. 2 StGB
+Sind mehrere an einer Tat beteiligt, wird nicht bestraft, wer freiwillig die Vollendung verhindert. :: إذا اشترك عدة أشخاص في فعل لا يعاقب من يمنع إتمامه طوعاً. :: Sind mehrere an einer Tat beteiligt, wird nicht bestraft, wer freiwillig die Vollendung verhindert. :: إذا اشترك عدة أشخاص في فعل لا يعاقب من يمنع إتمامه طوعاً.
+@Bewährung und Maßregeln|3|§ 226 StGB
+Opfer verliert nach einem Messerangriff dauerhaft das Augenlicht auf einem Auge. :: تفقد ضحية بعد هجوم بسكين البصر في إحدى عينيها بشكل دائم. :: Eine schwere Körperverletzung liegt bei dauernden Folgen wie dem Verlust des Sehvermögens vor. :: الإيذاء الجسيم موجود عند حدوث عواقب دائمة كفقدان البصر.
+@Bewährung und Maßregeln|3|§ 231 StGB
+Bei einer Massenschlägerei vor einer Bar wird ein Unbeteiligter schwer verletzt. :: في عراك جماعي أمام حانة يُصاب شخص غير معني بجروح خطيرة. :: Wer sich an einer Schlägerei beteiligt, wird wegen bloßer Beteiligung bestraft, wenn eine schwere Folge eintritt. :: يعاقب من يشارك في عراك لمجرد المشاركة فيه إذا ترتبت نتيجة جسيمة.
+@Bewährung und Maßregeln|3|§ 239a StGB
+Ein Täter entführt einen Geschäftsmann und verlangt von dessen Familie eine Million. :: يخطف فاعل رجل أعمال ويطلب من عائلته مليوناً. :: Erpresserischer Menschenraub setzt voraus, dass der Täter einen Menschen bemächtigt, um einen Dritten zu erpressen. :: اختطاف الإنسان للابتزاز يفترض استيلاء الفاعل على إنسان لابتزاز طرف ثالث.
+@Bewährung und Maßregeln|3|§ 252 StGB
+Ein Dieb wird beim Verlassen des Ladens festgehalten und schlägt den Detektiv nieder, um zu entkommen. :: يُمسك سارق عند خروجه من المتجر فيضرب المحقق ليهرب. :: Räuberischer Diebstahl liegt vor, wenn der Täter auf frischer Tat betroffen wird und Gewalt anwendet, um die Beute zu sichern. :: السرقة المسلحة موجودة إذا ضُبط الفاعل في الجريمة واستخدم القوة لتأمين الغنيمة.
+@Bewährung und Maßregeln|3|§ 263a StGB
+Ein Täter manipuliert einen Geldautomaten mit fremden Kartendaten und hebt Bargeld ab. :: يتلاعب فاعل بجهاز صراف آلي ببيانات بطاقة الغير ويسحب نقداً. :: Computerbetrug begeht, wer durch unrichtige Verwendung von Daten einen Vermögensvorteil erlangt. :: الاحتيال الحاسوبي يرتكب من يحصل على منفعة مالية باستخدام غير صحيح للبيانات.
+@Bewährung und Maßregeln|3|§ 63 StGB
+Ein Mann begeht im Zustand einer krankhaften Störung eine Brandstiftung und ist schuldunfähig. :: يرتكب رجل في حالة اضطراب مرضي جريمة حريق ويكون غير مسؤول جنائياً. :: Bei Schuldunfähigkeit kann das Gericht die Unterbringung in einem psychiatrischen Krankenhaus anordnen. :: عند انعدام المسؤولية يمكن للمحكمة أن تأمر بالإيداع في مستشفى للأمراض النفسية.
+@Bewährung und Maßregeln|3|§ 306e StGB
+Ein Täter zündet ein Sofa an, löscht das Feuer aber selbst, bevor ein Schaden entsteht. :: يشعل فاعل النار في أريكة لكنه يطفئها بنفسه قبل حدوث Schäden. :: Tätige Reue kann Straffreiheit bewirken, wenn der Täter den Brand vor einem schweren Schaden löscht. :: التوبة الفعلية können تؤدي إلى الإعفاء من العقاب إذا أطفأ الفاعل الحريق قبل حدوث ضرر جسيم.

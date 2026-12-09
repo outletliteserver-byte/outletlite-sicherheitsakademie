@@ -99,12 +99,12 @@ export function buildWeekly(state: AppState, sections: SectionMeta[], bySection:
 }
 
 /** Written exam simulation: 82 tasks, weighted like the real exam. */
-export function buildExam(sections: SectionMeta[], bySection: Map<string, Question[]>, size = 82): Question[] {
-  return buildWeekly({} as AppState, sections, bySection, size);
+export function buildExam(state: AppState, sections: SectionMeta[], bySection: Map<string, Question[]>, size = 82): Question[] {
+  return buildWeekly(state, sections, bySection, size);
 }
 
 export function scoreTask(question: Question, selected: number[]): { points: number; max: number } {
-  const correct = (question.correct ?? question.de.correct ?? []).slice().sort((a, b) => a - b);
+  const correct = (question.correct ?? (question.de as { correct?: number[] }).correct ?? []).slice().sort((a, b) => a - b);
   const max = correct.length || 1;
   let points = 0;
   for (const i of selected) if (correct.includes(i)) points++;
@@ -128,9 +128,9 @@ export function overall(state: AppState, pool: Question[]) {
   let seen = 0;
   let correct = 0;
   let mastered = 0;
-  for (const q of pool) {
-    const r = state.records[q.id];
-    if (!r) continue;
+  const ids = new Set(pool.map((q) => q.id));
+  for (const [id, r] of Object.entries(state.records)) {
+    if (!ids.has(id)) continue;
     seen += r.seen;
     correct += r.correct;
     if (r.box >= 4) mastered++;
@@ -140,7 +140,7 @@ export function overall(state: AppState, pool: Question[]) {
     correct,
     accuracy: seen ? correct / seen : 0,
     mastered,
-    coverage: pool.length ? Object.keys(state.records).filter((id) => pool.some((q) => q.id === id)).length / pool.length : 0,
+    coverage: pool.length ? Object.keys(state.records).filter((id) => ids.has(id)).length / pool.length : 0,
   };
 }
 

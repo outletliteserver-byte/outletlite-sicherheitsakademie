@@ -3341,5 +3341,2399 @@
     "correct": [
       2
     ]
+  },
+  {
+    "id": "SK-R10-0089",
+    "section": "r10",
+    "topic": "Pflichten des Arbeitgebers ArbSchG",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Sicherheitsunternehmen setzt Wachpersonal an verschiedenen Objekten im Stadtgebiet ein. Was gilt in dieser Situation?",
+      "options": [
+        "Erste Hilfe ist im Betrieb freiwillig.",
+        "Der Arbeitgeber ist verpflichtet, die erforderlichen Arbeitsschutzmaßnahmen zu treffen und die Sicherheit der Beschäftigten zu gewährleisten.",
+        "Der Sicherheitsbeauftragte ersetzt die Fachkraft für Arbeitssicherheit.",
+        "Elektrische Betriebsmittel brauchen keine Prüfung."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Der Arbeitgeber ist verpflichtet, die erforderlichen Arbeitsschutzmaßnahmen zu treffen und die Sicherheit der Beschäftigten zu gewährleisten. Rechtsgrundlage: § 3 ArbSchG.",
+      "ref": "§ 3 ArbSchG"
+    },
+    "ar": {
+      "q": "توظف شركة أمن حراساً في مواقع مختلفة داخل المدينة. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الإسعافات الأولية في المؤسسة تطوعية.",
+        "يلتزم صاحب العمل باتخاذ تدابير حماية العمل اللازمة وضمان سلامة العاملين.",
+        "مسؤول السلامة يحل محل خبير السلامة المهنية.",
+        "المعدات الكهربائية لا تحتاج إلى فحص."
+      ],
+      "explanation": "الصحيح: يلتزم صاحب العمل باتخاذ تدابير حماية العمل اللازمة وضمان سلامة العاملين. الأساس القانوني: § 3 ArbSchG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R10-0090",
+    "section": "r10",
+    "topic": "Arbeitsschutzorganisation",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Betrieb ändert die Arbeitsabläufe. Fall 2: Ein Sicherheitsunternehmen setzt Wachpersonal an verschiedenen Objekten im Stadtgebiet ein. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Bei Änderungen sind die Gefährdungsbeurteilung und die Unterweisung anzupassen.",
+        "Bei Lärm ist kein Gehörschutz erforderlich.",
+        "Der Arbeitgeber ist verpflichtet, die erforderlichen Arbeitsschutzmaßnahmen zu treffen und die Sicherheit der Beschäftigten zu gewährleisten.",
+        "Gefahrstoffe dürfen ohne Kennzeichnung gelagert werden."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Bei Änderungen sind die Gefährdungsbeurteilung und die Unterweisung anzupassen. Und: Der Arbeitgeber ist verpflichtet, die erforderlichen Arbeitsschutzmaßnahmen zu treffen und die Sicherheit der Beschäftigten zu gewährleisten. Rechtsgrundlage: ArbSchG.",
+      "ref": "ArbSchG"
+    },
+    "ar": {
+      "q": "الحالة 1: تغير مؤسسة إجراءات العمل. الحالة 2: توظف شركة أمن حراساً في مواقع مختلفة داخل المدينة. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "عند التغييرات يجب تحديث تقييم المخاطر والتدريب.",
+        "عند الضوضاء لا يلزم واقي سمع.",
+        "يلتزم صاحب العمل باتخاذ تدابير حماية العمل اللازمة وضمان سلامة العاملين.",
+        "يجوز تخزين المواد الخطرة دون تعليم."
+      ],
+      "explanation": "الصحيح عبارتان: عند التغييرات يجب تحديث تقييم المخاطر والتدريب. وأيضاً: يلتزم صاحب العمل باتخاذ تدابير حماية العمل اللازمة وضمان سلامة العاملين. الأساس القانوني: ArbSchG.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R10-0091",
+    "section": "r10",
+    "topic": "Pflichten des Arbeitgebers ArbSchG",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Bei der Planung eines neuen Objektdienstes erkennt die Leitung eine mögliche Alleinarbeit in der Nacht. Wie ist die Rechtslage?",
+      "options": [
+        "Arbeitszeitgrenzen gelten nicht für Wachdienste.",
+        "Der Arbeitnehmer trägt die Kosten der Schutzausrüstung.",
+        "Pausen können im Wachdienst beliebig gestrichen werden.",
+        "Arbeitsschutzmaßnahmen müssen Gefahren an der Quelle beseitigen und den Stand der Technik sowie arbeitsmedizinische Erkenntnisse berücksichtigen."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Arbeitsschutzmaßnahmen müssen Gefahren an der Quelle beseitigen und den Stand der Technik sowie arbeitsmedizinische Erkenntnisse berücksichtigen. Rechtsgrundlage: § 4 ArbSchG.",
+      "ref": "§ 4 ArbSchG"
+    },
+    "ar": {
+      "q": "عند التخطيط لخدمة موقع جديدة تكتشف الإدارة احتمال عمل فردي ليلاً. كيف هي الوضعية القانونية؟",
+      "options": [
+        "حدود وقت العمل لا تسري على الحراسة.",
+        "العامل يتحمل تكاليف معدات الوقاية.",
+        "يمكن إلغاء فترات الراحة في الحراسة كيفما كان.",
+        "يجب أن تزيل تدابير حماية العمل المخاطر من مصدرها وأن تراعي أحدث التقنيات والمعارف الطبية المهنية."
+      ],
+      "explanation": "الصحيح: يجب أن تزيل تدابير حماية العمل المخاطر من مصدرها وأن تراعي أحدث التقنيات والمعارف الطبية المهنية. الأساس القانوني: § 4 ArbSchG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R10-0092",
+    "section": "r10",
+    "topic": "Pflichten des Arbeitnehmers ArbSchG",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Wachmann erhält vom Vorgesetzten die Weisung, bei Kontrollgängen die Warnweste zu tragen. Welche Feststellung ist korrekt?",
+      "options": [
+        "Eine Gefährdungsbeurteilung ist nur bei Großbetrieben nötig.",
+        "Persönliche Schutzausrüstung stellt der Beschäftigte selbst.",
+        "Beschäftigte sind verpflichtet, nach Weisung des Arbeitgebers für ihre Sicherheit und die Sicherheit Dritter zu sorgen.",
+        "Sicherheitsunterweisungen sind einmalig und nicht zu wiederholen."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Beschäftigte sind verpflichtet, nach Weisung des Arbeitgebers für ihre Sicherheit und die Sicherheit Dritter zu sorgen. Rechtsgrundlage: § 15 ArbSchG.",
+      "ref": "§ 15 ArbSchG"
+    },
+    "ar": {
+      "q": "يتلقى حارس تعليمات من المشرف بارتداء سترة التحذير أثناء جولات التفتيش. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "تقييم المخاطر لازم فقط في الشركات الكبيرة.",
+        "معدات الوقاية الشخصية يوفرها العامل نفسه.",
+        "يلتزم العاملون وفق تعليمات صاحب العمل بالعناية بسلامتهم وسلامة الآخرين.",
+        "التوعية بالسلامة مرة واحدة ولا تتكرر."
+      ],
+      "explanation": "الصحيح: يلتزم العاملون وفق تعليمات صاحب العمل بالعناية بسلامتهم وسلامة الآخرين. الأساس القانوني: § 15 ArbSchG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R10-0093",
+    "section": "r10",
+    "topic": "Pflichten des Arbeitgebers ArbSchG",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Bei der Planung eines neuen Objektdienstes erkennt die Leitung eine mögliche Alleinarbeit in der … Fall 2: Ein Wachmann erhält vom Vorgesetzten die Weisung, bei Kontrollgängen die Warnweste zu tragen. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Bei Alleinarbeit ist keine Notrufmöglichkeit erforderlich.",
+        "Arbeitsschutzmaßnahmen müssen Gefahren an der Quelle beseitigen und den Stand der Technik sowie arbeitsmedizinische Erkenntnisse berücksichtigen.",
+        "Der Arbeitgeber muss keine Unfälle dokumentieren.",
+        "Beschäftigte sind verpflichtet, nach Weisung des Arbeitgebers für ihre Sicherheit und die Sicherheit Dritter zu sorgen."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Arbeitsschutzmaßnahmen müssen Gefahren an der Quelle beseitigen und den Stand der Technik sowie arbeitsmedizinische Erkenntnisse berücksichtigen. Und: Beschäftigte sind verpflichtet, nach Weisung des Arbeitgebers für ihre Sicherheit und die Sicherheit Dritter zu sorgen. Rechtsgrundlage: § 4 ArbSchG.",
+      "ref": "§ 4 ArbSchG"
+    },
+    "ar": {
+      "q": "الحالة 1: عند التخطيط لخدمة موقع جديدة تكتشف الإدارة احتمال عمل فردي ليلاً. الحالة 2: يتلقى حارس تعليمات من المشرف بارتداء سترة التحذير أثناء جولات التفتيش. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "العمل المنفرد لا يحتاج إلى إمكانية نداء طوارئ.",
+        "يجب أن تزيل تدابير حماية العمل المخاطر من مصدرها وأن تراعي أحدث التقنيات والمعارف الطبية المهنية.",
+        "صاحب العمل لا يلزمه توثيق الحوادث.",
+        "يلتزم العاملون وفق تعليمات صاحب العمل بالعناية بسلامتهم وسلامة الآخرين."
+      ],
+      "explanation": "الصحيح عبارتان: يجب أن تزيل تدابير حماية العمل المخاطر من مصدرها وأن تراعي أحدث التقنيات والمعارف الطبية المهنية. وأيضاً: يلتزم العاملون وفق تعليمات صاحب العمل بالعناية بسلامتهم وسلامة الآخرين. الأساس القانوني: § 4 ArbSchG.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R10-0094",
+    "section": "r10",
+    "topic": "Pflichten des Arbeitnehmers ArbSchG",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Mitarbeiter bemerkt am Einsatzfahrzeug abgefahrene Reifen, meldet dies aber nicht. Welche Aussage ist richtig?",
+      "options": [
+        "Beschäftigte müssen dem Arbeitgeber oder dem Vorgesetzten jede festgestellte unmittelbare Gefahr unverzüglich melden.",
+        "Leitern dürfen ohne Prüfung beliebig verwendet werden.",
+        "Lasten dürfen ohne Hilfsmittel beliebig gehoben werden.",
+        "Fluchtwege müssen nicht gekennzeichnet werden."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Beschäftigte müssen dem Arbeitgeber oder dem Vorgesetzten jede festgestellte unmittelbare Gefahr unverzüglich melden. Rechtsgrundlage: § 17 ArbSchG.",
+      "ref": "§ 17 ArbSchG"
+    },
+    "ar": {
+      "q": "يلاحظ موظف أن إطارات سيارة المهمة مستهلكة لكنه لا يبلغ عن ذلك. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "يجب على العاملين إبلاغ صاحب العمل أو المشرف فوراً بكل خطر مباشر يتم اكتشافه.",
+        "يجوز استخدام السلالم دون فحص كيفما كان.",
+        "يجوز رفع الأحمال دون وسائل مساعدة كيفما كان.",
+        "مسارات الهروب لا تحتاج إلى تعليم."
+      ],
+      "explanation": "الصحيح: يجب على العاملين إبلاغ صاحب العمل أو المشرف فوراً بكل خطر مباشر يتم اكتشافه. الأساس القانوني: § 17 ArbSchG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R10-0095",
+    "section": "r10",
+    "topic": "Arbeitszeit und Ruhezeit",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Wachmann übernimmt eine Tagschicht im Empfangsdienst eines Bürohauses. Was gilt in dieser Situation?",
+      "options": [
+        "Erste Hilfe ist im Betrieb freiwillig.",
+        "Der Sicherheitsbeauftragte ersetzt die Fachkraft für Arbeitssicherheit.",
+        "Elektrische Betriebsmittel brauchen keine Prüfung.",
+        "Die werktägliche Arbeitszeit der Arbeitnehmer darf acht Stunden nicht überschreiten und kann nur befristet verlängert werden."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Die werktägliche Arbeitszeit der Arbeitnehmer darf acht Stunden nicht überschreiten und kann nur befristet verlängert werden. Rechtsgrundlage: § 3 ArbZG.",
+      "ref": "§ 3 ArbZG"
+    },
+    "ar": {
+      "q": "يتولى حارس وردية نهارية في خدمة استقبال مبنى مكاتب. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الإسعافات الأولية في المؤسسة تطوعية.",
+        "مسؤول السلامة يحل محل خبير السلامة المهنية.",
+        "المعدات الكهربائية لا تحتاج إلى فحص.",
+        "لا يجوز أن يتجاوز وقت العمل اليومي للعاملين ثماني ساعات ولا يجوز تمديده إلا بشكل مؤقت."
+      ],
+      "explanation": "الصحيح: لا يجوز أن يتجاوز وقت العمل اليومي للعاملين ثماني ساعات ولا يجوز تمديده إلا بشكل مؤقت. الأساس القانوني: § 3 ArbZG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R10-0096",
+    "section": "r10",
+    "topic": "Pflichten des Arbeitnehmers ArbSchG",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Mitarbeiter bemerkt am Einsatzfahrzeug abgefahrene Reifen, meldet dies aber nicht. Fall 2: Ein Wachmann übernimmt eine Tagschicht im Empfangsdienst eines Bürohauses. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Die werktägliche Arbeitszeit der Arbeitnehmer darf acht Stunden nicht überschreiten und kann nur befristet verlängert werden.",
+        "Bei Lärm ist kein Gehörschutz erforderlich.",
+        "Beschäftigte müssen dem Arbeitgeber oder dem Vorgesetzten jede festgestellte unmittelbare Gefahr unverzüglich melden.",
+        "Gefahrstoffe dürfen ohne Kennzeichnung gelagert werden."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Beschäftigte müssen dem Arbeitgeber oder dem Vorgesetzten jede festgestellte unmittelbare Gefahr unverzüglich melden. Und: Die werktägliche Arbeitszeit der Arbeitnehmer darf acht Stunden nicht überschreiten und kann nur befristet verlängert werden. Rechtsgrundlage: § 17 ArbSchG.",
+      "ref": "§ 17 ArbSchG"
+    },
+    "ar": {
+      "q": "الحالة 1: يلاحظ موظف أن إطارات سيارة المهمة مستهلكة لكنه لا يبلغ عن ذلك. الحالة 2: يتولى حارس وردية نهارية في خدمة استقبال مبنى مكاتب. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "لا يجوز أن يتجاوز وقت العمل اليومي للعاملين ثماني ساعات ولا يجوز تمديده إلا بشكل مؤقت.",
+        "عند الضوضاء لا يلزم واقي سمع.",
+        "يجب على العاملين إبلاغ صاحب العمل أو المشرف فوراً بكل خطر مباشر يتم اكتشافه.",
+        "يجوز تخزين المواد الخطرة دون تعليم."
+      ],
+      "explanation": "الصحيح عبارتان: يجب على العاملين إبلاغ صاحب العمل أو المشرف فوراً بكل خطر مباشر يتم اكتشافه. وأيضاً: لا يجوز أن يتجاوز وقت العمل اليومي للعاملين ثماني ساعات ولا يجوز تمديده إلا بشكل مؤقت. الأساس القانوني: § 17 ArbSchG.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R10-0097",
+    "section": "r10",
+    "topic": "Arbeitszeit und Ruhezeit",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Sicherheitsmitarbeiter arbeitet im Werksschutz eine Schicht von insgesamt neun Stunden. Wie ist die Rechtslage?",
+      "options": [
+        "Arbeitszeitgrenzen gelten nicht für Wachdienste.",
+        "Bei einer Arbeitszeit von mehr als sechs bis zu neun Stunden ist eine Ruhepause von insgesamt mindestens 30 Minuten zu gewähren.",
+        "Der Arbeitnehmer trägt die Kosten der Schutzausrüstung.",
+        "Pausen können im Wachdienst beliebig gestrichen werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Bei einer Arbeitszeit von mehr als sechs bis zu neun Stunden ist eine Ruhepause von insgesamt mindestens 30 Minuten zu gewähren. Rechtsgrundlage: § 4 ArbZG.",
+      "ref": "§ 4 ArbZG"
+    },
+    "ar": {
+      "q": "يعمل موظف أمن في حماية منشأة وردية مدتها تسع ساعات إجمالاً. كيف هي الوضعية القانونية؟",
+      "options": [
+        "حدود وقت العمل لا تسري على الحراسة.",
+        "عند وقت عمل يزيد على ست ساعات وحتى تسع ساعات يجب منح استراحة لا تقل في مجموعها عن 30 دقيقة.",
+        "العامل يتحمل تكاليف معدات الوقاية.",
+        "يمكن إلغاء فترات الراحة في الحراسة كيفما كان."
+      ],
+      "explanation": "الصحيح: عند وقت عمل يزيد على ست ساعات وحتى تسع ساعات يجب منح استراحة لا تقل في مجموعها عن 30 دقيقة. الأساس القانوني: § 4 ArbZG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R10-0098",
+    "section": "r10",
+    "topic": "Arbeitszeit und Ruhezeit",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Wachmann beendet seine Spätschicht im Museum um 23 Uhr und soll am nächsten Morgen wieder beginnen. Welche Feststellung ist korrekt?",
+      "options": [
+        "Nach Beendigung der täglichen Arbeitszeit müssen Arbeitnehmer eine ununterbrochene Ruhezeit von mindestens elf Stunden erhalten.",
+        "Eine Gefährdungsbeurteilung ist nur bei Großbetrieben nötig.",
+        "Persönliche Schutzausrüstung stellt der Beschäftigte selbst.",
+        "Sicherheitsunterweisungen sind einmalig und nicht zu wiederholen."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Nach Beendigung der täglichen Arbeitszeit müssen Arbeitnehmer eine ununterbrochene Ruhezeit von mindestens elf Stunden erhalten. Rechtsgrundlage: § 5 ArbZG.",
+      "ref": "§ 5 ArbZG"
+    },
+    "ar": {
+      "q": "ينهي حارس ورديته المسائية في متحف الساعة 23 ويجب أن يبدأ صباح اليوم التالي. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "بعد انتهاء وقت العمل اليومي يجب أن يحصل العاملون على راحة متواصلة لا تقل عن إحدى عشرة ساعة.",
+        "تقييم المخاطر لازم فقط في الشركات الكبيرة.",
+        "معدات الوقاية الشخصية يوفرها العامل نفسه.",
+        "التوعية بالسلامة مرة واحدة ولا تتكرر."
+      ],
+      "explanation": "الصحيح: بعد انتهاء وقت العمل اليومي يجب أن يحصل العاملون على راحة متواصلة لا تقل عن إحدى عشرة ساعة. الأساس القانوني: § 5 ArbZG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R10-0099",
+    "section": "r10",
+    "topic": "Arbeitszeit und Ruhezeit",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Sicherheitsmitarbeiter arbeitet im Werksschutz eine Schicht von insgesamt neun Stunden. Fall 2: Ein Wachmann beendet seine Spätschicht im Museum um 23 Uhr und soll am nächsten Morgen wieder … Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Bei Alleinarbeit ist keine Notrufmöglichkeit erforderlich.",
+        "Nach Beendigung der täglichen Arbeitszeit müssen Arbeitnehmer eine ununterbrochene Ruhezeit von mindestens elf Stunden erhalten.",
+        "Der Arbeitgeber muss keine Unfälle dokumentieren.",
+        "Bei einer Arbeitszeit von mehr als sechs bis zu neun Stunden ist eine Ruhepause von insgesamt mindestens 30 Minuten zu gewähren."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Bei einer Arbeitszeit von mehr als sechs bis zu neun Stunden ist eine Ruhepause von insgesamt mindestens 30 Minuten zu gewähren. Und: Nach Beendigung der täglichen Arbeitszeit müssen Arbeitnehmer eine ununterbrochene Ruhezeit von mindestens elf Stunden erhalten. Rechtsgrundlage: § 4 ArbZG.",
+      "ref": "§ 4 ArbZG"
+    },
+    "ar": {
+      "q": "الحالة 1: يعمل موظف أمن في حماية منشأة وردية مدتها تسع ساعات إجمالاً. الحالة 2: ينهي حارس ورديته المسائية في متحف الساعة 23 ويجب أن يبدأ صباح اليوم التالي. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "العمل المنفرد لا يحتاج إلى إمكانية نداء طوارئ.",
+        "بعد انتهاء وقت العمل اليومي يجب أن يحصل العاملون على راحة متواصلة لا تقل عن إحدى عشرة ساعة.",
+        "صاحب العمل لا يلزمه توثيق الحوادث.",
+        "عند وقت عمل يزيد على ست ساعات وحتى تسع ساعات يجب منح استراحة لا تقل في مجموعها عن 30 دقيقة."
+      ],
+      "explanation": "الصحيح عبارتان: عند وقت عمل يزيد على ست ساعات وحتى تسع ساعات يجب منح استراحة لا تقل في مجموعها عن 30 دقيقة. وأيضاً: بعد انتهاء وقت العمل اليومي يجب أن يحصل العاملون على راحة متواصلة لا تقل عن إحدى عشرة ساعة. الأساس القانوني: § 4 ArbZG.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R10-0100",
+    "section": "r10",
+    "topic": "Arbeitszeit und Ruhezeit",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Objektleiter plant wegen Personalausfalls zehnstündige Schichten für eine ganze Woche. Welche Aussage ist richtig?",
+      "options": [
+        "Leitern dürfen ohne Prüfung beliebig verwendet werden.",
+        "Lasten dürfen ohne Hilfsmittel beliebig gehoben werden.",
+        "Eine Verlängerung auf bis zu zehn Stunden ist nur zulässig, wenn innerhalb von sechs Monaten ein Ausgleich auf durchschnittlich acht Stunden erfolgt.",
+        "Fluchtwege müssen nicht gekennzeichnet werden."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Eine Verlängerung auf bis zu zehn Stunden ist nur zulässig, wenn innerhalb von sechs Monaten ein Ausgleich auf durchschnittlich acht Stunden erfolgt. Rechtsgrundlage: § 3 ArbZG.",
+      "ref": "§ 3 ArbZG"
+    },
+    "ar": {
+      "q": "يخطط مسؤول موقع بسبب نقص الموظفين لورديات من عشر ساعات طوال أسبوع كامل. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "يجوز استخدام السلالم دون فحص كيفما كان.",
+        "يجوز رفع الأحمال دون وسائل مساعدة كيفما كان.",
+        "لا يجوز التمديد حتى عشر ساعات إلا إذا تم التعويض خلال ستة أشهر إلى متوسط ثماني ساعات.",
+        "مسارات الهروب لا تحتاج إلى تعليم."
+      ],
+      "explanation": "الصحيح: لا يجوز التمديد حتى عشر ساعات إلا إذا تم التعويض خلال ستة أشهر إلى متوسط ثماني ساعات. الأساس القانوني: § 3 ArbZG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R10-0101",
+    "section": "r10",
+    "topic": "Nachtarbeit",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Sicherheitsmitarbeiter arbeitet regelmäßig von 22 Uhr bis 6 Uhr in einem Logistikzentrum. Was gilt in dieser Situation?",
+      "options": [
+        "Erste Hilfe ist im Betrieb freiwillig.",
+        "Nachtarbeitnehmer haben Anspruch auf einen angemessenen Ausgleich in Freizeit oder Entgelt nach den gesetzlichen Vorgaben.",
+        "Der Sicherheitsbeauftragte ersetzt die Fachkraft für Arbeitssicherheit.",
+        "Elektrische Betriebsmittel brauchen keine Prüfung."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Nachtarbeitnehmer haben Anspruch auf einen angemessenen Ausgleich in Freizeit oder Entgelt nach den gesetzlichen Vorgaben. Rechtsgrundlage: § 6 ArbZG.",
+      "ref": "§ 6 ArbZG"
+    },
+    "ar": {
+      "q": "يعمل موظف أمن بانتظام من الساعة 22 حتى 6 في مركز لوجستي. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الإسعافات الأولية في المؤسسة تطوعية.",
+        "يحق للعاملين الليليين الحصول على تعويض مناسب بوقت راحة أو أجر وفق المتطلبات القانونية.",
+        "مسؤول السلامة يحل محل خبير السلامة المهنية.",
+        "المعدات الكهربائية لا تحتاج إلى فحص."
+      ],
+      "explanation": "الصحيح: يحق للعاملين الليليين الحصول على تعويض مناسب بوقت راحة أو أجر وفق المتطلبات القانونية. الأساس القانوني: § 6 ArbZG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R10-0102",
+    "section": "r10",
+    "topic": "Arbeitszeit und Ruhezeit",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Objektleiter plant wegen Personalausfalls zehnstündige Schichten für eine ganze Woche. Fall 2: Ein Sicherheitsmitarbeiter arbeitet regelmäßig von 22 Uhr bis 6 Uhr in einem Logistikzentrum. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Eine Verlängerung auf bis zu zehn Stunden ist nur zulässig, wenn innerhalb von sechs Monaten ein Ausgleich auf durchschnittlich acht Stunden erfolgt.",
+        "Bei Lärm ist kein Gehörschutz erforderlich.",
+        "Nachtarbeitnehmer haben Anspruch auf einen angemessenen Ausgleich in Freizeit oder Entgelt nach den gesetzlichen Vorgaben.",
+        "Gefahrstoffe dürfen ohne Kennzeichnung gelagert werden."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Eine Verlängerung auf bis zu zehn Stunden ist nur zulässig, wenn innerhalb von sechs Monaten ein Ausgleich auf durchschnittlich acht Stunden erfolgt. Und: Nachtarbeitnehmer haben Anspruch auf einen angemessenen Ausgleich in Freizeit oder Entgelt nach den gesetzlichen Vorgaben. Rechtsgrundlage: § 3 ArbZG.",
+      "ref": "§ 3 ArbZG"
+    },
+    "ar": {
+      "q": "الحالة 1: يخطط مسؤول موقع بسبب نقص الموظفين لورديات من عشر ساعات طوال أسبوع كامل. الحالة 2: يعمل موظف أمن بانتظام من الساعة 22 حتى 6 في مركز لوجستي. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "لا يجوز التمديد حتى عشر ساعات إلا إذا تم التعويض خلال ستة أشهر إلى متوسط ثماني ساعات.",
+        "عند الضوضاء لا يلزم واقي سمع.",
+        "يحق للعاملين الليليين الحصول على تعويض مناسب بوقت راحة أو أجر وفق المتطلبات القانونية.",
+        "يجوز تخزين المواد الخطرة دون تعليم."
+      ],
+      "explanation": "الصحيح عبارتان: لا يجوز التمديد حتى عشر ساعات إلا إذا تم التعويض خلال ستة أشهر إلى متوسط ثماني ساعات. وأيضاً: يحق للعاملين الليليين الحصول على تعويض مناسب بوقت راحة أو أجر وفق المتطلبات القانونية. الأساس القانوني: § 3 ArbZG.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R10-0103",
+    "section": "r10",
+    "topic": "Nachtarbeit",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Nachtwächter klagt nach Monaten über Schlafstörungen und Konzentrationsprobleme. Wie ist die Rechtslage?",
+      "options": [
+        "Arbeitszeitgrenzen gelten nicht für Wachdienste.",
+        "Der Arbeitnehmer trägt die Kosten der Schutzausrüstung.",
+        "Pausen können im Wachdienst beliebig gestrichen werden.",
+        "Nachtarbeitnehmer sind berechtigt, sich vor Beginn und regelmäßig arbeitsmedizinisch untersuchen zu lassen."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Nachtarbeitnehmer sind berechtigt, sich vor Beginn und regelmäßig arbeitsmedizinisch untersuchen zu lassen. Rechtsgrundlage: § 6 ArbZG.",
+      "ref": "§ 6 ArbZG"
+    },
+    "ar": {
+      "q": "يشتكي حارس ليلي بعد أشهر من اضطرابات النوم ومشاكل التركيز. كيف هي الوضعية القانونية؟",
+      "options": [
+        "حدود وقت العمل لا تسري على الحراسة.",
+        "العامل يتحمل تكاليف معدات الوقاية.",
+        "يمكن إلغاء فترات الراحة في الحراسة كيفما كان.",
+        "يحق للعاملين الليليين الخضوع لفحص طبي مهني قبل البدء وبشكل منتظم."
+      ],
+      "explanation": "الصحيح: يحق للعاملين الليليين الخضوع لفحص طبي مهني قبل البدء وبشكل منتظم. الأساس القانوني: § 6 ArbZG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R10-0104",
+    "section": "r10",
+    "topic": "Jugendarbeitsschutz",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein 17-jähriger Auszubildender soll im Sicherheitsdienst eines Supermarktes eingesetzt werden. Welche Feststellung ist korrekt?",
+      "options": [
+        "Eine Gefährdungsbeurteilung ist nur bei Großbetrieben nötig.",
+        "Persönliche Schutzausrüstung stellt der Beschäftigte selbst.",
+        "Jugendliche dürfen nicht mehr als acht Stunden täglich und nicht mehr als 40 Stunden wöchentlich beschäftigt werden.",
+        "Sicherheitsunterweisungen sind einmalig und nicht zu wiederholen."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Jugendliche dürfen nicht mehr als acht Stunden täglich und nicht mehr als 40 Stunden wöchentlich beschäftigt werden. Rechtsgrundlage: § 8 JArbSchG.",
+      "ref": "§ 8 JArbSchG"
+    },
+    "ar": {
+      "q": "سيتم تشغيل متدرب يبلغ 17 عاماً في خدمة أمن متجر كبير. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "تقييم المخاطر لازم فقط في الشركات الكبيرة.",
+        "معدات الوقاية الشخصية يوفرها العامل نفسه.",
+        "لا يجوز تشغيل الأحداث أكثر من ثماني ساعات يومياً ولا أكثر من 40 ساعة أسبوعياً.",
+        "التوعية بالسلامة مرة واحدة ولا تتكرر."
+      ],
+      "explanation": "الصحيح: لا يجوز تشغيل الأحداث أكثر من ثماني ساعات يومياً ولا أكثر من 40 ساعة أسبوعياً. الأساس القانوني: § 8 JArbSchG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R10-0105",
+    "section": "r10",
+    "topic": "Nachtarbeit",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Nachtwächter klagt nach Monaten über Schlafstörungen und Konzentrationsprobleme. Fall 2: Ein 17-jähriger Auszubildender soll im Sicherheitsdienst eines Supermarktes eingesetzt werden. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Bei Alleinarbeit ist keine Notrufmöglichkeit erforderlich.",
+        "Nachtarbeitnehmer sind berechtigt, sich vor Beginn und regelmäßig arbeitsmedizinisch untersuchen zu lassen.",
+        "Der Arbeitgeber muss keine Unfälle dokumentieren.",
+        "Jugendliche dürfen nicht mehr als acht Stunden täglich und nicht mehr als 40 Stunden wöchentlich beschäftigt werden."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Nachtarbeitnehmer sind berechtigt, sich vor Beginn und regelmäßig arbeitsmedizinisch untersuchen zu lassen. Und: Jugendliche dürfen nicht mehr als acht Stunden täglich und nicht mehr als 40 Stunden wöchentlich beschäftigt werden. Rechtsgrundlage: § 6 ArbZG.",
+      "ref": "§ 6 ArbZG"
+    },
+    "ar": {
+      "q": "الحالة 1: يشتكي حارس ليلي بعد أشهر من اضطرابات النوم ومشاكل التركيز. الحالة 2: سيتم تشغيل متدرب يبلغ 17 عاماً في خدمة أمن متجر كبير. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "العمل المنفرد لا يحتاج إلى إمكانية نداء طوارئ.",
+        "يحق للعاملين الليليين الخضوع لفحص طبي مهني قبل البدء وبشكل منتظم.",
+        "صاحب العمل لا يلزمه توثيق الحوادث.",
+        "لا يجوز تشغيل الأحداث أكثر من ثماني ساعات يومياً ولا أكثر من 40 ساعة أسبوعياً."
+      ],
+      "explanation": "الصحيح عبارتان: يحق للعاملين الليليين الخضوع لفحص طبي مهني قبل البدء وبشكل منتظم. وأيضاً: لا يجوز تشغيل الأحداث أكثر من ثماني ساعات يومياً ولا أكثر من 40 ساعة أسبوعياً. الأساس القانوني: § 6 ArbZG.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R10-0106",
+    "section": "r10",
+    "topic": "Jugendarbeitsschutz",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Jugendlicher soll an einem Samstag im Wachdienst einer Veranstaltung arbeiten. Welche Aussage ist richtig?",
+      "options": [
+        "Die Beschäftigung Jugendlicher an Samstagen ist nur in zulässigen Ausnahmebereichen erlaubt und muss ausgeglichen werden.",
+        "Leitern dürfen ohne Prüfung beliebig verwendet werden.",
+        "Lasten dürfen ohne Hilfsmittel beliebig gehoben werden.",
+        "Fluchtwege müssen nicht gekennzeichnet werden."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Die Beschäftigung Jugendlicher an Samstagen ist nur in zulässigen Ausnahmebereichen erlaubt und muss ausgeglichen werden. Rechtsgrundlage: § 14 JArbSchG.",
+      "ref": "§ 14 JArbSchG"
+    },
+    "ar": {
+      "q": "يجب أن يعمل حدث يوم سبت في خدمة حراسة فعالية. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "تشغيل الأحداث يوم السبت مسموح فقط في مجالات استثنائية مسموح بها ويجب تعويضه.",
+        "يجوز استخدام السلالم دون فحص كيفما كان.",
+        "يجوز رفع الأحمال دون وسائل مساعدة كيفما كان.",
+        "مسارات الهروب لا تحتاج إلى تعليم."
+      ],
+      "explanation": "الصحيح: تشغيل الأحداث يوم السبت مسموح فقط في مجالات استثنائية مسموح بها ويجب تعويضه. الأساس القانوني: § 14 JArbSchG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R10-0107",
+    "section": "r10",
+    "topic": "Mutterschutz",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Eine schwangere Sicherheitsmitarbeiterin arbeitet im Pfortendienst einer Klinik. Was gilt in dieser Situation?",
+      "options": [
+        "Erste Hilfe ist im Betrieb freiwillig.",
+        "Der Sicherheitsbeauftragte ersetzt die Fachkraft für Arbeitssicherheit.",
+        "Elektrische Betriebsmittel brauchen keine Prüfung.",
+        "Der Arbeitgeber muss den Arbeitsplatz so gestalten, dass Leben und Gesundheit von Mutter und Kind geschützt sind."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Der Arbeitgeber muss den Arbeitsplatz so gestalten, dass Leben und Gesundheit von Mutter und Kind geschützt sind. Rechtsgrundlage: § 3 MuSchG.",
+      "ref": "§ 3 MuSchG"
+    },
+    "ar": {
+      "q": "تعمل موظفة أمن حامل في خدمة بوابة عيادة. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الإسعافات الأولية في المؤسسة تطوعية.",
+        "مسؤول السلامة يحل محل خبير السلامة المهنية.",
+        "المعدات الكهربائية لا تحتاج إلى فحص.",
+        "يجب على صاحب العمل تهيئة مكان العمل بحيث تكون حياة الأم والطفل وصحتهما محميتين."
+      ],
+      "explanation": "الصحيح: يجب على صاحب العمل تهيئة مكان العمل بحيث تكون حياة الأم والطفل وصحتهما محميتين. الأساس القانوني: § 3 MuSchG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R10-0108",
+    "section": "r10",
+    "topic": "Jugendarbeitsschutz",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Jugendlicher soll an einem Samstag im Wachdienst einer Veranstaltung arbeiten. Fall 2: Eine schwangere Sicherheitsmitarbeiterin arbeitet im Pfortendienst einer Klinik. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Der Arbeitgeber muss den Arbeitsplatz so gestalten, dass Leben und Gesundheit von Mutter und Kind geschützt sind.",
+        "Bei Lärm ist kein Gehörschutz erforderlich.",
+        "Die Beschäftigung Jugendlicher an Samstagen ist nur in zulässigen Ausnahmebereichen erlaubt und muss ausgeglichen werden.",
+        "Gefahrstoffe dürfen ohne Kennzeichnung gelagert werden."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Die Beschäftigung Jugendlicher an Samstagen ist nur in zulässigen Ausnahmebereichen erlaubt und muss ausgeglichen werden. Und: Der Arbeitgeber muss den Arbeitsplatz so gestalten, dass Leben und Gesundheit von Mutter und Kind geschützt sind. Rechtsgrundlage: § 14 JArbSchG.",
+      "ref": "§ 14 JArbSchG"
+    },
+    "ar": {
+      "q": "الحالة 1: يجب أن يعمل حدث يوم سبت في خدمة حراسة فعالية. الحالة 2: تعمل موظفة أمن حامل في خدمة بوابة عيادة. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "يجب على صاحب العمل تهيئة مكان العمل بحيث تكون حياة الأم والطفل وصحتهما محميتين.",
+        "عند الضوضاء لا يلزم واقي سمع.",
+        "تشغيل الأحداث يوم السبت مسموح فقط في مجالات استثنائية مسموح بها ويجب تعويضه.",
+        "يجوز تخزين المواد الخطرة دون تعليم."
+      ],
+      "explanation": "الصحيح عبارتان: تشغيل الأحداث يوم السبت مسموح فقط في مجالات استثنائية مسموح بها ويجب تعويضه. وأيضاً: يجب على صاحب العمل تهيئة مكان العمل بحيث تكون حياة الأم والطفل وصحتهما محميتين. الأساس القانوني: § 14 JArbSchG.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R10-0109",
+    "section": "r10",
+    "topic": "Mutterschutz",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Eine Mitarbeiterin möchte nach der Entbindung frühzeitig wieder im Kontrollraum arbeiten. Wie ist die Rechtslage?",
+      "options": [
+        "Arbeitszeitgrenzen gelten nicht für Wachdienste.",
+        "In den ersten acht Wochen nach der Entbindung besteht ein grundsätzliches Beschäftigungsverbot für die Mutter.",
+        "Der Arbeitnehmer trägt die Kosten der Schutzausrüstung.",
+        "Pausen können im Wachdienst beliebig gestrichen werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: In den ersten acht Wochen nach der Entbindung besteht ein grundsätzliches Beschäftigungsverbot für die Mutter. Rechtsgrundlage: § 11 MuSchG.",
+      "ref": "§ 11 MuSchG"
+    },
+    "ar": {
+      "q": "ترغب موظفة بعد الولادة في العودة مبكراً للعمل في غرفة المراقبة. كيف هي الوضعية القانونية؟",
+      "options": [
+        "حدود وقت العمل لا تسري على الحراسة.",
+        "خلال الأسابيع الثمانية الأولى بعد الولادة يوجد حظر تشغيل أساسي للأم.",
+        "العامل يتحمل تكاليف معدات الوقاية.",
+        "يمكن إلغاء فترات الراحة في الحراسة كيفما كان."
+      ],
+      "explanation": "الصحيح: خلال الأسابيع الثمانية الأولى بعد الولادة يوجد حظر تشغيل أساسي للأم. الأساس القانوني: § 11 MuSchG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R10-0110",
+    "section": "r10",
+    "topic": "PSA Auswahl und Benutzung",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Wachmann wird bei winterlichen Streifengängen auf einem Baustellengelände eingesetzt. Welche Feststellung ist korrekt?",
+      "options": [
+        "Der Arbeitgeber hat geeignete persönliche Schutzausrüstung auszuwählen und den Beschäftigten kostenlos bereitzustellen.",
+        "Eine Gefährdungsbeurteilung ist nur bei Großbetrieben nötig.",
+        "Persönliche Schutzausrüstung stellt der Beschäftigte selbst.",
+        "Sicherheitsunterweisungen sind einmalig und nicht zu wiederholen."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Der Arbeitgeber hat geeignete persönliche Schutzausrüstung auszuwählen und den Beschäftigten kostenlos bereitzustellen. Rechtsgrundlage: DGUV Vorschrift 1.",
+      "ref": "DGUV Vorschrift 1"
+    },
+    "ar": {
+      "q": "يُكلف حارس بجولات تفتيش شتوية في موقع بناء. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "يجب على صاحب العمل اختيار معدات الوقاية الشخصية المناسبة وتوفيرها للعاملين مجاناً.",
+        "تقييم المخاطر لازم فقط في الشركات الكبيرة.",
+        "معدات الوقاية الشخصية يوفرها العامل نفسه.",
+        "التوعية بالسلامة مرة واحدة ولا تتكرر."
+      ],
+      "explanation": "الصحيح: يجب على صاحب العمل اختيار معدات الوقاية الشخصية المناسبة وتوفيرها للعاملين مجاناً. الأساس القانوني: DGUV Vorschrift 1. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R10-0111",
+    "section": "r10",
+    "topic": "Mutterschutz",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Eine Mitarbeiterin möchte nach der Entbindung frühzeitig wieder im Kontrollraum arbeiten. Fall 2: Ein Wachmann wird bei winterlichen Streifengängen auf einem Baustellengelände eingesetzt. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Bei Alleinarbeit ist keine Notrufmöglichkeit erforderlich.",
+        "Der Arbeitgeber hat geeignete persönliche Schutzausrüstung auszuwählen und den Beschäftigten kostenlos bereitzustellen.",
+        "Der Arbeitgeber muss keine Unfälle dokumentieren.",
+        "In den ersten acht Wochen nach der Entbindung besteht ein grundsätzliches Beschäftigungsverbot für die Mutter."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: In den ersten acht Wochen nach der Entbindung besteht ein grundsätzliches Beschäftigungsverbot für die Mutter. Und: Der Arbeitgeber hat geeignete persönliche Schutzausrüstung auszuwählen und den Beschäftigten kostenlos bereitzustellen. Rechtsgrundlage: § 11 MuSchG.",
+      "ref": "§ 11 MuSchG"
+    },
+    "ar": {
+      "q": "الحالة 1: ترغب موظفة بعد الولادة في العودة مبكراً للعمل في غرفة المراقبة. الحالة 2: يُكلف حارس بجولات تفتيش شتوية في موقع بناء. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "العمل المنفرد لا يحتاج إلى إمكانية نداء طوارئ.",
+        "يجب على صاحب العمل اختيار معدات الوقاية الشخصية المناسبة وتوفيرها للعاملين مجاناً.",
+        "صاحب العمل لا يلزمه توثيق الحوادث.",
+        "خلال الأسابيع الثمانية الأولى بعد الولادة يوجد حظر تشغيل أساسي للأم."
+      ],
+      "explanation": "الصحيح عبارتان: خلال الأسابيع الثمانية الأولى بعد الولادة يوجد حظر تشغيل أساسي للأم. وأيضاً: يجب على صاحب العمل اختيار معدات الوقاية الشخصية المناسبة وتوفيرها للعاملين مجاناً. الأساس القانوني: § 11 MuSchG.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R10-0112",
+    "section": "r10",
+    "topic": "PSA Auswahl und Benutzung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Mitarbeiter trägt im lauten Technikraum des Rechenzentrums keinen Gehörschutz. Welche Aussage ist richtig?",
+      "options": [
+        "Leitern dürfen ohne Prüfung beliebig verwendet werden.",
+        "Lasten dürfen ohne Hilfsmittel beliebig gehoben werden.",
+        "Beschäftigte müssen die bereitgestellte persönliche Schutzausrüstung bestimmungsgemäß benutzen und pfleglich behandeln.",
+        "Fluchtwege müssen nicht gekennzeichnet werden."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Beschäftigte müssen die bereitgestellte persönliche Schutzausrüstung bestimmungsgemäß benutzen und pfleglich behandeln. Rechtsgrundlage: DGUV Vorschrift 1.",
+      "ref": "DGUV Vorschrift 1"
+    },
+    "ar": {
+      "q": "لا يرتدي موظف واقي سمع في الغرفة التقنية الصاخبة لمركز بيانات. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "يجوز استخدام السلالم دون فحص كيفما كان.",
+        "يجوز رفع الأحمال دون وسائل مساعدة كيفما كان.",
+        "يجب على العاملين استخدام معدات الوقاية الشخصية المتوفرة حسب التعليمات والعناية بها.",
+        "مسارات الهروب لا تحتاج إلى تعليم."
+      ],
+      "explanation": "الصحيح: يجب على العاملين استخدام معدات الوقاية الشخصية المتوفرة حسب التعليمات والعناية بها. الأساس القانوني: DGUV Vorschrift 1. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R10-0113",
+    "section": "r10",
+    "topic": "PSA Auswahl und Benutzung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Bei einer Veranstaltung werden Schnittschutzhandschuhe für das Aufbauen von Absperrgittern benötigt. Was gilt in dieser Situation?",
+      "options": [
+        "Erste Hilfe ist im Betrieb freiwillig.",
+        "Die Auswahl der PSA muss nach Gefährdungsbeurteilung, Passform und Schutzwirkung erfolgen und auf CE-Kennzeichnung achten.",
+        "Der Sicherheitsbeauftragte ersetzt die Fachkraft für Arbeitssicherheit.",
+        "Elektrische Betriebsmittel brauchen keine Prüfung."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Die Auswahl der PSA muss nach Gefährdungsbeurteilung, Passform und Schutzwirkung erfolgen und auf CE-Kennzeichnung achten. Rechtsgrundlage: PSA-Benutzungsverordnung.",
+      "ref": "PSA-Benutzungsverordnung"
+    },
+    "ar": {
+      "q": "في فعالية هناك حاجة إلى قفازات مقاومة للقطع عند تركيب حواجز. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الإسعافات الأولية في المؤسسة تطوعية.",
+        "يجب اختيار معدات الوقاية حسب تقييم المخاطر والمقاس وتأثير الحماية مع مراعاة علامة CE.",
+        "مسؤول السلامة يحل محل خبير السلامة المهنية.",
+        "المعدات الكهربائية لا تحتاج إلى فحص."
+      ],
+      "explanation": "الصحيح: يجب اختيار معدات الوقاية حسب تقييم المخاطر والمقاس وتأثير الحماية مع مراعاة علامة CE. الأساس القانوني: PSA-Benutzungsverordnung. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R10-0114",
+    "section": "r10",
+    "topic": "PSA Auswahl und Benutzung",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Mitarbeiter trägt im lauten Technikraum des Rechenzentrums keinen Gehörschutz. Fall 2: Bei einer Veranstaltung werden Schnittschutzhandschuhe für das Aufbauen von Absperrgittern benötigt. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Beschäftigte müssen die bereitgestellte persönliche Schutzausrüstung bestimmungsgemäß benutzen und pfleglich behandeln.",
+        "Bei Lärm ist kein Gehörschutz erforderlich.",
+        "Die Auswahl der PSA muss nach Gefährdungsbeurteilung, Passform und Schutzwirkung erfolgen und auf CE-Kennzeichnung achten.",
+        "Gefahrstoffe dürfen ohne Kennzeichnung gelagert werden."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Beschäftigte müssen die bereitgestellte persönliche Schutzausrüstung bestimmungsgemäß benutzen und pfleglich behandeln. Und: Die Auswahl der PSA muss nach Gefährdungsbeurteilung, Passform und Schutzwirkung erfolgen und auf CE-Kennzeichnung achten. Rechtsgrundlage: DGUV Vorschrift 1.",
+      "ref": "DGUV Vorschrift 1"
+    },
+    "ar": {
+      "q": "الحالة 1: لا يرتدي موظف واقي سمع في الغرفة التقنية الصاخبة لمركز بيانات. الحالة 2: في فعالية هناك حاجة إلى قفازات مقاومة للقطع عند تركيب حواجز. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "يجب على العاملين استخدام معدات الوقاية الشخصية المتوفرة حسب التعليمات والعناية بها.",
+        "عند الضوضاء لا يلزم واقي سمع.",
+        "يجب اختيار معدات الوقاية حسب تقييم المخاطر والمقاس وتأثير الحماية مع مراعاة علامة CE.",
+        "يجوز تخزين المواد الخطرة دون تعليم."
+      ],
+      "explanation": "الصحيح عبارتان: يجب على العاملين استخدام معدات الوقاية الشخصية المتوفرة حسب التعليمات والعناية بها. وأيضاً: يجب اختيار معدات الوقاية حسب تقييم المخاطر والمقاس وتأثير الحماية مع مراعاة علامة CE. الأساس القانوني: DGUV Vorschrift 1.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R10-0115",
+    "section": "r10",
+    "topic": "PSA Auswahl und Benutzung",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Sicherheitsmitarbeiter setzt einen beschädigten Schutzhelm nach einem Stoß weiter ein. Wie ist die Rechtslage?",
+      "options": [
+        "Arbeitszeitgrenzen gelten nicht für Wachdienste.",
+        "Der Arbeitnehmer trägt die Kosten der Schutzausrüstung.",
+        "Pausen können im Wachdienst beliebig gestrichen werden.",
+        "Beschädigte oder abgenutzte PSA darf nicht weiter benutzt werden und ist unverzüglich zu ersetzen."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Beschädigte oder abgenutzte PSA darf nicht weiter benutzt werden und ist unverzüglich zu ersetzen. Rechtsgrundlage: DGUV Vorschrift 1.",
+      "ref": "DGUV Vorschrift 1"
+    },
+    "ar": {
+      "q": "يواصل موظف أمن استخدام خوذة حماية متضررة بعد اصطدام. كيف هي الوضعية القانونية؟",
+      "options": [
+        "حدود وقت العمل لا تسري على الحراسة.",
+        "العامل يتحمل تكاليف معدات الوقاية.",
+        "يمكن إلغاء فترات الراحة في الحراسة كيفما كان.",
+        "لا يجوز الاستمرار في استخدام معدات الوقاية التالفة أو المستهلكة ويجب استبدالها فوراً."
+      ],
+      "explanation": "الصحيح: لا يجوز الاستمرار في استخدام معدات الوقاية التالفة أو المستهلكة ويجب استبدالها فوراً. الأساس القانوني: DGUV Vorschrift 1. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R10-0116",
+    "section": "r10",
+    "topic": "DGUV Vorschrift 1 Unterweisung",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein neuer Mitarbeiter beginnt seinen ersten Dienst im Objektschutz eines Einkaufszentrums. Welche Feststellung ist korrekt?",
+      "options": [
+        "Eine Gefährdungsbeurteilung ist nur bei Großbetrieben nötig.",
+        "Persönliche Schutzausrüstung stellt der Beschäftigte selbst.",
+        "Der Unternehmer hat die Versicherten über Sicherheit und Gesundheitsschutz bei der Arbeit ausreichend und angemessen zu unterweisen.",
+        "Sicherheitsunterweisungen sind einmalig und nicht zu wiederholen."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Der Unternehmer hat die Versicherten über Sicherheit und Gesundheitsschutz bei der Arbeit ausreichend und angemessen zu unterweisen. Rechtsgrundlage: DGUV Vorschrift 1.",
+      "ref": "DGUV Vorschrift 1"
+    },
+    "ar": {
+      "q": "يبدأ موظف جديد خدمته الأولى في حماية موقع مركز تسوق. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "تقييم المخاطر لازم فقط في الشركات الكبيرة.",
+        "معدات الوقاية الشخصية يوفرها العامل نفسه.",
+        "يجب على صاحب العمل تدريب المؤمن عليهم بشكل كافٍ ومناسب على السلامة والصحة المهنية في العمل.",
+        "التوعية بالسلامة مرة واحدة ولا تتكرر."
+      ],
+      "explanation": "الصحيح: يجب على صاحب العمل تدريب المؤمن عليهم بشكل كافٍ ومناسب على السلامة والصحة المهنية في العمل. الأساس القانوني: DGUV Vorschrift 1. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R10-0117",
+    "section": "r10",
+    "topic": "PSA Auswahl und Benutzung",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Sicherheitsmitarbeiter setzt einen beschädigten Schutzhelm nach einem Stoß weiter ein. Fall 2: Ein neuer Mitarbeiter beginnt seinen ersten Dienst im Objektschutz eines Einkaufszentrums. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Bei Alleinarbeit ist keine Notrufmöglichkeit erforderlich.",
+        "Beschädigte oder abgenutzte PSA darf nicht weiter benutzt werden und ist unverzüglich zu ersetzen.",
+        "Der Arbeitgeber muss keine Unfälle dokumentieren.",
+        "Der Unternehmer hat die Versicherten über Sicherheit und Gesundheitsschutz bei der Arbeit ausreichend und angemessen zu unterweisen."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Beschädigte oder abgenutzte PSA darf nicht weiter benutzt werden und ist unverzüglich zu ersetzen. Und: Der Unternehmer hat die Versicherten über Sicherheit und Gesundheitsschutz bei der Arbeit ausreichend und angemessen zu unterweisen. Rechtsgrundlage: DGUV Vorschrift 1.",
+      "ref": "DGUV Vorschrift 1"
+    },
+    "ar": {
+      "q": "الحالة 1: يواصل موظف أمن استخدام خوذة حماية متضررة بعد اصطدام. الحالة 2: يبدأ موظف جديد خدمته الأولى في حماية موقع مركز تسوق. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "العمل المنفرد لا يحتاج إلى إمكانية نداء طوارئ.",
+        "لا يجوز الاستمرار في استخدام معدات الوقاية التالفة أو المستهلكة ويجب استبدالها فوراً.",
+        "صاحب العمل لا يلزمه توثيق الحوادث.",
+        "يجب على صاحب العمل تدريب المؤمن عليهم بشكل كافٍ ومناسب على السلامة والصحة المهنية في العمل."
+      ],
+      "explanation": "الصحيح عبارتان: لا يجوز الاستمرار في استخدام معدات الوقاية التالفة أو المستهلكة ويجب استبدالها فوراً. وأيضاً: يجب على صاحب العمل تدريب المؤمن عليهم بشكل كافٍ ومناسب على السلامة والصحة المهنية في العمل. الأساس القانوني: DGUV Vorschrift 1.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R10-0118",
+    "section": "r10",
+    "topic": "DGUV Vorschrift 1 Unterweisung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Nach der Einführung neuer Funkgeräte wird die Bedienung im Team geändert. Welche Aussage ist richtig?",
+      "options": [
+        "Unterweisungen müssen während der Arbeitszeit erfolgen und bei Änderungen der Arbeitsbedingungen wiederholt werden.",
+        "Leitern dürfen ohne Prüfung beliebig verwendet werden.",
+        "Lasten dürfen ohne Hilfsmittel beliebig gehoben werden.",
+        "Fluchtwege müssen nicht gekennzeichnet werden."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Unterweisungen müssen während der Arbeitszeit erfolgen und bei Änderungen der Arbeitsbedingungen wiederholt werden. Rechtsgrundlage: DGUV Vorschrift 1.",
+      "ref": "DGUV Vorschrift 1"
+    },
+    "ar": {
+      "q": "بعد إدخال أجهزة لاسلكية جديدة يتغير أسلوب التشغيل داخل الفريق. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "يجب أن تتم التعليمات أثناء وقت العمل وأن تتكرر عند تغير ظروف العمل.",
+        "يجوز استخدام السلالم دون فحص كيفما كان.",
+        "يجوز رفع الأحمال دون وسائل مساعدة كيفما كان.",
+        "مسارات الهروب لا تحتاج إلى تعليم."
+      ],
+      "explanation": "الصحيح: يجب أن تتم التعليمات أثناء وقت العمل وأن تتكرر عند تغير ظروف العمل. الأساس القانوني: DGUV Vorschrift 1. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R10-0119",
+    "section": "r10",
+    "topic": "DGUV Vorschrift 1 Erste Hilfe",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "In einem kleinen Wachraum steht kein Verbandskasten und niemand kennt den Standort des Materials. Was gilt in dieser Situation?",
+      "options": [
+        "Erste Hilfe ist im Betrieb freiwillig.",
+        "Der Sicherheitsbeauftragte ersetzt die Fachkraft für Arbeitssicherheit.",
+        "Elektrische Betriebsmittel brauchen keine Prüfung.",
+        "Der Unternehmer muss für eine wirksame Erste Hilfe sorgen und die erforderlichen Einrichtungen und Mittel bereitstellen."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Der Unternehmer muss für eine wirksame Erste Hilfe sorgen und die erforderlichen Einrichtungen und Mittel bereitstellen. Rechtsgrundlage: DGUV Vorschrift 1.",
+      "ref": "DGUV Vorschrift 1"
+    },
+    "ar": {
+      "q": "في غرفة حراسة صغيرة لا توجد حقيبة إسعافات أولية ولا أحد يعرف مكان المواد. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الإسعافات الأولية في المؤسسة تطوعية.",
+        "مسؤول السلامة يحل محل خبير السلامة المهنية.",
+        "المعدات الكهربائية لا تحتاج إلى فحص.",
+        "يجب على صاحب العمل ضمان إسعافات أولية فعالة وتوفير المرافق والوسائل اللازمة."
+      ],
+      "explanation": "الصحيح: يجب على صاحب العمل ضمان إسعافات أولية فعالة وتوفير المرافق والوسائل اللازمة. الأساس القانوني: DGUV Vorschrift 1. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R10-0120",
+    "section": "r10",
+    "topic": "DGUV Vorschrift 1 Unterweisung",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Nach der Einführung neuer Funkgeräte wird die Bedienung im Team geändert. Fall 2: In einem kleinen Wachraum steht kein Verbandskasten und niemand kennt den Standort des Materials. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Der Unternehmer muss für eine wirksame Erste Hilfe sorgen und die erforderlichen Einrichtungen und Mittel bereitstellen.",
+        "Bei Lärm ist kein Gehörschutz erforderlich.",
+        "Unterweisungen müssen während der Arbeitszeit erfolgen und bei Änderungen der Arbeitsbedingungen wiederholt werden.",
+        "Gefahrstoffe dürfen ohne Kennzeichnung gelagert werden."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Unterweisungen müssen während der Arbeitszeit erfolgen und bei Änderungen der Arbeitsbedingungen wiederholt werden. Und: Der Unternehmer muss für eine wirksame Erste Hilfe sorgen und die erforderlichen Einrichtungen und Mittel bereitstellen. Rechtsgrundlage: DGUV Vorschrift 1.",
+      "ref": "DGUV Vorschrift 1"
+    },
+    "ar": {
+      "q": "الحالة 1: بعد إدخال أجهزة لاسلكية جديدة يتغير أسلوب التشغيل داخل الفريق. الحالة 2: في غرفة حراسة صغيرة لا توجد حقيبة إسعافات أولية ولا أحد يعرف مكان المواد. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "يجب على صاحب العمل ضمان إسعافات أولية فعالة وتوفير المرافق والوسائل اللازمة.",
+        "عند الضوضاء لا يلزم واقي سمع.",
+        "يجب أن تتم التعليمات أثناء وقت العمل وأن تتكرر عند تغير ظروف العمل.",
+        "يجوز تخزين المواد الخطرة دون تعليم."
+      ],
+      "explanation": "الصحيح عبارتان: يجب أن تتم التعليمات أثناء وقت العمل وأن تتكرر عند تغير ظروف العمل. وأيضاً: يجب على صاحب العمل ضمان إسعافات أولية فعالة وتوفير المرافق والوسائل اللازمة. الأساس القانوني: DGUV Vorschrift 1.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R10-0121",
+    "section": "r10",
+    "topic": "DGUV Vorschrift 1 Erste Hilfe",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Bei einer Schicht mit 25 Beschäftigten auf einem Festivalgelände gibt es nur einen ausgebildeten Ersthelfer. Wie ist die Rechtslage?",
+      "options": [
+        "Arbeitszeitgrenzen gelten nicht für Wachdienste.",
+        "Es müssen genügend Ersthelfer im Betrieb vorhanden sein, in der Regel mindestens ein Ersthelfer bei zwei bis zwanzig Versicherten.",
+        "Der Arbeitnehmer trägt die Kosten der Schutzausrüstung.",
+        "Pausen können im Wachdienst beliebig gestrichen werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Es müssen genügend Ersthelfer im Betrieb vorhanden sein, in der Regel mindestens ein Ersthelfer bei zwei bis zwanzig Versicherten. Rechtsgrundlage: DGUV Vorschrift 1.",
+      "ref": "DGUV Vorschrift 1"
+    },
+    "ar": {
+      "q": "في وردية تضم 25 موظفاً في موقع مهرجان يوجد مسعف أولي مدرب واحد فقط. كيف هي الوضعية القانونية؟",
+      "options": [
+        "حدود وقت العمل لا تسري على الحراسة.",
+        "يجب توفر عدد كافٍ من المسعفين الأوليين, وعادة مسعف واحد على الأقل لكل اثنين إلى عشرين مؤمناً عليهم.",
+        "العامل يتحمل تكاليف معدات الوقاية.",
+        "يمكن إلغاء فترات الراحة في الحراسة كيفما كان."
+      ],
+      "explanation": "الصحيح: يجب توفر عدد كافٍ من المسعفين الأوليين, وعادة مسعف واحد على الأقل لكل اثنين إلى عشرين مؤمناً عليهم. الأساس القانوني: DGUV Vorschrift 1. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R10-0122",
+    "section": "r10",
+    "topic": "Betriebsanweisung und BetrSichV",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Unternehmen setzt an der Zufahrt eine elektrische Schranke mit Antrieb ein. Welche Feststellung ist korrekt?",
+      "options": [
+        "Der Arbeitgeber muss bei der Verwendung von Arbeitsmitteln die Gefährdungen beurteilen und notwendige Schutzmaßnahmen aus der Gefährdungsbeurteilung ableiten.",
+        "Eine Gefährdungsbeurteilung ist nur bei Großbetrieben nötig.",
+        "Persönliche Schutzausrüstung stellt der Beschäftigte selbst.",
+        "Sicherheitsunterweisungen sind einmalig und nicht zu wiederholen."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Der Arbeitgeber muss bei der Verwendung von Arbeitsmitteln die Gefährdungen beurteilen und notwendige Schutzmaßnahmen aus der Gefährdungsbeurteilung ableiten. Rechtsgrundlage: BetrSichV.",
+      "ref": "BetrSichV"
+    },
+    "ar": {
+      "q": "تستخدم شركة بوابة كهربائية ذات محرك عند المدخل. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "يجب على صاحب العمل عند استخدام معدات العمل تقييم المخاطر واستخلاص تدابير الحماية اللازمة من تقييم المخاطر.",
+        "تقييم المخاطر لازم فقط في الشركات الكبيرة.",
+        "معدات الوقاية الشخصية يوفرها العامل نفسه.",
+        "التوعية بالسلامة مرة واحدة ولا تتكرر."
+      ],
+      "explanation": "الصحيح: يجب على صاحب العمل عند استخدام معدات العمل تقييم المخاطر واستخلاص تدابير الحماية اللازمة من تقييم المخاطر. الأساس القانوني: BetrSichV. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R10-0123",
+    "section": "r10",
+    "topic": "DGUV Vorschrift 1 Erste Hilfe",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Bei einer Schicht mit 25 Beschäftigten auf einem Festivalgelände gibt es nur einen ausgebildeten … Fall 2: Ein Unternehmen setzt an der Zufahrt eine elektrische Schranke mit Antrieb ein. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Bei Alleinarbeit ist keine Notrufmöglichkeit erforderlich.",
+        "Der Arbeitgeber muss bei der Verwendung von Arbeitsmitteln die Gefährdungen beurteilen und notwendige Schutzmaßnahmen aus der Gefährdungsbeurteilung ableiten.",
+        "Der Arbeitgeber muss keine Unfälle dokumentieren.",
+        "Es müssen genügend Ersthelfer im Betrieb vorhanden sein, in der Regel mindestens ein Ersthelfer bei zwei bis zwanzig Versicherten."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Es müssen genügend Ersthelfer im Betrieb vorhanden sein, in der Regel mindestens ein Ersthelfer bei zwei bis zwanzig Versicherten. Und: Der Arbeitgeber muss bei der Verwendung von Arbeitsmitteln die Gefährdungen beurteilen und notwendige Schutzmaßnahmen aus der Gefährdungsbeurteilung ableiten. Rechtsgrundlage: DGUV Vorschrift 1.",
+      "ref": "DGUV Vorschrift 1"
+    },
+    "ar": {
+      "q": "الحالة 1: في وردية تضم 25 موظفاً في موقع مهرجان يوجد مسعف أولي مدرب واحد فقط. الحالة 2: تستخدم شركة بوابة كهربائية ذات محرك عند المدخل. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "العمل المنفرد لا يحتاج إلى إمكانية نداء طوارئ.",
+        "يجب على صاحب العمل عند استخدام معدات العمل تقييم المخاطر واستخلاص تدابير الحماية اللازمة من تقييم المخاطر.",
+        "صاحب العمل لا يلزمه توثيق الحوادث.",
+        "يجب توفر عدد كافٍ من المسعفين الأوليين, وعادة مسعف واحد على الأقل لكل اثنين إلى عشرين مؤمناً عليهم."
+      ],
+      "explanation": "الصحيح عبارتان: يجب توفر عدد كافٍ من المسعفين الأوليين, وعادة مسعف واحد على الأقل لكل اثنين إلى عشرين مؤمناً عليهم. وأيضاً: يجب على صاحب العمل عند استخدام معدات العمل تقييم المخاطر واستخلاص تدابير الحماية اللازمة من تقييم المخاطر. الأساس القانوني: DGUV Vorschrift 1.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R10-0124",
+    "section": "r10",
+    "topic": "Betriebsanweisung und BetrSichV",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Für die Nutzung des Dienstfahrzeugs liegen im Wachbüro keine verständlichen Hinweise vor. Welche Aussage ist richtig?",
+      "options": [
+        "Leitern dürfen ohne Prüfung beliebig verwendet werden.",
+        "Lasten dürfen ohne Hilfsmittel beliebig gehoben werden.",
+        "Eine Betriebsanweisung muss in verständlicher Form und Sprache die Gefahren und Schutzmaßnahmen für die Nutzung des Arbeitsmittels festlegen.",
+        "Fluchtwege müssen nicht gekennzeichnet werden."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Eine Betriebsanweisung muss in verständlicher Form und Sprache die Gefahren und Schutzmaßnahmen für die Nutzung des Arbeitsmittels festlegen. Rechtsgrundlage: BetrSichV.",
+      "ref": "BetrSichV"
+    },
+    "ar": {
+      "q": "لا توجد في مكتب الحراسة إرشادات مفهومة لاستخدام سيارة الخدمة. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "يجوز استخدام السلالم دون فحص كيفما كان.",
+        "يجوز رفع الأحمال دون وسائل مساعدة كيفما كان.",
+        "يجب أن تحدد تعليمات التشغيل بشكل مفهوم وبلغة واضحة المخاطر وتدابير الحماية لاستخدام معدة العمل.",
+        "مسارات الهروب لا تحتاج إلى تعليم."
+      ],
+      "explanation": "الصحيح: يجب أن تحدد تعليمات التشغيل بشكل مفهوم وبلغة واضحة المخاطر وتدابير الحماية لاستخدام معدة العمل. الأساس القانوني: BetrSichV. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R10-0125",
+    "section": "r10",
+    "topic": "Betriebsanweisung und BetrSichV",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Nach einem Beinaheunfall an der Schrankenanlage bleibt die alte Arbeitsanweisung unverändert im Ordner. Was gilt in dieser Situation?",
+      "options": [
+        "Erste Hilfe ist im Betrieb freiwillig.",
+        "Betriebsanweisungen müssen bei Änderungen der Arbeitsbedingungen oder neuen Erkenntnissen überprüft und aktualisiert werden.",
+        "Der Sicherheitsbeauftragte ersetzt die Fachkraft für Arbeitssicherheit.",
+        "Elektrische Betriebsmittel brauchen keine Prüfung."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Betriebsanweisungen müssen bei Änderungen der Arbeitsbedingungen oder neuen Erkenntnissen überprüft und aktualisiert werden. Rechtsgrundlage: BetrSichV.",
+      "ref": "BetrSichV"
+    },
+    "ar": {
+      "q": "بعد حادث كاد يقع عند نظام البوابة تبقى تعليمات العمل القديمة دون تغيير في الملف. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الإسعافات الأولية في المؤسسة تطوعية.",
+        "يجب مراجعة تعليمات التشغيل وتحديثها عند تغير ظروف العمل أو ظهور معارف جديدة.",
+        "مسؤول السلامة يحل محل خبير السلامة المهنية.",
+        "المعدات الكهربائية لا تحتاج إلى فحص."
+      ],
+      "explanation": "الصحيح: يجب مراجعة تعليمات التشغيل وتحديثها عند تغير ظروف العمل أو ظهور معارف جديدة. الأساس القانوني: BetrSichV. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R10-0126",
+    "section": "r10",
+    "topic": "Betriebsanweisung und BetrSichV",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Für die Nutzung des Dienstfahrzeugs liegen im Wachbüro keine verständlichen Hinweise vor. Fall 2: Nach einem Beinaheunfall an der Schrankenanlage bleibt die alte Arbeitsanweisung unverändert im … Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Eine Betriebsanweisung muss in verständlicher Form und Sprache die Gefahren und Schutzmaßnahmen für die Nutzung des Arbeitsmittels festlegen.",
+        "Bei Lärm ist kein Gehörschutz erforderlich.",
+        "Betriebsanweisungen müssen bei Änderungen der Arbeitsbedingungen oder neuen Erkenntnissen überprüft und aktualisiert werden.",
+        "Gefahrstoffe dürfen ohne Kennzeichnung gelagert werden."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Eine Betriebsanweisung muss in verständlicher Form und Sprache die Gefahren und Schutzmaßnahmen für die Nutzung des Arbeitsmittels festlegen. Und: Betriebsanweisungen müssen bei Änderungen der Arbeitsbedingungen oder neuen Erkenntnissen überprüft und aktualisiert werden. Rechtsgrundlage: BetrSichV.",
+      "ref": "BetrSichV"
+    },
+    "ar": {
+      "q": "الحالة 1: لا توجد في مكتب الحراسة إرشادات مفهومة لاستخدام سيارة الخدمة. الحالة 2: بعد حادث كاد يقع عند نظام البوابة تبقى تعليمات العمل القديمة دون تغيير في الملف. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "يجب أن تحدد تعليمات التشغيل بشكل مفهوم وبلغة واضحة المخاطر وتدابير الحماية لاستخدام معدة العمل.",
+        "عند الضوضاء لا يلزم واقي سمع.",
+        "يجب مراجعة تعليمات التشغيل وتحديثها عند تغير ظروف العمل أو ظهور معارف جديدة.",
+        "يجوز تخزين المواد الخطرة دون تعليم."
+      ],
+      "explanation": "الصحيح عبارتان: يجب أن تحدد تعليمات التشغيل بشكل مفهوم وبلغة واضحة المخاطر وتدابير الحماية لاستخدام معدة العمل. وأيضاً: يجب مراجعة تعليمات التشغيل وتحديثها عند تغير ظروف العمل أو ظهور معارف جديدة. الأساس القانوني: BetrSichV.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R10-0127",
+    "section": "r10",
+    "topic": "Gefährdungsbeurteilung",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Sicherheitsdienst übernimmt erstmalig die Bewachung eines Chemielagers. Wie ist die Rechtslage?",
+      "options": [
+        "Arbeitszeitgrenzen gelten nicht für Wachdienste.",
+        "Der Arbeitnehmer trägt die Kosten der Schutzausrüstung.",
+        "Pausen können im Wachdienst beliebig gestrichen werden.",
+        "Der Arbeitgeber hat durch eine Gefährdungsbeurteilung zu ermitteln, welche Arbeitsschutzmaßnahmen erforderlich sind."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Der Arbeitgeber hat durch eine Gefährdungsbeurteilung zu ermitteln, welche Arbeitsschutzmaßnahmen erforderlich sind. Rechtsgrundlage: § 5 ArbSchG.",
+      "ref": "§ 5 ArbSchG"
+    },
+    "ar": {
+      "q": "تتولى شركة حراسة لأول مرة حماية مستودع مواد كيميائية. كيف هي الوضعية القانونية؟",
+      "options": [
+        "حدود وقت العمل لا تسري على الحراسة.",
+        "العامل يتحمل تكاليف معدات الوقاية.",
+        "يمكن إلغاء فترات الراحة في الحراسة كيفما كان.",
+        "يجب على صاحب العمل تحديد تدابير حماية العمل اللازمة من خلال تقييم المخاطر."
+      ],
+      "explanation": "الصحيح: يجب على صاحب العمل تحديد تدابير حماية العمل اللازمة من خلال تقييم المخاطر. الأساس القانوني: § 5 ArbSchG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R10-0128",
+    "section": "r10",
+    "topic": "Gefährdungsbeurteilung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Für den neuen Streifendienst im Hafenbereich werden Tätigkeiten mit Absturzgefahr geplant. Welche Feststellung ist korrekt?",
+      "options": [
+        "Eine Gefährdungsbeurteilung ist nur bei Großbetrieben nötig.",
+        "Persönliche Schutzausrüstung stellt der Beschäftigte selbst.",
+        "Der Arbeitgeber muss die Gefährdungen je nach Art der Tätigkeit ermitteln und geeignete Maßnahmen festlegen.",
+        "Sicherheitsunterweisungen sind einmalig und nicht zu wiederholen."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Der Arbeitgeber muss die Gefährdungen je nach Art der Tätigkeit ermitteln und geeignete Maßnahmen festlegen. Rechtsgrundlage: § 6 ArbSchG.",
+      "ref": "§ 6 ArbSchG"
+    },
+    "ar": {
+      "q": "يُخطط لمهام في خدمة الدوريات بمنطقة الميناء تتضمن خطر السقوط. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "تقييم المخاطر لازم فقط في الشركات الكبيرة.",
+        "معدات الوقاية الشخصية يوفرها العامل نفسه.",
+        "يجب على صاحب العمل تحديد المخاطر بحسب نوع النشاط ووضع التدابير المناسبة.",
+        "التوعية بالسلامة مرة واحدة ولا تتكرر."
+      ],
+      "explanation": "الصحيح: يجب على صاحب العمل تحديد المخاطر بحسب نوع النشاط ووضع التدابير المناسبة. الأساس القانوني: § 6 ArbSchG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R10-0129",
+    "section": "r10",
+    "topic": "Gefährdungsbeurteilung",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Sicherheitsdienst übernimmt erstmalig die Bewachung eines Chemielagers. Fall 2: Für den neuen Streifendienst im Hafenbereich werden Tätigkeiten mit Absturzgefahr geplant. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Bei Alleinarbeit ist keine Notrufmöglichkeit erforderlich.",
+        "Der Arbeitgeber hat durch eine Gefährdungsbeurteilung zu ermitteln, welche Arbeitsschutzmaßnahmen erforderlich sind.",
+        "Der Arbeitgeber muss keine Unfälle dokumentieren.",
+        "Der Arbeitgeber muss die Gefährdungen je nach Art der Tätigkeit ermitteln und geeignete Maßnahmen festlegen."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Der Arbeitgeber hat durch eine Gefährdungsbeurteilung zu ermitteln, welche Arbeitsschutzmaßnahmen erforderlich sind. Und: Der Arbeitgeber muss die Gefährdungen je nach Art der Tätigkeit ermitteln und geeignete Maßnahmen festlegen. Rechtsgrundlage: § 5 ArbSchG.",
+      "ref": "§ 5 ArbSchG"
+    },
+    "ar": {
+      "q": "الحالة 1: تتولى شركة حراسة لأول مرة حماية مستودع مواد كيميائية. الحالة 2: يُخطط لمهام في خدمة الدوريات بمنطقة الميناء تتضمن خطر السقوط. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "العمل المنفرد لا يحتاج إلى إمكانية نداء طوارئ.",
+        "يجب على صاحب العمل تحديد تدابير حماية العمل اللازمة من خلال تقييم المخاطر.",
+        "صاحب العمل لا يلزمه توثيق الحوادث.",
+        "يجب على صاحب العمل تحديد المخاطر بحسب نوع النشاط ووضع التدابير المناسبة."
+      ],
+      "explanation": "الصحيح عبارتان: يجب على صاحب العمل تحديد تدابير حماية العمل اللازمة من خلال تقييم المخاطر. وأيضاً: يجب على صاحب العمل تحديد المخاطر بحسب نوع النشاط ووضع التدابير المناسبة. الأساس القانوني: § 5 ArbSchG.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R10-0130",
+    "section": "r10",
+    "topic": "Gefährdungsbeurteilung",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Nach einem Überfall im Kassenbereich bleibt die bestehende Gefährdungsbeurteilung unverändert. Welche Aussage ist richtig?",
+      "options": [
+        "Die Gefährdungsbeurteilung ist bei Änderungen der Arbeitsbedingungen oder neuen Erkenntnissen unverzüglich zu aktualisieren.",
+        "Leitern dürfen ohne Prüfung beliebig verwendet werden.",
+        "Lasten dürfen ohne Hilfsmittel beliebig gehoben werden.",
+        "Fluchtwege müssen nicht gekennzeichnet werden."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Die Gefährdungsbeurteilung ist bei Änderungen der Arbeitsbedingungen oder neuen Erkenntnissen unverzüglich zu aktualisieren. Rechtsgrundlage: § 5 ArbSchG.",
+      "ref": "§ 5 ArbSchG"
+    },
+    "ar": {
+      "q": "بعد اعتداء في منطقة الصندوق تبقى وثيقة تقييم المخاطر الحالية دون تغيير. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "يجب تحديث تقييم المخاطر فوراً عند تغير ظروف العمل أو ظهور معارف جديدة.",
+        "يجوز استخدام السلالم دون فحص كيفما كان.",
+        "يجوز رفع الأحمال دون وسائل مساعدة كيفما كان.",
+        "مسارات الهروب لا تحتاج إلى تعليم."
+      ],
+      "explanation": "الصحيح: يجب تحديث تقييم المخاطر فوراً عند تغير ظروف العمل أو ظهور معارف جديدة. الأساس القانوني: § 5 ArbSchG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R10-0131",
+    "section": "r10",
+    "topic": "Ergonomisches Arbeiten",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Wachmann sitzt zwölf Stunden im Leitstand auf einem nicht verstellbaren Stuhl. Was gilt in dieser Situation?",
+      "options": [
+        "Erste Hilfe ist im Betrieb freiwillig.",
+        "Der Sicherheitsbeauftragte ersetzt die Fachkraft für Arbeitssicherheit.",
+        "Elektrische Betriebsmittel brauchen keine Prüfung.",
+        "Arbeitsplätze sind so zu gestalten, dass Gesundheitsgefahren vermieden werden und ergonomische Anforderungen erfüllt sind."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Arbeitsplätze sind so zu gestalten, dass Gesundheitsgefahren vermieden werden und ergonomische Anforderungen erfüllt sind. Rechtsgrundlage: ArbStättV.",
+      "ref": "ArbStättV"
+    },
+    "ar": {
+      "q": "يجلس حارس اثنتي عشرة ساعة في غرفة التحكم على كرسي غير قابل للتعديل. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الإسعافات الأولية في المؤسسة تطوعية.",
+        "مسؤول السلامة يحل محل خبير السلامة المهنية.",
+        "المعدات الكهربائية لا تحتاج إلى فحص.",
+        "يجب تصميم أماكن العمل بحيث تُتجنب المخاطر الصحية وتُلبى المتطلبات الإرغونومية."
+      ],
+      "explanation": "الصحيح: يجب تصميم أماكن العمل بحيث تُتجنب المخاطر الصحية وتُلبى المتطلبات الإرغونومية. الأساس القانوني: ArbStättV. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R10-0132",
+    "section": "r10",
+    "topic": "Gefährdungsbeurteilung",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Nach einem Überfall im Kassenbereich bleibt die bestehende Gefährdungsbeurteilung unverändert. Fall 2: Ein Wachmann sitzt zwölf Stunden im Leitstand auf einem nicht verstellbaren Stuhl. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Arbeitsplätze sind so zu gestalten, dass Gesundheitsgefahren vermieden werden und ergonomische Anforderungen erfüllt sind.",
+        "Bei Lärm ist kein Gehörschutz erforderlich.",
+        "Die Gefährdungsbeurteilung ist bei Änderungen der Arbeitsbedingungen oder neuen Erkenntnissen unverzüglich zu aktualisieren.",
+        "Gefahrstoffe dürfen ohne Kennzeichnung gelagert werden."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Die Gefährdungsbeurteilung ist bei Änderungen der Arbeitsbedingungen oder neuen Erkenntnissen unverzüglich zu aktualisieren. Und: Arbeitsplätze sind so zu gestalten, dass Gesundheitsgefahren vermieden werden und ergonomische Anforderungen erfüllt sind. Rechtsgrundlage: § 5 ArbSchG.",
+      "ref": "§ 5 ArbSchG"
+    },
+    "ar": {
+      "q": "الحالة 1: بعد اعتداء في منطقة الصندوق تبقى وثيقة تقييم المخاطر الحالية دون تغيير. الحالة 2: يجلس حارس اثنتي عشرة ساعة في غرفة التحكم على كرسي غير قابل للتعديل. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "يجب تصميم أماكن العمل بحيث تُتجنب المخاطر الصحية وتُلبى المتطلبات الإرغونومية.",
+        "عند الضوضاء لا يلزم واقي سمع.",
+        "يجب تحديث تقييم المخاطر فوراً عند تغير ظروف العمل أو ظهور معارف جديدة.",
+        "يجوز تخزين المواد الخطرة دون تعليم."
+      ],
+      "explanation": "الصحيح عبارتان: يجب تحديث تقييم المخاطر فوراً عند تغير ظروف العمل أو ظهور معارف جديدة. وأيضاً: يجب تصميم أماكن العمل بحيث تُتجنب المخاطر الصحية وتُلبى المتطلبات الإرغونومية. الأساس القانوني: § 5 ArbSchG.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R10-0133",
+    "section": "r10",
+    "topic": "Ergonomisches Arbeiten",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Beim Aufbau von mobilen Absperrgittern hebt ein Mitarbeiter schwere Elemente allein. Wie ist die Rechtslage?",
+      "options": [
+        "Arbeitszeitgrenzen gelten nicht für Wachdienste.",
+        "Bei manueller Lastenhandhabung sind geeignete Hilfsmittel zu nutzen und ungünstige Körperhaltungen zu vermeiden.",
+        "Der Arbeitnehmer trägt die Kosten der Schutzausrüstung.",
+        "Pausen können im Wachdienst beliebig gestrichen werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Bei manueller Lastenhandhabung sind geeignete Hilfsmittel zu nutzen und ungünstige Körperhaltungen zu vermeiden. Rechtsgrundlage: LastenhandhabV.",
+      "ref": "LastenhandhabV"
+    },
+    "ar": {
+      "q": "أثناء تركيب حواجز متنقلة يرفع موظف عناصر ثقيلة بمفرده. كيف هي الوضعية القانونية؟",
+      "options": [
+        "حدود وقت العمل لا تسري على الحراسة.",
+        "عند المناولة اليدوية للأحمال يجب استخدام وسائل مساعدة مناسبة وتجنب وضعيات الجسم الضارة.",
+        "العامل يتحمل تكاليف معدات الوقاية.",
+        "يمكن إلغاء فترات الراحة في الحراسة كيفما كان."
+      ],
+      "explanation": "الصحيح: عند المناولة اليدوية للأحمال يجب استخدام وسائل مساعدة مناسبة وتجنب وضعيات الجسم الضارة. الأساس القانوني: LastenhandhabV. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R10-0134",
+    "section": "r10",
+    "topic": "Brandschutzklassen",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Im Büro des Objektschutzes beginnt Papier in einem Abfalleimer zu brennen. Welche Feststellung ist korrekt?",
+      "options": [
+        "Brände der Klasse A betreffen feste Stoffe wie Holz, Papier oder Textilien, die normalerweise Glut bilden.",
+        "Eine Gefährdungsbeurteilung ist nur bei Großbetrieben nötig.",
+        "Persönliche Schutzausrüstung stellt der Beschäftigte selbst.",
+        "Sicherheitsunterweisungen sind einmalig und nicht zu wiederholen."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Brände der Klasse A betreffen feste Stoffe wie Holz, Papier oder Textilien, die normalerweise Glut bilden. Rechtsgrundlage: DIN EN 2.",
+      "ref": "DIN EN 2"
+    },
+    "ar": {
+      "q": "في مكتب حماية الموقع تبدأ أوراق بالاشتعال في سلة نفايات. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "حرائق الفئة A تتعلق بمواد صلبة مثل الخشب أو الورق أو المنسوجات التي تكوّن عادة جمراً.",
+        "تقييم المخاطر لازم فقط في الشركات الكبيرة.",
+        "معدات الوقاية الشخصية يوفرها العامل نفسه.",
+        "التوعية بالسلامة مرة واحدة ولا تتكرر."
+      ],
+      "explanation": "الصحيح: حرائق الفئة A تتعلق بمواد صلبة مثل الخشب أو الورق أو المنسوجات التي تكوّن عادة جمراً. الأساس القانوني: DIN EN 2. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R10-0135",
+    "section": "r10",
+    "topic": "Ergonomisches Arbeiten",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Beim Aufbau von mobilen Absperrgittern hebt ein Mitarbeiter schwere Elemente allein. Fall 2: Im Büro des Objektschutzes beginnt Papier in einem Abfalleimer zu brennen. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Bei Alleinarbeit ist keine Notrufmöglichkeit erforderlich.",
+        "Brände der Klasse A betreffen feste Stoffe wie Holz, Papier oder Textilien, die normalerweise Glut bilden.",
+        "Der Arbeitgeber muss keine Unfälle dokumentieren.",
+        "Bei manueller Lastenhandhabung sind geeignete Hilfsmittel zu nutzen und ungünstige Körperhaltungen zu vermeiden."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Bei manueller Lastenhandhabung sind geeignete Hilfsmittel zu nutzen und ungünstige Körperhaltungen zu vermeiden. Und: Brände der Klasse A betreffen feste Stoffe wie Holz, Papier oder Textilien, die normalerweise Glut bilden. Rechtsgrundlage: LastenhandhabV.",
+      "ref": "LastenhandhabV"
+    },
+    "ar": {
+      "q": "الحالة 1: أثناء تركيب حواجز متنقلة يرفع موظف عناصر ثقيلة بمفرده. الحالة 2: في مكتب حماية الموقع تبدأ أوراق بالاشتعال في سلة نفايات. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "العمل المنفرد لا يحتاج إلى إمكانية نداء طوارئ.",
+        "حرائق الفئة A تتعلق بمواد صلبة مثل الخشب أو الورق أو المنسوجات التي تكوّن عادة جمراً.",
+        "صاحب العمل لا يلزمه توثيق الحوادث.",
+        "عند المناولة اليدوية للأحمال يجب استخدام وسائل مساعدة مناسبة وتجنب وضعيات الجسم الضارة."
+      ],
+      "explanation": "الصحيح عبارتان: عند المناولة اليدوية للأحمال يجب استخدام وسائل مساعدة مناسبة وتجنب وضعيات الجسم الضارة. وأيضاً: حرائق الفئة A تتعلق بمواد صلبة مثل الخشب أو الورق أو المنسوجات التي تكوّن عادة جمراً. الأساس القانوني: LastenhandhabV.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R10-0136",
+    "section": "r10",
+    "topic": "Brandschutzklassen",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "In einer Werkstatt läuft Benzin aus und entzündet sich auf dem Boden. Welche Aussage ist richtig?",
+      "options": [
+        "Leitern dürfen ohne Prüfung beliebig verwendet werden.",
+        "Lasten dürfen ohne Hilfsmittel beliebig gehoben werden.",
+        "Brände der Klasse B betreffen flüssige oder flüssig werdende Stoffe wie Benzin, Lacke oder Öle.",
+        "Fluchtwege müssen nicht gekennzeichnet werden."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Brände der Klasse B betreffen flüssige oder flüssig werdende Stoffe wie Benzin, Lacke oder Öle. Rechtsgrundlage: DIN EN 2.",
+      "ref": "DIN EN 2"
+    },
+    "ar": {
+      "q": "في ورشة عمل يتسرب بنزين ويشتعل على الأرض. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "يجوز استخدام السلالم دون فحص كيفما كان.",
+        "يجوز رفع الأحمال دون وسائل مساعدة كيفما كان.",
+        "حرائق الفئة B تتعلق بمواد سائلة أو تصبح سائلة مثل البنزين أو الطلاء أو الزيوت.",
+        "مسارات الهروب لا تحتاج إلى تعليم."
+      ],
+      "explanation": "الصحيح: حرائق الفئة B تتعلق بمواد سائلة أو تصبح سائلة مثل البنزين أو الطلاء أو الزيوت. الأساس القانوني: DIN EN 2. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R10-0137",
+    "section": "r10",
+    "topic": "Brandschutzklassen",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "An einer Gasleitung im Außenbereich tritt Propan aus und fängt Feuer. Was gilt in dieser Situation?",
+      "options": [
+        "Erste Hilfe ist im Betrieb freiwillig.",
+        "Brände der Klasse C betreffen Gase wie Propan, Butan oder Erdgas und erfordern besonderes Vorgehen.",
+        "Der Sicherheitsbeauftragte ersetzt die Fachkraft für Arbeitssicherheit.",
+        "Elektrische Betriebsmittel brauchen keine Prüfung."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Brände der Klasse C betreffen Gase wie Propan, Butan oder Erdgas und erfordern besonderes Vorgehen. Rechtsgrundlage: DIN EN 2.",
+      "ref": "DIN EN 2"
+    },
+    "ar": {
+      "q": "يتسرب غاز البروبان من خط غاز في منطقة خارجية ويشتعل. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الإسعافات الأولية في المؤسسة تطوعية.",
+        "حرائق الفئة C تتعلق بغازات مثل البروبان أو البوتان أو الغاز الطبيعي وتتطلب إجراءً خاصاً.",
+        "مسؤول السلامة يحل محل خبير السلامة المهنية.",
+        "المعدات الكهربائية لا تحتاج إلى فحص."
+      ],
+      "explanation": "الصحيح: حرائق الفئة C تتعلق بغازات مثل البروبان أو البوتان أو الغاز الطبيعي وتتطلب إجراءً خاصاً. الأساس القانوني: DIN EN 2. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R10-0138",
+    "section": "r10",
+    "topic": "Brandschutzklassen",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: In einer Werkstatt läuft Benzin aus und entzündet sich auf dem Boden. Fall 2: An einer Gasleitung im Außenbereich tritt Propan aus und fängt Feuer. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Brände der Klasse B betreffen flüssige oder flüssig werdende Stoffe wie Benzin, Lacke oder Öle.",
+        "Bei Lärm ist kein Gehörschutz erforderlich.",
+        "Brände der Klasse C betreffen Gase wie Propan, Butan oder Erdgas und erfordern besonderes Vorgehen.",
+        "Gefahrstoffe dürfen ohne Kennzeichnung gelagert werden."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Brände der Klasse B betreffen flüssige oder flüssig werdende Stoffe wie Benzin, Lacke oder Öle. Und: Brände der Klasse C betreffen Gase wie Propan, Butan oder Erdgas und erfordern besonderes Vorgehen. Rechtsgrundlage: DIN EN 2.",
+      "ref": "DIN EN 2"
+    },
+    "ar": {
+      "q": "الحالة 1: في ورشة عمل يتسرب بنزين ويشتعل على الأرض. الحالة 2: يتسرب غاز البروبان من خط غاز في منطقة خارجية ويشتعل. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "حرائق الفئة B تتعلق بمواد سائلة أو تصبح سائلة مثل البنزين أو الطلاء أو الزيوت.",
+        "عند الضوضاء لا يلزم واقي سمع.",
+        "حرائق الفئة C تتعلق بغازات مثل البروبان أو البوتان أو الغاز الطبيعي وتتطلب إجراءً خاصاً.",
+        "يجوز تخزين المواد الخطرة دون تعليم."
+      ],
+      "explanation": "الصحيح عبارتان: حرائق الفئة B تتعلق بمواد سائلة أو تصبح سائلة مثل البنزين أو الطلاء أو الزيوت. وأيضاً: حرائق الفئة C تتعلق بغازات مثل البروبان أو البوتان أو الغاز الطبيعي وتتطلب إجراءً خاصاً. الأساس القانوني: DIN EN 2.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R10-0139",
+    "section": "r10",
+    "topic": "Brandschutzklassen",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Bei Schleifarbeiten in einer Metallwerkstatt entzündet sich feiner Magnesiumstaub. Wie ist die Rechtslage?",
+      "options": [
+        "Arbeitszeitgrenzen gelten nicht für Wachdienste.",
+        "Der Arbeitnehmer trägt die Kosten der Schutzausrüstung.",
+        "Pausen können im Wachdienst beliebig gestrichen werden.",
+        "Brände der Klasse D betreffen Metalle wie Magnesium oder Aluminium und dürfen nicht mit Wasser gelöscht werden."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Brände der Klasse D betreffen Metalle wie Magnesium oder Aluminium und dürfen nicht mit Wasser gelöscht werden. Rechtsgrundlage: DIN EN 2.",
+      "ref": "DIN EN 2"
+    },
+    "ar": {
+      "q": "أثناء أعمال جلخ في ورشة معادن يشتعل غبار مغنيسيوم ناعم. كيف هي الوضعية القانونية؟",
+      "options": [
+        "حدود وقت العمل لا تسري على الحراسة.",
+        "العامل يتحمل تكاليف معدات الوقاية.",
+        "يمكن إلغاء فترات الراحة في الحراسة كيفما كان.",
+        "حرائق الفئة D تتعلق بمعادن مثل المغنيسيوم أو الألمنيوم ولا يجوز إطفاؤها بالماء."
+      ],
+      "explanation": "الصحيح: حرائق الفئة D تتعلق بمعادن مثل المغنيسيوم أو الألمنيوم ولا يجوز إطفاؤها بالماء. الأساس القانوني: DIN EN 2. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R10-0140",
+    "section": "r10",
+    "topic": "Brandschutzklassen",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "In der Kantinenküche gerät heißes Frittierfett in Brand. Welche Feststellung ist korrekt?",
+      "options": [
+        "Eine Gefährdungsbeurteilung ist nur bei Großbetrieben nötig.",
+        "Persönliche Schutzausrüstung stellt der Beschäftigte selbst.",
+        "Brände der Klasse F betreffen Speiseöle und Fette und benötigen spezielle Fettbrandlöscher.",
+        "Sicherheitsunterweisungen sind einmalig und nicht zu wiederholen."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Brände der Klasse F betreffen Speiseöle und Fette und benötigen spezielle Fettbrandlöscher. Rechtsgrundlage: DIN EN 2.",
+      "ref": "DIN EN 2"
+    },
+    "ar": {
+      "q": "في مطبخ الكافتيريا يشتعل زيت قلي ساخن. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "تقييم المخاطر لازم فقط في الشركات الكبيرة.",
+        "معدات الوقاية الشخصية يوفرها العامل نفسه.",
+        "حرائق الفئة F تتعلق بزيوت ودهون الطعام وتحتاج إلى طفايات خاصة بحرائق الدهون.",
+        "التوعية بالسلامة مرة واحدة ولا تتكرر."
+      ],
+      "explanation": "الصحيح: حرائق الفئة F تتعلق بزيوت ودهون الطعام وتحتاج إلى طفايات خاصة بحرائق الدهون. الأساس القانوني: DIN EN 2. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R10-0141",
+    "section": "r10",
+    "topic": "Brandschutzklassen",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Bei Schleifarbeiten in einer Metallwerkstatt entzündet sich feiner Magnesiumstaub. Fall 2: In der Kantinenküche gerät heißes Frittierfett in Brand. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Bei Alleinarbeit ist keine Notrufmöglichkeit erforderlich.",
+        "Brände der Klasse D betreffen Metalle wie Magnesium oder Aluminium und dürfen nicht mit Wasser gelöscht werden.",
+        "Der Arbeitgeber muss keine Unfälle dokumentieren.",
+        "Brände der Klasse F betreffen Speiseöle und Fette und benötigen spezielle Fettbrandlöscher."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Brände der Klasse D betreffen Metalle wie Magnesium oder Aluminium und dürfen nicht mit Wasser gelöscht werden. Und: Brände der Klasse F betreffen Speiseöle und Fette und benötigen spezielle Fettbrandlöscher. Rechtsgrundlage: DIN EN 2.",
+      "ref": "DIN EN 2"
+    },
+    "ar": {
+      "q": "الحالة 1: أثناء أعمال جلخ في ورشة معادن يشتعل غبار مغنيسيوم ناعم. الحالة 2: في مطبخ الكافتيريا يشتعل زيت قلي ساخن. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "العمل المنفرد لا يحتاج إلى إمكانية نداء طوارئ.",
+        "حرائق الفئة D تتعلق بمعادن مثل المغنيسيوم أو الألمنيوم ولا يجوز إطفاؤها بالماء.",
+        "صاحب العمل لا يلزمه توثيق الحوادث.",
+        "حرائق الفئة F تتعلق بزيوت ودهون الطعام وتحتاج إلى طفايات خاصة بحرائق الدهون."
+      ],
+      "explanation": "الصحيح عبارتان: حرائق الفئة D تتعلق بمعادن مثل المغنيسيوم أو الألمنيوم ولا يجوز إطفاؤها بالماء. وأيضاً: حرائق الفئة F تتعلق بزيوت ودهون الطعام وتحتاج إلى طفايات خاصة بحرائق الدهون. الأساس القانوني: DIN EN 2.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R10-0142",
+    "section": "r10",
+    "topic": "Feuerlöscher Bedienung",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Wachmann entdeckt einen kleinen Entstehungsbrand im Kopierraum und greift zum Feuerlöscher. Welche Aussage ist richtig?",
+      "options": [
+        "Beim Einsatz eines Feuerlöschers gilt die Reihenfolge sichern, Alarmieren, löschen mit Stoßstößen aus sicherer Entfernung.",
+        "Leitern dürfen ohne Prüfung beliebig verwendet werden.",
+        "Lasten dürfen ohne Hilfsmittel beliebig gehoben werden.",
+        "Fluchtwege müssen nicht gekennzeichnet werden."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Beim Einsatz eines Feuerlöschers gilt die Reihenfolge sichern, Alarmieren, löschen mit Stoßstößen aus sicherer Entfernung. Rechtsgrundlage: DGUV Information 205-001.",
+      "ref": "DGUV Information 205-001"
+    },
+    "ar": {
+      "q": "يكتشف حارس حريقاً صغيراً في بدايته بغرفة النسخ ويمسك بطفاية الحريق. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "عند استخدام طفاية الحريق يكون الترتيب التأمين ثم الإنذار ثم الإطفاء بدفعات من مسافة آمنة.",
+        "يجوز استخدام السلالم دون فحص كيفما كان.",
+        "يجوز رفع الأحمال دون وسائل مساعدة كيفما كان.",
+        "مسارات الهروب لا تحتاج إلى تعليم."
+      ],
+      "explanation": "الصحيح: عند استخدام طفاية الحريق يكون الترتيب التأمين ثم الإنذار ثم الإطفاء بدفعات من مسافة آمنة. الأساس القانوني: DGUV Information 205-001. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R10-0143",
+    "section": "r10",
+    "topic": "Feuerlöscher Bedienung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Beim Löschen eines Papierkorbs hält ein Mitarbeiter den Löscherstrahl nur auf die Flammen. Was gilt in dieser Situation?",
+      "options": [
+        "Erste Hilfe ist im Betrieb freiwillig.",
+        "Der Sicherheitsbeauftragte ersetzt die Fachkraft für Arbeitssicherheit.",
+        "Elektrische Betriebsmittel brauchen keine Prüfung.",
+        "Der Löschstrahl muss auf den Brandherd gerichtet werden und der Wind ist beim Löschen im Rücken zu beachten."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Der Löschstrahl muss auf den Brandherd gerichtet werden und der Wind ist beim Löschen im Rücken zu beachten. Rechtsgrundlage: DGUV Information 205-001.",
+      "ref": "DGUV Information 205-001"
+    },
+    "ar": {
+      "q": "أثناء إطفاء سلة أوراق يوجه موظف تيار الطفاية إلى اللهب فقط. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الإسعافات الأولية في المؤسسة تطوعية.",
+        "مسؤول السلامة يحل محل خبير السلامة المهنية.",
+        "المعدات الكهربائية لا تحتاج إلى فحص.",
+        "يجب توجيه تيار الإطفاء إلى مصدر الحريق ومراعاة أن تكون الرياح في الظهر أثناء الإطفاء."
+      ],
+      "explanation": "الصحيح: يجب توجيه تيار الإطفاء إلى مصدر الحريق ومراعاة أن تكون الرياح في الظهر أثناء الإطفاء. الأساس القانوني: DGUV Information 205-001. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R10-0144",
+    "section": "r10",
+    "topic": "Feuerlöscher Bedienung",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Wachmann entdeckt einen kleinen Entstehungsbrand im Kopierraum und greift zum Feuerlöscher. Fall 2: Beim Löschen eines Papierkorbs hält ein Mitarbeiter den Löscherstrahl nur auf die Flammen. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Der Löschstrahl muss auf den Brandherd gerichtet werden und der Wind ist beim Löschen im Rücken zu beachten.",
+        "Bei Lärm ist kein Gehörschutz erforderlich.",
+        "Beim Einsatz eines Feuerlöschers gilt die Reihenfolge sichern, Alarmieren, löschen mit Stoßstößen aus sicherer Entfernung.",
+        "Gefahrstoffe dürfen ohne Kennzeichnung gelagert werden."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Beim Einsatz eines Feuerlöschers gilt die Reihenfolge sichern, Alarmieren, löschen mit Stoßstößen aus sicherer Entfernung. Und: Der Löschstrahl muss auf den Brandherd gerichtet werden und der Wind ist beim Löschen im Rücken zu beachten. Rechtsgrundlage: DGUV Information 205-001.",
+      "ref": "DGUV Information 205-001"
+    },
+    "ar": {
+      "q": "الحالة 1: يكتشف حارس حريقاً صغيراً في بدايته بغرفة النسخ ويمسك بطفاية الحريق. الحالة 2: أثناء إطفاء سلة أوراق يوجه موظف تيار الطفاية إلى اللهب فقط. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "يجب توجيه تيار الإطفاء إلى مصدر الحريق ومراعاة أن تكون الرياح في الظهر أثناء الإطفاء.",
+        "عند الضوضاء لا يلزم واقي سمع.",
+        "عند استخدام طفاية الحريق يكون الترتيب التأمين ثم الإنذار ثم الإطفاء بدفعات من مسافة آمنة.",
+        "يجوز تخزين المواد الخطرة دون تعليم."
+      ],
+      "explanation": "الصحيح عبارتان: عند استخدام طفاية الحريق يكون الترتيب التأمين ثم الإنذار ثم الإطفاء بدفعات من مسافة آمنة. وأيضاً: يجب توجيه تيار الإطفاء إلى مصدر الحريق ومراعاة أن تكون الرياح في الظهر أثناء الإطفاء. الأساس القانوني: DGUV Information 205-001.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R10-0145",
+    "section": "r10",
+    "topic": "Brandmeldeanlage Verhalten",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Im Einkaufszentrum löst die Brandmeldeanlage einen lauten Alarm aus. Wie ist die Rechtslage?",
+      "options": [
+        "Arbeitszeitgrenzen gelten nicht für Wachdienste.",
+        "Bei Alarm ist die ausgelöste Meldergruppe zu prüfen, der Bereich zu erkunden und die Feuerwehr entsprechend der Einsatzordnung zu unterstützen.",
+        "Der Arbeitnehmer trägt die Kosten der Schutzausrüstung.",
+        "Pausen können im Wachdienst beliebig gestrichen werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Bei Alarm ist die ausgelöste Meldergruppe zu prüfen, der Bereich zu erkunden und die Feuerwehr entsprechend der Einsatzordnung zu unterstützen. Rechtsgrundlage: DIN 14675.",
+      "ref": "DIN 14675"
+    },
+    "ar": {
+      "q": "يطلق نظام إنذار الحريق إنذاراً عالياً في مركز تسوق. كيف هي الوضعية القانونية؟",
+      "options": [
+        "حدود وقت العمل لا تسري على الحراسة.",
+        "عند الإنذار يجب فحص مجموعة الكاشف المفعلة واستطلاع المنطقة ودعم Feuerwehr وفق خطة التدخل.",
+        "العامل يتحمل تكاليف معدات الوقاية.",
+        "يمكن إلغاء فترات الراحة في الحراسة كيفما كان."
+      ],
+      "explanation": "الصحيح: عند الإنذار يجب فحص مجموعة الكاشف المفعلة واستطلاع المنطقة ودعم Feuerwehr وفق خطة التدخل. الأساس القانوني: DIN 14675. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R10-0146",
+    "section": "r10",
+    "topic": "Brandmeldeanlage Verhalten",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Wachmann stellt nach Alarm fest, dass nur verbrannter Toast in der Teeküche die Ursache war. Welche Feststellung ist korrekt?",
+      "options": [
+        "Ein Fehlalarm darf erst nach eindeutiger Ursachenermittlung zurückgestellt werden und muss im Wachbuch dokumentiert werden.",
+        "Eine Gefährdungsbeurteilung ist nur bei Großbetrieben nötig.",
+        "Persönliche Schutzausrüstung stellt der Beschäftigte selbst.",
+        "Sicherheitsunterweisungen sind einmalig und nicht zu wiederholen."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Ein Fehlalarm darf erst nach eindeutiger Ursachenermittlung zurückgestellt werden und muss im Wachbuch dokumentiert werden. Rechtsgrundlage: DIN 14675.",
+      "ref": "DIN 14675"
+    },
+    "ar": {
+      "q": "يتبين للحارس بعد الإنذار أن سبب الإنذار كان خبزاً محروقاً في المطبخ الصغير. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "لا يجوز إعادة ضبط الإنذار الخاطئ إلا بعد تحديد السبب بوضوح ويجب توثيقه في دفتر الحراسة.",
+        "تقييم المخاطر لازم فقط في الشركات الكبيرة.",
+        "معدات الوقاية الشخصية يوفرها العامل نفسه.",
+        "التوعية بالسلامة مرة واحدة ولا تتكرر."
+      ],
+      "explanation": "الصحيح: لا يجوز إعادة ضبط الإنذار الخاطئ إلا بعد تحديد السبب بوضوح ويجب توثيقه في دفتر الحراسة. الأساس القانوني: DIN 14675. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R10-0147",
+    "section": "r10",
+    "topic": "Brandmeldeanlage Verhalten",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Im Einkaufszentrum löst die Brandmeldeanlage einen lauten Alarm aus. Fall 2: Ein Wachmann stellt nach Alarm fest, dass nur verbrannter Toast in der Teeküche die Ursache war. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Bei Alleinarbeit ist keine Notrufmöglichkeit erforderlich.",
+        "Ein Fehlalarm darf erst nach eindeutiger Ursachenermittlung zurückgestellt werden und muss im Wachbuch dokumentiert werden.",
+        "Der Arbeitgeber muss keine Unfälle dokumentieren.",
+        "Bei Alarm ist die ausgelöste Meldergruppe zu prüfen, der Bereich zu erkunden und die Feuerwehr entsprechend der Einsatzordnung zu unterstützen."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Bei Alarm ist die ausgelöste Meldergruppe zu prüfen, der Bereich zu erkunden und die Feuerwehr entsprechend der Einsatzordnung zu unterstützen. Und: Ein Fehlalarm darf erst nach eindeutiger Ursachenermittlung zurückgestellt werden und muss im Wachbuch dokumentiert werden. Rechtsgrundlage: DIN 14675.",
+      "ref": "DIN 14675"
+    },
+    "ar": {
+      "q": "الحالة 1: يطلق نظام إنذار الحريق إنذاراً عالياً في مركز تسوق. الحالة 2: يتبين للحارس بعد الإنذار أن سبب الإنذار كان خبزاً محروقاً في المطبخ الصغير. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "العمل المنفرد لا يحتاج إلى إمكانية نداء طوارئ.",
+        "لا يجوز إعادة ضبط الإنذار الخاطئ إلا بعد تحديد السبب بوضوح ويجب توثيقه في دفتر الحراسة.",
+        "صاحب العمل لا يلزمه توثيق الحوادث.",
+        "عند الإنذار يجب فحص مجموعة الكاشف المفعلة واستطلاع المنطقة ودعم Feuerwehr وفق خطة التدخل."
+      ],
+      "explanation": "الصحيح عبارتان: عند الإنذار يجب فحص مجموعة الكاشف المفعلة واستطلاع المنطقة ودعم Feuerwehr وفق خطة التدخل. وأيضاً: لا يجوز إعادة ضبط الإنذار الخاطئ إلا بعد تحديد السبب بوضوح ويجب توثيقه في دفتر الحراسة. الأساس القانوني: DIN 14675.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R10-0148",
+    "section": "r10",
+    "topic": "Flucht- und Rettungsplan",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Bei einer Evakuierungsübung findet ein neuer Mitarbeiter den Sammelplatz nicht. Welche Aussage ist richtig?",
+      "options": [
+        "Leitern dürfen ohne Prüfung beliebig verwendet werden.",
+        "Lasten dürfen ohne Hilfsmittel beliebig gehoben werden.",
+        "Flucht- und Rettungspläne müssen gut sichtbar ausgehängt sein und den Verlauf der Fluchtwege sowie den Sammelplatz zeigen.",
+        "Fluchtwege müssen nicht gekennzeichnet werden."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Flucht- und Rettungspläne müssen gut sichtbar ausgehängt sein und den Verlauf der Fluchtwege sowie den Sammelplatz zeigen. Rechtsgrundlage: ASR A2.3.",
+      "ref": "ASR A2.3"
+    },
+    "ar": {
+      "q": "أثناء تمرين إخلاء لا يجد موظف جديد نقطة التجمع. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "يجوز استخدام السلالم دون فحص كيفما كان.",
+        "يجوز رفع الأحمال دون وسائل مساعدة كيفما كان.",
+        "يجب تعليق مخططات الهروب والإنقاذ في مكان واضح وأن تُظهر مسار طرق الهروب ونقطة التجمع.",
+        "مسارات الهروب لا تحتاج إلى تعليم."
+      ],
+      "explanation": "الصحيح: يجب تعليق مخططات الهروب والإنقاذ في مكان واضح وأن تُظهر مسار طرق الهروب ونقطة التجمع. الأساس القانوني: ASR A2.3. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R10-0149",
+    "section": "r10",
+    "topic": "Flucht- und Rettungsplan",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Im Lagerraum werden Kartons vor einer Notausgangstür abgestellt. Was gilt in dieser Situation?",
+      "options": [
+        "Erste Hilfe ist im Betrieb freiwillig.",
+        "Fluchtwege und Notausgänge müssen jederzeit freigehalten werden und dürfen nicht verstellt oder verschlossen sein.",
+        "Der Sicherheitsbeauftragte ersetzt die Fachkraft für Arbeitssicherheit.",
+        "Elektrische Betriebsmittel brauchen keine Prüfung."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Fluchtwege und Notausgänge müssen jederzeit freigehalten werden und dürfen nicht verstellt oder verschlossen sein. Rechtsgrundlage: ASR A2.3.",
+      "ref": "ASR A2.3"
+    },
+    "ar": {
+      "q": "توضع صناديق كرتون أمام باب خروج طوارئ في غرفة التخزين. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الإسعافات الأولية في المؤسسة تطوعية.",
+        "يجب إبقاء طرق الهروب ومخارج الطوارئ خالية دائماً ولا يجوز إعاقة الوصول إليها أو إغلاقها.",
+        "مسؤول السلامة يحل محل خبير السلامة المهنية.",
+        "المعدات الكهربائية لا تحتاج إلى فحص."
+      ],
+      "explanation": "الصحيح: يجب إبقاء طرق الهروب ومخارج الطوارئ خالية دائماً ولا يجوز إعاقة الوصول إليها أو إغلاقها. الأساس القانوني: ASR A2.3. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R10-0150",
+    "section": "r10",
+    "topic": "Flucht- und Rettungsplan",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Bei einer Evakuierungsübung findet ein neuer Mitarbeiter den Sammelplatz nicht. Fall 2: Im Lagerraum werden Kartons vor einer Notausgangstür abgestellt. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Flucht- und Rettungspläne müssen gut sichtbar ausgehängt sein und den Verlauf der Fluchtwege sowie den Sammelplatz zeigen.",
+        "Bei Lärm ist kein Gehörschutz erforderlich.",
+        "Fluchtwege und Notausgänge müssen jederzeit freigehalten werden und dürfen nicht verstellt oder verschlossen sein.",
+        "Gefahrstoffe dürfen ohne Kennzeichnung gelagert werden."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Flucht- und Rettungspläne müssen gut sichtbar ausgehängt sein und den Verlauf der Fluchtwege sowie den Sammelplatz zeigen. Und: Fluchtwege und Notausgänge müssen jederzeit freigehalten werden und dürfen nicht verstellt oder verschlossen sein. Rechtsgrundlage: ASR A2.3.",
+      "ref": "ASR A2.3"
+    },
+    "ar": {
+      "q": "الحالة 1: أثناء تمرين إخلاء لا يجد موظف جديد نقطة التجمع. الحالة 2: توضع صناديق كرتون أمام باب خروج طوارئ في غرفة التخزين. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "يجب تعليق مخططات الهروب والإنقاذ في مكان واضح وأن تُظهر مسار طرق الهروب ونقطة التجمع.",
+        "عند الضوضاء لا يلزم واقي سمع.",
+        "يجب إبقاء طرق الهروب ومخارج الطوارئ خالية دائماً ولا يجوز إعاقة الوصول إليها أو إغلاقها.",
+        "يجوز تخزين المواد الخطرة دون تعليم."
+      ],
+      "explanation": "الصحيح عبارتان: يجب تعليق مخططات الهروب والإنقاذ في مكان واضح وأن تُظهر مسار طرق الهروب ونقطة التجمع. وأيضاً: يجب إبقاء طرق الهروب ومخارج الطوارئ خالية دائماً ولا يجوز إعاقة الوصول إليها أو إغلاقها. الأساس القانوني: ASR A2.3.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R10-0151",
+    "section": "r10",
+    "topic": "Elektrische Gefährdungen",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Im Sicherheitsbüro ist das Gehäuse eines Mehrfachsteckers gerissen und Funken sind sichtbar. Wie ist die Rechtslage?",
+      "options": [
+        "Arbeitszeitgrenzen gelten nicht für Wachdienste.",
+        "Der Arbeitnehmer trägt die Kosten der Schutzausrüstung.",
+        "Pausen können im Wachdienst beliebig gestrichen werden.",
+        "Defekte elektrische Betriebsmittel müssen sofort außer Betrieb genommen und dürfen erst nach fachgerechter Prüfung wieder verwendet werden."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Defekte elektrische Betriebsmittel müssen sofort außer Betrieb genommen und dürfen erst nach fachgerechter Prüfung wieder verwendet werden. Rechtsgrundlage: DGUV Vorschrift 3.",
+      "ref": "DGUV Vorschrift 3"
+    },
+    "ar": {
+      "q": "في مكتب الأمن غلاف مشترك كهربائي متشقق وتظهر شرارات. كيف هي الوضعية القانونية؟",
+      "options": [
+        "حدود وقت العمل لا تسري على الحراسة.",
+        "العامل يتحمل تكاليف معدات الوقاية.",
+        "يمكن إلغاء فترات الراحة في الحراسة كيفما كان.",
+        "يجب إخراج المعدات الكهربائية المعيبة من الخدمة فوراً ولا يجوز استخدامها مجدداً إلا بعد فحص فني سليم."
+      ],
+      "explanation": "الصحيح: يجب إخراج المعدات الكهربائية المعيبة من الخدمة فوراً ولا يجوز استخدامها مجدداً إلا بعد فحص فني سليم. الأساس القانوني: DGUV Vorschrift 3. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
   }
 ]

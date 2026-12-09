@@ -161,6 +161,11 @@ async function validateQuestions(groups) {
       if (!de.ref && !['r08', 'r09', 'r10', 'r11', 'r12'].includes(section)) {
         warnings.push(`${where}: missing legal reference`);
       }
+      if (Array.isArray(de.correct) && Array.isArray(ar.correct)) {
+        const a = [...de.correct].sort((x, y) => x - y).join(',');
+        const b = [...ar.correct].sort((x, y) => x - y).join(',');
+        if (a !== b) errors.push(`${where}: DE/AR correct indices differ (${a} vs ${b})`);
+      }
 
       const nq = norm(de.q);
       if (nq.length) seenQuestions.push({ id: q.id, file, nq, toks: tokens(de.q) });

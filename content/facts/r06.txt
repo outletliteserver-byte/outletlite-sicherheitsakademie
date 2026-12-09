@@ -133,3 +133,106 @@ Ein Objektschützer übergibt die Schlüssel an die nächste Schicht. :: يسل�
 Ein Wachmann bemerkt eine offene Tür im gesperrten Bereich. :: يلاحظ حارس باباً مفتوحاً في منطقة مغلقة. :: Der Bereich ist zu sichern, der Vorfall zu dokumentieren und der Verantwortliche zu informieren. :: يجب تأمين المنطقة وتوثيق الحادث وإبلاغ المسؤول.
 @Revier- und Objektdienst|2|BewachV
 Ein Sicherheitsmitarbeiter verlässt seinen Posten vorzeitig. :: يترك موظف أمن موقعه مبكراً. :: Der Posten darf nur nach Übergabe an eine geeignete Person verlassen werden. :: لا يجوز ترك الموقع إلا بعد التسليم لشخص مؤهل.
+@Erlaubnis nach § 34a GewO|1|§ 34a GewO
+Ein Gründer akquiriert bereits Kunden für Objektschutzaufträge, bevor die Erlaubnis erteilt ist. :: يؤمّن مؤسس عملاء بالفعل لمهام حماية منشآت قبل منح الترخيص. :: Die Bewachungstätigkeit darf erst aufgenommen werden, wenn die Erlaubnis der zuständigen Behörde vorliegt. :: لا يجوز بدء نشاط الحراسة إلا بعد حصول الترخيص من الجهة المختصة.
+@Erlaubnis nach § 34a GewO|2|§ 34a GewO
+Ein Bewachungsunternehmen wird an einen neuen Inhaber verkauft. :: تُباع شركة حراسة لمالك جديد. :: Die Erlaubnis ist an die Person des Gewerbetreibenden gebunden und gilt nicht automatisch für den Erwerber. :: الترخيص مرتبط بشخص صاحب النشاط ولا يسري تلقائياً على المشتري.
+@Erlaubnis nach § 34a GewO|2|§ 34a Abs. 1 GewO
+Über das Vermögen eines Antragstellers läuft ein Insolvenzverfahren. :: تجري إجراءات إفلاس على أموال مقدم الطلب. :: Die Erlaubnis setzt geordnete Vermögensverhältnisse voraus, die die Behörde prüfen kann. :: يفترض الترخيص أوضاعاً مالية منظمة يمكن للجهة فحصها.
+@Erlaubnis nach § 34a GewO|2|§ 34a GewO
+Die Behörde holt zur Prüfung eines Antragstellers Auskünfte aus dem Strafregister ein. :: تطلب الجهة معلومات من سجل العقوبات للتحقق من مقدم الطلب. :: Die waffenrechtliche und gewerberechtliche Zuverlässigkeit wird durch behördliche Auskünfte überprüft. :: تُفحص الموثوقية في قانون الأسلحة وقانون النشاط التجاري عبر استعلامات رسمية.
+@Erlaubnis nach § 34a GewO|3|§ 34a GewO
+Die Behörde stellt fest, dass ein angestellter Wachmann einer verbotenen Vereinigung angehört. :: تثبت الجهة أن حارساً موظفاً ينتمي إلى جمعية محظورة. :: Die Behörde kann die Beschäftigung einer Person untersagen, wenn deren Zuverlässigkeit nicht gegeben ist. :: يمكن للجهة منع تشغيل شخص إذا لم تتوفر فيه الموثوقية.
+@Erlaubnis nach § 34a GewO|2|§ 34a GewO
+Ein Bewachungsunternehmen verliert seine Haftpflichtversicherung und arbeitet weiter. :: تفقد شركة حراسة تأمين المسؤولية وتستمر في العمل. :: Die Erlaubnis kann widerrufen werden, wenn eine Voraussetzung für ihre Erteilung nachträglich entfällt. :: يمكن سحب الترخيص إذا سقط لاحقاً أحد شروط منحه.
+@Erlaubnis nach § 34a GewO|2|§ 34a GewO
+Ein Unternehmen mit Sitz in Bayern möchte in Hamburg eine Veranstaltung bewachen. :: تريد شركة مقرها بافاريا حراسة فعالية في هامبورغ. :: Eine erteilte Bewachungserlaubnis gilt für das gesamte Bundesgebiet. :: الترخيص الممنوح للحراسة يسري في كامل أراضي الدولة.
+@Erlaubnis nach § 34a GewO|3|§ 34a GewO
+Die Behörde beschränkt eine Erlaubnis auf reine Objektschutzaufträge. :: تقصر الجهة ترخيصاً على مهام حماية المنشآت فقط. :: Die Erlaubnis kann mit Auflagen und inhaltlichen Beschränkungen erteilt werden. :: يمكن منح الترخيص بشروط وقيود على المحتوى.
+@Erlaubnis nach § 34a GewO|2|§ 14 GewO
+Ein Bewachungsbetrieb eröffnet seine erste Niederlassung und vergisst die Meldung. :: يفتتح مكتب حراسة فرعه الأول وينسى الإبلاغ. :: Die Aufnahme des stehenden Gewerbes ist der zuständigen Behörde nach § 14 GewO anzuzeigen. :: يجب الإبلاغ عن بدء النشاط التجاري الثابت للجهة المختصة وفق المادة 14 من قانون النشاط التجاري.
+@Erlaubnis nach § 34a GewO|2|§ 34a GewO
+Ein Betrieb bewacht trotz fehlender Erlaubnis weiter und wird von der Behörde angeschrieben. :: تستمر شركة في الحراسة دون ترخيص وتتلقى كتاباً من الجهة. :: Bei unerlaubter Ausübung kann die Behörde die Tätigkeit untersagen und die Schließung durchsetzen. :: عند ممارسة النشاط دون ترخيص يمكن للجهة منعه وإنفاذ الإغلاق.
+@Erlaubnis nach § 34a GewO|3|§ 34a GewO
+Ein Bewachungsunternehmen verlegt seinen Sitz und ändert die verantwortliche Leitung. :: تنقل شركة حراسة مقرها وتغير الإدارة المسؤولة. :: Wesentliche Änderungen der betrieblichen Verhältnisse sind der Aufsichtsbehörde mitzuteilen. :: يجب إبلاغ جهة الرقابة بالتغييرات الجوهرية في أوضاع الشركة.
+@Erlaubnis nach § 34a GewO|2|§ 34a GewO
+Ein Unternehmer will einen Betrieb übernehmen, hat aber selbst keine Sachkunde. :: يريد صاحب مشروع تولي إدارة شركة دون معرفة فنية خاصة به. :: Der Gewerbetreibende muss selbst die erforderliche Sachkunde für das Bewachungsgewerbe besitzen. :: يجب أن يمتلك صاحب النشاط نفسه المعرفة الفنية المطلوبة لنشاط الحراسة.
+@Erlaubnis nach § 34a GewO|1|§ 34a GewO
+Ein neuer Mitarbeiter erhält nach bestandener Unterrichtung seine Bescheinigung. :: يحصل موظف جديد على شهادته بعد اجتياز التوعية. :: Die Teilnahme an der Unterrichtung wird von der Industrie- und Handelskammer bescheinigt. :: تُشهد غرفة الصناعة والتجارة على المشاركة في التوعية.
+
+@Qualifikation und Sachkunde|2|§ 34a GewO
+Ein Bewerber erkundigt sich nach dem Umfang der vorgeschriebenen Unterrichtung. :: يستفسر متقدم عن حجم التوعية المقررة. :: Die Unterrichtung umfasst mindestens vierzig Stunden und schließt mit einer Bescheinigung ab. :: تشمل التوعية أربعين ساعة على الأقل وتنتهي بشهادة.
+@Qualifikation und Sachkunde|2|§ 34a GewO
+Ein Bewerber will die Sachkundeprüfung ablegen und fragt nach deren Aufbau. :: يريد متقدم اجتياز اختبار المعرفة الفنية ويسأل عن هيكله. :: Die Sachkundeprüfung besteht aus einem schriftlichen und einem mündlichen Teil und wird von der Industrie- und Handelskammer abgenommen. :: يتكون اختبار المعرفة الفنية من جزء كتابي وآخر شفهي وتجريه غرفة الصناعة والتجارة.
+@Qualifikation und Sachkunde|2|§ 34a GewO
+Ein junger Mitarbeiter soll am Einlass einer Diskothek Taschen kontrollieren und Gäste abweisen. :: يجب على موظف شاب مراقبة الحقائب ورفض دخول الضيوف عند مدخل ملهى. :: Für den Einlassbereich gastgewerblicher Diskotheken ist die Sachkundeprüfung erforderlich. :: يشترط اختبار المعرفة الفنية للعمل في منطقة دخول الملاهي التابعة لقطاع الضيافة.
+@Qualifikation und Sachkunde|2|§ 34a GewO
+Ein Kaufhaus sucht eine Kraft, die Ladendiebe beobachten und ansprechen soll. :: يبحث متجر عن شخص يراقب سارقي المتجر ويتحدث معهم. :: Für den Schutz vor Ladendiebstahl ist die Sachkundeprüfung nachzuweisen. :: يجب إثبات اختبار المعرفة الفنية للحماية من السرقة في المتاجر.
+@Qualifikation und Sachkunde|3|§ 34a GewO
+Ein Unternehmen plant die Begleitung eines Geldtransportes mit neuem Personal. :: تخطط شركة لمرافقة نقل أموال بموظفين جدد. :: Für Geld- und Werttransporte sowie entsprechende Begleitdienste wird die Sachkundeprüfung verlangt. :: يُطلب اختبار المعرفة الفنية لنقل الأموال والقيم وخدمات المرافقة المرتبطة به.
+@Qualifikation und Sachkunde|2|§ 34a GewO
+Ein Bewacher soll nur nachts einen abgelegenen Lagerplatz ohne Kundenkontakt bestreifen. :: يجب على حارس تفتيش مستودع نائٍ ليلاً دون تواصل مع العملاء. :: Für einfache Bewachungstätigkeiten ohne die gesetzlich besonders geregelten Bereiche genügt die Unterrichtung. :: للأنشطة البسيطة في الحراسة خارج المجالات المنظمة قانوناً بشكل خاص تكفي التوعية.
+@Qualifikation und Sachkunde|3|§ 34a GewO
+Die Behörde verlangt bei einer Betriebsprüfung die Qualifikationsnachweise der Wachkräfte. :: تطلب الجهة أثناء تفتيش الشركة إثباتات مؤهلات حراس الأمن. :: Der Unternehmer muss die Qualifikationsnachweise der eingesetzten Kräfte auf Verlangen vorlegen können. :: يجب على صاحب المشروع تقديم إثباتات مؤهلات القوى العاملة عند الطلب.
+@Qualifikation und Sachkunde|3|§ 34a GewO
+Ein Mitarbeiter legt eine interne Teilnahmebestätigung seines Betriebs statt der Prüfungsbescheinigung vor. :: يقدم موظف شهادة مشاركة داخلية من شركته بدلاً من شهادة الاختبار. :: Die Sachkunde wird durch eine Prüfung bei der Industrie- und Handelskammer nachgewiesen, nicht durch eine betriebliche Bescheinigung. :: تُثبت المعرفة الفنية عبر اختبار لدى غرفة الصناعة والتجارة وليس بشهادة داخلية من الشركة.
+@Qualifikation und Sachkunde|1|§ 34a GewO
+Ein Bewerber fällt durch die Sachkundeprüfung und soll trotzdem am Einlass eingesetzt werden. :: يرسب متقدم في اختبار المعرفة الفنية ويُفترض تشغيله عند المدخل رغم ذلك. :: Ohne bestandene Sachkundeprüfung darf eine sachkundepflichtige Tätigkeit nicht ausgeübt werden. :: لا يجوز ممارسة نشاط يتطلب معرفة فنية دون اجتياز الاختبار.
+@Qualifikation und Sachkunde|1|§ 34a GewO
+Ein Bewachungsunternehmen schickt neue Kräfte nur zu einem Erste-Hilfe-Lehrgang. :: ترسل شركة حراسة قواها الجديدة إلى دورة إسعاف أولي فقط. :: Ein Erste-Hilfe-Kurs ersetzt weder die Unterrichtung noch die Sachkundeprüfung. :: دورة الإسعاف الأولي لا تحل محل التوعية ولا محل اختبار المعرفة الفنية.
+@Qualifikation und Sachkunde|2|§ 34a GewO
+Ein Lehrgangsteilnehmer fragt, welche Inhalte die Unterrichtung vermittelt. :: يسأل مشارك في دورة عن المحتويات التي تنقلها التوعية. :: Die Unterrichtung vermittelt Grundlagen des Rechts, der Deeskalation, der Eigensicherung und des Umgangs mit Menschen. :: تنقل التوعية أساسيات القانون وتهدئة النزاعات وتأمين الذات والتعامل مع الناس.
+@Qualifikation und Sachkunde|2|§ 34a GewO
+Der Einsatzleiter ist unsicher, ob ein neuer Mitarbeiter die nötige Qualifikation besitzt. :: يشك قائد المهمة في امتلاك موظف جديد المؤهل اللازم. :: Bei Zweifeln an der Qualifikation darf die Kraft nicht eingesetzt werden, bis der Nachweis geklärt ist. :: عند الشك في المؤهل لا يجوز تشغيل الشخص حتى يُوضح الإثبات.
+@Qualifikation und Sachkunde|2|§ 34a GewO
+Ein geprüfter Bewacher wechselt zu einem anderen Sicherheitsunternehmen. :: ينتقل حارس مجتاز للاختبار إلى شركة أمن أخرى. :: Die Sachkundeprüfung ist personenbezogen und nicht an den ausbildenden Betrieb gebunden. :: اختبار المعرفة الفنية مرتبط بالشخص وليس بالشركة المدربة.
+
+@Dienstanweisung|1|BewachV
+Ein neuer Wachmann beginnt seinen ersten Nachtdienst und erhält keine Unterlagen. :: يبدأ حارس جديد ورديته الليلية الأولى دون أن يتسلم أي مستندات. :: Vor Dienstbeginn muss eine Dienstanweisung vorliegen, die die Aufgaben des Wachdienstes konkret beschreibt. :: قبل بدء الخدمة يجب وجود تعليمات خدمة تصف مهام الحراسة بشكل محدد.
+@Dienstanweisung|2|BewachV
+Eine Dienstanweisung besteht nur aus dem Satz, dass die Anlage zu schützen ist. :: تتكون تعليمات الخدمة من جملة واحدة فقط بأن المنشأة يجب حمايتها. :: Die Dienstanweisung muss Aufgaben, Befugnisse, Meldewege und das Verhalten in Notfällen regeln. :: يجب أن تنظم تعليمات الخدمة المهام والصلاحيات ومسارات الإبلاغ والسلوك في حالات الطوارئ.
+@Dienstanweisung|2|BewachV
+Ein Unternehmen verwendet für alle Objekte dieselbe allgemeine Dienstanweisung. :: تستخدم شركة نفس تعليمات الخدمة العامة لجميع المنشآت. :: Die Dienstanweisung ist auf das konkrete Objekt und die dortigen Gefährdungen abzustimmen. :: يجب مواءمة تعليمات الخدمة مع المنشأة المحددة والمخاطر القائمة فيها.
+@Dienstanweisung|3|BewachV
+Nach einem Umbau ändern sich Fluchtwege und Alarmwege im Objekt. :: بعد أعمال تجديد تتغير مسارات الهروب ومسارات الإنذار في المنشأة. :: Änderungen der Dienstanweisung sind zu dokumentieren und allen eingesetzten Kräften rechtzeitig mitzuteilen. :: يجب توثيق تغييرات تعليمات الخدمة وإبلاغها لجميع القوى العاملة في الوقت المناسب.
+@Dienstanweisung|2|BewachV
+Ein Auftraggeber verlangt in der Dienstanweisung das Festnehmen von Dieben ohne jede Einschränkung. :: يطلب عميل في تعليمات الخدمة القبض على السارقين دون أي قيد. :: Die Dienstanweisung darf keine hoheitlichen Befugnisse einräumen, die nur der Polizei zustehen. :: لا يجوز أن تمنح تعليمات الخدمة صلاحيات سيادية تخص الشرطة وحدها.
+@Dienstanweisung|2|BewachV
+Eine Wachkraft kann die Dienstanweisung wegen fehlender Deutschkenntnisse nicht lesen. :: لا يستطيع حارس قراءة تعليمات الخدمة لعدم إتقانه اللغة الألمانية. :: Die Inhalte sind so zu vermitteln, dass die Kraft sie versteht, nötigenfalls durch Übersetzung oder mündliche Erläuterung. :: يجب نقل المحتوى بحيث يفهمه الحارس وعند الحاجة عبر ترجمة أو شرح شفهي.
+@Dienstanweisung|2|BewachV
+Die Dienstanweisung enthält keine Vorgaben zum Umgang mit Schlüsseln und Fundsachen. :: لا تتضمن تعليمات الخدمة أحكاماً للتعامل مع المفاتيح والأشياء المعثور عليها. :: Der Umgang mit Schlüsseln, Fundsachen und Wertgegenständen ist in der Dienstanweisung zu regeln. :: يجب تنظيم التعامل مع المفاتيح والأشياء المعثور عليها والأشياء الثمينة في تعليمات الخدمة.
+@Dienstanweisung|3|BewachV
+Ein bewaffneter Randalierer steht einer einzelnen Wachkraft gegenüber. :: يقف مشاغب مسلح أمام حارس منفرد. :: Die Dienstanweisung soll das Verhalten bei Gewalt regeln und Eigensicherung sowie Rückzug vor Konfrontation vorsehen. :: يجب أن تنظم تعليمات الخدمة السلوك عند العنف وتنص على تأمين الذات والانسحاب قبل المواجهة.
+@Dienstanweisung|1|BewachV
+Ein Wachmann hält die Dienstanweisung für eine behördliche Anordnung. :: يعتبر حارس تعليمات الخدمة أمراً رسمياً من جهة. :: Die Dienstanweisung ist eine betriebliche Vorgabe des Arbeitgebers und keine behördliche Verfügung. :: تعليمات الخدمة توجيه داخلي من صاحب العمل وليست قراراً رسمياً من جهة.
+@Dienstanweisung|2|BewachV
+Eine Wachkraft erhält die Dienstanweisung nur mündlich und ohne Unterschrift. :: يتلقى حارس تعليمات الخدمة شفهياً فقط ودون توقيع. :: Die Kenntnisnahme der Dienstanweisung sollte schriftlich bestätigt werden, damit der Nachweis gesichert ist. :: يُستحسن تأكيد الاطلاع على تعليمات الخدمة كتابياً لتأمين الإثبات.
+@Dienstanweisung|3|BewachV
+Ein Mitarbeiter beruft sich nach einem Fehler darauf, die Dienstanweisung nie gesehen zu haben. :: يحتج موظف بعد خطأ بأنه لم ير تعليمات الخدمة قط. :: Wer nicht nachweisen kann, dass ihm die Dienstanweisung bekannt gemacht wurde, haftet für sein Fehlverhalten trotzdem. :: من لا يستطيع إثبات إبلاغه بتعليمات الخدمة يبقى مسؤولاً عن سلوكه الخاطئ.
+@Dienstanweisung|2|BewachV
+Ein Objekt wird von zwei verschiedenen Firmen bewacht. :: تُحرس منشأة من قبل شركتين مختلفتين. :: Jedes Unternehmen muss für seine Kräfte eine eigene, auf den Einsatz abgestimmte Dienstanweisung bereithalten. :: يجب على كل شركة تجهيز قواها بتعليمات خدمة خاصة بها ملائمة للمهمة.
+
+@Ordnungswidrigkeiten|3|BewachV
+Ein Wachmann lässt den Dienstausweis zu Hause und arbeitet dennoch. :: يترك حارس بطاقة الخدمة في المنزل ويستمر في العمل. :: Wer vorsätzlich oder fahrlässig gegen Pflichten der Bewachungsverordnung verstößt, handelt ordnungswidrig. :: من يرتكب عمداً أو بإهمال مخالفات لائحة الحراسة يكون قد اقترف مخالفة إدارية.
+@Ordnungswidrigkeiten|2|§ 34a GewO
+Ein Unternehmer führt die vorgeschriebene Unterrichtung der Mitarbeiter nicht durch. :: لا يقوم صاحب المشروع بإجراء التوعية المطلوبة للموظفين. :: Bei Pflichtverletzungen nach § 34a GewO kann die Ordnungswidrigkeit mit einer Geldbuße bis zu zehntausend Euro geahndet werden. :: عند انتهاك الواجبات وفق المادة 34أ من قانون النشاط التجاري يمكن معاقبة المخالفات الإدارية بغرامة تصل إلى عشرة آلاف يورو.
+@Ordnungswidrigkeiten|2|§ 34a GewO
+Ein Bewachungsunternehmen wirbt mit Qualifikationen, die das Personal nicht besitzt. :: تعلن شركة حراسة عن مؤهلات لا يملكها موظفوها. :: Irreführende Werbung mit angeblichen Qualifikationen im Bewachungsgewerbe kann als Ordnungswidrigkeit geahndet werden. :: يمكن معاقبة الإعلان المضلل بمؤهلات مزعومة في مجال الحراسة كمخالفة إدارية.
+@Ordnungswidrigkeiten|3|BewachV
+Ein Unternehmen unterlässt die vorgeschriebene Dienstanweisung komplett. :: تتجاوز شركة إغفال تعليمات الخدمة بشكل كامل. :: Auch das Unterlassen der vorgeschriebenen Dienstanweisung gilt als Ordnungswidrigkeit nach § 53 BewachV. :: كما يُعد عدم إصدار تعليمات الخدمة المنصوص عليها وفق المادة 13 من لائحة الحراسة مخالفة إدارية.
+@Ordnungswidrigkeiten|2|BewachV
+Ein Wachpersonal trägt das Kennzeichen nicht sichtbar im Dienst. :: يرتدي موظو الحراس العلامة ليست مرئية أثناء الخدمة. :: Wer das Kennzeichen im Dienst nicht sichtbar trägt, handelt ordnungswidrig und kann mit einer Geldbuße belegt werden. :: من يرتدي العلامة مخفية أثناء الخدمة يكون قد اقترف مخالفة إدارية ويمكن تغريمه.
+@Ordnungswidrigkeiten|1|§ 34a GewO
+Ein Bewerber ohne Sachkunde nimmt sofort den Dienst auf. :: يتخذ مت lacking knowledge الفني الخدمة فوراً. :: Wer die nach § 34a GewO vorgeschriebene Sachkunde nicht nachweist, handelt ordnungswidrig. :: من لا يُظهر المعرفة الفنية المطلوبة وفق المادة 34أ من قانون النشاط التجاري يكون قد اقترف مخالفة إدارية.
+@Ordnungswidrigkeiten|2|BewachV
+Ein Bewachungsbetrieb ignoriert die vorgeschriebenen Kennzeichnungspflichten. :: تتجاهل شركة حراسة Pflichten Kennzeichnung. :: Die Nichteinhaltung der Kennzeichnungspflichten nach § 10 BewachV ist ordnungswidrig. :: يعد عدم الالتزام بواجبات التعريف وفق المادة 10 من لائحة الحراسة مخالفة إدارية.
+@Ordnungswidrigkeiten|3|BewachV
+Ein Unternehmen führt keine Gefährdungsbeurteilung durch und dokumentiert auch nichts. :: لا تجري شركة تقييماً للمخاطر ولا توثق شيئاً. :: Wer vorsätzliche oder fahrlässige Pflichtverletzungen der BewachV begeht, handelt ordnungswidrig. :: من يرتكب مخالفات عمدية أو إهمالية للائحة الحراسة يكون قد اقترف مخالفة إدارية.
+@Ordnungswidrigkeiten|2|§ 34a GewO
+Ein Unternehmer beschäftigt trotz Widerruf der Erlaubnis weiter Kräfte. :: يواصل صاحب المشروع تشغيلkräfte رغم إلغاء الترخيص. :: Die Weiterbeschäftigung nach Widerruf der Erlaubnis nach § 34a GewO ist ordnungswidrig. :: التشغيل المستمر بعد سحب الترخيص وفق المادة 34أ من قانون النشاط التجاري ist ordnungswidrig.
+@Ordnungswidrigkeiten|1|§ 34a GewO
+Ein Wachdienst führt Überwachungskameras ohne rechtliche Grundlage. :: تقوم خدمة حراسة بتشغيل كاميرات مراقبة دون أساس قانوني. :: Ordnungswidrig kann auch die unsachgemäße Nutzung von Videoüberwachung im Bewachungsbereich sein. :: قد تُعد أيضاً الاستخدام غير السليم لكاميرات المراقبة في مجال الحراسة مخالفة إدارية.
+@Ordnungswidrigkeiten|2|§ 34a GewO
+Ein Bewacher gibt seine Erlaubnis an einen Dritten weiter, der nicht berechtigt ist. :: يعطي حارس ترخيصه لغير المخوَّل. :: Die unberechtigte Überlassung der Erlaubnis nach § 34a GewO ist ordnungswidrig. :: يعد التسليم غير المصرح به للتصريح وفق المادة 34a من قانون الحرف مخالفة إدارية.
+@Ordnungswidrigkeiten|3|BewachV
+Ein Sicherheitsmitarbeiter beleidigt einen Besucher und verletzt seine Beobachtungspflicht. :: يهين موظف أمن زائراً ويخالف واجب المراقبة. :: Ordnungswidrigkeiten können auch bei Verstößen gegen Sorgfaltspflichten im Bewachungsdienst entstehen. :: يمكن أن تنشأ مخالفات إدارية أيضاً عند الإخلال بواجبات العناية في مجال الحراسة.

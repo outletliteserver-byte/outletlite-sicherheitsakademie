@@ -4595,5 +4595,2590 @@
     "correct": [
       3
     ]
+  },
+  {
+    "id": "SK-R04-0122",
+    "section": "r04",
+    "topic": "Grundlagen der Strafbarkeit",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Beschuldigter erfährt, dass ihm eine Freiheitsstrafe von mindestens einem Jahr droht, und fragt nach der Einordnung. Welche Feststellung ist korrekt?",
+      "options": [
+        "Ein Unterlassen ist niemals strafbar.",
+        "Versuchte Straftaten bleiben immer straflos.",
+        "Verbrechen sind Taten, die mit Freiheitsstrafe von mindestens einem Jahr bedroht sind, alle übrigen sind Vergehen.",
+        "Fahrlässiges Handeln ist grundsätzlich nicht strafbar."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Verbrechen sind Taten, die mit Freiheitsstrafe von mindestens einem Jahr bedroht sind, alle übrigen sind Vergehen. Rechtsgrundlage: § 12 StGB.",
+      "ref": "§ 12 StGB"
+    },
+    "ar": {
+      "q": "يعلم متهم أن عقوبة السجن المهددة له لا تقل عن سنة ويسأل عن تصنيف الفعل. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "الامتناع عن الفعل لا يعاقب عليه أبداً.",
+        "الشروع في الجريمة يبقى دائماً بلا عقاب.",
+        "الجنايات هي الأفعال المعاقب عليها بالسجن سنة على الأقل, وما عداها جنح.",
+        "الفعل بالإهمال لا يعاقب عليه قانوناً."
+      ],
+      "explanation": "الصحيح: الجنايات هي الأفعال المعاقب عليها بالسجن سنة على الأقل, وما عداها جنح. الأساس القانوني: § 12 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R04-0123",
+    "section": "r04",
+    "topic": "Straftaten gegen die Allgemeinheit",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Täter verändert fremde Daten. Fall 2: Ein Beschuldigter erfährt, dass ihm eine Freiheitsstrafe von mindestens einem Jahr droht, und fragt … Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Der Rücktritt vom Versuch istausgeschlossen.",
+        "Datenveränderung ist die rechtswidrige Löschung, Unterdrückung oder Veränderung von Daten.",
+        "Täterschaft und Teilnahme sind rechtlich gleich.",
+        "Verbrechen sind Taten, die mit Freiheitsstrafe von mindestens einem Jahr bedroht sind, alle übrigen sind Vergehen."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Datenveränderung ist die rechtswidrige Löschung, Unterdrückung oder Veränderung von Daten. Und: Verbrechen sind Taten, die mit Freiheitsstrafe von mindestens einem Jahr bedroht sind, alle übrigen sind Vergehen. Rechtsgrundlage: § 303c StGB.",
+      "ref": "§ 303c StGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يغيّر فاعل بيانات الغير. الحالة 2: يعلم متهم أن عقوبة السجن المهددة له لا تقل عن سنة ويسأل عن تصنيف الفعل. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "العدول عن الشروع مستبعد.",
+        "تغيير البيانات هو الحذف أو الكبت أو التعديل غير المشروع للبيانات.",
+        "الفاعل الأصلي والشريك متساويان قانوناً.",
+        "الجنايات هي الأفعال المعاقب عليها بالسجن سنة على الأقل, وما عداها جنح."
+      ],
+      "explanation": "الصحيح عبارتان: تغيير البيانات هو الحذف أو الكبت أو التعديل غير المشروع للبيانات. وأيضاً: الجنايات هي الأفعال المعاقب عليها بالسجن سنة على الأقل, وما عداها جنح. الأساس القانوني: § 303c StGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R04-0124",
+    "section": "r04",
+    "topic": "Grundlagen der Strafbarkeit",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein zwölfjähriger Junge zündet in einer Garage Papier an und richtet dabei Sachschaden an. Welche Aussage ist richtig?",
+      "options": [
+        "Wer bei der Tat noch nicht vierzehn Jahre alt ist, handelt schuldunfähig und kann nicht bestraft werden.",
+        "Die Notwehr darf niemals das Leben des Angreifers gefährden.",
+        "Ein Verbotsirrtum ist immer unbeachtlich.",
+        "Die Körperverletzung ist ein reines Antragsdelikt."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Wer bei der Tat noch nicht vierzehn Jahre alt ist, handelt schuldunfähig und kann nicht bestraft werden. Rechtsgrundlage: § 19 StGB.",
+      "ref": "§ 19 StGB"
+    },
+    "ar": {
+      "q": "يشعل صبي في الثانية عشرة النار في أوراق داخل مرآب ويتسبب في تلف ممتلكات. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "من لم يبلغ الرابعة عشرة عند ارتكاب الفعل يعد غير مسؤول جنائياً ولا يمكن معاقبته.",
+        "الدفاع الشرعي لا يجوز أن يهدد حياة المعتدي أبداً.",
+        "الغلط في حظر الفعل لا يُعتد به دائماً.",
+        "الإيذاء الجسدي هو جريمة طلب فقط."
+      ],
+      "explanation": "الصحيح: من لم يبلغ الرابعة عشرة عند ارتكاب الفعل يعد غير مسؤول جنائياً ولا يمكن معاقبته. الأساس القانوني: § 19 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R04-0125",
+    "section": "r04",
+    "topic": "Grundlagen der Strafbarkeit",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Drei Männer brechen gemeinsam in einen Kiosk ein und teilen die Beute anschließend unter sich auf. Was gilt in dieser Situation?",
+      "options": [
+        "Diebstahl setzt die Wegnahme einer unbeweglichen Sache voraus.",
+        "Raub ist ein Sonderfall des Betrugs.",
+        "Die Sachbeschädigung ist ein Offizialdelikt ohne Strafantrag.",
+        "Mittäter ist, wer die Straftat gemeinschaftlich mit einem anderen begeht."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Mittäter ist, wer die Straftat gemeinschaftlich mit einem anderen begeht. Rechtsgrundlage: § 25 Abs. 2 StGB.",
+      "ref": "§ 25 Abs. 2 StGB"
+    },
+    "ar": {
+      "q": "يقتحم ثلاثة رجال كشكاً معاً ويقتسمون الغنيمة بعد ذلك بينهم. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "السرقة تفترض أخذ شيء غير منقول.",
+        "السطو حالة خاصة من الاحتيال.",
+        "إتلاف الممتلكات جريمة لا تحتاج إلى شكوى.",
+        "الشريك في الفعل هو من يرتكب الجريمة بشكل مشترك مع شخص آخر."
+      ],
+      "explanation": "الصحيح: الشريك في الفعل هو من يرتكب الجريمة بشكل مشترك مع شخص آخر. الأساس القانوني: § 25 Abs. 2 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R04-0126",
+    "section": "r04",
+    "topic": "Grundlagen der Strafbarkeit",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein zwölfjähriger Junge zündet in einer Garage Papier an und richtet dabei Sachschaden an. Fall 2: Drei Männer brechen gemeinsam in einen Kiosk ein und teilen die Beute anschließend unter sich auf. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Mittäter ist, wer die Straftat gemeinschaftlich mit einem anderen begeht.",
+        "Unterlassene Hilfeleistung ist nicht strafbar.",
+        "Wer bei der Tat noch nicht vierzehn Jahre alt ist, handelt schuldunfähig und kann nicht bestraft werden.",
+        "Die Schuldfähigkeit beginnt mit 25 Jahren."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Wer bei der Tat noch nicht vierzehn Jahre alt ist, handelt schuldunfähig und kann nicht bestraft werden. Und: Mittäter ist, wer die Straftat gemeinschaftlich mit einem anderen begeht. Rechtsgrundlage: § 19 StGB.",
+      "ref": "§ 19 StGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يشعل صبي في الثانية عشرة النار في أوراق داخل مرآب ويتسبب في تلف ممتلكات. الحالة 2: يقتحم ثلاثة رجال كشكاً معاً ويقتسمون الغنيمة بعد ذلك بينهم. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "الشريك في الفعل هو من يرتكب الجريمة بشكل مشترك مع شخص آخر.",
+        "عدم تقديم المساعدة لا يعاقب عليه.",
+        "من لم يبلغ الرابعة عشرة عند ارتكاب الفعل يعد غير مسؤول جنائياً ولا يمكن معاقبته.",
+        "المسؤولية الجنائية تبدأ من سن 25 عاماً."
+      ],
+      "explanation": "الصحيح عبارتان: من لم يبلغ الرابعة عشرة عند ارتكاب الفعل يعد غير مسؤول جنائياً ولا يمكن معاقبته. وأيضاً: الشريك في الفعل هو من يرتكب الجريمة بشكل مشترك مع شخص آخر. الأساس القانوني: § 19 StGB.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R04-0127",
+    "section": "r04",
+    "topic": "Grundlagen der Strafbarkeit",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Mann stößt sein Opfer bei einem Streit die Treppe hinunter, wobei der Mann stirbt. Wie ist die Rechtslage?",
+      "options": [
+        "Eine Einwilligung des Opfers macht jede Tat straflos.",
+        "Totschlag begeht, wer einen Menschen tötet, ohne ein Mordmerkmal zu erfüllen.",
+        "Jede Straftat setzt einen Vermögensschaden voraus.",
+        "Notwehr ist nur gegen Angriffe auf das Leben erlaubt."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Totschlag begeht, wer einen Menschen tötet, ohne ein Mordmerkmal zu erfüllen. Rechtsgrundlage: § 212 StGB.",
+      "ref": "§ 212 StGB"
+    },
+    "ar": {
+      "q": "يدفع رجل خصمه على الدرج أثناء شجار فيموت الرجل. كيف هي الوضعية القانونية؟",
+      "options": [
+        "موافقة المجني عليه تجعل كل فعل بلا عقاب.",
+        "يرتكب القتل العمد البسيط من يقتل إنساناً دون تحقق صفة من صفات القتل المشدد.",
+        "كل جريمة تفترض وجود ضرر مالي.",
+        "الدفاع الشرعي مسموح فقط ضد الاعتداء على الحياة."
+      ],
+      "explanation": "الصحيح: يرتكب القتل العمد البسيط من يقتل إنساناً دون تحقق صفة من صفات القتل المشدد. الأساس القانوني: § 212 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R04-0128",
+    "section": "r04",
+    "topic": "Grundlagen der Strafbarkeit",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Fahrer übersieht beim Abbiegen einen Fußgänger, der an den Verletzungen stirbt. Welche Feststellung ist korrekt?",
+      "options": [
+        "Fahrlässige Tötung begeht, wer durch Fahrlässigkeit den Tod eines anderen Menschen verursacht.",
+        "Ein Unterlassen ist niemals strafbar.",
+        "Versuchte Straftaten bleiben immer straflos.",
+        "Fahrlässiges Handeln ist grundsätzlich nicht strafbar."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Fahrlässige Tötung begeht, wer durch Fahrlässigkeit den Tod eines anderen Menschen verursacht. Rechtsgrundlage: § 222 StGB.",
+      "ref": "§ 222 StGB"
+    },
+    "ar": {
+      "q": "لا ينتبه سائق عند الانعطاف إلى مارة يتوفى متأثراً بجراحه. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "يرتكب القتل بالإهمال من يتسبب بإهماله في موت إنسان آخر.",
+        "الامتناع عن الفعل لا يعاقب عليه أبداً.",
+        "الشروع في الجريمة يبقى دائماً بلا عقاب.",
+        "الفعل بالإهمال لا يعاقب عليه قانوناً."
+      ],
+      "explanation": "الصحيح: يرتكب القتل بالإهمال من يتسبب بإهماله في موت إنسان آخر. الأساس القانوني: § 222 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R04-0129",
+    "section": "r04",
+    "topic": "Grundlagen der Strafbarkeit",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Mann stößt sein Opfer bei einem Streit die Treppe hinunter, wobei der Mann stirbt. Fall 2: Ein Fahrer übersieht beim Abbiegen einen Fußgänger, der an den Verletzungen stirbt. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Der Rücktritt vom Versuch istausgeschlossen.",
+        "Fahrlässige Tötung begeht, wer durch Fahrlässigkeit den Tod eines anderen Menschen verursacht.",
+        "Täterschaft und Teilnahme sind rechtlich gleich.",
+        "Totschlag begeht, wer einen Menschen tötet, ohne ein Mordmerkmal zu erfüllen."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Totschlag begeht, wer einen Menschen tötet, ohne ein Mordmerkmal zu erfüllen. Und: Fahrlässige Tötung begeht, wer durch Fahrlässigkeit den Tod eines anderen Menschen verursacht. Rechtsgrundlage: § 212 StGB.",
+      "ref": "§ 212 StGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يدفع رجل خصمه على الدرج أثناء شجار فيموت الرجل. الحالة 2: لا ينتبه سائق عند الانعطاف إلى مارة يتوفى متأثراً بجراحه. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "العدول عن الشروع مستبعد.",
+        "يرتكب القتل بالإهمال من يتسبب بإهماله في موت إنسان آخر.",
+        "الفاعل الأصلي والشريك متساويان قانوناً.",
+        "يرتكب القتل العمد البسيط من يقتل إنساناً دون تحقق صفة من صفات القتل المشدد."
+      ],
+      "explanation": "الصحيح عبارتان: يرتكب القتل العمد البسيط من يقتل إنساناً دون تحقق صفة من صفات القتل المشدد. وأيضاً: يرتكب القتل بالإهمال من يتسبب بإهماله في موت إنسان آخر. الأساس القانوني: § 212 StGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R04-0130",
+    "section": "r04",
+    "topic": "Grundlagen der Strafbarkeit",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Monteur lässt eine schwere Platte fallen, die einen Kollegen am Fuß verletzt. Welche Aussage ist richtig?",
+      "options": [
+        "Die Notwehr darf niemals das Leben des Angreifers gefährden.",
+        "Ein Verbotsirrtum ist immer unbeachtlich.",
+        "Fahrlässige Körperverletzung liegt vor, wenn der Täter die Körperverletzung nicht vorsätzlich herbeiführt.",
+        "Die Körperverletzung ist ein reines Antragsdelikt."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Fahrlässige Körperverletzung liegt vor, wenn der Täter die Körperverletzung nicht vorsätzlich herbeiführt. Rechtsgrundlage: § 229 StGB.",
+      "ref": "§ 229 StGB"
+    },
+    "ar": {
+      "q": "يسقط فني لوحاً ثقيلاً يصيب زميلاً في قدمه. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "الدفاع الشرعي لا يجوز أن يهدد حياة المعتدي أبداً.",
+        "الغلط في حظر الفعل لا يُعتد به دائماً.",
+        "الإيذاء بالإهمال موجود إذا لم يتسبب الفاعل في الإيذاء بقصد.",
+        "الإيذاء الجسدي هو جريمة طلب فقط."
+      ],
+      "explanation": "الصحيح: الإيذاء بالإهمال موجود إذا لم يتسبب الفاعل في الإيذاء بقصد. الأساس القانوني: § 229 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R04-0131",
+    "section": "r04",
+    "topic": "Grundlagen der Strafbarkeit",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Nachbar behauptet im Treppenhaus, ein anderer Bewohner sei ein verurteilter Betrüger. Was gilt in dieser Situation?",
+      "options": [
+        "Diebstahl setzt die Wegnahme einer unbeweglichen Sache voraus.",
+        "Üble Nachrede begeht, wer eine Tatsache behauptet, die den Betroffenen herabsetzt, wenn sie nicht erweislich wahr ist.",
+        "Raub ist ein Sonderfall des Betrugs.",
+        "Die Sachbeschädigung ist ein Offizialdelikt ohne Strafantrag."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Üble Nachrede begeht, wer eine Tatsache behauptet, die den Betroffenen herabsetzt, wenn sie nicht erweislich wahr ist. Rechtsgrundlage: § 186 StGB.",
+      "ref": "§ 186 StGB"
+    },
+    "ar": {
+      "q": "يدعي جار في بئر السلم أن ساكناً آخر محتال محكوم عليه. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "السرقة تفترض أخذ شيء غير منقول.",
+        "يرتكب القذف من يدعي واقعة تنتقص من قدر الشخص إذا لم تثبت صحتها.",
+        "السطو حالة خاصة من الاحتيال.",
+        "إتلاف الممتلكات جريمة لا تحتاج إلى شكوى."
+      ],
+      "explanation": "الصحيح: يرتكب القذف من يدعي واقعة تنتقص من قدر الشخص إذا لم تثبت صحتها. الأساس القانوني: § 186 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R04-0132",
+    "section": "r04",
+    "topic": "Grundlagen der Strafbarkeit",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Monteur lässt eine schwere Platte fallen, die einen Kollegen am Fuß verletzt. Fall 2: Ein Nachbar behauptet im Treppenhaus, ein anderer Bewohner sei ein verurteilter Betrüger. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Fahrlässige Körperverletzung liegt vor, wenn der Täter die Körperverletzung nicht vorsätzlich herbeiführt.",
+        "Unterlassene Hilfeleistung ist nicht strafbar.",
+        "Üble Nachrede begeht, wer eine Tatsache behauptet, die den Betroffenen herabsetzt, wenn sie nicht erweislich wahr ist.",
+        "Die Schuldfähigkeit beginnt mit 25 Jahren."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Fahrlässige Körperverletzung liegt vor, wenn der Täter die Körperverletzung nicht vorsätzlich herbeiführt. Und: Üble Nachrede begeht, wer eine Tatsache behauptet, die den Betroffenen herabsetzt, wenn sie nicht erweislich wahr ist. Rechtsgrundlage: § 229 StGB.",
+      "ref": "§ 229 StGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يسقط فني لوحاً ثقيلاً يصيب زميلاً في قدمه. الحالة 2: يدعي جار في بئر السلم أن ساكناً آخر محتال محكوم عليه. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "الإيذاء بالإهمال موجود إذا لم يتسبب الفاعل في الإيذاء بقصد.",
+        "عدم تقديم المساعدة لا يعاقب عليه.",
+        "يرتكب القذف من يدعي واقعة تنتقص من قدر الشخص إذا لم تثبت صحتها.",
+        "المسؤولية الجنائية تبدأ من سن 25 عاماً."
+      ],
+      "explanation": "الصحيح عبارتان: الإيذاء بالإهمال موجود إذا لم يتسبب الفاعل في الإيذاء بقصد. وأيضاً: يرتكب القذف من يدعي واقعة تنتقص من قدر الشخص إذا لم تثبت صحتها. الأساس القانوني: § 229 StGB.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R04-0133",
+    "section": "r04",
+    "topic": "Grundlagen der Strafbarkeit",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Jugendlicher ruft aus Spaß die Feuerwehr und meldet einen Brand, der nicht existiert. Wie ist die Rechtslage?",
+      "options": [
+        "Eine Einwilligung des Opfers macht jede Tat straflos.",
+        "Jede Straftat setzt einen Vermögensschaden voraus.",
+        "Notwehr ist nur gegen Angriffe auf das Leben erlaubt.",
+        "Missbrauch von Notrufen begeht, wer absichtlich oder wissentlich Notrufe missbraucht."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Missbrauch von Notrufen begeht, wer absichtlich oder wissentlich Notrufe missbraucht. Rechtsgrundlage: § 145 StGB.",
+      "ref": "§ 145 StGB"
+    },
+    "ar": {
+      "q": "يتصل شاب برقم الإطفاء بدافع المزاح ويبلغ عن حريق غير موجود. كيف هي الوضعية القانونية؟",
+      "options": [
+        "موافقة المجني عليه تجعل كل فعل بلا عقاب.",
+        "كل جريمة تفترض وجود ضرر مالي.",
+        "الدفاع الشرعي مسموح فقط ضد الاعتداء على الحياة.",
+        "من يستخدم نداء الطوارئ عمداً أو عن علم استخداماً سيئاً يرتكب إساءة استخدام نداء الطوارئ."
+      ],
+      "explanation": "الصحيح: من يستخدم نداء الطوارئ عمداً أو عن علم استخداماً سيئاً يرتكب إساءة استخدام نداء الطوارئ. الأساس القانوني: § 145 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R04-0134",
+    "section": "r04",
+    "topic": "Grundlagen der Strafbarkeit",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Sohn entwendet aus der Wohnung seiner Mutter Bargeld aus der Schublade. Welche Feststellung ist korrekt?",
+      "options": [
+        "Ein Unterlassen ist niemals strafbar.",
+        "Versuchte Straftaten bleiben immer straflos.",
+        "Ist der Täter ein Angehöriger des Verletzten, so ist die Tat nur auf Antrag strafbar.",
+        "Fahrlässiges Handeln ist grundsätzlich nicht strafbar."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Ist der Täter ein Angehöriger des Verletzten, so ist die Tat nur auf Antrag strafbar. Rechtsgrundlage: § 247 StGB.",
+      "ref": "§ 247 StGB"
+    },
+    "ar": {
+      "q": "يأخذ ابن نقداً من درج في شقة والدته. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "الامتناع عن الفعل لا يعاقب عليه أبداً.",
+        "الشروع في الجريمة يبقى دائماً بلا عقاب.",
+        "إذا كان الفاعل من أقارب المجني عليه فلا يعاقب الفعل إلا بناء على طلب.",
+        "الفعل بالإهمال لا يعاقب عليه قانوناً."
+      ],
+      "explanation": "الصحيح: إذا كان الفاعل من أقارب المجني عليه فلا يعاقب الفعل إلا بناء على طلب. الأساس القانوني: § 247 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R04-0135",
+    "section": "r04",
+    "topic": "Grundlagen der Strafbarkeit",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Jugendlicher ruft aus Spaß die Feuerwehr und meldet einen Brand, der nicht existiert. Fall 2: Ein Sohn entwendet aus der Wohnung seiner Mutter Bargeld aus der Schublade. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Der Rücktritt vom Versuch istausgeschlossen.",
+        "Missbrauch von Notrufen begeht, wer absichtlich oder wissentlich Notrufe missbraucht.",
+        "Täterschaft und Teilnahme sind rechtlich gleich.",
+        "Ist der Täter ein Angehöriger des Verletzten, so ist die Tat nur auf Antrag strafbar."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Missbrauch von Notrufen begeht, wer absichtlich oder wissentlich Notrufe missbraucht. Und: Ist der Täter ein Angehöriger des Verletzten, so ist die Tat nur auf Antrag strafbar. Rechtsgrundlage: § 145 StGB.",
+      "ref": "§ 145 StGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يتصل شاب برقم الإطفاء بدافع المزاح ويبلغ عن حريق غير موجود. الحالة 2: يأخذ ابن نقداً من درج في شقة والدته. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "العدول عن الشروع مستبعد.",
+        "من يستخدم نداء الطوارئ عمداً أو عن علم استخداماً سيئاً يرتكب إساءة استخدام نداء الطوارئ.",
+        "الفاعل الأصلي والشريك متساويان قانوناً.",
+        "إذا كان الفاعل من أقارب المجني عليه فلا يعاقب الفعل إلا بناء على طلب."
+      ],
+      "explanation": "الصحيح عبارتان: من يستخدم نداء الطوارئ عمداً أو عن علم استخداماً سيئاً يرتكب إساءة استخدام نداء الطوارئ. وأيضاً: إذا كان الفاعل من أقارب المجني عليه فلا يعاقب الفعل إلا بناء على طلب. الأساس القانوني: § 145 StGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R04-0136",
+    "section": "r04",
+    "topic": "Grundlagen der Strafbarkeit",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Kunde nimmt eine Packung Kaffee im Wert von vier Euro mit, ohne zu bezahlen. Welche Aussage ist richtig?",
+      "options": [
+        "Der Diebstahl geringwertiger Sachen wird grundsätzlich nur auf Antrag verfolgt.",
+        "Die Notwehr darf niemals das Leben des Angreifers gefährden.",
+        "Ein Verbotsirrtum ist immer unbeachtlich.",
+        "Die Körperverletzung ist ein reines Antragsdelikt."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Der Diebstahl geringwertiger Sachen wird grundsätzlich nur auf Antrag verfolgt. Rechtsgrundlage: § 248a StGB.",
+      "ref": "§ 248a StGB"
+    },
+    "ar": {
+      "q": "يأخذ عميل علبة قهوة بقيمة أربعة يورو دون دفع. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "سرقة الأشياء ضئيلة القيمة لا تلاحق مبدئياً إلا بناء على طلب.",
+        "الدفاع الشرعي لا يجوز أن يهدد حياة المعتدي أبداً.",
+        "الغلط في حظر الفعل لا يُعتد به دائماً.",
+        "الإيذاء الجسدي هو جريمة طلب فقط."
+      ],
+      "explanation": "الصحيح: سرقة الأشياء ضئيلة القيمة لا تلاحق مبدئياً إلا بناء على طلب. الأساس القانوني: § 248a StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R04-0137",
+    "section": "r04",
+    "topic": "Grundlagen der Strafbarkeit",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Mann fährt schwarz mit der Straßenbahn und lacht dabei über die Kontrolleure. Was gilt in dieser Situation?",
+      "options": [
+        "Diebstahl setzt die Wegnahme einer unbeweglichen Sache voraus.",
+        "Raub ist ein Sonderfall des Betrugs.",
+        "Die Sachbeschädigung ist ein Offizialdelikt ohne Strafantrag.",
+        "Das Erschleichen von Leistungen ist strafbar, wenn der Täter das Entgelt nicht entrichten will."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Das Erschleichen von Leistungen ist strafbar, wenn der Täter das Entgelt nicht entrichten will. Rechtsgrundlage: § 265a StGB.",
+      "ref": "§ 265a StGB"
+    },
+    "ar": {
+      "q": "يستخدم رجل الترام دون تذكرة ويضحك على المراقبين. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "السرقة تفترض أخذ شيء غير منقول.",
+        "السطو حالة خاصة من الاحتيال.",
+        "إتلاف الممتلكات جريمة لا تحتاج إلى شكوى.",
+        "الحصول على الخدمات بالتحايل معاقب عليه إذا كان الفاعل لا يريد دفع المقابل."
+      ],
+      "explanation": "الصحيح: الحصول على الخدمات بالتحايل معاقب عليه إذا كان الفاعل لا يريد دفع المقابل. الأساس القانوني: § 265a StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R04-0138",
+    "section": "r04",
+    "topic": "Grundlagen der Strafbarkeit",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Kunde nimmt eine Packung Kaffee im Wert von vier Euro mit, ohne zu bezahlen. Fall 2: Ein Mann fährt schwarz mit der Straßenbahn und lacht dabei über die Kontrolleure. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Das Erschleichen von Leistungen ist strafbar, wenn der Täter das Entgelt nicht entrichten will.",
+        "Unterlassene Hilfeleistung ist nicht strafbar.",
+        "Der Diebstahl geringwertiger Sachen wird grundsätzlich nur auf Antrag verfolgt.",
+        "Die Schuldfähigkeit beginnt mit 25 Jahren."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Der Diebstahl geringwertiger Sachen wird grundsätzlich nur auf Antrag verfolgt. Und: Das Erschleichen von Leistungen ist strafbar, wenn der Täter das Entgelt nicht entrichten will. Rechtsgrundlage: § 248a StGB.",
+      "ref": "§ 248a StGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يأخذ عميل علبة قهوة بقيمة أربعة يورو دون دفع. الحالة 2: يستخدم رجل الترام دون تذكرة ويضحك على المراقبين. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "الحصول على الخدمات بالتحايل معاقب عليه إذا كان الفاعل لا يريد دفع المقابل.",
+        "عدم تقديم المساعدة لا يعاقب عليه.",
+        "سرقة الأشياء ضئيلة القيمة لا تلاحق مبدئياً إلا بناء على طلب.",
+        "المسؤولية الجنائية تبدأ من سن 25 عاماً."
+      ],
+      "explanation": "الصحيح عبارتان: سرقة الأشياء ضئيلة القيمة لا تلاحق مبدئياً إلا بناء على طلب. وأيضاً: الحصول على الخدمات بالتحايل معاقب عليه إذا كان الفاعل لا يريد دفع المقابل. الأساس القانوني: § 248a StGB.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R04-0139",
+    "section": "r04",
+    "topic": "Delikte gegen Personen und Allgemeinheit",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Mitarbeiter filmt heimlich eine Kollegin in der Umkleidekabine und zeigt das Video weiteren Personen. Wie ist die Rechtslage?",
+      "options": [
+        "Eine Einwilligung des Opfers macht jede Tat straflos.",
+        "Unbefugte Bildaufnahmen aus dem höchstpersönlichen Lebensbereich und deren Verbreitung sind strafbar.",
+        "Jede Straftat setzt einen Vermögensschaden voraus.",
+        "Notwehr ist nur gegen Angriffe auf das Leben erlaubt."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Unbefugte Bildaufnahmen aus dem höchstpersönlichen Lebensbereich und deren Verbreitung sind strafbar. Rechtsgrundlage: § 201a StGB.",
+      "ref": "§ 201a StGB"
+    },
+    "ar": {
+      "q": "يصوّر موظف زميلة سراً في غرفة تغيير الملابس ويعرض المقطع على أشخاص آخرين. كيف هي الوضعية القانونية؟",
+      "options": [
+        "موافقة المجني عليه تجعل كل فعل بلا عقاب.",
+        "التصوير غير المصرح به من المجال الشخصي المحمي ونشره معاقب عليهما.",
+        "كل جريمة تفترض وجود ضرر مالي.",
+        "الدفاع الشرعي مسموح فقط ضد الاعتداء على الحياة."
+      ],
+      "explanation": "الصحيح: التصوير غير المصرح به من المجال الشخصي المحمي ونشره معاقب عليهما. الأساس القانوني: § 201a StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R04-0140",
+    "section": "r04",
+    "topic": "Delikte gegen Personen und Allgemeinheit",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Eine Arzthelferin erzählt in einem Café, an welcher Krankheit ein namentlich bekannter Patient leidet. Welche Feststellung ist korrekt?",
+      "options": [
+        "Wer ein fremdes Geheimnis offenbart, das ihm in seiner Berufsstellung anvertraut wurde, macht sich strafbar.",
+        "Ein Unterlassen ist niemals strafbar.",
+        "Versuchte Straftaten bleiben immer straflos.",
+        "Fahrlässiges Handeln ist grundsätzlich nicht strafbar."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Wer ein fremdes Geheimnis offenbart, das ihm in seiner Berufsstellung anvertraut wurde, macht sich strafbar. Rechtsgrundlage: § 203 StGB.",
+      "ref": "§ 203 StGB"
+    },
+    "ar": {
+      "q": "تحكي مساعدة طبيب في مقهى عن مرض يعاني منه مريض معروف بالاسم. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "من يفشي سراً للغير اؤتمن عليه بسبب مهنته يرتكب فعلاً معاقباً عليه.",
+        "الامتناع عن الفعل لا يعاقب عليه أبداً.",
+        "الشروع في الجريمة يبقى دائماً بلا عقاب.",
+        "الفعل بالإهمال لا يعاقب عليه قانوناً."
+      ],
+      "explanation": "الصحيح: من يفشي سراً للغير اؤتمن عليه بسبب مهنته يرتكب فعلاً معاقباً عليه. الأساس القانوني: § 203 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R04-0141",
+    "section": "r04",
+    "topic": "Delikte gegen Personen und Allgemeinheit",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Mitarbeiter filmt heimlich eine Kollegin in der Umkleidekabine und zeigt das Video weiteren … Fall 2: Eine Arzthelferin erzählt in einem Café, an welcher Krankheit ein namentlich bekannter Patient … Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Der Rücktritt vom Versuch istausgeschlossen.",
+        "Wer ein fremdes Geheimnis offenbart, das ihm in seiner Berufsstellung anvertraut wurde, macht sich strafbar.",
+        "Täterschaft und Teilnahme sind rechtlich gleich.",
+        "Unbefugte Bildaufnahmen aus dem höchstpersönlichen Lebensbereich und deren Verbreitung sind strafbar."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Unbefugte Bildaufnahmen aus dem höchstpersönlichen Lebensbereich und deren Verbreitung sind strafbar. Und: Wer ein fremdes Geheimnis offenbart, das ihm in seiner Berufsstellung anvertraut wurde, macht sich strafbar. Rechtsgrundlage: § 201a StGB.",
+      "ref": "§ 201a StGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يصوّر موظف زميلة سراً في غرفة تغيير الملابس ويعرض المقطع على أشخاص آخرين. الحالة 2: تحكي مساعدة طبيب في مقهى عن مرض يعاني منه مريض معروف بالاسم. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "العدول عن الشروع مستبعد.",
+        "من يفشي سراً للغير اؤتمن عليه بسبب مهنته يرتكب فعلاً معاقباً عليه.",
+        "الفاعل الأصلي والشريك متساويان قانوناً.",
+        "التصوير غير المصرح به من المجال الشخصي المحمي ونشره معاقب عليهما."
+      ],
+      "explanation": "الصحيح عبارتان: التصوير غير المصرح به من المجال الشخصي المحمي ونشره معاقب عليهما. وأيضاً: من يفشي سراً للغير اؤتمن عليه بسبب مهنته يرتكب فعلاً معاقباً عليه. الأساس القانوني: § 201a StGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R04-0142",
+    "section": "r04",
+    "topic": "Delikte gegen Personen und Allgemeinheit",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Zeuge erfährt glaubhaft, dass ein Bekannter einen bewaffneten Raubüberfall vorbereitet, und schweigt. Welche Aussage ist richtig?",
+      "options": [
+        "Die Notwehr darf niemals das Leben des Angreifers gefährden.",
+        "Ein Verbotsirrtum ist immer unbeachtlich.",
+        "Wer von der Planung bestimmter schwerer Straftaten weiß und nicht rechtzeitig Anzeige erstattet, kann bestraft werden.",
+        "Die Körperverletzung ist ein reines Antragsdelikt."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Wer von der Planung bestimmter schwerer Straftaten weiß und nicht rechtzeitig Anzeige erstattet, kann bestraft werden. Rechtsgrundlage: § 138 StGB.",
+      "ref": "§ 138 StGB"
+    },
+    "ar": {
+      "q": "يعلم شاهد بشكل موثوق أن معارفه يحضر لعملية سطو مسلح ويبقى صامتاً. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "الدفاع الشرعي لا يجوز أن يهدد حياة المعتدي أبداً.",
+        "الغلط في حظر الفعل لا يُعتد به دائماً.",
+        "من يعلم بتخطيط جرائم خطيرة معينة ولا يبلغ في الوقت المناسب يمكن معاقبته.",
+        "الإيذاء الجسدي هو جريمة طلب فقط."
+      ],
+      "explanation": "الصحيح: من يعلم بتخطيط جرائم خطيرة معينة ولا يبلغ في الوقت المناسب يمكن معاقبته. الأساس القانوني: § 138 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R04-0143",
+    "section": "r04",
+    "topic": "Delikte gegen Personen und Allgemeinheit",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Anrufer kündigt an, in einem Einkaufszentrum eine Bombe zu zünden. Was gilt in dieser Situation?",
+      "options": [
+        "Diebstahl setzt die Wegnahme einer unbeweglichen Sache voraus.",
+        "Die Androhung einer schweren Straftat, die den öffentlichen Frieden stört, ist strafbar.",
+        "Raub ist ein Sonderfall des Betrugs.",
+        "Die Sachbeschädigung ist ein Offizialdelikt ohne Strafantrag."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Die Androhung einer schweren Straftat, die den öffentlichen Frieden stört, ist strafbar. Rechtsgrundlage: § 126 StGB.",
+      "ref": "§ 126 StGB"
+    },
+    "ar": {
+      "q": "يعلن متصل أنه سيفجر قنبلة في مركز تجاري. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "السرقة تفترض أخذ شيء غير منقول.",
+        "التهديد بجريمة خطيرة يزعزع السلم العام معاقب عليه.",
+        "السطو حالة خاصة من الاحتيال.",
+        "إتلاف الممتلكات جريمة لا تحتاج إلى شكوى."
+      ],
+      "explanation": "الصحيح: التهديد بجريمة خطيرة يزعزع السلم العام معاقب عليه. الأساس القانوني: § 126 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R04-0144",
+    "section": "r04",
+    "topic": "Delikte gegen Personen und Allgemeinheit",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Zeuge erfährt glaubhaft, dass ein Bekannter einen bewaffneten Raubüberfall vorbereitet, und … Fall 2: Ein Anrufer kündigt an, in einem Einkaufszentrum eine Bombe zu zünden. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Wer von der Planung bestimmter schwerer Straftaten weiß und nicht rechtzeitig Anzeige erstattet, kann bestraft werden.",
+        "Unterlassene Hilfeleistung ist nicht strafbar.",
+        "Die Androhung einer schweren Straftat, die den öffentlichen Frieden stört, ist strafbar.",
+        "Die Schuldfähigkeit beginnt mit 25 Jahren."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Wer von der Planung bestimmter schwerer Straftaten weiß und nicht rechtzeitig Anzeige erstattet, kann bestraft werden. Und: Die Androhung einer schweren Straftat, die den öffentlichen Frieden stört, ist strafbar. Rechtsgrundlage: § 138 StGB.",
+      "ref": "§ 138 StGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يعلم شاهد بشكل موثوق أن معارفه يحضر لعملية سطو مسلح ويبقى صامتاً. الحالة 2: يعلن متصل أنه سيفجر قنبلة في مركز تجاري. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "من يعلم بتخطيط جرائم خطيرة معينة ولا يبلغ في الوقت المناسب يمكن معاقبته.",
+        "عدم تقديم المساعدة لا يعاقب عليه.",
+        "التهديد بجريمة خطيرة يزعزع السلم العام معاقب عليه.",
+        "المسؤولية الجنائية تبدأ من سن 25 عاماً."
+      ],
+      "explanation": "الصحيح عبارتان: من يعلم بتخطيط جرائم خطيرة معينة ولا يبلغ في الوقت المناسب يمكن معاقبته. وأيضاً: التهديد بجريمة خطيرة يزعزع السلم العام معاقب عليه. الأساس القانوني: § 138 StGB.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R04-0145",
+    "section": "r04",
+    "topic": "Delikte gegen Personen und Allgemeinheit",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Zwei Männer vereinbaren ein Boxduell und einer erleidet dabei einen Kieferbruch. Wie ist die Rechtslage?",
+      "options": [
+        "Eine Einwilligung des Opfers macht jede Tat straflos.",
+        "Jede Straftat setzt einen Vermögensschaden voraus.",
+        "Notwehr ist nur gegen Angriffe auf das Leben erlaubt.",
+        "Eine Körperverletzung mit Einwilligung ist nur rechtswidrig, wenn sie gegen die guten Sitten verstößt."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Eine Körperverletzung mit Einwilligung ist nur rechtswidrig, wenn sie gegen die guten Sitten verstößt. Rechtsgrundlage: § 228 StGB.",
+      "ref": "§ 228 StGB"
+    },
+    "ar": {
+      "q": "يتفق رجلان على مبارزة ملاكمة ويصاب أحدهما بكسر في الفك. كيف هي الوضعية القانونية؟",
+      "options": [
+        "موافقة المجني عليه تجعل كل فعل بلا عقاب.",
+        "كل جريمة تفترض وجود ضرر مالي.",
+        "الدفاع الشرعي مسموح فقط ضد الاعتداء على الحياة.",
+        "الإيذاء بموافقة المجني عليه لا يكون غير مشروع إلا إذا خالف الآداب العامة."
+      ],
+      "explanation": "الصحيح: الإيذاء بموافقة المجني عليه لا يكون غير مشروع إلا إذا خالف الآداب العامة. الأساس القانوني: § 228 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R04-0146",
+    "section": "r04",
+    "topic": "Delikte gegen Personen und Allgemeinheit",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Sicherheitsmitarbeiter legt ein bewusstloses Unfallopfer in eine dunkle Ecke und geht weiter. Welche Feststellung ist korrekt?",
+      "options": [
+        "Ein Unterlassen ist niemals strafbar.",
+        "Versuchte Straftaten bleiben immer straflos.",
+        "Aussetzung begeht, wer einen Menschen in hilflose Lage bringt oder ihn in einer solchen Lage im Stich lässt.",
+        "Fahrlässiges Handeln ist grundsätzlich nicht strafbar."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Aussetzung begeht, wer einen Menschen in hilflose Lage bringt oder ihn in einer solchen Lage im Stich lässt. Rechtsgrundlage: § 221 StGB.",
+      "ref": "§ 221 StGB"
+    },
+    "ar": {
+      "q": "يضع موظف أمن مصاباً فاقد الوعي في زاوية مظلمة ويتابع طريقه. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "الامتناع عن الفعل لا يعاقب عليه أبداً.",
+        "الشروع في الجريمة يبقى دائماً بلا عقاب.",
+        "يرتكب الترك في وضع خطير من يضع إنساناً في حالة عجز أو يتركه في تلك الحالة.",
+        "الفعل بالإهمال لا يعاقب عليه قانوناً."
+      ],
+      "explanation": "الصحيح: يرتكب الترك في وضع خطير من يضع إنساناً في حالة عجز أو يتركه في تلك الحالة. الأساس القانوني: § 221 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R04-0147",
+    "section": "r04",
+    "topic": "Delikte gegen Personen und Allgemeinheit",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Zwei Männer vereinbaren ein Boxduell und einer erleidet dabei einen Kieferbruch. Fall 2: Ein Sicherheitsmitarbeiter legt ein bewusstloses Unfallopfer in eine dunkle Ecke und geht weiter. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Der Rücktritt vom Versuch istausgeschlossen.",
+        "Eine Körperverletzung mit Einwilligung ist nur rechtswidrig, wenn sie gegen die guten Sitten verstößt.",
+        "Täterschaft und Teilnahme sind rechtlich gleich.",
+        "Aussetzung begeht, wer einen Menschen in hilflose Lage bringt oder ihn in einer solchen Lage im Stich lässt."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Eine Körperverletzung mit Einwilligung ist nur rechtswidrig, wenn sie gegen die guten Sitten verstößt. Und: Aussetzung begeht, wer einen Menschen in hilflose Lage bringt oder ihn in einer solchen Lage im Stich lässt. Rechtsgrundlage: § 228 StGB.",
+      "ref": "§ 228 StGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يتفق رجلان على مبارزة ملاكمة ويصاب أحدهما بكسر في الفك. الحالة 2: يضع موظف أمن مصاباً فاقد الوعي في زاوية مظلمة ويتابع طريقه. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "العدول عن الشروع مستبعد.",
+        "الإيذاء بموافقة المجني عليه لا يكون غير مشروع إلا إذا خالف الآداب العامة.",
+        "الفاعل الأصلي والشريك متساويان قانوناً.",
+        "يرتكب الترك في وضع خطير من يضع إنساناً في حالة عجز أو يتركه في تلك الحالة."
+      ],
+      "explanation": "الصحيح عبارتان: الإيذاء بموافقة المجني عليه لا يكون غير مشروع إلا إذا خالف الآداب العامة. وأيضاً: يرتكب الترك في وضع خطير من يضع إنساناً في حالة عجز أو يتركه في تلك الحالة. الأساس القانوني: § 228 StGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R04-0148",
+    "section": "r04",
+    "topic": "Delikte gegen Personen und Allgemeinheit",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Eine Pflegekraft vernachlässigt eine hilflose Bewohnerin über Wochen und lässt sie ohne Essen. Welche Aussage ist richtig?",
+      "options": [
+        "Misshandlung von Schutzbefohlenen erfasst das Quälen oder Vernachlässigen hilfloser Personen, die der Fürsorge unterstehen.",
+        "Die Notwehr darf niemals das Leben des Angreifers gefährden.",
+        "Ein Verbotsirrtum ist immer unbeachtlich.",
+        "Die Körperverletzung ist ein reines Antragsdelikt."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Misshandlung von Schutzbefohlenen erfasst das Quälen oder Vernachlässigen hilfloser Personen, die der Fürsorge unterstehen. Rechtsgrundlage: § 225 StGB.",
+      "ref": "§ 225 StGB"
+    },
+    "ar": {
+      "q": "تهمل مقدمة رعاية مقيمة عاجزة أسابيع وتتركها دون طعام. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "إساءة معالجة من هم تحت الرعاية تشمل تعذيب أو إهمال أشخاص عاجزين يخضعون للرعاية.",
+        "الدفاع الشرعي لا يجوز أن يهدد حياة المعتدي أبداً.",
+        "الغلط في حظر الفعل لا يُعتد به دائماً.",
+        "الإيذاء الجسدي هو جريمة طلب فقط."
+      ],
+      "explanation": "الصحيح: إساءة معالجة من هم تحت الرعاية تشمل تعذيب أو إهمال أشخاص عاجزين يخضعون للرعاية. الأساس القانوني: § 225 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R04-0149",
+    "section": "r04",
+    "topic": "Delikte gegen Personen und Allgemeinheit",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Lagerarbeiter wirft achtlos eine Zigarette in einen Papierstapel, wodurch eine Halle in Brand gerät. Was gilt in dieser Situation?",
+      "options": [
+        "Diebstahl setzt die Wegnahme einer unbeweglichen Sache voraus.",
+        "Raub ist ein Sonderfall des Betrugs.",
+        "Die Sachbeschädigung ist ein Offizialdelikt ohne Strafantrag.",
+        "Fahrlässige Brandstiftung begeht, wer eine Brandgefahr fahrlässig verursacht."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Fahrlässige Brandstiftung begeht, wer eine Brandgefahr fahrlässig verursacht. Rechtsgrundlage: § 306d StGB.",
+      "ref": "§ 306d StGB"
+    },
+    "ar": {
+      "q": "يرمي عامل مستودع سيجارة دون انتباه في كومة أوراق فتشب النار في قاعة. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "السرقة تفترض أخذ شيء غير منقول.",
+        "السطو حالة خاصة من الاحتيال.",
+        "إتلاف الممتلكات جريمة لا تحتاج إلى شكوى.",
+        "يرتكب الحريق بالإهمال من يتسبب بإهماله في خطر حريق."
+      ],
+      "explanation": "الصحيح: يرتكب الحريق بالإهمال من يتسبب بإهماله في خطر حريق. الأساس القانوني: § 306d StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R04-0150",
+    "section": "r04",
+    "topic": "Delikte gegen Personen und Allgemeinheit",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Eine Pflegekraft vernachlässigt eine hilflose Bewohnerin über Wochen und lässt sie ohne Essen. Fall 2: Ein Lagerarbeiter wirft achtlos eine Zigarette in einen Papierstapel, wodurch eine Halle in Brand … Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Fahrlässige Brandstiftung begeht, wer eine Brandgefahr fahrlässig verursacht.",
+        "Unterlassene Hilfeleistung ist nicht strafbar.",
+        "Misshandlung von Schutzbefohlenen erfasst das Quälen oder Vernachlässigen hilfloser Personen, die der Fürsorge unterstehen.",
+        "Die Schuldfähigkeit beginnt mit 25 Jahren."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Misshandlung von Schutzbefohlenen erfasst das Quälen oder Vernachlässigen hilfloser Personen, die der Fürsorge unterstehen. Und: Fahrlässige Brandstiftung begeht, wer eine Brandgefahr fahrlässig verursacht. Rechtsgrundlage: § 225 StGB.",
+      "ref": "§ 225 StGB"
+    },
+    "ar": {
+      "q": "الحالة 1: تهمل مقدمة رعاية مقيمة عاجزة أسابيع وتتركها دون طعام. الحالة 2: يرمي عامل مستودع سيجارة دون انتباه في كومة أوراق فتشب النار في قاعة. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "يرتكب الحريق بالإهمال من يتسبب بإهماله في خطر حريق.",
+        "عدم تقديم المساعدة لا يعاقب عليه.",
+        "إساءة معالجة من هم تحت الرعاية تشمل تعذيب أو إهمال أشخاص عاجزين يخضعون للرعاية.",
+        "المسؤولية الجنائية تبدأ من سن 25 عاماً."
+      ],
+      "explanation": "الصحيح عبارتان: إساءة معالجة من هم تحت الرعاية تشمل تعذيب أو إهمال أشخاص عاجزين يخضعون للرعاية. وأيضاً: يرتكب الحريق بالإهمال من يتسبب بإهماله في خطر حريق. الأساس القانوني: § 225 StGB.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R04-0151",
+    "section": "r04",
+    "topic": "Delikte gegen Personen und Allgemeinheit",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Randalierer wirft Steine von einer Brücke auf vorbeifahrende Autos. Wie ist die Rechtslage?",
+      "options": [
+        "Eine Einwilligung des Opfers macht jede Tat straflos.",
+        "Ein gefährlicher Eingriff in den Straßenverkehr liegt vor, wenn der Täter die Sicherheit des Verkehrs beeinträchtigt und andere gefährdet.",
+        "Jede Straftat setzt einen Vermögensschaden voraus.",
+        "Notwehr ist nur gegen Angriffe auf das Leben erlaubt."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Ein gefährlicher Eingriff in den Straßenverkehr liegt vor, wenn der Täter die Sicherheit des Verkehrs beeinträchtigt und andere gefährdet. Rechtsgrundlage: § 315b StGB.",
+      "ref": "§ 315b StGB"
+    },
+    "ar": {
+      "q": "يرمي مخرب حجارة من جسر على سيارات عابرة. كيف هي الوضعية القانونية؟",
+      "options": [
+        "موافقة المجني عليه تجعل كل فعل بلا عقاب.",
+        "التدخل الخطير في حركة المرور موجود إذا أضر الفاعل بسلامة المرور وعرض الآخرين للخطر.",
+        "كل جريمة تفترض وجود ضرر مالي.",
+        "الدفاع الشرعي مسموح فقط ضد الاعتداء على الحياة."
+      ],
+      "explanation": "الصحيح: التدخل الخطير في حركة المرور موجود إذا أضر الفاعل بسلامة المرور وعرض الآخرين للخطر. الأساس القانوني: § 315b StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R04-0152",
+    "section": "r04",
+    "topic": "Delikte gegen Personen und Allgemeinheit",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Räuber bedroht den Kassierer mit einer Pistole und erbeutet die Tageseinnahmen. Welche Feststellung ist korrekt?",
+      "options": [
+        "Ein schwerer Raub liegt vor, wenn der Täter einen anderen mit einer Waffe oder einem gefährlichen Werkzeug bedroht.",
+        "Ein Unterlassen ist niemals strafbar.",
+        "Versuchte Straftaten bleiben immer straflos.",
+        "Fahrlässiges Handeln ist grundsätzlich nicht strafbar."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Ein schwerer Raub liegt vor, wenn der Täter einen anderen mit einer Waffe oder einem gefährlichen Werkzeug bedroht. Rechtsgrundlage: § 250 StGB.",
+      "ref": "§ 250 StGB"
+    },
+    "ar": {
+      "q": "يهدد سارق أمين الصندوق بمسدس ويستولي على إيرادات اليوم. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "السطو المشدد موجود إذا هدد الفاعل غيره بسلاح أو أداة خطيرة.",
+        "الامتناع عن الفعل لا يعاقب عليه أبداً.",
+        "الشروع في الجريمة يبقى دائماً بلا عقاب.",
+        "الفعل بالإهمال لا يعاقب عليه قانوناً."
+      ],
+      "explanation": "الصحيح: السطو المشدد موجود إذا هدد الفاعل غيره بسلاح أو أداة خطيرة. الأساس القانوني: § 250 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R04-0153",
+    "section": "r04",
+    "topic": "Delikte gegen Personen und Allgemeinheit",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Randalierer wirft Steine von einer Brücke auf vorbeifahrende Autos. Fall 2: Ein Räuber bedroht den Kassierer mit einer Pistole und erbeutet die Tageseinnahmen. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Der Rücktritt vom Versuch istausgeschlossen.",
+        "Ein schwerer Raub liegt vor, wenn der Täter einen anderen mit einer Waffe oder einem gefährlichen Werkzeug bedroht.",
+        "Täterschaft und Teilnahme sind rechtlich gleich.",
+        "Ein gefährlicher Eingriff in den Straßenverkehr liegt vor, wenn der Täter die Sicherheit des Verkehrs beeinträchtigt und andere gefährdet."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Ein gefährlicher Eingriff in den Straßenverkehr liegt vor, wenn der Täter die Sicherheit des Verkehrs beeinträchtigt und andere gefährdet. Und: Ein schwerer Raub liegt vor, wenn der Täter einen anderen mit einer Waffe oder einem gefährlichen Werkzeug bedroht. Rechtsgrundlage: § 315b StGB.",
+      "ref": "§ 315b StGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يرمي مخرب حجارة من جسر على سيارات عابرة. الحالة 2: يهدد سارق أمين الصندوق بمسدس ويستولي على إيرادات اليوم. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "العدول عن الشروع مستبعد.",
+        "السطو المشدد موجود إذا هدد الفاعل غيره بسلاح أو أداة خطيرة.",
+        "الفاعل الأصلي والشريك متساويان قانوناً.",
+        "التدخل الخطير في حركة المرور موجود إذا أضر الفاعل بسلامة المرور وعرض الآخرين للخطر."
+      ],
+      "explanation": "الصحيح عبارتان: التدخل الخطير في حركة المرور موجود إذا أضر الفاعل بسلامة المرور وعرض الآخرين للخطر. وأيضاً: السطو المشدد موجود إذا هدد الفاعل غيره بسلاح أو أداة خطيرة. الأساس القانوني: § 315b StGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R04-0154",
+    "section": "r04",
+    "topic": "Delikte gegen Personen und Allgemeinheit",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Händler kauft regelmäßig gestohlene Werkzeuge auf und verkauft sie mit Gewinn weiter. Welche Aussage ist richtig?",
+      "options": [
+        "Die Notwehr darf niemals das Leben des Angreifers gefährden.",
+        "Ein Verbotsirrtum ist immer unbeachtlich.",
+        "Gewerbsmäßige Hehlerei begeht, wer sich aus der Hehlerei eine fortlaufende Einnahmequelle verschafft.",
+        "Die Körperverletzung ist ein reines Antragsdelikt."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Gewerbsmäßige Hehlerei begeht, wer sich aus der Hehlerei eine fortlaufende Einnahmequelle verschafft. Rechtsgrundlage: § 260 StGB.",
+      "ref": "§ 260 StGB"
+    },
+    "ar": {
+      "q": "يشتري تاجر أدوات مسروقة بانتظام ويعيد بيعها بربح. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "الدفاع الشرعي لا يجوز أن يهدد حياة المعتدي أبداً.",
+        "الغلط في حظر الفعل لا يُعتد به دائماً.",
+        "يرتكب ترويج المسروقات بشكل مهني من يجعل منه مصدر دخل متكرر.",
+        "الإيذاء الجسدي هو جريمة طلب فقط."
+      ],
+      "explanation": "الصحيح: يرتكب ترويج المسروقات بشكل مهني من يجعل منه مصدر دخل متكرر. الأساس القانوني: § 260 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R04-0155",
+    "section": "r04",
+    "topic": "Versicherungsbetrug und Unterschlagung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Autobesitzer meldet sein Fahrzeug als gestohlen, obwohl er es selbst in einer Tiefgarage versteckt hat. Was gilt in dieser Situation?",
+      "options": [
+        "Diebstahl setzt die Wegnahme einer unbeweglichen Sache voraus.",
+        "Versicherungsbetrug begeht, wer eine Versicherung über den Eintritt eines Schadens täuscht.",
+        "Raub ist ein Sonderfall des Betrugs.",
+        "Die Sachbeschädigung ist ein Offizialdelikt ohne Strafantrag."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Versicherungsbetrug begeht, wer eine Versicherung über den Eintritt eines Schadens täuscht. Rechtsgrundlage: § 265 StGB.",
+      "ref": "§ 265 StGB"
+    },
+    "ar": {
+      "q": "يبلغ مالك سيارة عن سرقتها رغم أنه أخفاها بنفسه في مرآب تحت الأرض. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "السرقة تفترض أخذ شيء غير منقول.",
+        "يرتكب الاحتيال على التأمين من يضلل شركة التأمين بشأن وقوع ضرر.",
+        "السطو حالة خاصة من الاحتيال.",
+        "إتلاف الممتلكات جريمة لا تحتاج إلى شكوى."
+      ],
+      "explanation": "الصحيح: يرتكب الاحتيال على التأمين من يضلل شركة التأمين بشأن وقوع ضرر. الأساس القانوني: § 265 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R04-0156",
+    "section": "r04",
+    "topic": "Delikte gegen Personen und Allgemeinheit",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Händler kauft regelmäßig gestohlene Werkzeuge auf und verkauft sie mit Gewinn weiter. Fall 2: Ein Autobesitzer meldet sein Fahrzeug als gestohlen, obwohl er es selbst in einer Tiefgarage … Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Gewerbsmäßige Hehlerei begeht, wer sich aus der Hehlerei eine fortlaufende Einnahmequelle verschafft.",
+        "Unterlassene Hilfeleistung ist nicht strafbar.",
+        "Versicherungsbetrug begeht, wer eine Versicherung über den Eintritt eines Schadens täuscht.",
+        "Die Schuldfähigkeit beginnt mit 25 Jahren."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Gewerbsmäßige Hehlerei begeht, wer sich aus der Hehlerei eine fortlaufende Einnahmequelle verschafft. Und: Versicherungsbetrug begeht, wer eine Versicherung über den Eintritt eines Schadens täuscht. Rechtsgrundlage: § 260 StGB.",
+      "ref": "§ 260 StGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يشتري تاجر أدوات مسروقة بانتظام ويعيد بيعها بربح. الحالة 2: يبلغ مالك سيارة عن سرقتها رغم أنه أخفاها بنفسه في مرآب تحت الأرض. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "يرتكب ترويج المسروقات بشكل مهني من يجعل منه مصدر دخل متكرر.",
+        "عدم تقديم المساعدة لا يعاقب عليه.",
+        "يرتكب الاحتيال على التأمين من يضلل شركة التأمين بشأن وقوع ضرر.",
+        "المسؤولية الجنائية تبدأ من سن 25 عاماً."
+      ],
+      "explanation": "الصحيح عبارتان: يرتكب ترويج المسروقات بشكل مهني من يجعل منه مصدر دخل متكرر. وأيضاً: يرتكب الاحتيال على التأمين من يضلل شركة التأمين بشأن وقوع ضرر. الأساس القانوني: § 260 StGB.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R04-0157",
+    "section": "r04",
+    "topic": "Versicherungsbetrug und Unterschlagung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Gastwirt behält die Sozialversicherungsbeiträge seiner Angestellten für sich ein. Wie ist die Rechtslage?",
+      "options": [
+        "Eine Einwilligung des Opfers macht jede Tat straflos.",
+        "Jede Straftat setzt einen Vermögensschaden voraus.",
+        "Notwehr ist nur gegen Angriffe auf das Leben erlaubt.",
+        "Das Vorenthalten von Arbeitsentgelt ist strafbar, wenn der Arbeitgeber die Beiträge nicht abführt."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Das Vorenthalten von Arbeitsentgelt ist strafbar, wenn der Arbeitgeber die Beiträge nicht abführt. Rechtsgrundlage: § 266a StGB.",
+      "ref": "§ 266a StGB"
+    },
+    "ar": {
+      "q": "يحتفظ صاحب مطعم باشتراكات التأمين الاجتماعي لموظفيه لنفسه. كيف هي الوضعية القانونية؟",
+      "options": [
+        "موافقة المجني عليه تجعل كل فعل بلا عقاب.",
+        "كل جريمة تفترض وجود ضرر مالي.",
+        "الدفاع الشرعي مسموح فقط ضد الاعتداء على الحياة.",
+        "حجب اشتراكات التأمين معاقب عليه إذا لم يورد صاحب العمل الاشتراكات."
+      ],
+      "explanation": "الصحيح: حجب اشتراكات التأمين معاقب عليه إذا لم يورد صاحب العمل الاشتراكات. الأساس القانوني: § 266a StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R04-0158",
+    "section": "r04",
+    "topic": "Versicherungsbetrug und Unterschlagung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Schuldner vernichtet den Schuldschein, um seine Zahlungspflicht zu bestreiten. Welche Feststellung ist korrekt?",
+      "options": [
+        "Ein Unterlassen ist niemals strafbar.",
+        "Versuchte Straftaten bleiben immer straflos.",
+        "Urkundenunterdrückung begeht, wer eine Urkunde zerstört oder unterdrückt, um einem anderen Nachteil zuzufügt.",
+        "Fahrlässiges Handeln ist grundsätzlich nicht strafbar."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Urkundenunterdrückung begeht, wer eine Urkunde zerstört oder unterdrückt, um einem anderen Nachteil zuzufügt. Rechtsgrundlage: § 274 StGB.",
+      "ref": "§ 274 StGB"
+    },
+    "ar": {
+      "q": "يتلف مدين سند الدين لينكر التزامه بالدفع. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "الامتناع عن الفعل لا يعاقب عليه أبداً.",
+        "الشروع في الجريمة يبقى دائماً بلا عقاب.",
+        "إخفاء الوثائق يرتكبه من يتلف وثيقة oder يحجبها لإلحاق ضرر بالغير.",
+        "الفعل بالإهمال لا يعاقب عليه قانوناً."
+      ],
+      "explanation": "الصحيح: إخفاء الوثائق يرتكبه من يتلف وثيقة oder يحجبها لإلحاق ضرر بالغير. الأساس القانوني: § 274 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R04-0159",
+    "section": "r04",
+    "topic": "Versicherungsbetrug und Unterschlagung",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Gastwirt behält die Sozialversicherungsbeiträge seiner Angestellten für sich ein. Fall 2: Ein Schuldner vernichtet den Schuldschein, um seine Zahlungspflicht zu bestreiten. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Der Rücktritt vom Versuch istausgeschlossen.",
+        "Das Vorenthalten von Arbeitsentgelt ist strafbar, wenn der Arbeitgeber die Beiträge nicht abführt.",
+        "Täterschaft und Teilnahme sind rechtlich gleich.",
+        "Urkundenunterdrückung begeht, wer eine Urkunde zerstört oder unterdrückt, um einem anderen Nachteil zuzufügt."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Das Vorenthalten von Arbeitsentgelt ist strafbar, wenn der Arbeitgeber die Beiträge nicht abführt. Und: Urkundenunterdrückung begeht, wer eine Urkunde zerstört oder unterdrückt, um einem anderen Nachteil zuzufügt. Rechtsgrundlage: § 266a StGB.",
+      "ref": "§ 266a StGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يحتفظ صاحب مطعم باشتراكات التأمين الاجتماعي لموظفيه لنفسه. الحالة 2: يتلف مدين سند الدين لينكر التزامه بالدفع. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "العدول عن الشروع مستبعد.",
+        "حجب اشتراكات التأمين معاقب عليه إذا لم يورد صاحب العمل الاشتراكات.",
+        "الفاعل الأصلي والشريك متساويان قانوناً.",
+        "إخفاء الوثائق يرتكبه من يتلف وثيقة oder يحجبها لإلحاق ضرر بالغير."
+      ],
+      "explanation": "الصحيح عبارتان: حجب اشتراكات التأمين معاقب عليه إذا لم يورد صاحب العمل الاشتراكات. وأيضاً: إخفاء الوثائق يرتكبه من يتلف وثيقة oder يحجبها لإلحاق ضرر بالغير. الأساس القانوني: § 266a StGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R04-0160",
+    "section": "r04",
+    "topic": "Versicherungsbetrug und Unterschlagung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Mann benutzt den Personalausweis seines Bruders, um ein Konto zu eröffnen. Welche Aussage ist richtig?",
+      "options": [
+        "Der Missbrauch von Ausweispapieren ist strafbar, wenn der Täter ein für einen anderen ausgestelltes Papier gebraucht.",
+        "Die Notwehr darf niemals das Leben des Angreifers gefährden.",
+        "Ein Verbotsirrtum ist immer unbeachtlich.",
+        "Die Körperverletzung ist ein reines Antragsdelikt."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Der Missbrauch von Ausweispapieren ist strafbar, wenn der Täter ein für einen anderen ausgestelltes Papier gebraucht. Rechtsgrundlage: § 281 StGB.",
+      "ref": "§ 281 StGB"
+    },
+    "ar": {
+      "q": "يستخدم رجل بطاقة هوية أخيه لفتح حساب. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "إساءة استخدام وثائق الهوية معاقب عليها إذا استخدم الفاعل وثيقة صادرة لشخص آخر.",
+        "الدفاع الشرعي لا يجوز أن يهدد حياة المعتدي أبداً.",
+        "الغلط في حظر الفعل لا يُعتد به دائماً.",
+        "الإيذاء الجسدي هو جريمة طلب فقط."
+      ],
+      "explanation": "الصحيح: إساءة استخدام وثائق الهوية معاقب عليها إذا استخدم الفاعل وثيقة صادرة لشخص آخر. الأساس القانوني: § 281 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R04-0161",
+    "section": "r04",
+    "topic": "Versicherungsbetrug und Unterschlagung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Vermieter nutzt die Wohnungsnot einer Familie aus und verlangt die dreifache Miete. Was gilt in dieser Situation?",
+      "options": [
+        "Diebstahl setzt die Wegnahme einer unbeweglichen Sache voraus.",
+        "Raub ist ein Sonderfall des Betrugs.",
+        "Die Sachbeschädigung ist ein Offizialdelikt ohne Strafantrag.",
+        "Wucher begeht, wer eine Zwangslage ausbeutet und sich Leistungen versprechen lässt, die in auffälligem Missverhältnis stehen."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Wucher begeht, wer eine Zwangslage ausbeutet und sich Leistungen versprechen lässt, die in auffälligem Missverhältnis stehen. Rechtsgrundlage: § 291 StGB.",
+      "ref": "§ 291 StGB"
+    },
+    "ar": {
+      "q": "يستغل مؤجر حاجة عائلة ملحة للسكن ويطلب ثلاثة أضعاف الإيجار. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "السرقة تفترض أخذ شيء غير منقول.",
+        "السطو حالة خاصة من الاحتيال.",
+        "إتلاف الممتلكات جريمة لا تحتاج إلى شكوى.",
+        "يرتكب الربا من يستغل حاجة ملحة ويحصل على أداءات غير متكافئة بشكل لافت."
+      ],
+      "explanation": "الصحيح: يرتكب الربا من يستغل حاجة ملحة ويحصل على أداءات غير متكافئة بشكل لافت. الأساس القانوني: § 291 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R04-0162",
+    "section": "r04",
+    "topic": "Versicherungsbetrug und Unterschlagung",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Mann benutzt den Personalausweis seines Bruders, um ein Konto zu eröffnen. Fall 2: Ein Vermieter nutzt die Wohnungsnot einer Familie aus und verlangt die dreifache Miete. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Wucher begeht, wer eine Zwangslage ausbeutet und sich Leistungen versprechen lässt, die in auffälligem Missverhältnis stehen.",
+        "Unterlassene Hilfeleistung ist nicht strafbar.",
+        "Der Missbrauch von Ausweispapieren ist strafbar, wenn der Täter ein für einen anderen ausgestelltes Papier gebraucht.",
+        "Die Schuldfähigkeit beginnt mit 25 Jahren."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Der Missbrauch von Ausweispapieren ist strafbar, wenn der Täter ein für einen anderen ausgestelltes Papier gebraucht. Und: Wucher begeht, wer eine Zwangslage ausbeutet und sich Leistungen versprechen lässt, die in auffälligem Missverhältnis stehen. Rechtsgrundlage: § 281 StGB.",
+      "ref": "§ 281 StGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يستخدم رجل بطاقة هوية أخيه لفتح حساب. الحالة 2: يستغل مؤجر حاجة عائلة ملحة للسكن ويطلب ثلاثة أضعاف الإيجار. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "يرتكب الربا من يستغل حاجة ملحة ويحصل على أداءات غير متكافئة بشكل لافت.",
+        "عدم تقديم المساعدة لا يعاقب عليه.",
+        "إساءة استخدام وثائق الهوية معاقب عليها إذا استخدم الفاعل وثيقة صادرة لشخص آخر.",
+        "المسؤولية الجنائية تبدأ من سن 25 عاماً."
+      ],
+      "explanation": "الصحيح عبارتان: إساءة استخدام وثائق الهوية معاقب عليها إذا استخدم الفاعل وثيقة صادرة لشخص آخر. وأيضاً: يرتكب الربا من يستغل حاجة ملحة ويحصل على أداءات غير متكافئة بشكل لافت. الأساس القانوني: § 281 StGB.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R04-0163",
+    "section": "r04",
+    "topic": "Versicherungsbetrug und Unterschlagung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Gehilfe behauptet, er dürfe nicht bestraft werden, weil der Haupttäter freigesprochen wurde. Wie ist die Rechtslage?",
+      "options": [
+        "Eine Einwilligung des Opfers macht jede Tat straflos.",
+        "Jeder Beteiligte wird nach seiner eigenen Schuld bestraft, unabhängig von der Schuld der anderen.",
+        "Jede Straftat setzt einen Vermögensschaden voraus.",
+        "Notwehr ist nur gegen Angriffe auf das Leben erlaubt."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Jeder Beteiligte wird nach seiner eigenen Schuld bestraft, unabhängig von der Schuld der anderen. Rechtsgrundlage: § 29 StGB.",
+      "ref": "§ 29 StGB"
+    },
+    "ar": {
+      "q": "يدعي مساعد أنه لا يجوز معاقبته لأن الفاعل الأصلي بُرئ. كيف هي الوضعية القانونية؟",
+      "options": [
+        "موافقة المجني عليه تجعل كل فعل بلا عقاب.",
+        "يعاقب كل شريك حسب ذنبه الخاص بغض النظر عن ذنب الآخرين.",
+        "كل جريمة تفترض وجود ضرر مالي.",
+        "الدفاع الشرعي مسموح فقط ضد الاعتداء على الحياة."
+      ],
+      "explanation": "الصحيح: يعاقب كل شريك حسب ذنبه الخاص بغض النظر عن ذنب الآخرين. الأساس القانوني: § 29 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R04-0164",
+    "section": "r04",
+    "topic": "Versicherungsbetrug und Unterschlagung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Geschäftsführer eines Sicherheitsdienstes handelt für die GmbH und verstößt dabei selbst gegen eine Strafnorm. Welche Feststellung ist korrekt?",
+      "options": [
+        "Wer als vertretungsberechtigtes Organ einer juristischen Person handelt, wird bei Straftaten wie ein Täter behandelt.",
+        "Ein Unterlassen ist niemals strafbar.",
+        "Versuchte Straftaten bleiben immer straflos.",
+        "Fahrlässiges Handeln ist grundsätzlich nicht strafbar."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Wer als vertretungsberechtigtes Organ einer juristischen Person handelt, wird bei Straftaten wie ein Täter behandelt. Rechtsgrundlage: § 14 StGB.",
+      "ref": "§ 14 StGB"
+    },
+    "ar": {
+      "q": "يتصرف مدير شركة أمن لحساب الشركة ويخالف بنفسه نصاً عقابياً. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "من يتصرف كعضو مخول بالتمثيل في شخص اعتباري يعامل في الجرائم كفاعل.",
+        "الامتناع عن الفعل لا يعاقب عليه أبداً.",
+        "الشروع في الجريمة يبقى دائماً بلا عقاب.",
+        "الفعل بالإهمال لا يعاقب عليه قانوناً."
+      ],
+      "explanation": "الصحيح: من يتصرف كعضو مخول بالتمثيل في شخص اعتباري يعامل في الجرائم كفاعل. الأساس القانوني: § 14 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R04-0165",
+    "section": "r04",
+    "topic": "Versicherungsbetrug und Unterschlagung",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Gehilfe behauptet, er dürfe nicht bestraft werden, weil der Haupttäter freigesprochen wurde. Fall 2: Ein Geschäftsführer eines Sicherheitsdienstes handelt für die GmbH und verstößt dabei selbst gegen … Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Der Rücktritt vom Versuch istausgeschlossen.",
+        "Wer als vertretungsberechtigtes Organ einer juristischen Person handelt, wird bei Straftaten wie ein Täter behandelt.",
+        "Täterschaft und Teilnahme sind rechtlich gleich.",
+        "Jeder Beteiligte wird nach seiner eigenen Schuld bestraft, unabhängig von der Schuld der anderen."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Jeder Beteiligte wird nach seiner eigenen Schuld bestraft, unabhängig von der Schuld der anderen. Und: Wer als vertretungsberechtigtes Organ einer juristischen Person handelt, wird bei Straftaten wie ein Täter behandelt. Rechtsgrundlage: § 29 StGB.",
+      "ref": "§ 29 StGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يدعي مساعد أنه لا يجوز معاقبته لأن الفاعل الأصلي بُرئ. الحالة 2: يتصرف مدير شركة أمن لحساب الشركة ويخالف بنفسه نصاً عقابياً. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "العدول عن الشروع مستبعد.",
+        "من يتصرف كعضو مخول بالتمثيل في شخص اعتباري يعامل في الجرائم كفاعل.",
+        "الفاعل الأصلي والشريك متساويان قانوناً.",
+        "يعاقب كل شريك حسب ذنبه الخاص بغض النظر عن ذنب الآخرين."
+      ],
+      "explanation": "الصحيح عبارتان: يعاقب كل شريك حسب ذنبه الخاص بغض النظر عن ذنب الآخرين. وأيضاً: من يتصرف كعضو مخول بالتمثيل في شخص اعتباري يعامل في الجرائم كفاعل. الأساس القانوني: § 29 StGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R04-0166",
+    "section": "r04",
+    "topic": "Versicherungsbetrug und Unterschlagung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Schläger verletzt sein Opfer leicht, das später an einer unerkannten Vorerkrankung stirbt. Welche Aussage ist richtig?",
+      "options": [
+        "Die Notwehr darf niemals das Leben des Angreifers gefährden.",
+        "Ein Verbotsirrtum ist immer unbeachtlich.",
+        "Für eine besondere Folge der Tat haftet der Täter nur, wenn er sie wenigstens fahrlässig verursacht hat.",
+        "Die Körperverletzung ist ein reines Antragsdelikt."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Für eine besondere Folge der Tat haftet der Täter nur, wenn er sie wenigstens fahrlässig verursacht hat. Rechtsgrundlage: § 18 StGB.",
+      "ref": "§ 18 StGB"
+    },
+    "ar": {
+      "q": "يجرح معتدٍ ضحيته جرحاً بسيطاً تتوفى لاحقاً بسبب مرض سابق غير معروف. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "الدفاع الشرعي لا يجوز أن يهدد حياة المعتدي أبداً.",
+        "الغلط في حظر الفعل لا يُعتد به دائماً.",
+        "لا يسأل الفاعل عن نتيجة خاصة للجريمة إلا إذا تسبب فيها على الأقل بإهمال.",
+        "الإيذاء الجسدي هو جريمة طلب فقط."
+      ],
+      "explanation": "الصحيح: لا يسأل الفاعل عن نتيجة خاصة للجريمة إلا إذا تسبب فيها على الأقل بإهمال. الأساس القانوني: § 18 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R04-0167",
+    "section": "r04",
+    "topic": "Versicherungsbetrug und Unterschlagung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Täter hat einen Einbruch begonnen, ist aber an der Alarmanlage gescheitert. Was gilt in dieser Situation?",
+      "options": [
+        "Diebstahl setzt die Wegnahme einer unbeweglichen Sache voraus.",
+        "Der Versuch kann milder bestraft werden als die vollendete Tat.",
+        "Raub ist ein Sonderfall des Betrugs.",
+        "Die Sachbeschädigung ist ein Offizialdelikt ohne Strafantrag."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Der Versuch kann milder bestraft werden als die vollendete Tat. Rechtsgrundlage: § 23 Abs. 2 StGB.",
+      "ref": "§ 23 Abs. 2 StGB"
+    },
+    "ar": {
+      "q": "بدأ الجاني اقتحاماً لكنه فشل بسبب جهاز الإنذار. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "السرقة تفترض أخذ شيء غير منقول.",
+        "يمكن أن يعاقب على الشروع بعقوبة أخف من الجريمة التامة.",
+        "السطو حالة خاصة من الاحتيال.",
+        "إتلاف الممتلكات جريمة لا تحتاج إلى شكوى."
+      ],
+      "explanation": "الصحيح: يمكن أن يعاقب على الشروع بعقوبة أخف من الجريمة التامة. الأساس القانوني: § 23 Abs. 2 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R04-0168",
+    "section": "r04",
+    "topic": "Versicherungsbetrug und Unterschlagung",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Schläger verletzt sein Opfer leicht, das später an einer unerkannten Vorerkrankung stirbt. Fall 2: Ein Täter hat einen Einbruch begonnen, ist aber an der Alarmanlage gescheitert. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Für eine besondere Folge der Tat haftet der Täter nur, wenn er sie wenigstens fahrlässig verursacht hat.",
+        "Unterlassene Hilfeleistung ist nicht strafbar.",
+        "Der Versuch kann milder bestraft werden als die vollendete Tat.",
+        "Die Schuldfähigkeit beginnt mit 25 Jahren."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Für eine besondere Folge der Tat haftet der Täter nur, wenn er sie wenigstens fahrlässig verursacht hat. Und: Der Versuch kann milder bestraft werden als die vollendete Tat. Rechtsgrundlage: § 18 StGB.",
+      "ref": "§ 18 StGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يجرح معتدٍ ضحيته جرحاً بسيطاً تتوفى لاحقاً بسبب مرض سابق غير معروف. الحالة 2: بدأ الجاني اقتحاماً لكنه فشل بسبب جهاز الإنذار. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "لا يسأل الفاعل عن نتيجة خاصة للجريمة إلا إذا تسبب فيها على الأقل بإهمال.",
+        "عدم تقديم المساعدة لا يعاقب عليه.",
+        "يمكن أن يعاقب على الشروع بعقوبة أخف من الجريمة التامة.",
+        "المسؤولية الجنائية تبدأ من سن 25 عاماً."
+      ],
+      "explanation": "الصحيح عبارتان: لا يسأل الفاعل عن نتيجة خاصة للجريمة إلا إذا تسبب فيها على الأقل بإهمال. وأيضاً: يمكن أن يعاقب على الشروع بعقوبة أخف من الجريمة التامة. الأساس القانوني: § 18 StGB.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R04-0169",
+    "section": "r04",
+    "topic": "Versicherungsbetrug und Unterschlagung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Gericht verhängt gegen einen Ersttäter eine Geldstrafe wegen Körperverletzung. Wie ist die Rechtslage?",
+      "options": [
+        "Eine Einwilligung des Opfers macht jede Tat straflos.",
+        "Jede Straftat setzt einen Vermögensschaden voraus.",
+        "Notwehr ist nur gegen Angriffe auf das Leben erlaubt.",
+        "Die Geldstrafe beträgt mindestens fünf und höchstens dreihundertsechzig Tagessätze."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Die Geldstrafe beträgt mindestens fünf und höchstens dreihundertsechzig Tagessätze. Rechtsgrundlage: § 40 StGB.",
+      "ref": "§ 40 StGB"
+    },
+    "ar": {
+      "q": "تفرض محكمة على مرتكب لأول مرة غرامة مالية بسبب إصابة بدنية. كيف هي الوضعية القانونية؟",
+      "options": [
+        "موافقة المجني عليه تجعل كل فعل بلا عقاب.",
+        "كل جريمة تفترض وجود ضرر مالي.",
+        "الدفاع الشرعي مسموح فقط ضد الاعتداء على الحياة.",
+        "تكون الغرامة المالية خمس حصص يومية على الأقل وثلاثمئة وستين حصة على الأكثر."
+      ],
+      "explanation": "الصحيح: تكون الغرامة المالية خمس حصص يومية على الأقل وثلاثمئة وستين حصة على الأكثر. الأساس القانوني: § 40 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R04-0170",
+    "section": "r04",
+    "topic": "Versicherungsbetrug und Unterschlagung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Verurteilter zahlt seine Geldstrafe nicht und muss deshalb eine Ersatzstrafe verbüßen. Welche Feststellung ist korrekt?",
+      "options": [
+        "Ein Unterlassen ist niemals strafbar.",
+        "Versuchte Straftaten bleiben immer straflos.",
+        "Eine uneinbringliche Geldstrafe wird in Ersatzfreiheitsstrafe umgewandelt.",
+        "Fahrlässiges Handeln ist grundsätzlich nicht strafbar."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Eine uneinbringliche Geldstrafe wird in Ersatzfreiheitsstrafe umgewandelt. Rechtsgrundlage: § 43 StGB.",
+      "ref": "§ 43 StGB"
+    },
+    "ar": {
+      "q": "لا يسدد محكوم عليه غرامته المالية ولذلك يجب أن يقضي عقوبة بديلة. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "الامتناع عن الفعل لا يعاقب عليه أبداً.",
+        "الشروع في الجريمة يبقى دائماً بلا عقاب.",
+        "الغرامة المالية غير القابلة للتحصيل تُحول إلى حرية بديلة.",
+        "الفعل بالإهمال لا يعاقب عليه قانوناً."
+      ],
+      "explanation": "الصحيح: الغرامة المالية غير القابلة للتحصيل تُحول إلى حرية بديلة. الأساس القانوني: § 43 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R04-0171",
+    "section": "r04",
+    "topic": "Versicherungsbetrug und Unterschlagung",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Gericht verhängt gegen einen Ersttäter eine Geldstrafe wegen Körperverletzung. Fall 2: Ein Verurteilter zahlt seine Geldstrafe nicht und muss deshalb eine Ersatzstrafe verbüßen. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Der Rücktritt vom Versuch istausgeschlossen.",
+        "Die Geldstrafe beträgt mindestens fünf und höchstens dreihundertsechzig Tagessätze.",
+        "Täterschaft und Teilnahme sind rechtlich gleich.",
+        "Eine uneinbringliche Geldstrafe wird in Ersatzfreiheitsstrafe umgewandelt."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Die Geldstrafe beträgt mindestens fünf und höchstens dreihundertsechzig Tagessätze. Und: Eine uneinbringliche Geldstrafe wird in Ersatzfreiheitsstrafe umgewandelt. Rechtsgrundlage: § 40 StGB.",
+      "ref": "§ 40 StGB"
+    },
+    "ar": {
+      "q": "الحالة 1: تفرض محكمة على مرتكب لأول مرة غرامة مالية بسبب إصابة بدنية. الحالة 2: لا يسدد محكوم عليه غرامته المالية ولذلك يجب أن يقضي عقوبة بديلة. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "العدول عن الشروع مستبعد.",
+        "تكون الغرامة المالية خمس حصص يومية على الأقل وثلاثمئة وستين حصة على الأكثر.",
+        "الفاعل الأصلي والشريك متساويان قانوناً.",
+        "الغرامة المالية غير القابلة للتحصيل تُحول إلى حرية بديلة."
+      ],
+      "explanation": "الصحيح عبارتان: تكون الغرامة المالية خمس حصص يومية على الأقل وثلاثمئة وستين حصة على الأكثر. وأيضاً: الغرامة المالية غير القابلة للتحصيل تُحول إلى حرية بديلة. الأساس القانوني: § 40 StGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R04-0172",
+    "section": "r04",
+    "topic": "Bewährung und Maßregeln",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Angeklagter ist zu acht Monaten Freiheitsstrafe verurteilt, und das Gericht prüft eine Aussetzung. Welche Aussage ist richtig?",
+      "options": [
+        "Bei einer Freiheitsstrafe bis zu einem Jahr kann die Vollstreckung zur Bewährung ausgesetzt werden.",
+        "Die Notwehr darf niemals das Leben des Angreifers gefährden.",
+        "Ein Verbotsirrtum ist immer unbeachtlich.",
+        "Die Körperverletzung ist ein reines Antragsdelikt."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Bei einer Freiheitsstrafe bis zu einem Jahr kann die Vollstreckung zur Bewährung ausgesetzt werden. Rechtsgrundlage: § 56 StGB.",
+      "ref": "§ 56 StGB"
+    },
+    "ar": {
+      "q": "يُحكم على متهم بثمانية أشهر سجن وتدرس المحكمة تعليق التنفيذ. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "في حالة السجن حتى سنة واحدة يمكن تعليق التنفيذ مع الاختبار.",
+        "الدفاع الشرعي لا يجوز أن يهدد حياة المعتدي أبداً.",
+        "الغلط في حظر الفعل لا يُعتد به دائماً.",
+        "الإيذاء الجسدي هو جريمة طلب فقط."
+      ],
+      "explanation": "الصحيح: في حالة السجن حتى سنة واحدة يمكن تعليق التنفيذ مع الاختبار. الأساس القانوني: § 56 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R04-0173",
+    "section": "r04",
+    "topic": "Bewährung und Maßregeln",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Fahrer verursacht unter Alkoholeinfluss einen Unfall mit Personenschaden. Was gilt in dieser Situation?",
+      "options": [
+        "Diebstahl setzt die Wegnahme einer unbeweglichen Sache voraus.",
+        "Raub ist ein Sonderfall des Betrugs.",
+        "Die Sachbeschädigung ist ein Offizialdelikt ohne Strafantrag.",
+        "Begeht jemand eine Straftat beim Führen eines Kraftfahrzeugs, kann ihm die Fahrerlaubnis entzogen werden."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Begeht jemand eine Straftat beim Führen eines Kraftfahrzeugs, kann ihm die Fahrerlaubnis entzogen werden. Rechtsgrundlage: § 69 StGB.",
+      "ref": "§ 69 StGB"
+    },
+    "ar": {
+      "q": "يتسبب سائق تحت تأثير الكحول في حادث مع إصابات. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "السرقة تفترض أخذ شيء غير منقول.",
+        "السطو حالة خاصة من الاحتيال.",
+        "إتلاف الممتلكات جريمة لا تحتاج إلى شكوى.",
+        "إذا ارتكب شخص جريمة أثناء قيادة مركبة يمكن سحب رخصة القيادة منه."
+      ],
+      "explanation": "الصحيح: إذا ارتكب شخص جريمة أثناء قيادة مركبة يمكن سحب رخصة القيادة منه. الأساس القانوني: § 69 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R04-0174",
+    "section": "r04",
+    "topic": "Bewährung und Maßregeln",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Angeklagter ist zu acht Monaten Freiheitsstrafe verurteilt, und das Gericht prüft eine … Fall 2: Ein Fahrer verursacht unter Alkoholeinfluss einen Unfall mit Personenschaden. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Begeht jemand eine Straftat beim Führen eines Kraftfahrzeugs, kann ihm die Fahrerlaubnis entzogen werden.",
+        "Unterlassene Hilfeleistung ist nicht strafbar.",
+        "Bei einer Freiheitsstrafe bis zu einem Jahr kann die Vollstreckung zur Bewährung ausgesetzt werden.",
+        "Die Schuldfähigkeit beginnt mit 25 Jahren."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Bei einer Freiheitsstrafe bis zu einem Jahr kann die Vollstreckung zur Bewährung ausgesetzt werden. Und: Begeht jemand eine Straftat beim Führen eines Kraftfahrzeugs, kann ihm die Fahrerlaubnis entzogen werden. Rechtsgrundlage: § 56 StGB.",
+      "ref": "§ 56 StGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يُحكم على متهم بثمانية أشهر سجن وتدرس المحكمة تعليق التنفيذ. الحالة 2: يتسبب سائق تحت تأثير الكحول في حادث مع إصابات. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "إذا ارتكب شخص جريمة أثناء قيادة مركبة يمكن سحب رخصة القيادة منه.",
+        "عدم تقديم المساعدة لا يعاقب عليه.",
+        "في حالة السجن حتى سنة واحدة يمكن تعليق التنفيذ مع الاختبار.",
+        "المسؤولية الجنائية تبدأ من سن 25 عاماً."
+      ],
+      "explanation": "الصحيح عبارتان: في حالة السجن حتى سنة واحدة يمكن تعليق التنفيذ مع الاختبار. وأيضاً: إذا ارتكب شخص جريمة أثناء قيادة مركبة يمكن سحب رخصة القيادة منه. الأساس القانوني: § 56 StGB.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R04-0175",
+    "section": "r04",
+    "topic": "Bewährung und Maßregeln",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Betrüger hat von seinem Opfer 20000 Euro erlangt, die ihm nun entzogen werden sollen. Wie ist die Rechtslage?",
+      "options": [
+        "Eine Einwilligung des Opfers macht jede Tat straflos.",
+        "Gegenstände, die durch eine Straftat erlangt wurden, können eingezogen werden.",
+        "Jede Straftat setzt einen Vermögensschaden voraus.",
+        "Notwehr ist nur gegen Angriffe auf das Leben erlaubt."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Gegenstände, die durch eine Straftat erlangt wurden, können eingezogen werden. Rechtsgrundlage: § 73 StGB.",
+      "ref": "§ 73 StGB"
+    },
+    "ar": {
+      "q": "حصل محتال من ضحيته على 20000 يورو ويراد الآن مصادرتها. كيف هي الوضعية القانونية؟",
+      "options": [
+        "موافقة المجني عليه تجعل كل فعل بلا عقاب.",
+        "الأشياء التي تم الحصول عليها بجريمة يمكن مصادرتها.",
+        "كل جريمة تفترض وجود ضرر مالي.",
+        "الدفاع الشرعي مسموح فقط ضد الاعتداء على الحياة."
+      ],
+      "explanation": "الصحيح: الأشياء التي تم الحصول عليها بجريمة يمكن مصادرتها. الأساس القانوني: § 73 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R04-0176",
+    "section": "r04",
+    "topic": "Bewährung und Maßregeln",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Zwei Männer verabreden einen Einbruch, doch einer sagt vor der Tat endgültig ab und verhindert sie. Welche Feststellung ist korrekt?",
+      "options": [
+        "Wer sich freiwillig von der Verabredung einer Straftat zurückzieht und die Tat verhindert, wird nicht bestraft.",
+        "Ein Unterlassen ist niemals strafbar.",
+        "Versuchte Straftaten bleiben immer straflos.",
+        "Fahrlässiges Handeln ist grundsätzlich nicht strafbar."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Wer sich freiwillig von der Verabredung einer Straftat zurückzieht und die Tat verhindert, wird nicht bestraft. Rechtsgrundlage: § 31 StGB.",
+      "ref": "§ 31 StGB"
+    },
+    "ar": {
+      "q": "يتفق رجلان على اقتحام لكن أحدهما ينسحب نهائياً قبل الفعل ويمنعه. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "من يعدل طوعاً عن الاتفاق على جريمة ويمنع وقوعها لا يعاقب.",
+        "الامتناع عن الفعل لا يعاقب عليه أبداً.",
+        "الشروع في الجريمة يبقى دائماً بلا عقاب.",
+        "الفعل بالإهمال لا يعاقب عليه قانوناً."
+      ],
+      "explanation": "الصحيح: من يعدل طوعاً عن الاتفاق على جريمة ويمنع وقوعها لا يعاقب. الأساس القانوني: § 31 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R04-0177",
+    "section": "r04",
+    "topic": "Bewährung und Maßregeln",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Betrüger hat von seinem Opfer 20000 Euro erlangt, die ihm nun entzogen werden sollen. Fall 2: Zwei Männer verabreden einen Einbruch, doch einer sagt vor der Tat endgültig ab und verhindert sie. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Der Rücktritt vom Versuch istausgeschlossen.",
+        "Wer sich freiwillig von der Verabredung einer Straftat zurückzieht und die Tat verhindert, wird nicht bestraft.",
+        "Täterschaft und Teilnahme sind rechtlich gleich.",
+        "Gegenstände, die durch eine Straftat erlangt wurden, können eingezogen werden."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Gegenstände, die durch eine Straftat erlangt wurden, können eingezogen werden. Und: Wer sich freiwillig von der Verabredung einer Straftat zurückzieht und die Tat verhindert, wird nicht bestraft. Rechtsgrundlage: § 73 StGB.",
+      "ref": "§ 73 StGB"
+    },
+    "ar": {
+      "q": "الحالة 1: حصل محتال من ضحيته على 20000 يورو ويراد الآن مصادرتها. الحالة 2: يتفق رجلان على اقتحام لكن أحدهما ينسحب نهائياً قبل الفعل ويمنعه. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "العدول عن الشروع مستبعد.",
+        "من يعدل طوعاً عن الاتفاق على جريمة ويمنع وقوعها لا يعاقب.",
+        "الفاعل الأصلي والشريك متساويان قانوناً.",
+        "الأشياء التي تم الحصول عليها بجريمة يمكن مصادرتها."
+      ],
+      "explanation": "الصحيح عبارتان: الأشياء التي تم الحصول عليها بجريمة يمكن مصادرتها. وأيضاً: من يعدل طوعاً عن الاتفاق على جريمة ويمنع وقوعها لا يعاقب. الأساس القانوني: § 73 StGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R04-0178",
+    "section": "r04",
+    "topic": "Bewährung und Maßregeln",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Sind mehrere an einer Tat beteiligt, wird nicht bestraft, wer freiwillig die Vollendung verhindert. Welche Aussage ist richtig?",
+      "options": [
+        "Die Notwehr darf niemals das Leben des Angreifers gefährden.",
+        "Ein Verbotsirrtum ist immer unbeachtlich.",
+        "Sind mehrere an einer Tat beteiligt, wird nicht bestraft, wer freiwillig die Vollendung verhindert.",
+        "Die Körperverletzung ist ein reines Antragsdelikt."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Sind mehrere an einer Tat beteiligt, wird nicht bestraft, wer freiwillig die Vollendung verhindert. Rechtsgrundlage: § 24 Abs. 2 StGB.",
+      "ref": "§ 24 Abs. 2 StGB"
+    },
+    "ar": {
+      "q": "إذا اشترك عدة أشخاص في فعل لا يعاقب من يمنع إتمامه طوعاً. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "الدفاع الشرعي لا يجوز أن يهدد حياة المعتدي أبداً.",
+        "الغلط في حظر الفعل لا يُعتد به دائماً.",
+        "إذا اشترك عدة أشخاص في فعل لا يعاقب من يمنع إتمامه طوعاً.",
+        "الإيذاء الجسدي هو جريمة طلب فقط."
+      ],
+      "explanation": "الصحيح: إذا اشترك عدة أشخاص في فعل لا يعاقب من يمنع إتمامه طوعاً. الأساس القانوني: § 24 Abs. 2 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R04-0179",
+    "section": "r04",
+    "topic": "Bewährung und Maßregeln",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Opfer verliert nach einem Messerangriff dauerhaft das Augenlicht auf einem Auge. Was gilt in dieser Situation?",
+      "options": [
+        "Diebstahl setzt die Wegnahme einer unbeweglichen Sache voraus.",
+        "Eine schwere Körperverletzung liegt bei dauernden Folgen wie dem Verlust des Sehvermögens vor.",
+        "Raub ist ein Sonderfall des Betrugs.",
+        "Die Sachbeschädigung ist ein Offizialdelikt ohne Strafantrag."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Eine schwere Körperverletzung liegt bei dauernden Folgen wie dem Verlust des Sehvermögens vor. Rechtsgrundlage: § 226 StGB.",
+      "ref": "§ 226 StGB"
+    },
+    "ar": {
+      "q": "تفقد ضحية بعد هجوم بسكين البصر في إحدى عينيها بشكل دائم. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "السرقة تفترض أخذ شيء غير منقول.",
+        "الإيذاء الجسيم موجود عند حدوث عواقب دائمة كفقدان البصر.",
+        "السطو حالة خاصة من الاحتيال.",
+        "إتلاف الممتلكات جريمة لا تحتاج إلى شكوى."
+      ],
+      "explanation": "الصحيح: الإيذاء الجسيم موجود عند حدوث عواقب دائمة كفقدان البصر. الأساس القانوني: § 226 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R04-0180",
+    "section": "r04",
+    "topic": "Bewährung und Maßregeln",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Sind mehrere an einer Tat beteiligt, wird nicht bestraft, wer freiwillig die Vollendung verhindert. Fall 2: Opfer verliert nach einem Messerangriff dauerhaft das Augenlicht auf einem Auge. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Sind mehrere an einer Tat beteiligt, wird nicht bestraft, wer freiwillig die Vollendung verhindert.",
+        "Unterlassene Hilfeleistung ist nicht strafbar.",
+        "Eine schwere Körperverletzung liegt bei dauernden Folgen wie dem Verlust des Sehvermögens vor.",
+        "Die Schuldfähigkeit beginnt mit 25 Jahren."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Sind mehrere an einer Tat beteiligt, wird nicht bestraft, wer freiwillig die Vollendung verhindert. Und: Eine schwere Körperverletzung liegt bei dauernden Folgen wie dem Verlust des Sehvermögens vor. Rechtsgrundlage: § 24 Abs. 2 StGB.",
+      "ref": "§ 24 Abs. 2 StGB"
+    },
+    "ar": {
+      "q": "الحالة 1: إذا اشترك عدة أشخاص في فعل لا يعاقب من يمنع إتمامه طوعاً. الحالة 2: تفقد ضحية بعد هجوم بسكين البصر في إحدى عينيها بشكل دائم. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "إذا اشترك عدة أشخاص في فعل لا يعاقب من يمنع إتمامه طوعاً.",
+        "عدم تقديم المساعدة لا يعاقب عليه.",
+        "الإيذاء الجسيم موجود عند حدوث عواقب دائمة كفقدان البصر.",
+        "المسؤولية الجنائية تبدأ من سن 25 عاماً."
+      ],
+      "explanation": "الصحيح عبارتان: إذا اشترك عدة أشخاص في فعل لا يعاقب من يمنع إتمامه طوعاً. وأيضاً: الإيذاء الجسيم موجود عند حدوث عواقب دائمة كفقدان البصر. الأساس القانوني: § 24 Abs. 2 StGB.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R04-0181",
+    "section": "r04",
+    "topic": "Bewährung und Maßregeln",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Bei einer Massenschlägerei vor einer Bar wird ein Unbeteiligter schwer verletzt. Wie ist die Rechtslage?",
+      "options": [
+        "Eine Einwilligung des Opfers macht jede Tat straflos.",
+        "Jede Straftat setzt einen Vermögensschaden voraus.",
+        "Notwehr ist nur gegen Angriffe auf das Leben erlaubt.",
+        "Wer sich an einer Schlägerei beteiligt, wird wegen bloßer Beteiligung bestraft, wenn eine schwere Folge eintritt."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Wer sich an einer Schlägerei beteiligt, wird wegen bloßer Beteiligung bestraft, wenn eine schwere Folge eintritt. Rechtsgrundlage: § 231 StGB.",
+      "ref": "§ 231 StGB"
+    },
+    "ar": {
+      "q": "في عراك جماعي أمام حانة يُصاب شخص غير معني بجروح خطيرة. كيف هي الوضعية القانونية؟",
+      "options": [
+        "موافقة المجني عليه تجعل كل فعل بلا عقاب.",
+        "كل جريمة تفترض وجود ضرر مالي.",
+        "الدفاع الشرعي مسموح فقط ضد الاعتداء على الحياة.",
+        "يعاقب من يشارك في عراك لمجرد المشاركة فيه إذا ترتبت نتيجة جسيمة."
+      ],
+      "explanation": "الصحيح: يعاقب من يشارك في عراك لمجرد المشاركة فيه إذا ترتبت نتيجة جسيمة. الأساس القانوني: § 231 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R04-0182",
+    "section": "r04",
+    "topic": "Bewährung und Maßregeln",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Täter entführt einen Geschäftsmann und verlangt von dessen Familie eine Million. Welche Feststellung ist korrekt?",
+      "options": [
+        "Ein Unterlassen ist niemals strafbar.",
+        "Versuchte Straftaten bleiben immer straflos.",
+        "Erpresserischer Menschenraub setzt voraus, dass der Täter einen Menschen bemächtigt, um einen Dritten zu erpressen.",
+        "Fahrlässiges Handeln ist grundsätzlich nicht strafbar."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Erpresserischer Menschenraub setzt voraus, dass der Täter einen Menschen bemächtigt, um einen Dritten zu erpressen. Rechtsgrundlage: § 239a StGB.",
+      "ref": "§ 239a StGB"
+    },
+    "ar": {
+      "q": "يخطف فاعل رجل أعمال ويطلب من عائلته مليوناً. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "الامتناع عن الفعل لا يعاقب عليه أبداً.",
+        "الشروع في الجريمة يبقى دائماً بلا عقاب.",
+        "اختطاف الإنسان للابتزاز يفترض استيلاء الفاعل على إنسان لابتزاز طرف ثالث.",
+        "الفعل بالإهمال لا يعاقب عليه قانوناً."
+      ],
+      "explanation": "الصحيح: اختطاف الإنسان للابتزاز يفترض استيلاء الفاعل على إنسان لابتزاز طرف ثالث. الأساس القانوني: § 239a StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R04-0183",
+    "section": "r04",
+    "topic": "Bewährung und Maßregeln",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Bei einer Massenschlägerei vor einer Bar wird ein Unbeteiligter schwer verletzt. Fall 2: Ein Täter entführt einen Geschäftsmann und verlangt von dessen Familie eine Million. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Der Rücktritt vom Versuch istausgeschlossen.",
+        "Wer sich an einer Schlägerei beteiligt, wird wegen bloßer Beteiligung bestraft, wenn eine schwere Folge eintritt.",
+        "Täterschaft und Teilnahme sind rechtlich gleich.",
+        "Erpresserischer Menschenraub setzt voraus, dass der Täter einen Menschen bemächtigt, um einen Dritten zu erpressen."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Wer sich an einer Schlägerei beteiligt, wird wegen bloßer Beteiligung bestraft, wenn eine schwere Folge eintritt. Und: Erpresserischer Menschenraub setzt voraus, dass der Täter einen Menschen bemächtigt, um einen Dritten zu erpressen. Rechtsgrundlage: § 231 StGB.",
+      "ref": "§ 231 StGB"
+    },
+    "ar": {
+      "q": "الحالة 1: في عراك جماعي أمام حانة يُصاب شخص غير معني بجروح خطيرة. الحالة 2: يخطف فاعل رجل أعمال ويطلب من عائلته مليوناً. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "العدول عن الشروع مستبعد.",
+        "يعاقب من يشارك في عراك لمجرد المشاركة فيه إذا ترتبت نتيجة جسيمة.",
+        "الفاعل الأصلي والشريك متساويان قانوناً.",
+        "اختطاف الإنسان للابتزاز يفترض استيلاء الفاعل على إنسان لابتزاز طرف ثالث."
+      ],
+      "explanation": "الصحيح عبارتان: يعاقب من يشارك في عراك لمجرد المشاركة فيه إذا ترتبت نتيجة جسيمة. وأيضاً: اختطاف الإنسان للابتزاز يفترض استيلاء الفاعل على إنسان لابتزاز طرف ثالث. الأساس القانوني: § 231 StGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R04-0184",
+    "section": "r04",
+    "topic": "Bewährung und Maßregeln",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Dieb wird beim Verlassen des Ladens festgehalten und schlägt den Detektiv nieder, um zu entkommen. Welche Aussage ist richtig?",
+      "options": [
+        "Räuberischer Diebstahl liegt vor, wenn der Täter auf frischer Tat betroffen wird und Gewalt anwendet, um die Beute zu sichern.",
+        "Die Notwehr darf niemals das Leben des Angreifers gefährden.",
+        "Ein Verbotsirrtum ist immer unbeachtlich.",
+        "Die Körperverletzung ist ein reines Antragsdelikt."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Räuberischer Diebstahl liegt vor, wenn der Täter auf frischer Tat betroffen wird und Gewalt anwendet, um die Beute zu sichern. Rechtsgrundlage: § 252 StGB.",
+      "ref": "§ 252 StGB"
+    },
+    "ar": {
+      "q": "يُمسك سارق عند خروجه من المتجر فيضرب المحقق ليهرب. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "السرقة المسلحة موجودة إذا ضُبط الفاعل في الجريمة واستخدم القوة لتأمين الغنيمة.",
+        "الدفاع الشرعي لا يجوز أن يهدد حياة المعتدي أبداً.",
+        "الغلط في حظر الفعل لا يُعتد به دائماً.",
+        "الإيذاء الجسدي هو جريمة طلب فقط."
+      ],
+      "explanation": "الصحيح: السرقة المسلحة موجودة إذا ضُبط الفاعل في الجريمة واستخدم القوة لتأمين الغنيمة. الأساس القانوني: § 252 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R04-0185",
+    "section": "r04",
+    "topic": "Bewährung und Maßregeln",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Täter manipuliert einen Geldautomaten mit fremden Kartendaten und hebt Bargeld ab. Was gilt in dieser Situation?",
+      "options": [
+        "Diebstahl setzt die Wegnahme einer unbeweglichen Sache voraus.",
+        "Raub ist ein Sonderfall des Betrugs.",
+        "Die Sachbeschädigung ist ein Offizialdelikt ohne Strafantrag.",
+        "Computerbetrug begeht, wer durch unrichtige Verwendung von Daten einen Vermögensvorteil erlangt."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Computerbetrug begeht, wer durch unrichtige Verwendung von Daten einen Vermögensvorteil erlangt. Rechtsgrundlage: § 263a StGB.",
+      "ref": "§ 263a StGB"
+    },
+    "ar": {
+      "q": "يتلاعب فاعل بجهاز صراف آلي ببيانات بطاقة الغير ويسحب نقداً. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "السرقة تفترض أخذ شيء غير منقول.",
+        "السطو حالة خاصة من الاحتيال.",
+        "إتلاف الممتلكات جريمة لا تحتاج إلى شكوى.",
+        "الاحتيال الحاسوبي يرتكب من يحصل على منفعة مالية باستخدام غير صحيح للبيانات."
+      ],
+      "explanation": "الصحيح: الاحتيال الحاسوبي يرتكب من يحصل على منفعة مالية باستخدام غير صحيح للبيانات. الأساس القانوني: § 263a StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R04-0186",
+    "section": "r04",
+    "topic": "Bewährung und Maßregeln",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Dieb wird beim Verlassen des Ladens festgehalten und schlägt den Detektiv nieder, um zu … Fall 2: Ein Täter manipuliert einen Geldautomaten mit fremden Kartendaten und hebt Bargeld ab. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Computerbetrug begeht, wer durch unrichtige Verwendung von Daten einen Vermögensvorteil erlangt.",
+        "Unterlassene Hilfeleistung ist nicht strafbar.",
+        "Räuberischer Diebstahl liegt vor, wenn der Täter auf frischer Tat betroffen wird und Gewalt anwendet, um die Beute zu sichern.",
+        "Die Schuldfähigkeit beginnt mit 25 Jahren."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Räuberischer Diebstahl liegt vor, wenn der Täter auf frischer Tat betroffen wird und Gewalt anwendet, um die Beute zu sichern. Und: Computerbetrug begeht, wer durch unrichtige Verwendung von Daten einen Vermögensvorteil erlangt. Rechtsgrundlage: § 252 StGB.",
+      "ref": "§ 252 StGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يُمسك سارق عند خروجه من المتجر فيضرب المحقق ليهرب. الحالة 2: يتلاعب فاعل بجهاز صراف آلي ببيانات بطاقة الغير ويسحب نقداً. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "الاحتيال الحاسوبي يرتكب من يحصل على منفعة مالية باستخدام غير صحيح للبيانات.",
+        "عدم تقديم المساعدة لا يعاقب عليه.",
+        "السرقة المسلحة موجودة إذا ضُبط الفاعل في الجريمة واستخدم القوة لتأمين الغنيمة.",
+        "المسؤولية الجنائية تبدأ من سن 25 عاماً."
+      ],
+      "explanation": "الصحيح عبارتان: السرقة المسلحة موجودة إذا ضُبط الفاعل في الجريمة واستخدم القوة لتأمين الغنيمة. وأيضاً: الاحتيال الحاسوبي يرتكب من يحصل على منفعة مالية باستخدام غير صحيح للبيانات. الأساس القانوني: § 252 StGB.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R04-0187",
+    "section": "r04",
+    "topic": "Bewährung und Maßregeln",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Mann begeht im Zustand einer krankhaften Störung eine Brandstiftung und ist schuldunfähig. Wie ist die Rechtslage?",
+      "options": [
+        "Eine Einwilligung des Opfers macht jede Tat straflos.",
+        "Bei Schuldunfähigkeit kann das Gericht die Unterbringung in einem psychiatrischen Krankenhaus anordnen.",
+        "Jede Straftat setzt einen Vermögensschaden voraus.",
+        "Notwehr ist nur gegen Angriffe auf das Leben erlaubt."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Bei Schuldunfähigkeit kann das Gericht die Unterbringung in einem psychiatrischen Krankenhaus anordnen. Rechtsgrundlage: § 63 StGB.",
+      "ref": "§ 63 StGB"
+    },
+    "ar": {
+      "q": "يرتكب رجل في حالة اضطراب مرضي جريمة حريق ويكون غير مسؤول جنائياً. كيف هي الوضعية القانونية؟",
+      "options": [
+        "موافقة المجني عليه تجعل كل فعل بلا عقاب.",
+        "عند انعدام المسؤولية يمكن للمحكمة أن تأمر بالإيداع في مستشفى للأمراض النفسية.",
+        "كل جريمة تفترض وجود ضرر مالي.",
+        "الدفاع الشرعي مسموح فقط ضد الاعتداء على الحياة."
+      ],
+      "explanation": "الصحيح: عند انعدام المسؤولية يمكن للمحكمة أن تأمر بالإيداع في مستشفى للأمراض النفسية. الأساس القانوني: § 63 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R04-0188",
+    "section": "r04",
+    "topic": "Bewährung und Maßregeln",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Täter zündet ein Sofa an, löscht das Feuer aber selbst, bevor ein Schaden entsteht. Welche Feststellung ist korrekt?",
+      "options": [
+        "Tätige Reue kann Straffreiheit bewirken, wenn der Täter den Brand vor einem schweren Schaden löscht.",
+        "Ein Unterlassen ist niemals strafbar.",
+        "Versuchte Straftaten bleiben immer straflos.",
+        "Fahrlässiges Handeln ist grundsätzlich nicht strafbar."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Tätige Reue kann Straffreiheit bewirken, wenn der Täter den Brand vor einem schweren Schaden löscht. Rechtsgrundlage: § 306e StGB.",
+      "ref": "§ 306e StGB"
+    },
+    "ar": {
+      "q": "يشعل فاعل النار في أريكة لكنه يطفئها بنفسه قبل حدوث Schäden. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "التوبة الفعلية können تؤدي إلى الإعفاء من العقاب إذا أطفأ الفاعل الحريق قبل حدوث ضرر جسيم.",
+        "الامتناع عن الفعل لا يعاقب عليه أبداً.",
+        "الشروع في الجريمة يبقى دائماً بلا عقاب.",
+        "الفعل بالإهمال لا يعاقب عليه قانوناً."
+      ],
+      "explanation": "الصحيح: التوبة الفعلية können تؤدي إلى الإعفاء من العقاب إذا أطفأ الفاعل الحريق قبل حدوث ضرر جسيم. الأساس القانوني: § 306e StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R04-0189",
+    "section": "r04",
+    "topic": "Bewährung und Maßregeln",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Mann begeht im Zustand einer krankhaften Störung eine Brandstiftung und ist schuldunfähig. Fall 2: Ein Täter zündet ein Sofa an, löscht das Feuer aber selbst, bevor ein Schaden entsteht. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Der Rücktritt vom Versuch istausgeschlossen.",
+        "Tätige Reue kann Straffreiheit bewirken, wenn der Täter den Brand vor einem schweren Schaden löscht.",
+        "Täterschaft und Teilnahme sind rechtlich gleich.",
+        "Bei Schuldunfähigkeit kann das Gericht die Unterbringung in einem psychiatrischen Krankenhaus anordnen."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Bei Schuldunfähigkeit kann das Gericht die Unterbringung in einem psychiatrischen Krankenhaus anordnen. Und: Tätige Reue kann Straffreiheit bewirken, wenn der Täter den Brand vor einem schweren Schaden löscht. Rechtsgrundlage: § 63 StGB.",
+      "ref": "§ 63 StGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يرتكب رجل في حالة اضطراب مرضي جريمة حريق ويكون غير مسؤول جنائياً. الحالة 2: يشعل فاعل النار في أريكة لكنه يطفئها بنفسه قبل حدوث Schäden. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "العدول عن الشروع مستبعد.",
+        "التوبة الفعلية können تؤدي إلى الإعفاء من العقاب إذا أطفأ الفاعل الحريق قبل حدوث ضرر جسيم.",
+        "الفاعل الأصلي والشريك متساويان قانوناً.",
+        "عند انعدام المسؤولية يمكن للمحكمة أن تأمر بالإيداع في مستشفى للأمراض النفسية."
+      ],
+      "explanation": "الصحيح عبارتان: عند انعدام المسؤولية يمكن للمحكمة أن تأمر بالإيداع في مستشفى للأمراض النفسية. وأيضاً: التوبة الفعلية können تؤدي إلى الإعفاء من العقاب إذا أطفأ الفاعل الحريق قبل حدوث ضرر جسيم. الأساس القانوني: § 63 StGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
   }
 ]

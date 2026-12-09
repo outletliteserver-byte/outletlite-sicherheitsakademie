@@ -6,13 +6,13 @@ Zwei Mitarbeiter streiten über die Schichtplanung. :: يتنازع موظفان
 @Grundlagen des Konflikts|2|DGUV Vorschrift 23
 Ein Kunde fühlt sich ungerecht behandelt. :: يشعر عميل أنه عومل بظلم. :: Beziehungskonflikte entstehen aus verletzten Gefühlen und mangelndem Vertrauen. :: نزاعات العلاقة تنشأ من مشاعر مجروحة وانعدام الثقة.
 @Grundlagen des Konflikts|2|DGUV Vorschrift 23
-Ein Konflikt schwelt über Wochen. :: نزاع يرقد أسابيع. :: Unbearbeitete Konflikte können sich verschärfen und die Sicherheit beeinträchtigen. :: النزاعات غير المعالجة يمكن أن تتفاقم وتضر بالأمن.
+Ein Konflikt schwelt über Wochen. :: يوجد نزاع مستمر منذ أسابيع بين زملاء في الموقع. :: Unbearbeitete Konflikte können sich verschärfen und die Sicherheit beeinträchtigen. :: النزاعات غير المعالجة يمكن أن تتفاقم وتضر بالأمن.
 @Grundlagen des Konflikts|2|DGUV Vorschrift 23
 Ein Wachmann wird provoziert. :: يُستفز حارس. :: Provokationen sollen nicht mit Gegenaggression beantwortet werden. :: لا يجوز الرد على الاستفزازات بعدوانية مضادة.
 @Grundlagen des Konflikts|3|DGUV Vorschrift 23
 Ein Konflikt eskaliert zunehmend. :: يتصاعد نزاع تدريجياً. :: Eskalationsstufen reichen von Verhärtung über Drohungen bis zur offenen Gewalt. :: مراحل التصعيد تمتد من التصلب عبر التهديد إلى العنف المفتوح.
 @Kommunikation|1|DGUV Vorschrift 23
-Ein Besucher ist aufgebracht. :: زائر منفعل. :: Aktives Zuhören signalisiert Aufmerksamkeit und beruhigt das Gegenüber. :: الاستماع الفعّال يعبر عن الاهتمام ويهدئ الطرف الآخر.
+Ein Besucher ist aufgebracht. :: زائر منفعل يتحدث بصوت مرتفع عند نقطة الدخول. :: Aktives Zuhören signalisiert Aufmerksamkeit und beruhigt das Gegenüber. :: الاستماع الفعّال يعبر عن الاهتمام ويهدئ الطرف الآخر.
 @Kommunikation|1|DGUV Vorschrift 23
 Ein Wachmann will eine Beschwerde aufnehmen. :: يريد حارس تسجيل شكوى. :: Offene Fragen liefern mehr Informationen als geschlossene Fragen. :: الأسئلة المفتوحة تعطي معلومات أكثر من الأسئلة المغلقة.
 @Kommunikation|2|DGUV Vorschrift 23
@@ -44,7 +44,7 @@ Ein Besucher will den Bereich nicht verlassen. :: لا يريد زائر مغا�
 @Deeskalation|2|DGUV Vorschrift 23
 Ein Konflikt droht zu eskalieren. :: نزاع يهدد بالتصعيد. :: Zusätzliche Kräfte sollen frühzeitig angefordert werden. :: يجب طلب قوى إضافية في وقت مبكر.
 @Deeskalation|2|DGUV Vorschrift 23
-Ein Wachmann wird beleidigt. :: يُهان حارس. :: Beleidigungen sollen nicht erwidert werden; sie können angezeigt werden. :: لا يجوز الرد على الإهانات ويمكن تقديم بلاغ بشأنها.
+Ein Wachmann wird beleidigt. :: يتعرض حارس أمن لإهانة لفظية أثناء الخدمة. :: Beleidigungen sollen nicht erwidert werden; sie können angezeigt werden. :: لا يجوز الرد على الإهانات ويمكن تقديم بلاغ بشأنها.
 @Deeskalation|2|DGUV Vorschrift 23
 Ein Besucher beruhigt sich langsam. :: يهدأ زائر تدريجياً. :: Der erfolgreiche Abbau von Spannung soll durch ruhige Gesprächsführung unterstützt werden. :: يجب دعم تخفيف التوتر بحوار هادئ.
 @Deeskalation|3|DGUV Vorschrift 23
@@ -60,7 +60,7 @@ Ein Wachmann soll eine Person festhalten. :: يجب على حارس احتجاز
 @Grenzen und Eigensicherung|1|DGUV Vorschrift 23
 Ein Wachmann will einen Besucher zur Strafe einsperren. :: يريد حارس حبس زائر كعقاب. :: Private Sicherheitskräfte dürfen keine Strafen verhängen. :: لا يجوز لحراس الأمن فرض عقوبات.
 @Grenzen und Eigensicherung|2|DGUV Vorschrift 23
-Ein Konflikt wird gewalttätig. :: يصبح نزاع عنيفاً. :: Eigensicherung hat Vorrang vor der Durchsetzung von Ansprüchen. :: تأمين النفس له أولوية على تنفيذ المطالبات.
+Ein Konflikt wird gewalttätig. :: يتحول نزاع بين شخصين إلى عنف جسدي مفاجئ. :: Eigensicherung hat Vorrang vor der Durchsetzung von Ansprüchen. :: تأمين النفس له أولوية على تنفيذ المطالبات.
 @Grenzen und Eigensicherung|2|DGUV Vorschrift 23
 Ein Sicherheitsmitarbeiter wird von mehreren Personen bedrängt. :: يُحاصر عدة أشخاص موظف أمن. :: Rückzug und Verstärkung sind besser als ein aussichtsloser Kampf. :: الانسحاب وتعزيز القوة أفضل من قتال لا جدوى منه.
 @Grenzen und Eigensicherung|2|DGUV Vorschrift 23
@@ -72,7 +72,7 @@ Ein Wachmann ist allein im Nachtdienst. :: حارس وحيد في وردية ل�
 @Grenzen und Eigensicherung|3|DGUV Vorschrift 23
 Ein Konflikt wird mit einem Messer geführt. :: نزاع بسكين. :: Bei Waffengefahr ist der sofortige Rückzug und die Polizei die richtige Reaktion. :: عند خطر السلاح الانسحاب الفوري والشرطة هو الرد الصحيح.
 @Grenzen und Eigensicherung|2|DGUV Vorschrift 23
-Ein Kollege wird angegriffen. :: يتعرض زميل لاعتداء. :: Nothilfe zugunsten des Kollegen ist zulässig, wenn der Angriff rechtswidrig ist. :: الدفاع عن الزميل جائز إذا كان الاعتداء غير مشروع.
+Ein Kollege wird angegriffen. :: يتعرض زميل لاعتداء جسدي مباشر أثناء المناوبة. :: Nothilfe zugunsten des Kollegen ist zulässig, wenn der Angriff rechtswidrig ist. :: الدفاع عن الزميل جائز إذا كان الاعتداء غير مشروع.
 @Grenzen und Eigensicherung|3|DGUV Vorschrift 23
 Ein Wachmann verfolgt einen flüchtenden Täter in eine dunkle Gasse. :: يطارد حارس فاعلاً في زقاق مظلم. :: Die Verfolgung darf die eigene Sicherheit nicht unverhältnismäßig gefährden. :: لا يجوز أن تعرض المطاردة سلامة الشخص نفسه لخطر غير متناسب.
 @Besondere Personengruppen|2|DGUV Vorschrift 23
@@ -96,7 +96,7 @@ Ein Mitarbeiter ist nach einem Vorfall belastet. :: موظف متأثر بعد �
 @Nachbereitung|2|BGB
 Ein Zeuge beobachtet einen Vorfall. :: يشاهد شاهد حادثاً. :: Zeugenaussagen und Aufzeichnungen werden zur Aufklärung gesichert. :: تُجمع شهادات الشهود والتسجيلات للتوضيح.
 @Nachbereitung|2|BGB
-Ein Wachmann erstattet Anzeige. :: يقدم حارس بلاغاً. :: Eine Strafanzeige kann schriftlich oder online erstattet werden. :: يمكن تقديم البلاغ كتابياً أو عبر الإنترنت.
+Ein Wachmann erstattet Anzeige. :: يقدم حارس أمن بلاغاً عن واقعة اعتداء بعد المناوبة. :: Eine Strafanzeige kann schriftlich oder online erstattet werden. :: يمكن تقديم البلاغ كتابياً أو عبر الإنترنت.
 @Nachbereitung|3|BGB
 Ein Konflikt wiederholt sich mehrfach. :: يتكرر نزاع عدة مرات. :: Ursachen are zu analysieren und Maßnahmen anzupassen. :: يجب تحليل الأسباب وتعديل الإجراءات.
 @Stress und Belastung|2|DGUV Vorschrift 23
@@ -129,3 +129,85 @@ Eine Beschwerde ist berechtigt. :: الشكوى مبررة. :: Eine Entschuldigu
 Ein Beschwerdeführer wird an den Vorgesetzten verwiesen. :: يُحال شاكٍ إلى المسؤول. :: Die Weitergabe erfolgt mit Information und ohne Schuldzuweisung. :: يتم النقل مع الإبلاغ ودون لوم.
 @Beschwerdemanagement|3|DGUV Vorschrift 23
 Ein Beschwerdegespräch wird nicht dokumentiert. :: لا يُوثق حوار شكوى. :: Beschwerden sind nachvollziehbar zu dokumentieren. :: يجب توثيق الشكاوى بشكل قابل للتتبع.
+@Aktives Zuhören|1|DGUV Vorschrift 23
+Ein Besucher beschwert sich an der Rezeption eines Bürogebäudes über lange Wartezeiten. :: يشتكي زائر في استقبال مبنى مكاتب من طول أوقات الانتظار. :: Aktives Zuhören bedeutet, den Sprecher ausreden zu lassen und die Kernaussage in eigenen Worten wiederzugeben. :: الاستماع الفعال يعني ترك المتحدث يكمل كلامه وإعادة صياغة فحوى الرسالة بكلمات خاصة.
+@Aktives Zuhören|2|DGUV Vorschrift 23
+Ein aufgebrachter Gast im Einkaufszentrum spricht schnell und wiederholt seine Forderung mehrfach. :: يتحدث ضيف منفعِل في مركز تسوق بسرعة ويكرر طلبه عدة مرات. :: Durch kurzes Paraphrasieren und Nachfragen zeigt der Wachmann Verständnis und senkt die emotionale Spannung. :: من خلال إعادة الصياغة القصيرة وطرح الأسئلة يظهر الحارس تفهمه ويخفف التوتر العاطفي.
+@Ich-Botschaften|1|DGUV Vorschrift 23
+Ein Mitarbeiter wird bei der Einlasskontrolle eines Stadions von einem Fan laut beschimpft. :: يتعرض موظف عند بوابة دخول ملعب لإهانة بصوت عالٍ من أحد المشجعين. :: Eine Ich-Botschaft beschreibt die eigene Wahrnehmung ohne Vorwurf, zum Beispiel ich fühle mich durch den Ton angegriffen. :: رسالة الأنا تصف الإدراك الشخصي دون لوم, مثل أنا أشعر بأن هذه النبرة موجهة ضدي.
+@Ich-Botschaften|2|DGUV Vorschrift 23
+Bei einer nächtlichen Streife im Krankenhaus kritisiert ein Besucher den Wachmann persönlich. :: أثناء جولة ليلية في مستشفى ينتقد زائر الحارس بشكل شخصي. :: Ich-Botschaften benennen das Verhalten und die Wirkung sachlich und vermeiden den eskalierenden Du-Angriff. :: رسائل الأنا تذكر السلوك وأثره بشكل موضوعي وتتجنب هجوم أنت الذي يزيد التصعيد.
+@Körpersprache und Distanz|1|DGUV Vorschrift 23
+Ein Wachmann steht am Werkstor einem Lieferanten frontal gegenüber und verschränkt die Arme. :: يقف حارس عند بوابة المصنع مقابل سائق توصيل بشكل مواجه وذراعاه متشابكتان. :: Eine offene, seitlich versetzte Körperhaltung mit sichtbaren Händen wirkt weniger bedrohlich als eine frontale Blockade. :: وضعية الجسد المنفتحة والمائلة جانبياً مع ظهور اليدين تبدو أقل تهديداً من المواجهة الأمامية المغلقة.
+@Körpersprache und Distanz|2|DGUV Vorschrift 23
+Im Eingangsbereich eines Museums tritt ein aufgebrachter Besucher bis auf wenige Zentimeter heran. :: في مدخل متحف يقترب زائر غاضب إلى مسافة سنتيمترات قليلة. :: Die persönliche Distanzzone von etwa einer Armlänge sollte gewahrt werden, um Bedrohungsgefühle zu vermeiden. :: يجب الحفاظ على منطقة المسافة الشخصية بنحو طول الذراع لتجنب الشعور بالتهديد.
+@Körpersprache und Distanz|2|DGUV Vorschrift 23
+Bei einer Kontrolle im Parkhaus ballt ein Gast die Fäuste und fixiert den Wachmann mit starrem Blick. :: أثناء فحص في موقف سيارات متعدد الطوابق يشد ضيف قبضتيه ويحدق بالحارس بنظرة جامدة. :: Geballte Fäuste, starre Fixierung und ein vorgestrecktes Kinn sind Warnsignale für eine mögliche körperliche Eskalation. :: القبضات المشدودة والتحديق الجامد وذقن مدفوع للأمام علامات تحذير لاحتمال تصعيد جسدي.
+@Körpersprache und Distanz|3|DGUV Vorschrift 23
+In einem engen Flur einer Flüchtlingsunterkunft will der Wachmann einen Streit zwischen Bewohnern klären. :: في ممر ضيق في مرفق لإيواء اللاجئين يريد الحارس حل نزاع بين سكان. :: Der Wachmann achtet auf einen freien Fluchtweg, bleibt seitlich und hält Abstand, um nicht in die Ecke gedrängt zu werden. :: يحرص الحارس على إبقاء طريق الهروب مفتوحاً ويقف جانبياً ويحافظ على مسافة حتى لا يُدفع إلى الزاوية.
+@Deeskalation bei aggressiven Personen|1|DGUV Vorschrift 23
+Ein wütender Kunde im Baumarkt schlägt mit der flachen Hand auf den Tresen und schreit. :: عميل غاضب في متجر مواد بناء يضرب المنضدة بيده المفتوحة ويصرخ. :: Ruhige, kurze und klare Sätze sowie ein gesenkter Stimmlautstärkepegel helfen, die aggressive Erregung zu dämpfen. :: الجمل الهادئة والقصيرة والواضحة وخفض مستوى الصوت تساعد على تهدئة الانفعال العدواني.
+@Deeskalation bei aggressiven Personen|2|DGUV Vorschrift 23
+Auf einem Stadtfest droht ein stark erregter Besucher mit der Faust, bleibt aber noch auf Abstand. :: في مهرجان مديني يهدد زائر شديد الانفعال بقبضته لكنه ما زال على مسافة. :: Der Wachmann bietet Optionen an, stellt klare Grenzen und vermeidet drohende oder höhnische Gegenreaktionen. :: يقدم الحارس خيارات ويضع حدوداً واضحة ويتجنب ردود الفعل التهديدية أو الساخرة.
+@Deeskalation bei aggressiven Personen|2|§ 32 StGB
+Ein aggressiver Gast im Club greift plötzlich nach dem Hemd des Wachmanns. :: يمسك ضيف عدواني في نادٍ فجأة بقميص الحارس. :: Notwehr ist nur gegen einen gegenwärtigen rechtswidrigen Angriff erlaubt und muss sich auf die erforderliche Abwehr beschränken. :: الدفاع الشرعي مسموح فقط ضد اعتداء غير مشروع قائم ويجب أن يقتصر على الرد الضروري.
+@Deeskalation bei aggressiven Personen|3|§ 227 BGB
+Ein Täter wird nach einem Angriff auf dem Veranstaltungsgelände sofort von Kollegen kontrolliert. :: بعد اعتداء في موقع فعالية يسيطر الزملاء على المعتدي فوراً. :: Nach dem Ende des Angriffs ist weitere Gewalt unzulässig, zulässig bleibt nur eine verhältnismäßige Sicherung bis zur Polizei. :: بعد انتهاء الاعتداء يصبح أي عنف إضافي غير جائز, ولا يجوز سوى تأمين متناسب حتى وصول الشرطة.
+@Umgang mit alkoholisierten Personen|1|DGUV Vorschrift 23
+Ein stark alkoholisierter Besucher schwankt am Eingang einer Diskothek und pöbelt laut. :: زائر شديد السُكر يتمايل عند مدخل ملهى ليلي ويشتم بصوت عالٍ. :: Alkohol senkt Hemmschwellen, deshalb sind einfache klare Anweisungen und eine ruhige Ansprache besonders wichtig. :: الكحول يخفض الحواجز لذلك تكون التعليمات البسيطة الواضحة والمخاطبة الهادئة مهمة بشكل خاص.
+@Umgang mit alkoholisierten Personen|2|§ 1004 BGB
+Ein betrunkener Gast weigert sich trotz mehrfacher Aufforderung, die Hotelbar zu verlassen. :: يرفض ضيف سكران مغادرة بار الفندق رغم الطلب المتكرر. :: Der Hausrechtsinhaber oder sein Beauftragter kann den Aufenthalt beenden und bei Weigerung die Polizei hinzuziehen. :: يحق لصاحب حق المنزل أو من ينوبه إنهاء التواجد وعند الرفض الاستعانة بالشرطة.
+@Umgang mit psychisch auffälligen Personen|2|DGUV Vorschrift 23
+In einer Bahnhofshalle spricht eine psychisch auffällig wirkende Person laut mit sich selbst und wirkt verängstigt. :: في صالة محطة قطار يتحدث شخص يبدو مضطرباً نفسياً بصوت عالٍ مع نفسه ويبدو خائفاً. :: Ruhige Stimme, einfache Sätze, keine plötzlichen Bewegungen und ein sicherer Abstand helfen, die Situation nicht zu verschärfen. :: الصوت الهادئ والجمل البسيطة وعدم القيام بحركات مفاجئة والمسافة الآمنة تساعد على عدم تفاقم الموقف.
+@Umgang mit psychisch auffälligen Personen|3|DGUV Vorschrift 23
+Ein Bewohner einer Einrichtung zeigt akute Verwirrung und droht, sich selbst zu verletzen. :: يُظهر أحد نزلاء منشأة ارتباكاً حاداً ويهدد بإيذاء نفسه. :: Bei Eigengefährdung hat die Eigensicherung Vorrang und es sind sofort Polizei und Rettungsdienst zu alarmieren. :: عند خطر إيذاء النفس تكون سلامة الحارس أولوية ويجب فوراً إبلاغ الشرطة وخدمة الإنقاذ.
+@Eigensicherung und Alarmierung|1|DGUV Vorschrift 23
+Ein Wachmann entdeckt bei einer Nachtrunde im Industriepark eine aufgebrochene Tür und hört Geräusche. :: يكتشف حارس أثناء جولة ليلية في مجمع صناعي باباً مكسوراً ويسمع أصواتاً. :: Bei unklarem Gefahrenlage betritt der Wachmann den Bereich nicht allein, sondern alarmiert die Leitstelle und die Polizei. :: عند وجود موقف خطر غير واضح لا يدخل الحارس المنطقة وحده بل يُبلغ غرفة العمليات والشرطة.
+@Eigensicherung und Alarmierung|2|DGUV Vorschrift 23
+Auf einer Großbaustelle wird ein Sicherheitsmitarbeiter von mehreren Personen eingekreist. :: في موقع بناء كبير يُحاصر عدة أشخاص موظف أمن. :: Eigensicherung hat Vorrang, deshalb sind Rückzug, sichere Position und das Anfordern von Verstärkung die richtigen Maßnahmen. :: سلامة الحارس لها الأولوية, لذلك يكون الانسحاب إلى موضع آمن وطلب التعزيز هو الإجراء الصحيح.
+@Eigensicherung und Alarmierung|2|DGUV Vorschrift 1
+Ein Wachmann wird bei einem Einsatz im Einkaufszentrum leicht verletzt und steht unter Schock. :: يتعرض حارس لإصابة خفيفة أثناء مهمة في مركز تسوق ويكون في حالة صدمة. :: Nach einer Verletzung sind Erste Hilfe, Meldung an die Einsatzleitung und eine ärztliche Abklärung sicherzustellen. :: بعد الإصابة يجب ضمان الإسعافات الأولية وإبلاغ قيادة المهمة والفحص الطبي.
+@Eigensicherung und Alarmierung|3|§ 34a GewO
+Ein Sicherheitsmitarbeiter im Objektschutz erkennt eine akute Bedrohung durch einen bewaffneten Eindringling. :: يلاحظ موظف أمن في حماية منشأة تهديداً مباشراً من متسلل مسلح. :: Der Wachmann wahrt Distanz, bringt sich in Sicherheit, alarmiert unverzüglich die Polizei und beobachtet nur aus sicherer Deckung. :: يحافظ الحارس على المسافة ويؤمن نفسه ويُبلغ الشرطة فوراً ويراقب فقط من غطاء آمن.
+@Stressbewältigung nach Einsätzen|1|DGUV Vorschrift 1
+Ein Wachmann hat nach einer Bedrohungslage im Krankenhaus starkes Zittern und Herzrasen. :: يعاني حارس بعد موقف تهديد في مستشفى من ارتعاش شديد وتسارع ضربات القلب. :: Akute Stressreaktionen sind normale Körperreaktionen und sollten durch Ruhe, Atmung und eine kurze Pause stabilisiert werden. :: ردود فعل التوتر الحادة استجابات جسدية طبيعية ويجب تهدئتها بالهدوء والتنفس وأخذ استراحة قصيرة.
+@Stressbewältigung nach Einsätzen|2|DGUV Vorschrift 1
+Nach einem gewaltsamen Übergriff auf einer Veranstaltung kann ein Mitarbeiter in der Nacht nicht schlafen. :: بعد اعتداء عنيف في فعالية لا يستطيع موظف النوم ليلاً. :: Anhaltende Belastungssymptome sollen zeitnah mit Vorgesetzten besprochen und durch eine psychosoziale Nachsorge begleitet werden. :: يجب مناقشة أعراض الضغط المستمرة بسرعة مع المشرفين ومرافقتها برعاية نفسية اجتماعية لاحقة.
+@Stressbewältigung nach Einsätzen|3|DGUV Vorschrift 1
+Ein Team erlebt im Revierdienst wiederholt aggressive Übergriffe innerhalb kurzer Zeit. :: يتعرض فريق في دورية منطقة لاعتداءات عدوانية متكررة خلال فترة قصيرة. :: Regelmäßige Nachbesprechungen und die Nutzung interner Unterstützungsangebote helfen, Einsatzbelastung zu verarbeiten. :: الاجتماعات الدورية بعد الحوادث واستخدام عروض الدعم الداخلية تساعد على معالجة ضغط المهام.
+@Hausverbot professionell durchsetzen|1|§ 859 BGB
+Ein Hausverbot wurde am Museumseingang ausgesprochen, doch der Besucher drängt erneut hinein. :: صدر منع دخول عند مدخل متحف لكن الزائر يحاول الدخول مجدداً. :: Der berechtigte Besitzer darf verbotene Eigenmacht durch angemessene Selbsthilfe abwehren. :: يحق للمالك المخول صد الاعتداء على الحيازة غير المشروع بوسائل مساعدة ذاتية مناسبة.
+@Hausverbot professionell durchsetzen|2|§ 1004 BGB
+Ein abgewiesener Gast versucht im Hotel immer wieder den Empfangsbereich zu betreten. :: يحاول ضيف مرفوض الدخول مراراً إلى منطقة الاستقبال في فندق. :: Das Hausrecht begründet einen Beseitigungs- und Unterlassungsanspruch gegen den unbefugten Aufenthalt. :: يمنح حق المنزل حق المطالبة بإزالة التواجد غير المصرح به ومنعه مستقبلاً.
+@Hausverbot professionell durchsetzen|2|§ 123 StGB
+Ein Unbefugter betritt trotz klarer mündlicher Weisung einen abgesperrten Lagerbereich. :: يدخل شخص غير مخول منطقة تخزين مغلقة رغم أمر شفهي واضح. :: Wer trotz Aufforderung nicht geht oder unbefugt eindringt, kann sich wegen Hausfriedensbruchs strafbar machen. :: من لا يغادر رغم الطلب أو يتسلل دون إذن قد يرتكب جريمة انتهاك حرمة المكان.
+@Hausverbot professionell durchsetzen|3|DGUV Vorschrift 23
+Ein Besucher reagiert auf ein Hausverbot laut und beleidigend, bleibt aber körperlich auf Abstand. :: يتفاعل زائر مع منع الدخول بصوت عالٍ وإهانات لكنه يبقى على مسافة جسدية. :: Das Hausverbot wird sachlich, kurz und bestimmt erklärt, die Situation wird dokumentiert und bei Weigerung die Polizei gerufen. :: يتم شرح منع الدخول بشكل موضوعي وقصير وحازم ويُوثق الموقف وعند الرفض تُستدعى الشرطة.
+@Beschwerdemanagement|1|DGUV Vorschrift 23
+Eine Kundin beschwert sich am Empfang eines Fitnessstudios über das Verhalten eines Kollegen. :: تشتكي زبونة في استقبال نادٍ رياضي من سلوك أحد الزملاء. :: Beschwerden werden ruhig aufgenommen, ohne Rechtfertigung im ersten Moment und mit vollständiger Notiz der Fakten. :: تُستقبل الشكاوى بهدوء دون تبرير في اللحظة الأولى ومع تدوين كامل للوقائع.
+@Beschwerdemanagement|2|DGUV Vorschrift 23
+Ein Mieter beschwert sich schriftlich beim Objektleiter über wiederholte Kontrollen im Wohnhaus. :: يشتكي مستأجر كتابياً لمدير الموقع من عمليات تفتيش متكررة في مبنى السكن. :: Eine nachvollziehbare Bearbeitung mit Zeitangabe, Ansprechpartner und Rückmeldung schafft Vertrauen und beugt Wiederholungen vor. :: المعالجة الواضحة مع ذكر الوقت وجهة الاتصال والتغذية الراجعة تبني الثقة وتمنع التكرار.
+@Beschwerdemanagement|3|DGUV Vorschrift 23
+Nach einem Streit am Veranstaltungszugang behauptet ein Gast, der Wachmann habe ihn zu Unrecht abgewiesen. :: بعد خلاف عند مدخل فعالية يدعي ضيف أن الحارس رفضه دون وجه حق. :: Der Vorfall wird mit Namen, Uhrzeit, Zeugen und eigener Stellungnahme dokumentiert, damit die Beschwerde objektiv geprüft werden kann. :: يُوثق الحادث بالأسماء والوقت والشهود والموقف الشخصي حتى يمكن فحص الشكوى بموضوعية.
+@Interkulturelle Kompetenz|1|DGUV Vorschrift 23
+Ein Wachmann arbeitet im Empfang eines internationalen Kongresszentrums mit Gästen aus vielen Ländern. :: يعمل حارس في استقبال مركز مؤتمرات دولي يستقبل ضيوفاً من دول كثيرة. :: Respektvolle, wertfreie Kommunikation und die Vermeidung von Stereotypen sind Grundlage professionellen Sicherheitshandelns. :: التواصل المحترم والخالي من الأحكام المسبقة وتجنب الصور النمطية أساس العمل الأمني المهني.
+@Interkulturelle Kompetenz|2|DGUV Vorschrift 23
+Ein Besucher versteht Anweisungen an der Sicherheitskontrolle sprachlich nicht und reagiert unsicher. :: زائر لا يفهم التعليمات عند نقطة التفتيش الأمني لغوياً ويتصرف بتوتر. :: Einfache Sprache, langsames Sprechen, klare Gesten und bei Bedarf ein Dolmetscher erleichtern die Verständigung. :: اللغة البسيطة والكلام البطيء والإشارات الواضحة وعند الحاجة مترجم تسهل التفاهم.
+@Interkulturelle Kompetenz|2|AGG
+Ein Wachmann lehnt einen Gast am Club-Eingang wegen dessen Herkunft ab, obwohl kein sachlicher Grund vorliegt. :: يرفض حارس ضيفاً عند مدخل نادٍ بسبب أصله رغم عدم وجود سبب موضوعي. :: Benachteiligungen wegen Herkunft oder ethnischer Zugehörigkeit sind unzulässig und verstoßen gegen das Gleichbehandlungsgesetz. :: التمييز بسبب الأصل أو الانتماء العرقي غير جائز ويخالف قانون المساواة في المعاملة.
+@Interkulturelle Kompetenz|3|DGUV Vorschrift 23
+Bei einem Konflikt in einer Unterkunft reagiert ein Bewohner auf direkten Blickkontakt und laute Ansprache gereizt. :: في نزاع داخل مأوى يتفاعل أحد السكان بانزعاج مع التواصل البصري المباشر والخطاب العالي. :: Kulturell unterschiedliche Normen zu Blickkontakt, Lautstärke und Distanz sind zu beachten, ohne Sicherheitsregeln aufzugeben. :: يجب مراعاة اختلاف المعايير الثقافية بشأن التواصل البصري وارتفاع الصوت والمسافة دون التخلي عن قواعد السلامة.
+@Konfliktarten|1|DGUV Vorschrift 23
+Zwei Sicherheitsmitarbeiter streiten über die richtige Reihenfolge der Kontrollgänge im Objekt. :: يتجادل موظفا أمن حول الترتيب الصحيح لجولات التفتيش في الموقع. :: Ein Sachkonflikt dreht sich um eine fachliche Frage und kann durch klare Regeln und Fakten gelöst werden. :: يدور النزاع الموضوعي حول مسألة عملية ويمكن حله بقواعد واضحة وحقائق.
+@Konfliktarten|2|DGUV Vorschrift 23
+Ein Mitarbeiter fühlt sich vom Schichtleiter vor dem Team wiederholt herabgesetzt. :: يشعر موظف أن قائد الوردية يقلل من شأنه مراراً أمام الفريق. :: Ein Beziehungskonflikt betrifft persönliche Kränkungen und erfordert ein klärendes Gespräch auf respektvoller Ebene. :: يؤثر نزاع العلاقة على الإساءات الشخصية ويتطلب حواراً توضيحياً على أساس الاحترام.
+@Konfliktarten|3|DGUV Vorschrift 23
+Ein neuer Wachmann erhält widersprüchliche Anweisungen von der Objektleitung und vom Subunternehmer. :: يتلقى حارس جديد تعليمات متناقضة من إدارة الموقع ومن المقاول الفرعي. :: Ein Rollenkonflikt entsteht durch unklare Zuständigkeiten und muss durch eindeutige Dienstanweisungen beseitigt werden. :: ينشأ نزاع الأدوار بسبب عدم وضوح المسؤوليات ويجب إزالته بتعليمات خدمة واضحة.
+@Umgang mit Jugendlichen|2|DGUV Vorschrift 23
+Eine Gruppe Jugendlicher blockiert abends den Eingang eines Einkaufszentrums und filmt die Wachleute. :: مجموعة من الشباب تسد مساءً مدخل مركز تسوق وتصور الحراس. :: Ruhiges Auftreten, klare Regeln und respektvolle Ansprache ohne Machtkampf verhindern meist eine weitere Eskalation. :: الحضور الهادئ والقواعد الواضحة والمخاطبة المحترمة دون صراع سلطة تمنع عادة مزيداً من التصعيد.
+@Umgang mit Jugendlichen|3|§ 34a GewO
+Ein minderjähriger Besucher will ohne Begleitung eine Veranstaltung mit Altersbeschränkung betreten. :: يريد زائر قاصر دخول فعالية مقيدة بالعمر دون مرافق. :: Das Sicherheitspersonal setzt die Hausordnung und Jugendschutzvorgaben konsequent durch und informiert die Erziehungsberechtigten wenn nötig. :: تطبق كوادر الأمن قواعد المكان ولوائح حماية الأحداث بحزم وتبلغ أولياء الأمر عند الحاجة.
+@Umgang mit obdachlosen Personen|2|DGUV Vorschrift 23
+An einer Tiefgarageneinfahrt sucht eine obdachlose Person bei Kälte Schutz vor dem Wetter. :: عند مدخل موقف سيارات تحت الأرض يبحث شخص بلا مأوى عن ملجأ من البرد. :: Der Wachmann bleibt respektvoll, erklärt das Hausrecht verständlich und bietet wenn möglich den Kontakt zu Hilfsdiensten an. :: يبقى الحارس محترماً ويشرح حق المنزل بشكل مفهوم ويعرض عند الإمكان التواصل مع خدمات المساعدة.
+@Umgang mit obdachlosen Personen|3|§ 1004 BGB
+Eine obdachlose Person hat in einem unbeheizten Treppenhaus eines Bürohauses Schlafmaterial abgelegt. :: وضع شخص بلا مأوى أدوات نوم في سلم غير مُدفأ داخل مبنى مكاتب. :: Der Eigentümer kann die Räumung verlangen, doch das Vorgehen muss verhältnismäßig, ruhig und dokumentiert erfolgen. :: يمكن للمالك المطالبة بإخلاء المكان, لكن الإجراء يجب أن يكون متناسباً وهادئاً وموثقاً.

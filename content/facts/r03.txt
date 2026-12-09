@@ -109,3 +109,107 @@ Eine Bank lässt sich eine Maschine zur Sicherheit übereignen. :: يطلب بن
 Ein Verkäufer liefert Ware und behält sich das Eigentum vor. :: يسلّم بائع بضاعة ويحتفظ بالملكية. :: Der Eigentumsvorbehalt sichert den Verkäufer bis zur vollständigen Zahlung des Kaufpreises. :: التحفظ بالملكية يضمن البائع حتى السداد الكامل للثمن.
 @Sicherungsübereignung|3|§ 929 BGB
 Ein Käufer erwirbt eine Sache unter Eigentumsvorbehalt. :: يشتري مشترٍ شيئاً مع تحفظ بالملكية. :: Der Käufer erhält ein Anwartschaftsrecht, das ihm bei vollständiger Zahlung das Eigentum verschafft. :: يحصل المشتري على حق انتظار يمنحه الملكية عند السداد الكامل.
+@Besitz|2|§ 857 BGB
+Der Inhaber einer Spedition stirbt plötzlich, und sein Sohn nimmt noch am Todestag die Schlüssel der Lagerhalle an sich. :: يتوفى صاحب شركة نقل فجأة, ويأخذ ابنه مفاتيح قاعة التخزين في يوم الوفاة نفسه. :: Der Besitz vererbt sich, sodass der Erbe die tatsächliche Sachherrschaft ohne körperliche Übergabe erlangt. :: تنتقل الحيازة بالميراث, فيكتسب الوارث السيطرة الفعلية دون تسليم مادي.
+@Besitz|1|§ 866 BGB
+Zwei Hausbewohner stellen ihre Fahrräder in einem gemeinsamen Kellerabteil ab, zu dem jeder einen Schlüssel besitzt. :: يضع ساكنان في المنزل دراجتيهما في قبو مشترك يملك كل منهما مفتاحاً له. :: Gemeinschaftlicher Besitz mehrerer Personen ist möglich, ohne dass einer allein die Sache ausschließlich beherrscht. :: الحيازة المشتركة لعدة أشخاص ممكنة دون أن يسيطر أحدهم على الشيء سيطرة تامة.
+@Besitz|3|§ 869 BGB
+Ein Vermieter hat eine Maschine beim Mieter gelassen und möchte nach einer Störung selbst die Besitzschutzansprüche geltend machen. :: ترك مؤجر آلة عند مستأجرها ويريد بعد وقوع تعكير أن يطالب هو نفسه بدعاوى حماية الحيازة. :: Auch der mittelbare Besitzer kann die Ansprüche wegen Besitzentziehung und Besitzstörung erheben. :: يمكن للحائز غير المباشر أيضاً رفع دعاوى سلب الحيازة وتعكيرها.
+@Besitz|2|§ 870 BGB
+Beim Verkauf einer vermieteten Küchenzeile tritt der Vermieter dem Käufer ausdrücklich seinen Rückgabeanspruch gegen den Mieter ab. :: عند بيع مطبخ مؤجر يتنازل المؤجر للمشتري صراحة عن حقه في استعادة المطبخ من المستأجر. :: Die Abtretung des Herausgabeanspruchs überträgt den mittelbaren Besitz auf den Erwerber. :: نقل حق المطالبة بالتسليم ينقل الحيازة غير المباشرة إلى المتملك.
+@Besitz|1|§ 867 BGB
+Beim Umzug fällt ein Werkzeugkoffer über die Grundstücksgrenze in den Garten des Nachbarn, der ihn nicht herausgeben will. :: أثناء الانتقال يسقط صندوق أدوات عبر حدود الأرض في حديقة الجار الذي يرفض إعادته. :: Gelangt eine Sache auf ein fremdes Grundstück, muss dessen Besitzer das Aufsuchen und die Wegnahme dulden. :: إذا وصل شيء إلى أرض الغير فعلى حائزها أن يتحمل البحث عنه وأخذه.
+@Besitz|2|§§ 855, 858 BGB
+Ein Kunde entreißt einer Verkäuferin die Ware, obwohl diese die Sachherrschaft nur für den Filialleiter ausübt. :: ينتزع عميل بضاعة من بائعة تمارس السيطرة الفعلية لحساب مدير الفرع فقط. :: Wer einem Besitzdiener die Sache wegnimmt, begeht verbotene Eigenmacht gegenüber dem Besitzherrn. :: من ينتزع شيئاً من خادم حيازة يرتكب تعدياً ممنوعاً تجاه صاحب الحيازة.
+@Besitz|1|§ 856 Abs. 2 BGB
+Ein Ladeninhaber liegt vier Wochen im Krankenhaus und befürchtet, den Besitz an seinem Geschäft verloren zu haben. :: يبقى صاحب متجر أربعة أسابيع في المستشفى ويخشى أن يكون قد فقد حيازة متجره. :: Eine vorübergehende Verhinderung an der Ausübung der Sachherrschaft beendet den Besitz nicht. :: المانع المؤقت عن ممارسة السيطرة الفعلية لا ينهي الحيازة.
+@Besitz|1|§ 1006 BGB
+Bei einer Kontrolle findet die Polizei in einem Lieferwagen Waren unklarer Herkunft, und der Fahrer bezeichnet sie als seine eigenen. :: أثناء تفتيش تجد الشرطة في شاحنة بضاعة غير واضحة المصدر ويصفها السائق بأنها ملكه. :: Zugunsten des Besitzers einer beweglichen Sache wird vermutet, dass er deren Eigentümer ist. :: يُفترض لصالح حائز المنقول أنه مالكه.
+@Sachen|1|§ 90 BGB
+Ein Auszubildender möchte wissen, ob elektrischer Strom unter den sachenrechtlichen Begriff der Sache fällt. :: يريد متدرب معرفة ما إذا كان التيار الكهربائي يندرج تحت مفهوم الشيء في قانون الأشياء. :: Sachen sind nur körperliche Gegenstände, weshalb Strom rechtlich nicht als Sache eingeordnet wird. :: الأشياء هي الأجسام المادية فقط, ولذلك لا يصنف التيار الكهربائي قانوناً كشيء.
+@Sachen|2|§ 93 BGB
+Ein Monteur verbaut eine Maschine so, dass sie sich nur durch Zerstörung wieder lösen ließe, und der Lieferant verlangt sie zurück. :: يثبت فني آلة بحيث لا يمكن فصلها إلا بإتلافها, ويطالب المورد بإعادتها. :: Bestandteile, die ohne Zerstörung oder wesentliche Veränderung nicht getrennt werden können, sind wesentliche Bestandteile. :: الأجزاء التي لا يمكن فصلها دون إتلاف أو تغيير جوهري هي أجزاء جوهرية.
+@Sachen|3|§ 95 BGB
+Ein Pächter errichtet mit Erlaubnis des Eigentümers eine Verkaufshütte und will sie beim Ende der Pacht wieder abbauen. :: يقيم مستأجر كشك بيع بإذن المالك وينوي تفكيكه عند انتهاء الإيجار. :: Ein nur zu einem vorübergehenden Zweck errichtetes Bauwerk ist kein wesentlicher Bestandteil des Grundstücks. :: البناء المقام لغرض مؤقت فقط ليس جزءاً جوهرياً من الأرض.
+@Eigentum|1|§ 959 BGB
+Ein Betrieb stellt ausrangierte Regale an die Straße und möchte sich aller Rechte daran endgültig entledigen. :: يضع مصنع أرففاً مستهلكة في الشارع ويريد التخلي نهائياً عن كل حقوقه عليها. :: Eine bewegliche Sache wird herrenlos, wenn der Eigentümer auf das Eigentum verzichtet und den Besitz aufgibt. :: يصبح المنقول عديم المالك إذا نزل المالك عن الملكية وتخلى عن الحيازة.
+@Eigentum|1|§ 958 BGB
+Ein Spaziergänger nimmt eine offensichtlich weggeworfene Decke aus dem Wald mit nach Hause und legt sie in seinen Schrank. :: يأخذ متنزه بطانية ملقاة بوضوح في الغابة إلى منزله ويضعها في خزانته. :: Wer eine herrenlose bewegliche Sache in Eigenbesitz nimmt, erwirbt dadurch Eigentum an ihr. :: من يضع منقولاً عديم المالك في حيازته الخاصة يكتسب بذلك ملكيته.
+@Eigentum|2|§ 931 BGB
+Ein Eigentümer verkauft Ware, die bei einem Spediteur lagert, und der Käufer erhält statt der Sache den Herausgabeanspruch übertragen. :: يبيع مالك بضاعة مخزنة عند شركة نقل ويحصل المشتري بدل الشيء على حق المطالبة بتسليمه. :: Die Übereignung einer Sache kann durch Abtretung des Herausgabeanspruchs gegen den Besitzer erfolgen. :: يمكن نقل ملكية شيء عبر التنازل عن حق المطالبة بتسليمه من الحائز.
+@Eigentum|2|§ 932 Abs. 2 BGB
+Ein Käufer erwirbt ein gebrauchtes Werkzeug, ohne sich den Eigentumsnachweis zeigen zu lassen, obwohl der Verkäufer keinen Besitz an dem Gerät hatte. :: يشتري مشترٍ أداة مستعملة دون طلب إثبات الملكية رغم أن البائع لم يكن حائزاً للجهاز. :: Der Erwerber ist nicht in gutem Glauben, wenn ihm die fehlende Berechtigung infolge grober Fahrlässigkeit unbekannt bleibt. :: المتملك ليس حسن النية إذا بقي جهله بعدم أهلية الناقل ناتجاً عن إهمال جسيم.
+@Eigentum|3|§ 934 BGB
+Ein Händler verkauft Ware, die noch bei einem Spediteur lagert, an einen ahnungslosen Kunden und tritt ihm den Herausgabeanspruch ab. :: يبيع تاجر بضاعة لا تزال مخزنة عند شركة نقل لعميل لا يعلم بالحقيقة ويتنازل له عن حق المطالبة بالتسليم. :: War der Veräußerer mittelbarer Besitzer, wird der gutgläubige Erwerber schon mit der Abtretung Eigentümer. :: إذا كان الناقل حائزاً غير مباشر يصبح المتملك حسن النية مالكاً بمجرد التنازل.
+@Eigentum|2|§ 936 BGB
+Ein Kunde erwirbt eine Uhr, die mit einem Pfandrecht belastet ist, ohne von dieser Belastung zu wissen. :: يشتري عميل ساعة مثقلة بحق رهن دون أن يعلم بهذا العبء. :: Beim gutgläubigen Erwerb erlöschen Rechte Dritter an der Sache, soweit sie dem Erwerber unbekannt sind. :: عند التملك بحسن النية تنقضي حقوق الغير على الشيء ما دامت غير معروفة للمتملك.
+@Eigentum|2|§ 1007 BGB
+Ein früherer Besitzer verlangt eine Sache von einem Dieb zurück, obwohl seine eigene Eigentümerstellung noch nicht geklärt ist. :: يطالب حائز سابق باستعادة شيء من سارق رغم أن صفته كمالك لم تُثبت بعد. :: Der frühere Besitzer kann die Herausgabe verlangen, wenn der jetzige Besitzer beim Erwerb nicht gutgläubig war. :: يمكن للحائز السابق طلب التسليم إذا لم يكن الحائز الحالي حسن النية عند الاكتساب.
+@Verbindung und Verarbeitung|2|§ 947 BGB
+Zwei Handwerker verbinden ihre Bauteile so fest, dass daraus eine einheitliche neue Sache entsteht. :: يربط حرفيان أجزاءهما بشكل وثيق بحيث ينشأ منهما شيء جديد موحد. :: Werden bewegliche Sachen wesentliche Bestandteile einer neuen Sache, entsteht Miteigentum nach dem Wertverhältnis. :: إذا أصبحت منقولات أجزاء جوهرية لشيء جديد ينشأ ملك مشترك حسب نسبة القيمة.
+@Verbindung und Verarbeitung|2|§ 948 BGB
+In einem Tanklager laufen zwei Ölmengen untrennbar zusammen, die verschiedenen Lieferanten gehören. :: في مستودع خزانات يختلط نوعان من الزيت بشكل غير قابل للفصل وهما مملوكان لموردين مختلفين. :: Bei untrennbarer Vermischung gelten die Regeln der Verbindung, sodass Miteigentum entsteht. :: عند الخلط غير القابل للفصل تسري قواعد الضم, فينشأ ملك مشترك.
+@Verbindung und Verarbeitung|3|§ 951 BGB
+Ein Handwerker verarbeitet fremdes Holz zu einem teuren Möbelstück und wird dadurch Eigentümer der neuen Sache. :: يصنع حرفي من خشب الغير قطعة أثاث غالية ويصبح بذلك مالكاً للشيء الجديد. :: Der bisherige Eigentümer kann für den Rechtsverlust Ausgleich in Geld nach Bereicherungsrecht verlangen. :: يمكن للمالك السابق المطالبة بتعويض مالي عن فقدان حقه وفق قانون الإثراء غير المشروع.
+@Verbindung und Verarbeitung|2|§ 953 BGB
+Ein Eigentümer eines Obstgartens erntet die Äpfel und möchte wissen, wem die gepflückten Früchte rechtlich zustehen. :: يحصد مالك بستان تفاح ويريد معرفة لمن تعود الثمار المقطوفة قانوناً. :: Erzeugnisse gehören auch nach der Trennung dem Eigentümer der Sache, solange kein Nutzungsrecht entgegensteht. :: تعود الثمار حتى بعد فصلها إلى مالك الشيء ما لم يوجد حق انتفاع مخالف.
+@Grundstücke|2|§ 892 BGB
+Ein Käufer prüft vor dem Erwerb eines Hauses nur den Grundbuchauszug und verlässt sich auf die dort genannte Person. :: يفحص مشترٍ قبل شراء منزل مستخرج السجل العقاري فقط ويعتمد على الشخص المذكور فيه. :: Der Inhalt des Grundbuchs gilt zugunsten des Erwerbers als richtig, sofern kein Widerspruch eingetragen ist. :: يُعتبر مضمون السجل العقاري صحيحاً لصالح المتملك ما لم يُسجل اعتراض.
+@Grundstücke|2|§ 894 BGB
+Nach einem Erbfall steht im Grundbuch noch der Verstorbene, und der Sohn möchte den Eintrag berichtigen lassen. :: بعد وفاة يبقى اسم المتوفى في السجل العقاري ويريد الابن تصحيح القيد. :: Stimmt das Grundbuch nicht mit der wahren Rechtslage überein, kann der Berechtigte die Berichtigung verlangen. :: إذا لم يطابق السجل العقاري الوضع القانوني الحقيقي يمكن لصاحب الحق طلب التصحيح.
+@Grundstücke|2|§ 883 BGB
+Ein Kaufinteressent zahlt eine Anzahlung und will seinen Anspruch auf Übereignung gegen spätere Verkäufe absichern. :: يدفع مهتم بالشراء دفعة مقدمة ويريد تأمين حقه في نقل الملكية ضد بيوع لاحقة. :: Eine Vormerkung sichert den Anspruch auf Übertragung des Eigentums gegen spätere Verfügungen. :: يؤمن التسجيل الاحتياطي المطالبة بنقل الملكية ضد التصرفات اللاحقة.
+@Grundstücke|2|§ 906 BGB
+Von einer Werkstatt gehen regelmäßig laute Geräusche auf das Nachbargrundstück, und der Nachbar verlangt Unterlassung. :: تنبعث من ورشة أصوات عالية بانتظام نحو الأرض المجاورة ويطالب الجار بالامتناع. :: Unwesentliche Einwirkungen muss der Eigentümer hinnehmen, wesentliche kann er grundsätzlich verbieten lassen. :: على المالك تحمل التأثيرات الطفيفة, أما الجسيمة فيمكنه مبدئياً منعها.
+@Grundstücke|3|§ 878 BGB
+Der Verkäufer eines Grundstücks verliert nach der Auflassung seine Verfügungsbefugnis, bevor die Eintragung erfolgt. :: يفقد بائع عقار بعد نقل الملكية الرسمي أهليته للتصرف قبل إتمام التسجيل. :: Eine nach der bindenden Einigung eintretende Beschränkung der Verfügungsbefugnis schadet dem Erwerb nicht. :: لا يضر بالاكتساب ما يطرأ بعد الاتفاق الملزم من تقييد لأهلية التصرف.
+@Grundpfandrechte|2|§ 1147 BGB
+Eine Bank hat eine Hypothek auf ein Haus und der Schuldner zahlt die vereinbarten Raten nicht mehr. :: يملك بنك رهناً عقارياً على منزل ويتوقف المدين عن سداد الأقساط المتفق عليها. :: Der Gläubiger kann sich aus dem Grundstück durch Zwangsvollstreckung befriedigen. :: يمكن للدائن أن يستوفي حقه من العقار عن طريق التنفيذ الجبري.
+@Grundpfandrechte|2|§ 866 ZPO
+Ein Handwerker erwirkt einen Titel über eine offene Rechnung und will ihn im Grundbuch des Schuldners sichern. :: يحصل حرفي على سند تنفيذي بشأن فاتورة غير مدفوعة ويريد تأمينه في السجل العقاري للمدين. :: Die Zwangssicherungshypothek entsteht durch Eintragung auf Grund eines vollstreckbaren Titels. :: ينشأ الرهن العقاري التنفيذي بالتسجيل بناء على سند قابل للتنفيذ.
+@Grundpfandrechte|3|§ 1153 BGB
+Eine Bank überträgt eine Hypothek an eine andere Bank, und der neue Gläubiger beruft sich auf den Übergang. :: يحول بنك رهناً عقارياً إلى بنك آخر ويستند الدائن الجديد إلى انتقال الحق. :: Die Hypothek geht mit der Übertragung der gesicherten Forderung auf den neuen Gläubiger über. :: ينتقل الرهن العقاري إلى الدائن الجديد مع نقل المطالبة المضمونة.
+@Grundpfandrechte|2|§ 1105 BGB
+Ein Grundstückseigentümer verpflichtet sich gegenüber dem Nachbarn, dauerhaft einen Weg zu unterhalten. :: يلتزم مالك أرض تجاه جاره بالعناية بممر بشكل دائم. :: Eine Reallast verpflichtet den Eigentümer zu wiederkehrenden Leistungen aus dem Grundstück. :: الالتزام العيني المتكرر يلزم المالك بأداءات متكررة من الأرض.
+@Grundpfandrechte|2|§ 1199 BGB
+Eine Stadt möchte von einem Grundeigentümer dauerhaft eine jährliche Zahlung aus dem Grundstück erhalten. :: ترغب بلدية في الحصول من مالك أرض على دفعة سنوية دائمة من الأرض. :: Bei einer Rentenschuld wird eine Geldsumme in wiederkehrenden Leistungen aus dem Grundstück gezahlt. :: في رهن الريع تُدفع مبالغ مالية على شكل أداءات متكررة من الأرض.
+@Pfandrecht|3|§ 1205 Abs. 2 BGB
+Ein Unternehmer verpfändet eine Maschine, die bei einem befreundeten Betrieb steht, und einigt sich mit dem Gläubiger darüber. :: يرهن مقاول آلة موجودة عند منشأة صديقة ويتفق مع الدائن على ذلك. :: Die Verpfändung kann auch durch Einräumung des mittelbaren Besitzes an den Gläubiger erfolgen. :: يمكن أن يتم الرهن أيضاً بمنح الحيازة غير المباشرة للدائن.
+@Pfandrecht|2|§ 1215 BGB
+Ein Pfandgläubiger lässt das verpfändete Werkzeug im Regen liegen, worauf es rostet. :: يترك مرتهن الأداة المرهونة تحت المطر فتصدأ. :: Der Pfandgläubiger ist verpflichtet, das Pfand zu verwahren und pfleglich zu behandeln. :: يلتزم المرتهن بحفظ الشيء المرهون والتعامل معه بعناية.
+@Pfandrecht|1|§ 1223 BGB
+Der Schuldner begleicht das Darlehen vollständig und verlangt den verpfändeten Gegenstand zurück. :: يسدد المدين القرض بالكامل ويطالب بإعادة الشيء المرهون. :: Nach dem Erlöschen des Pfandrechts muss der Pfandgläubiger das Pfand an den Verpfänder zurückgeben. :: بعد انقضاء حق الرهن يجب على المرتهن إعادة الشيء المرهون إلى الراهن.
+@Pfandrecht|2|§ 1229 BGB
+Im Darlehensvertrag steht, dass dem Gläubiger bei Zahlungsverzug das Pfand automatisch zufallen soll. :: ينص عقد القرض على أن الشيء المرهون يصبح تلقائياً للدائن عند التأخر في السداد. :: Eine Verfallklausel, die dem Pfandgläubiger bei Nichterfüllung das Eigentum verschafft, ist nichtig. :: الشرط الذي يمنح المرتهن الملكية عند عدم الوفاء باطل.
+@Pfandrecht|2|§ 1257 BGB
+Ein Werkunternehmer behält ein Bauteil wegen einer offenen Rechnung ein und beruft sich auf ein gesetzliches Pfand. :: يحتفظ مقاول بجزء بناء بسبب فاتورة غير مدفوعة ويستند إلى رهن قانوني. :: Für gesetzliche Pfandrechte gelten die Regeln des vertraglichen Pfandrechts entsprechend. :: تسري على حقوق الرهن القانونية قواعد الرهن التعاقدي بشكل مماثل.
+@Pfandrecht|3|§ 1273 BGB
+Eine Bank nimmt zur Sicherheit eine Forderung gegen einen Kunden in Pfand. :: يأخذ بنك مطالبة تجاه عميل على سبيل الرهن. :: An Rechten kann ein Pfandrecht nach den Regeln der Pfandrechtsbestellung an beweglichen Sachen bestellt werden. :: يمكن إنشاء حق رهن على الحقوق وفق قواعد إنشاء الرهن على المنقولات.
+@Sicherungsübereignung|1|§ 158 BGB
+Ein Verkäufer liefert eine Werkbank und vereinbart, dass der Käufer erst mit der letzten Rate Eigentümer wird. :: يسلم بائع طاولة عمل ويتفق على أن يصبح المشتري مالكاً مع القسط الأخير فقط. :: Der Eigentumsvorbehalt ist eine aufschiebende Bedingung für den Übergang des Eigentums. :: التحفظ بالملكية شرط موقف لانتقال الملكية.
+@Sicherungsübereignung|3|§ 161 BGB
+Ein Vorbehaltskäufer verkauft die noch nicht voll bezahlte Maschine an einen Dritten weiter. :: يبيع مشترٍ محتفظ بالملكية الآلة غير المسددة بالكامل إلى طرف ثالث. :: Nach Eintritt der Bedingung wird die Zwischenverfügung des Vorbehaltskäufers unwirksam. :: بعد تحقق الشرط يصبح تصرف المشتري في الفترة الوسيطة غير نافذ.
+@Sicherungsübereignung|2|§ 930 BGB
+Eine Bank lässt sich eine Maschine übertragen und lässt sie gleichzeitig beim Kunden im Betrieb stehen. :: يطلب بنك نقل ملكية آلة إليه ويتركها في الوقت نفسه في منشأة العميل. :: Die Sicherungsübereignung erfolgt durch Besitzkonstitut, damit der Sicherungsgeber die Sache weiter nutzen kann. :: يتم نقل الملكية الضماني عبر وسيط حيازة ليبقى لمقدم الضمان استخدام الشيء.
+@Sicherungsübereignung|3|§ 138 BGB
+Ein Kreditgeber lässt sich für ein kleines Darlehen den gesamten Warenbestand übertragen. :: يقرض مقرض مبلغاً صغيراً ويحصل مقابل ذلك على نقل ملكية كامل المخزون. :: Eine die Forderung krass übersteigende Sicherung ist wegen Übersicherung sittenwidrig und nichtig. :: الضمان الذي يتجاوز المطالبة بشكل صارخ مخالف للآداب وباطل بسبب الإفراط في الضمان.
+@Sicherungsübereignung|3|§ 50 InsO
+Ein Sicherungsnehmer meldet nach der Eröffnung des Insolvenzverfahrens die ihm übertragene Maschine an. :: يبلغ متلقٍ للضمان بعد افتتاح إجراءات الإعسار عن الآلة المنقولة إليه. :: Der Sicherungsnehmer hat ein Recht auf abgesonderte Befriedigung aus dem Sicherungsgut. :: يتمتع متلقي الضمان بحق في استيفاء منفصل من الشيء المضمون.
+@Sicherungsübereignung|1|§ 449 BGB
+Ein Verkäufer behält sich das Eigentum an einer Küche vor, weil der Käufer nur die Hälfte angezahlt hat. :: يحتفظ بائع بملكية مطبخ لأن المشتري دفع نصف الثمن فقط. :: Der Käufer unter Eigentumsvorbehalt wird erst mit der vollständigen Zahlung Eigentümer der Sache. :: لا يصبح المشتري في ظل التحفظ بالملكية مالكاً إلا بعد السداد الكامل.
+@Fund|1|§ 965 Abs. 2 BGB
+Ein Passant findet im Treppenhaus einen einzelnen Kugelschreiber von offensichtlich geringem Wert. :: يعثر عابر في بئر السلم على قلم حبر وحيد بقيمة ضئيلة واضحة. :: Bei Sachen von geringem Wert, die nicht mehr als zehn Euro wert sind, ist keine Anzeige bei der Behörde nötig. :: في الأشياء ذات القيمة الضئيلة التي لا تتجاوز عشرة يورو لا حاجة لإبلاغ الجهة المختصة.
+@Fund|1|§ 966 BGB
+Ein Finder nimmt ein teures Fahrrad an sich und stellt es ungesichert auf den Gehweg. :: يعثر شخص على دراجة غالية ويضعها غير مؤمنة على الرصيف. :: Der Finder ist verpflichtet, die Sache zu verwahren und ihre Erhaltung zu sichern. :: يلتزم الواجد بحفظ الشيء وتأمين بقائه.
+@Fund|2|§ 968 BGB
+Ein Finder beschädigt die gefundene Kamera, als er sie ohne Sorgfalt in eine Kiste wirft. :: يتلف واجد كاميرا عثر عليها حين يرميها في صندوق دون عناية. :: Der Finder haftet dem Empfangsberechtigten für Beschädigung oder Verlust nur bei Vorsatz und grober Fahrlässigkeit. :: لا يسأل الواجد تجاه صاحب الحق عن التلف أو الفقدان إلا في حال القصد أو الإهمال الجسيم.
+@Fund|2|§ 970 BGB
+Ein Finder lässt ein gefundenes Handy reparieren, um es dem Eigentümer unbeschädigt zurückgeben zu können. :: يصلح واجد هاتفاً عثر عليه ليعيده إلى مالكه سليماً. :: Der Finder kann Ersatz der Aufwendungen verlangen, die er für die Erhaltung der Sache für erforderlich halten durfte. :: يمكن للواجد المطالبة بتعويض النفقات التي كان يعتقد ضرورتها للحفاظ على الشيء.
+@Fund|2|§ 971 BGB
+Ein Finder gibt eine gefundene Geldbörse mit 800 Euro beim Fundbüro ab und fragt nach einer Belohnung. :: يسلم واجد محفظة عثر عليها فيها 800 يورو إلى مكتب المفقودات ويسأل عن مكافأة. :: Der Finderlohn beträgt fünf Prozent bis zu einem Wert von 500 Euro und drei Prozent des Mehrwerts. :: تبلغ مكافأة الواجد خمسة بالمئة حتى قيمة 500 يورو وثلاثة بالمئة لما يزيد على ذلك.
+@Fund|2|§ 978 BGB
+Ein Reisender findet im Wartesaal eines Bahnhofs eine Tasche und will sie einfach mitnehmen. :: يعثر مسافر في صالة انتظار محطة على حقيبة ويريد أخذها معه ببساطة. :: Wer in einem öffentlichen Gebäude oder Verkehrsmittel etwas findet, muss die Sache sofort an die Behörde oder Verkehrsanstalt abliefern. :: من يجد شيئاً في مبنى عام أو وسيلة نقل عليه تسليمه فوراً إلى الجهة المختصة أو إدارة النقل.
+@Ersitzung|2|§ 937 Abs. 2 BGB
+Ein Sammler hat ein Gemälde zehn Jahre im Haus, erfährt aber im zweiten Jahr, dass es einem Museum gehört. :: يحتفظ جامع بلوحة عشر سنوات لكنه يعلم في السنة الثانية أنها ملك متحف. :: Wer beim Erwerb des Eigenbesitzes nicht in gutem Glauben war oder später vom fremden Eigentum erfährt, kann nicht ersitzen. :: من لم يكن حسن النية عند اكتساب الحيازة الخاصة أو علم لاحقاً بملكية الغير لا يمكنه التقادم.
+@Ersitzung|3|§ 900 BGB
+Ein Verein nutzt ein brachliegendes Grundstück über drei Jahrzehnte, ohne dass der eingetragene Eigentümer einschreitet. :: تستخدم جمعية أرضاً مهجورة أكثر من ثلاثة عقود دون أن يتدخل المالك المسجل. :: Wer ein Grundstück dreißig Jahre lang im Eigenbesitz hat, kann unter weiteren Voraussetzungen Eigentum ersitzen. :: من يحوز أرضاً حيازة خاصة ثلاثين عاماً يمكنه في ظروف أخرى كسب الملكية بالتقادم.

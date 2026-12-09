@@ -3455,5 +3455,3197 @@
     "correct": [
       1
     ]
+  },
+  {
+    "id": "SK-R08-0092",
+    "section": "r08",
+    "topic": "Mechanische Sicherungen",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Die Nebeneingangstür eines Lagers besteht nur aus einer dünnen Holzplatte mit einfachem Schloss. Welche Antwort ist zutreffend?",
+      "options": [
+        "Eine Tür ohne geprüfte Widerstandsklasse bietet nur geringen Schutz gegen Aufhebeln.",
+        "Fluchtwege dürfen jederzeit zugestellt werden.",
+        "Feuerlöscher müssen nicht gekennzeichnet sein.",
+        "Ein Sicherheitskonzept ist nur für Behörden Pflicht."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Eine Tür ohne geprüfte Widerstandsklasse bietet nur geringen Schutz gegen Aufhebeln. Rechtsgrundlage: DIN EN 1627.",
+      "ref": "DIN EN 1627"
+    },
+    "ar": {
+      "q": "باب المدخل الجانبي لمستودع مصنوع فقط من لوح خشبي رقيق بقفل بسيط. أي إجابة هي الصحيحة؟",
+      "options": [
+        "باب دون فئة مقاومة معتمدة يوفر حماية ضعيفة ضد الخلع.",
+        "يجوز إشغال مسارات الهروب في أي وقت.",
+        "طفايات الحريق لا تحتاج إلى تعليم.",
+        "خطة الأمن لازمة للجهات العامة فقط."
+      ],
+      "explanation": "الصحيح: باب دون فئة مقاومة معتمدة يوفر حماية ضعيفة ضد الخلع. الأساس القانوني: DIN EN 1627. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R08-0093",
+    "section": "r08",
+    "topic": "Sicherheitskonzept",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Sicherheitsdienst soll Objekte nachts bestreifen. Fall 2: Die Nebeneingangstür eines Lagers besteht nur aus einer dünnen Holzplatte mit einfachem Schloss. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Meldeanlagen dürfen ohne Wartung dauerhaft betrieben werden.",
+        "Eine Tür ohne geprüfte Widerstandsklasse bietet nur geringen Schutz gegen Aufhebeln.",
+        "Die Videoaufzeichnung darf unbegrenzt gespeichert werden.",
+        "Die Streifenfrequenz richtet sich nach dem Sicherheitskonzept und dem Schutzbedarf."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Die Streifenfrequenz richtet sich nach dem Sicherheitskonzept und dem Schutzbedarf. Und: Eine Tür ohne geprüfte Widerstandsklasse bietet nur geringen Schutz gegen Aufhebeln. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يجب على خدمة أمن تفتيش منشآت ليلاً. الحالة 2: باب المدخل الجانبي لمستودع مصنوع فقط من لوح خشبي رقيق بقفل بسيط. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "يجوز تشغيل أنظمة الإنذار دون صيانة باستمرار.",
+        "باب دون فئة مقاومة معتمدة يوفر حماية ضعيفة ضد الخلع.",
+        "يجوز تخزين تسجيل الفيديو دون حد.",
+        "تتحدد وتيرة الجولات وفق الخطة الأمنية وحاجة الحماية."
+      ],
+      "explanation": "الصحيح عبارتان: تتحدد وتيرة الجولات وفق الخطة الأمنية وحاجة الحماية. وأيضاً: باب دون فئة مقاومة معتمدة يوفر حماية ضعيفة ضد الخلع. الأساس القانوني: BGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R08-0094",
+    "section": "r08",
+    "topic": "Mechanische Sicherungen",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Juwelier wählt für die Auslage eine Scheibe, die dem Angriff mit einem Hammer standhält. Welche Feststellung ist korrekt?",
+      "options": [
+        "Zutrittssysteme dürfen ohne Protokollierung arbeiten.",
+        "Der Betreiber muss keine Gefährdungsbeurteilung erstellen.",
+        "Für höhere Widerstandsklassen sind geprüfte Sicherheitsgläser einzusetzen.",
+        "Ein Schlüsselverlust muss nicht dokumentiert werden."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Für höhere Widerstandsklassen sind geprüfte Sicherheitsgläser einzusetzen. Rechtsgrundlage: DIN EN 1627.",
+      "ref": "DIN EN 1627"
+    },
+    "ar": {
+      "q": "صائغ يختار لواجهة العرض زجاجاً يصمد أمام الهجوم بمطرقة. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "أنظمة الدخول يجوز أن تعمل دون تسجيل.",
+        "المشغّل لا يلزمه إعداد تقييم للمخاطر.",
+        "للفئات الأعلى من المقاومة يجب استخدام زجاج أمني معتمد.",
+        "فقد المفتاح لا يحتاج إلى توثيق."
+      ],
+      "explanation": "الصحيح: للفئات الأعلى من المقاومة يجب استخدام زجاج أمني معتمد. الأساس القانوني: DIN EN 1627. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R08-0095",
+    "section": "r08",
+    "topic": "Mechanische Sicherungen",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Im Erdgeschoss eines Einfamilienhauses bleiben zwei Fenster trotz Abwesenheit gekippt. Welche Aussage trifft zu?",
+      "options": [
+        "Brandschutztüren dürfen dauerhaft offen stehen.",
+        "Gekippte Fenster sind zu schließen, weil sie sonst den Einbruch erleichtern.",
+        "Technische Anlagen brauchen keine Einweisung des Personals.",
+        "Videoanlagen dürfen ohne Dokumentation betrieben werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Gekippte Fenster sind zu schließen, weil sie sonst den Einbruch erleichtern. Rechtsgrundlage: DIN EN 1627.",
+      "ref": "DIN EN 1627"
+    },
+    "ar": {
+      "q": "في الطابق الأرضي لمنزل مستقل تبقى نافذتان مفتوحتين جزئياً رغم غياب السكان. ما الحكم الصحيح؟",
+      "options": [
+        "يجوز ترك أبواب الحماية من الحريق مفتوحة دائماً.",
+        "يجب إغلاق النوافذ المفتوحة جزئياً وإلا سهّلت الاقتحام.",
+        "المنشآت التقنية لا تحتاج إلى تدريب العاملين.",
+        "يجوز تشغيل كاميرات المراقبة دون توثيق."
+      ],
+      "explanation": "الصحيح: يجب إغلاق النوافذ المفتوحة جزئياً وإلا سهّلت الاقتحام. الأساس القانوني: DIN EN 1627. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R08-0096",
+    "section": "r08",
+    "topic": "Mechanische Sicherungen",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Juwelier wählt für die Auslage eine Scheibe, die dem Angriff mit einem Hammer standhält. Fall 2: Im Erdgeschoss eines Einfamilienhauses bleiben zwei Fenster trotz Abwesenheit gekippt. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Für höhere Widerstandsklassen sind geprüfte Sicherheitsgläser einzusetzen.",
+        "Zutrittskontrollen brauchen keine Berechtigungskonzepte.",
+        "Gekippte Fenster sind zu schließen, weil sie sonst den Einbruch erleichtern.",
+        "Alarmanlagen müssen nicht geprüft werden."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Für höhere Widerstandsklassen sind geprüfte Sicherheitsgläser einzusetzen. Und: Gekippte Fenster sind zu schließen, weil sie sonst den Einbruch erleichtern. Rechtsgrundlage: DIN EN 1627.",
+      "ref": "DIN EN 1627"
+    },
+    "ar": {
+      "q": "الحالة 1: صائغ يختار لواجهة العرض زجاجاً يصمد أمام الهجوم بمطرقة. الحالة 2: في الطابق الأرضي لمنزل مستقل تبقى نافذتان مفتوحتين جزئياً رغم غياب السكان. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "للفئات الأعلى من المقاومة يجب استخدام زجاج أمني معتمد.",
+        "بوابات الدخول لا تحتاج إلى نظام صلاحيات.",
+        "يجب إغلاق النوافذ المفتوحة جزئياً وإلا سهّلت الاقتحام.",
+        "لا يلزم فحص أنظمة الإنذار."
+      ],
+      "explanation": "الصحيح عبارتان: للفئات الأعلى من المقاومة يجب استخدام زجاج أمني معتمد. وأيضاً: يجب إغلاق النوافذ المفتوحة جزئياً وإلا سهّلت الاقتحام. الأساس القانوني: DIN EN 1627.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R08-0097",
+    "section": "r08",
+    "topic": "Mechanische Sicherungen",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Ladenbesitzer lässt den Rollladen durch eine stabile Sperre gegen Hochschieben sichern. Was gilt in dieser Situation?",
+      "options": [
+        "Der Brandschutz obliegt allein der Feuerwehr.",
+        "Schließanlagen dürfen ohne Verlustkontrolle kopiert werden.",
+        "Sicherheitsbeleuchtung ist in Fluchtwegen entbehrlich.",
+        "Zusätzliche Verriegelungen erhöhen den Zeitaufwand für den Täter deutlich."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Zusätzliche Verriegelungen erhöhen den Zeitaufwand für den Täter deutlich. Rechtsgrundlage: DIN EN 1627.",
+      "ref": "DIN EN 1627"
+    },
+    "ar": {
+      "q": "صاحب متجر يؤمّن الستارة المعدنية بقفل متين يمنع رفعها. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الحماية من الحريق مسؤولية الإطفاء وحدها.",
+        "يجوز نسخ مفاتيح الأنظمة دون مراقبة الفقد.",
+        "إضاءة الأمان غير لازمة في مسارات الهروب.",
+        "الأقفال الإضافية تزيد بوضوح الوقت الذي يحتاجه الجاني."
+      ],
+      "explanation": "الصحيح: الأقفال الإضافية تزيد بوضوح الوقت الذي يحتاجه الجاني. الأساس القانوني: DIN EN 1627. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R08-0098",
+    "section": "r08",
+    "topic": "Mechanische Sicherungen",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Für ein Museum mit wertvollen Exponaten wird ein durchgängiges Sicherungskonzept verlangt. Welche Antwort ist zutreffend?",
+      "options": [
+        "Fluchtwege dürfen jederzeit zugestellt werden.",
+        "Feuerlöscher müssen nicht gekennzeichnet sein.",
+        "Bauteile, Melder und Aufschaltung müssen aufeinander abgestimmt geplant werden.",
+        "Ein Sicherheitskonzept ist nur für Behörden Pflicht."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Bauteile, Melder und Aufschaltung müssen aufeinander abgestimmt geplant werden. Rechtsgrundlage: DIN EN 1627.",
+      "ref": "DIN EN 1627"
+    },
+    "ar": {
+      "q": "لمتحف بمعروضات ثمينة يُطلب مفهوم أمني متكامل. أي إجابة هي الصحيحة؟",
+      "options": [
+        "يجوز إشغال مسارات الهروب في أي وقت.",
+        "طفايات الحريق لا تحتاج إلى تعليم.",
+        "يجب تخطيط عناصر البناء والكواشف والربط بشكل متناسق.",
+        "خطة الأمن لازمة للجهات العامة فقط."
+      ],
+      "explanation": "الصحيح: يجب تخطيط عناصر البناء والكواشف والربط بشكل متناسق. الأساس القانوني: DIN EN 1627. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R08-0099",
+    "section": "r08",
+    "topic": "Mechanische Sicherungen",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Ladenbesitzer lässt den Rollladen durch eine stabile Sperre gegen Hochschieben sichern. Fall 2: Für ein Museum mit wertvollen Exponaten wird ein durchgängiges Sicherungskonzept verlangt. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Meldeanlagen dürfen ohne Wartung dauerhaft betrieben werden.",
+        "Zusätzliche Verriegelungen erhöhen den Zeitaufwand für den Täter deutlich.",
+        "Die Videoaufzeichnung darf unbegrenzt gespeichert werden.",
+        "Bauteile, Melder und Aufschaltung müssen aufeinander abgestimmt geplant werden."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Zusätzliche Verriegelungen erhöhen den Zeitaufwand für den Täter deutlich. Und: Bauteile, Melder und Aufschaltung müssen aufeinander abgestimmt geplant werden. Rechtsgrundlage: DIN EN 1627.",
+      "ref": "DIN EN 1627"
+    },
+    "ar": {
+      "q": "الحالة 1: صاحب متجر يؤمّن الستارة المعدنية بقفل متين يمنع رفعها. الحالة 2: لمتحف بمعروضات ثمينة يُطلب مفهوم أمني متكامل. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "يجوز تشغيل أنظمة الإنذار دون صيانة باستمرار.",
+        "الأقفال الإضافية تزيد بوضوح الوقت الذي يحتاجه الجاني.",
+        "يجوز تخزين تسجيل الفيديو دون حد.",
+        "يجب تخطيط عناصر البناء والكواشف والربط بشكل متناسق."
+      ],
+      "explanation": "الصحيح عبارتان: الأقفال الإضافية تزيد بوضوح الوقت الذي يحتاجه الجاني. وأيضاً: يجب تخطيط عناصر البناء والكواشف والربط بشكل متناسق. الأساس القانوني: DIN EN 1627.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R08-0100",
+    "section": "r08",
+    "topic": "Mechanische Sicherungen",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Fenster im Keller lässt sich von außen mit einem Schraubendreher aufhebeln. Welche Feststellung ist korrekt?",
+      "options": [
+        "Schwache Verschlüsse an erreichbaren Fenstern sind durch geprüfte Beschläge zu ersetzen.",
+        "Zutrittssysteme dürfen ohne Protokollierung arbeiten.",
+        "Der Betreiber muss keine Gefährdungsbeurteilung erstellen.",
+        "Ein Schlüsselverlust muss nicht dokumentiert werden."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Schwache Verschlüsse an erreichbaren Fenstern sind durch geprüfte Beschläge zu ersetzen. Rechtsgrundlage: DIN EN 1627.",
+      "ref": "DIN EN 1627"
+    },
+    "ar": {
+      "q": "نافذة في القبو يمكن فتحها من الخارج بمفك براغي. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "يجب استبدال الأقفال الضعيفة في النوافذ التي يمكن الوصول إليها بتجهيزات معتمدة.",
+        "أنظمة الدخول يجوز أن تعمل دون تسجيل.",
+        "المشغّل لا يلزمه إعداد تقييم للمخاطر.",
+        "فقد المفتاح لا يحتاج إلى توثيق."
+      ],
+      "explanation": "الصحيح: يجب استبدال الأقفال الضعيفة في النوافذ التي يمكن الوصول إليها بتجهيزات معتمدة. الأساس القانوني: DIN EN 1627. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R08-0101",
+    "section": "r08",
+    "topic": "Schließanlagen und Schlüssel",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Mitarbeiter erhält einen Schlüssel, der nur den Sozialraum öffnen soll. Welche Aussage trifft zu?",
+      "options": [
+        "Brandschutztüren dürfen dauerhaft offen stehen.",
+        "Technische Anlagen brauchen keine Einweisung des Personals.",
+        "Videoanlagen dürfen ohne Dokumentation betrieben werden.",
+        "Der Schlüssel darf nur die Bereiche öffnen, für die eine Berechtigung besteht."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Der Schlüssel darf nur die Bereiche öffnen, für die eine Berechtigung besteht. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "موظف يتلقى مفتاحاً يجب أن يفتح غرفة الاستراحة فقط. ما الحكم الصحيح؟",
+      "options": [
+        "يجوز ترك أبواب الحماية من الحريق مفتوحة دائماً.",
+        "المنشآت التقنية لا تحتاج إلى تدريب العاملين.",
+        "يجوز تشغيل كاميرات المراقبة دون توثيق.",
+        "يجب ألا يفتح المفتاح إلا المناطق التي توجد لها صلاحية."
+      ],
+      "explanation": "الصحيح: يجب ألا يفتح المفتاح إلا المناطق التي توجد لها صلاحية. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R08-0102",
+    "section": "r08",
+    "topic": "Mechanische Sicherungen",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Fenster im Keller lässt sich von außen mit einem Schraubendreher aufhebeln. Fall 2: Ein Mitarbeiter erhält einen Schlüssel, der nur den Sozialraum öffnen soll. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Der Schlüssel darf nur die Bereiche öffnen, für die eine Berechtigung besteht.",
+        "Zutrittskontrollen brauchen keine Berechtigungskonzepte.",
+        "Schwache Verschlüsse an erreichbaren Fenstern sind durch geprüfte Beschläge zu ersetzen.",
+        "Alarmanlagen müssen nicht geprüft werden."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Schwache Verschlüsse an erreichbaren Fenstern sind durch geprüfte Beschläge zu ersetzen. Und: Der Schlüssel darf nur die Bereiche öffnen, für die eine Berechtigung besteht. Rechtsgrundlage: DIN EN 1627.",
+      "ref": "DIN EN 1627"
+    },
+    "ar": {
+      "q": "الحالة 1: نافذة في القبو يمكن فتحها من الخارج بمفك براغي. الحالة 2: موظف يتلقى مفتاحاً يجب أن يفتح غرفة الاستراحة فقط. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "يجب ألا يفتح المفتاح إلا المناطق التي توجد لها صلاحية.",
+        "بوابات الدخول لا تحتاج إلى نظام صلاحيات.",
+        "يجب استبدال الأقفال الضعيفة في النوافذ التي يمكن الوصول إليها بتجهيزات معتمدة.",
+        "لا يلزم فحص أنظمة الإنذار."
+      ],
+      "explanation": "الصحيح عبارتان: يجب استبدال الأقفال الضعيفة في النوافذ التي يمكن الوصول إليها بتجهيزات معتمدة. وأيضاً: يجب ألا يفتح المفتاح إلا المناطق التي توجد لها صلاحية. الأساس القانوني: DIN EN 1627.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R08-0103",
+    "section": "r08",
+    "topic": "Schließanlagen und Schlüssel",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Nach dem Ausscheiden eines Mitarbeiters bleibt dessen Schlüssel im Umlauf. Was gilt in dieser Situation?",
+      "options": [
+        "Der Brandschutz obliegt allein der Feuerwehr.",
+        "Beim Ausscheiden sind Schlüssel einzuziehen und die Schließanlage anzupassen.",
+        "Schließanlagen dürfen ohne Verlustkontrolle kopiert werden.",
+        "Sicherheitsbeleuchtung ist in Fluchtwegen entbehrlich."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Beim Ausscheiden sind Schlüssel einzuziehen und die Schließanlage anzupassen. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "بعد ترك موظف يبقى مفتاحه متداولاً. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الحماية من الحريق مسؤولية الإطفاء وحدها.",
+        "عند ترك العمل يجب سحب المفاتيح وتعديل نظام الأقفال.",
+        "يجوز نسخ مفاتيح الأنظمة دون مراقبة الفقد.",
+        "إضاءة الأمان غير لازمة في مسارات الهروب."
+      ],
+      "explanation": "الصحيح: عند ترك العمل يجب سحب المفاتيح وتعديل نظام الأقفال. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R08-0104",
+    "section": "r08",
+    "topic": "Schließanlagen und Schlüssel",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Der Reserveschlüssel für das Serverzimmer liegt offen in einer Schreibtischschublade. Welche Antwort ist zutreffend?",
+      "options": [
+        "Reserveschlüssel gehören in einen verschlossenen Behältnis mit geregeltem Zugriff.",
+        "Fluchtwege dürfen jederzeit zugestellt werden.",
+        "Feuerlöscher müssen nicht gekennzeichnet sein.",
+        "Ein Sicherheitskonzept ist nur für Behörden Pflicht."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Reserveschlüssel gehören in einen verschlossenen Behältnis mit geregeltem Zugriff. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "المفتاح الاحتياطي لغرفة الخوادم ملقى مفتوحاً في درج مكتب. أي إجابة هي الصحيحة؟",
+      "options": [
+        "المفاتيح الاحتياطية يجب أن تكون في وعاء مغلق بوصول منظم.",
+        "يجوز إشغال مسارات الهروب في أي وقت.",
+        "طفايات الحريق لا تحتاج إلى تعليم.",
+        "خطة الأمن لازمة للجهات العامة فقط."
+      ],
+      "explanation": "الصحيح: المفاتيح الاحتياطية يجب أن تكون في وعاء مغلق بوصول منظم. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R08-0105",
+    "section": "r08",
+    "topic": "Schließanlagen und Schlüssel",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Nach dem Ausscheiden eines Mitarbeiters bleibt dessen Schlüssel im Umlauf. Fall 2: Der Reserveschlüssel für das Serverzimmer liegt offen in einer Schreibtischschublade. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Meldeanlagen dürfen ohne Wartung dauerhaft betrieben werden.",
+        "Reserveschlüssel gehören in einen verschlossenen Behältnis mit geregeltem Zugriff.",
+        "Die Videoaufzeichnung darf unbegrenzt gespeichert werden.",
+        "Beim Ausscheiden sind Schlüssel einzuziehen und die Schließanlage anzupassen."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Beim Ausscheiden sind Schlüssel einzuziehen und die Schließanlage anzupassen. Und: Reserveschlüssel gehören in einen verschlossenen Behältnis mit geregeltem Zugriff. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: بعد ترك موظف يبقى مفتاحه متداولاً. الحالة 2: المفتاح الاحتياطي لغرفة الخوادم ملقى مفتوحاً في درج مكتب. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "يجوز تشغيل أنظمة الإنذار دون صيانة باستمرار.",
+        "المفاتيح الاحتياطية يجب أن تكون في وعاء مغلق بوصول منظم.",
+        "يجوز تخزين تسجيل الفيديو دون حد.",
+        "عند ترك العمل يجب سحب المفاتيح وتعديل نظام الأقفال."
+      ],
+      "explanation": "الصحيح عبارتان: عند ترك العمل يجب سحب المفاتيح وتعديل نظام الأقفال. وأيضاً: المفاتيح الاحتياطية يجب أن تكون في وعاء مغلق بوصول منظم. الأساس القانوني: BGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R08-0106",
+    "section": "r08",
+    "topic": "Schließanlagen und Schlüssel",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Eigentümer will nach einem Mieterwechsel alle Zylinder der Anlage austauschen. Welche Feststellung ist korrekt?",
+      "options": [
+        "Zutrittssysteme dürfen ohne Protokollierung arbeiten.",
+        "Der Betreiber muss keine Gefährdungsbeurteilung erstellen.",
+        "Der Austausch ist bei begründetem Verdacht auf Nachschlüssel die sichere Lösung.",
+        "Ein Schlüsselverlust muss nicht dokumentiert werden."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Der Austausch ist bei begründetem Verdacht auf Nachschlüssel die sichere Lösung. Rechtsgrundlage: DIN 18252.",
+      "ref": "DIN 18252"
+    },
+    "ar": {
+      "q": "مالك يريد بعد تغيير مستأجر استبدال جميع أسطوانات النظام. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "أنظمة الدخول يجوز أن تعمل دون تسجيل.",
+        "المشغّل لا يلزمه إعداد تقييم للمخاطر.",
+        "الاستبدال هو الحل الآمن عند الاشتباه المبرر بوجود نسخ مفاتيح.",
+        "فقد المفتاح لا يحتاج إلى توثيق."
+      ],
+      "explanation": "الصحيح: الاستبدال هو الحل الآمن عند الاشتباه المبرر بوجود نسخ مفاتيح. الأساس القانوني: DIN 18252. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R08-0107",
+    "section": "r08",
+    "topic": "Schließanlagen und Schlüssel",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Die Reinigungsfirma erhält einen Schlüssel, aber keine schriftliche Regelung zur Rückgabe. Welche Aussage trifft zu?",
+      "options": [
+        "Brandschutztüren dürfen dauerhaft offen stehen.",
+        "Rückgabe und Haftung sind vertraglich festzulegen, sonst bleibt die Kontrolle unvollständig.",
+        "Technische Anlagen brauchen keine Einweisung des Personals.",
+        "Videoanlagen dürfen ohne Dokumentation betrieben werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Rückgabe und Haftung sind vertraglich festzulegen, sonst bleibt die Kontrolle unvollständig. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "شركة التنظيف تتلقى مفتاحاً دون تنظيم كتابي لإعادته. ما الحكم الصحيح؟",
+      "options": [
+        "يجوز ترك أبواب الحماية من الحريق مفتوحة دائماً.",
+        "يجب تحديد الإعادة والمسؤولية تعاقدياً وإلا بقي التحكم ناقصاً.",
+        "المنشآت التقنية لا تحتاج إلى تدريب العاملين.",
+        "يجوز تشغيل كاميرات المراقبة دون توثيق."
+      ],
+      "explanation": "الصحيح: يجب تحديد الإعادة والمسؤولية تعاقدياً وإلا بقي التحكم ناقصاً. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R08-0108",
+    "section": "r08",
+    "topic": "Schließanlagen und Schlüssel",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Eigentümer will nach einem Mieterwechsel alle Zylinder der Anlage austauschen. Fall 2: Die Reinigungsfirma erhält einen Schlüssel, aber keine schriftliche Regelung zur Rückgabe. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Der Austausch ist bei begründetem Verdacht auf Nachschlüssel die sichere Lösung.",
+        "Zutrittskontrollen brauchen keine Berechtigungskonzepte.",
+        "Rückgabe und Haftung sind vertraglich festzulegen, sonst bleibt die Kontrolle unvollständig.",
+        "Alarmanlagen müssen nicht geprüft werden."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Der Austausch ist bei begründetem Verdacht auf Nachschlüssel die sichere Lösung. Und: Rückgabe und Haftung sind vertraglich festzulegen, sonst bleibt die Kontrolle unvollständig. Rechtsgrundlage: DIN 18252.",
+      "ref": "DIN 18252"
+    },
+    "ar": {
+      "q": "الحالة 1: مالك يريد بعد تغيير مستأجر استبدال جميع أسطوانات النظام. الحالة 2: شركة التنظيف تتلقى مفتاحاً دون تنظيم كتابي لإعادته. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "الاستبدال هو الحل الآمن عند الاشتباه المبرر بوجود نسخ مفاتيح.",
+        "بوابات الدخول لا تحتاج إلى نظام صلاحيات.",
+        "يجب تحديد الإعادة والمسؤولية تعاقدياً وإلا بقي التحكم ناقصاً.",
+        "لا يلزم فحص أنظمة الإنذار."
+      ],
+      "explanation": "الصحيح عبارتان: الاستبدال هو الحل الآمن عند الاشتباه المبرر بوجود نسخ مفاتيح. وأيضاً: يجب تحديد الإعادة والمسؤولية تعاقدياً وإلا بقي التحكم ناقصاً. الأساس القانوني: DIN 18252.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R08-0109",
+    "section": "r08",
+    "topic": "Zutrittskontrolle",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Der Pförtner notiert Namen und Uhrzeit jedes Besuchers in ein Heft. Was gilt in dieser Situation?",
+      "options": [
+        "Der Brandschutz obliegt allein der Feuerwehr.",
+        "Schließanlagen dürfen ohne Verlustkontrolle kopiert werden.",
+        "Sicherheitsbeleuchtung ist in Fluchtwegen entbehrlich.",
+        "Eine Besucherliste schafft Nachvollziehbarkeit und ist datenschutzkonform zu führen."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Eine Besucherliste schafft Nachvollziehbarkeit und ist datenschutzkonform zu führen. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "البواب يسجل أسماء الزوار ووقت كل منهم في دفتر. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الحماية من الحريق مسؤولية الإطفاء وحدها.",
+        "يجوز نسخ مفاتيح الأنظمة دون مراقبة الفقد.",
+        "إضاءة الأمان غير لازمة في مسارات الهروب.",
+        "قائمة الزوار تحقق التتبع ويجب إدارتها وفق حماية البيانات."
+      ],
+      "explanation": "الصحيح: قائمة الزوار تحقق التتبع ويجب إدارتها وفق حماية البيانات. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R08-0110",
+    "section": "r08",
+    "topic": "Zutrittskontrolle",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Dienstleister betritt regelmäßig das Rechenzentrum und erhält einen dauerhaften Ausweis. Welche Antwort ist zutreffend?",
+      "options": [
+        "Fluchtwege dürfen jederzeit zugestellt werden.",
+        "Feuerlöscher müssen nicht gekennzeichnet sein.",
+        "Dauerausweise für Externe sind zu befristen und an Weisungen zu binden.",
+        "Ein Sicherheitskonzept ist nur für Behörden Pflicht."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Dauerausweise für Externe sind zu befristen und an Weisungen zu binden. Rechtsgrundlage: DIN EN 60839-11-1.",
+      "ref": "DIN EN 60839-11-1"
+    },
+    "ar": {
+      "q": "مزود خدمة يدخل مركز البيانات بانتظام ويحصل على بطاقة دائمة. أي إجابة هي الصحيحة؟",
+      "options": [
+        "يجوز إشغال مسارات الهروب في أي وقت.",
+        "طفايات الحريق لا تحتاج إلى تعليم.",
+        "البطاقات الدائمة للخارجيين يجب تحديدها زمنياً وربطها بالتعليمات.",
+        "خطة الأمن لازمة للجهات العامة فقط."
+      ],
+      "explanation": "الصحيح: البطاقات الدائمة للخارجيين يجب تحديدها زمنياً وربطها بالتعليمات. الأساس القانوني: DIN EN 60839-11-1. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R08-0111",
+    "section": "r08",
+    "topic": "Zutrittskontrolle",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Der Pförtner notiert Namen und Uhrzeit jedes Besuchers in ein Heft. Fall 2: Ein Dienstleister betritt regelmäßig das Rechenzentrum und erhält einen dauerhaften Ausweis. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Meldeanlagen dürfen ohne Wartung dauerhaft betrieben werden.",
+        "Eine Besucherliste schafft Nachvollziehbarkeit und ist datenschutzkonform zu führen.",
+        "Die Videoaufzeichnung darf unbegrenzt gespeichert werden.",
+        "Dauerausweise für Externe sind zu befristen und an Weisungen zu binden."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Eine Besucherliste schafft Nachvollziehbarkeit und ist datenschutzkonform zu führen. Und: Dauerausweise für Externe sind zu befristen und an Weisungen zu binden. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: البواب يسجل أسماء الزوار ووقت كل منهم في دفتر. الحالة 2: مزود خدمة يدخل مركز البيانات بانتظام ويحصل على بطاقة دائمة. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "يجوز تشغيل أنظمة الإنذار دون صيانة باستمرار.",
+        "قائمة الزوار تحقق التتبع ويجب إدارتها وفق حماية البيانات.",
+        "يجوز تخزين تسجيل الفيديو دون حد.",
+        "البطاقات الدائمة للخارجيين يجب تحديدها زمنياً وربطها بالتعليمات."
+      ],
+      "explanation": "الصحيح عبارتان: قائمة الزوار تحقق التتبع ويجب إدارتها وفق حماية البيانات. وأيضاً: البطاقات الدائمة للخارجيين يجب تحديدها زمنياً وربطها بالتعليمات. الأساس القانوني: BGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R08-0112",
+    "section": "r08",
+    "topic": "Zutrittskontrolle",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Eine Tür mit Kartenleser wird von zwei Personen gleichzeitig durchschritten. Welche Feststellung ist korrekt?",
+      "options": [
+        "Vereinzelung verhindert, dass Unbefugte mit fremder Berechtigung eintreten.",
+        "Zutrittssysteme dürfen ohne Protokollierung arbeiten.",
+        "Der Betreiber muss keine Gefährdungsbeurteilung erstellen.",
+        "Ein Schlüsselverlust muss nicht dokumentiert werden."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Vereinzelung verhindert, dass Unbefugte mit fremder Berechtigung eintreten. Rechtsgrundlage: DIN EN 60839-11-1.",
+      "ref": "DIN EN 60839-11-1"
+    },
+    "ar": {
+      "q": "باب بقارئ بطاقات يعبره شخصان في الوقت نفسه. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "المرور الفردي يمنع دخول غير المصرح لهم بصلاحية شخص آخر.",
+        "أنظمة الدخول يجوز أن تعمل دون تسجيل.",
+        "المشغّل لا يلزمه إعداد تقييم للمخاطر.",
+        "فقد المفتاح لا يحتاج إلى توثيق."
+      ],
+      "explanation": "الصحيح: المرور الفردي يمنع دخول غير المصرح لهم بصلاحية شخص آخر. الأساس القانوني: DIN EN 60839-11-1. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R08-0113",
+    "section": "r08",
+    "topic": "Zutrittskontrolle",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Im Leitstand werden alle Zutrittsereignisse nur eine Woche lang gespeichert. Welche Aussage trifft zu?",
+      "options": [
+        "Brandschutztüren dürfen dauerhaft offen stehen.",
+        "Technische Anlagen brauchen keine Einweisung des Personals.",
+        "Videoanlagen dürfen ohne Dokumentation betrieben werden.",
+        "Die Aufbewahrungsdauer richtet sich nach Zweck und Nachvollziehbarkeit der Sicherheit."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Die Aufbewahrungsdauer richtet sich nach Zweck und Nachvollziehbarkeit der Sicherheit. Rechtsgrundlage: DIN EN 60839-11-1.",
+      "ref": "DIN EN 60839-11-1"
+    },
+    "ar": {
+      "q": "في غرفة التحكم تُحفظ جميع أحداث الدخول لأسبوع واحد فقط. ما الحكم الصحيح؟",
+      "options": [
+        "يجوز ترك أبواب الحماية من الحريق مفتوحة دائماً.",
+        "المنشآت التقنية لا تحتاج إلى تدريب العاملين.",
+        "يجوز تشغيل كاميرات المراقبة دون توثيق.",
+        "مدة الحفظ تتحدد وفق الغرض وإمكانية تتبع الأمن."
+      ],
+      "explanation": "الصحيح: مدة الحفظ تتحدد وفق الغرض وإمكانية تتبع الأمن. الأساس القانوني: DIN EN 60839-11-1. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R08-0114",
+    "section": "r08",
+    "topic": "Zutrittskontrolle",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Eine Tür mit Kartenleser wird von zwei Personen gleichzeitig durchschritten. Fall 2: Im Leitstand werden alle Zutrittsereignisse nur eine Woche lang gespeichert. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Die Aufbewahrungsdauer richtet sich nach Zweck und Nachvollziehbarkeit der Sicherheit.",
+        "Zutrittskontrollen brauchen keine Berechtigungskonzepte.",
+        "Vereinzelung verhindert, dass Unbefugte mit fremder Berechtigung eintreten.",
+        "Alarmanlagen müssen nicht geprüft werden."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Vereinzelung verhindert, dass Unbefugte mit fremder Berechtigung eintreten. Und: Die Aufbewahrungsdauer richtet sich nach Zweck und Nachvollziehbarkeit der Sicherheit. Rechtsgrundlage: DIN EN 60839-11-1.",
+      "ref": "DIN EN 60839-11-1"
+    },
+    "ar": {
+      "q": "الحالة 1: باب بقارئ بطاقات يعبره شخصان في الوقت نفسه. الحالة 2: في غرفة التحكم تُحفظ جميع أحداث الدخول لأسبوع واحد فقط. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "مدة الحفظ تتحدد وفق الغرض وإمكانية تتبع الأمن.",
+        "بوابات الدخول لا تحتاج إلى نظام صلاحيات.",
+        "المرور الفردي يمنع دخول غير المصرح لهم بصلاحية شخص آخر.",
+        "لا يلزم فحص أنظمة الإنذار."
+      ],
+      "explanation": "الصحيح عبارتان: المرور الفردي يمنع دخول غير المصرح لهم بصلاحية شخص آخر. وأيضاً: مدة الحفظ تتحدد وفق الغرض وإمكانية تتبع الأمن. الأساس القانوني: DIN EN 60839-11-1.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R08-0115",
+    "section": "r08",
+    "topic": "Zutrittskontrolle",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Besucher verliert seine Tageskarte im Aufzug und bittet um Ersatz. Was gilt in dieser Situation?",
+      "options": [
+        "Der Brandschutz obliegt allein der Feuerwehr.",
+        "Die verlorene Karte ist zu sperren, bevor ein neuer Ausweis ausgegeben wird.",
+        "Schließanlagen dürfen ohne Verlustkontrolle kopiert werden.",
+        "Sicherheitsbeleuchtung ist in Fluchtwegen entbehrlich."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Die verlorene Karte ist zu sperren, bevor ein neuer Ausweis ausgegeben wird. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "زائر يفقد بطاقته اليومية في المصعد ويطلب بديلة. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الحماية من الحريق مسؤولية الإطفاء وحدها.",
+        "يجب إلغاء البطاقة المفقودة قبل إصدار بطاقة جديدة.",
+        "يجوز نسخ مفاتيح الأنظمة دون مراقبة الفقد.",
+        "إضاءة الأمان غير لازمة في مسارات الهروب."
+      ],
+      "explanation": "الصحيح: يجب إلغاء البطاقة المفقودة قبل إصدار بطاقة جديدة. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R08-0116",
+    "section": "r08",
+    "topic": "Zutrittskontrolle",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Handwerker soll ohne Begleitung durch ein Bürogebäude gehen. Welche Antwort ist zutreffend?",
+      "options": [
+        "Fremde Personen sind zu begleiten oder auf klar begrenzte Bereiche zu beschränken.",
+        "Fluchtwege dürfen jederzeit zugestellt werden.",
+        "Feuerlöscher müssen nicht gekennzeichnet sein.",
+        "Ein Sicherheitskonzept ist nur für Behörden Pflicht."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Fremde Personen sind zu begleiten oder auf klar begrenzte Bereiche zu beschränken. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "حرفي يجب أن يعبر مبنى إدارياً دون مرافقة. أي إجابة هي الصحيحة؟",
+      "options": [
+        "يجب مرافقة الأشخاص الغرباء أو قصرهم على مناطق محددة بوضوح.",
+        "يجوز إشغال مسارات الهروب في أي وقت.",
+        "طفايات الحريق لا تحتاج إلى تعليم.",
+        "خطة الأمن لازمة للجهات العامة فقط."
+      ],
+      "explanation": "الصحيح: يجب مرافقة الأشخاص الغرباء أو قصرهم على مناطق محددة بوضوح. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R08-0117",
+    "section": "r08",
+    "topic": "Zutrittskontrolle",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Besucher verliert seine Tageskarte im Aufzug und bittet um Ersatz. Fall 2: Ein Handwerker soll ohne Begleitung durch ein Bürogebäude gehen. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Meldeanlagen dürfen ohne Wartung dauerhaft betrieben werden.",
+        "Fremde Personen sind zu begleiten oder auf klar begrenzte Bereiche zu beschränken.",
+        "Die Videoaufzeichnung darf unbegrenzt gespeichert werden.",
+        "Die verlorene Karte ist zu sperren, bevor ein neuer Ausweis ausgegeben wird."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Die verlorene Karte ist zu sperren, bevor ein neuer Ausweis ausgegeben wird. Und: Fremde Personen sind zu begleiten oder auf klar begrenzte Bereiche zu beschränken. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: زائر يفقد بطاقته اليومية في المصعد ويطلب بديلة. الحالة 2: حرفي يجب أن يعبر مبنى إدارياً دون مرافقة. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "يجوز تشغيل أنظمة الإنذار دون صيانة باستمرار.",
+        "يجب مرافقة الأشخاص الغرباء أو قصرهم على مناطق محددة بوضوح.",
+        "يجوز تخزين تسجيل الفيديو دون حد.",
+        "يجب إلغاء البطاقة المفقودة قبل إصدار بطاقة جديدة."
+      ],
+      "explanation": "الصحيح عبارتان: يجب إلغاء البطاقة المفقودة قبل إصدار بطاقة جديدة. وأيضاً: يجب مرافقة الأشخاص الغرباء أو قصرهم على مناطق محددة بوضوح. الأساس القانوني: BGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R08-0118",
+    "section": "r08",
+    "topic": "Einbruchmeldeanlage",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Der Betreiber will wissen, wie eine Einbruchmeldeanlage grundsätzlich wirkt. Welche Feststellung ist korrekt?",
+      "options": [
+        "Zutrittssysteme dürfen ohne Protokollierung arbeiten.",
+        "Der Betreiber muss keine Gefährdungsbeurteilung erstellen.",
+        "Die Anlage erkennt unbefugtes Eindringen und meldet es an die Alarmorganisation.",
+        "Ein Schlüsselverlust muss nicht dokumentiert werden."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Die Anlage erkennt unbefugtes Eindringen und meldet es an die Alarmorganisation. Rechtsgrundlage: DIN VDE 0833-3.",
+      "ref": "DIN VDE 0833-3"
+    },
+    "ar": {
+      "q": "المشغّل يريد معرفة كيف يعمل نظام إنذار الاقتحام أساساً. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "أنظمة الدخول يجوز أن تعمل دون تسجيل.",
+        "المشغّل لا يلزمه إعداد تقييم للمخاطر.",
+        "يكتشف النظام الدخول غير المصرح وينقله إلى تنظيم الإنذار.",
+        "فقد المفتاح لا يحتاج إلى توثيق."
+      ],
+      "explanation": "الصحيح: يكتشف النظام الدخول غير المصرح وينقله إلى تنظيم الإنذار. الأساس القانوني: DIN VDE 0833-3. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R08-0119",
+    "section": "r08",
+    "topic": "Einbruchmeldeanlage",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Bewegungsmelder im Lager reagiert auf einen Luftzug statt auf Personen. Welche Aussage trifft zu?",
+      "options": [
+        "Brandschutztüren dürfen dauerhaft offen stehen.",
+        "Die Melderart ist passend zum Raum und zur erwarteten Störgröße auszuwählen.",
+        "Technische Anlagen brauchen keine Einweisung des Personals.",
+        "Videoanlagen dürfen ohne Dokumentation betrieben werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Die Melderart ist passend zum Raum und zur erwarteten Störgröße auszuwählen. Rechtsgrundlage: DIN VDE 0833-3.",
+      "ref": "DIN VDE 0833-3"
+    },
+    "ar": {
+      "q": "كاشف حركة في المستودع يتفاعل مع تيار هواء بدلاً من الأشخاص. ما الحكم الصحيح؟",
+      "options": [
+        "يجوز ترك أبواب الحماية من الحريق مفتوحة دائماً.",
+        "يجب اختيار نوع الكاشف بما يناسب الغرفة ومصدر الإزعاج المتوقع.",
+        "المنشآت التقنية لا تحتاج إلى تدريب العاملين.",
+        "يجوز تشغيل كاميرات المراقبة دون توثيق."
+      ],
+      "explanation": "الصحيح: يجب اختيار نوع الكاشف بما يناسب الغرفة ومصدر الإزعاج المتوقع. الأساس القانوني: DIN VDE 0833-3. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R08-0120",
+    "section": "r08",
+    "topic": "Einbruchmeldeanlage",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Der Betreiber will wissen, wie eine Einbruchmeldeanlage grundsätzlich wirkt. Fall 2: Ein Bewegungsmelder im Lager reagiert auf einen Luftzug statt auf Personen. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Die Anlage erkennt unbefugtes Eindringen und meldet es an die Alarmorganisation.",
+        "Zutrittskontrollen brauchen keine Berechtigungskonzepte.",
+        "Die Melderart ist passend zum Raum und zur erwarteten Störgröße auszuwählen.",
+        "Alarmanlagen müssen nicht geprüft werden."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Die Anlage erkennt unbefugtes Eindringen und meldet es an die Alarmorganisation. Und: Die Melderart ist passend zum Raum und zur erwarteten Störgröße auszuwählen. Rechtsgrundlage: DIN VDE 0833-3.",
+      "ref": "DIN VDE 0833-3"
+    },
+    "ar": {
+      "q": "الحالة 1: المشغّل يريد معرفة كيف يعمل نظام إنذار الاقتحام أساساً. الحالة 2: كاشف حركة في المستودع يتفاعل مع تيار هواء بدلاً من الأشخاص. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "يكتشف النظام الدخول غير المصرح وينقله إلى تنظيم الإنذار.",
+        "بوابات الدخول لا تحتاج إلى نظام صلاحيات.",
+        "يجب اختيار نوع الكاشف بما يناسب الغرفة ومصدر الإزعاج المتوقع.",
+        "لا يلزم فحص أنظمة الإنذار."
+      ],
+      "explanation": "الصحيح عبارتان: يكتشف النظام الدخول غير المصرح وينقله إلى تنظيم الإنذار. وأيضاً: يجب اختيار نوع الكاشف بما يناسب الغرفة ومصدر الإزعاج المتوقع. الأساس القانوني: DIN VDE 0833-3.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R08-0121",
+    "section": "r08",
+    "topic": "Einbruchmeldeanlage",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Die Anlage wird morgens vor dem Betreten nicht unscharf geschaltet. Was gilt in dieser Situation?",
+      "options": [
+        "Der Brandschutz obliegt allein der Feuerwehr.",
+        "Schließanlagen dürfen ohne Verlustkontrolle kopiert werden.",
+        "Sicherheitsbeleuchtung ist in Fluchtwegen entbehrlich.",
+        "Vor dem Betreten ist die Anlage unscharf zu schalten, sonst entsteht ein Fehlalarm."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Vor dem Betreten ist die Anlage unscharf zu schalten, sonst entsteht ein Fehlalarm. Rechtsgrundlage: DIN VDE 0833-3.",
+      "ref": "DIN VDE 0833-3"
+    },
+    "ar": {
+      "q": "لا يُلغى تسليح النظام صباحاً قبل الدخول. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الحماية من الحريق مسؤولية الإطفاء وحدها.",
+        "يجوز نسخ مفاتيح الأنظمة دون مراقبة الفقد.",
+        "إضاءة الأمان غير لازمة في مسارات الهروب.",
+        "قبل الدخول يجب إلغاء التسليح وإلا نشأ إنذار خاطئ."
+      ],
+      "explanation": "الصحيح: قبل الدخول يجب إلغاء التسليح وإلا نشأ إنذار خاطئ. الأساس القانوني: DIN VDE 0833-3. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R08-0122",
+    "section": "r08",
+    "topic": "Einbruchmeldeanlage",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Alarm geht nachts in einer Leitstelle ein, die erst am Morgen reagiert. Welche Antwort ist zutreffend?",
+      "options": [
+        "Fluchtwege dürfen jederzeit zugestellt werden.",
+        "Feuerlöscher müssen nicht gekennzeichnet sein.",
+        "Alarmmeldungen sind sofort zu bearbeiten und die Alarmkette einzuhalten.",
+        "Ein Sicherheitskonzept ist nur für Behörden Pflicht."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Alarmmeldungen sind sofort zu bearbeiten und die Alarmkette einzuhalten. Rechtsgrundlage: DIN VDE 0833-3.",
+      "ref": "DIN VDE 0833-3"
+    },
+    "ar": {
+      "q": "إنذار يصل ليلاً إلى مركز تحكم لا يتفاعل قبل الصباح. أي إجابة هي الصحيحة؟",
+      "options": [
+        "يجوز إشغال مسارات الهروب في أي وقت.",
+        "طفايات الحريق لا تحتاج إلى تعليم.",
+        "يجب معالجة الإنذارات فوراً والالتزام بسلسلة الإنذار.",
+        "خطة الأمن لازمة للجهات العامة فقط."
+      ],
+      "explanation": "الصحيح: يجب معالجة الإنذارات فوراً والالتزام بسلسلة الإنذار. الأساس القانوني: DIN VDE 0833-3. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R08-0123",
+    "section": "r08",
+    "topic": "Einbruchmeldeanlage",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Die Anlage wird morgens vor dem Betreten nicht unscharf geschaltet. Fall 2: Ein Alarm geht nachts in einer Leitstelle ein, die erst am Morgen reagiert. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Meldeanlagen dürfen ohne Wartung dauerhaft betrieben werden.",
+        "Vor dem Betreten ist die Anlage unscharf zu schalten, sonst entsteht ein Fehlalarm.",
+        "Die Videoaufzeichnung darf unbegrenzt gespeichert werden.",
+        "Alarmmeldungen sind sofort zu bearbeiten und die Alarmkette einzuhalten."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Vor dem Betreten ist die Anlage unscharf zu schalten, sonst entsteht ein Fehlalarm. Und: Alarmmeldungen sind sofort zu bearbeiten und die Alarmkette einzuhalten. Rechtsgrundlage: DIN VDE 0833-3.",
+      "ref": "DIN VDE 0833-3"
+    },
+    "ar": {
+      "q": "الحالة 1: لا يُلغى تسليح النظام صباحاً قبل الدخول. الحالة 2: إنذار يصل ليلاً إلى مركز تحكم لا يتفاعل قبل الصباح. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "يجوز تشغيل أنظمة الإنذار دون صيانة باستمرار.",
+        "قبل الدخول يجب إلغاء التسليح وإلا نشأ إنذار خاطئ.",
+        "يجوز تخزين تسجيل الفيديو دون حد.",
+        "يجب معالجة الإنذارات فوراً والالتزام بسلسلة الإنذار."
+      ],
+      "explanation": "الصحيح عبارتان: قبل الدخول يجب إلغاء التسليح وإلا نشأ إنذار خاطئ. وأيضاً: يجب معالجة الإنذارات فوراً والالتزام بسلسلة الإنذار. الأساس القانوني: DIN VDE 0833-3.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R08-0124",
+    "section": "r08",
+    "topic": "Einbruchmeldeanlage",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Weil Fehlalarme stören, dreht der Techniker die Empfindlichkeit einfach herunter. Welche Feststellung ist korrekt?",
+      "options": [
+        "Die Empfindlichkeit darf nur nach Prüfung durch Fachpersonal verändert werden.",
+        "Zutrittssysteme dürfen ohne Protokollierung arbeiten.",
+        "Der Betreiber muss keine Gefährdungsbeurteilung erstellen.",
+        "Ein Schlüsselverlust muss nicht dokumentiert werden."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Die Empfindlichkeit darf nur nach Prüfung durch Fachpersonal verändert werden. Rechtsgrundlage: DIN VDE 0833-3.",
+      "ref": "DIN VDE 0833-3"
+    },
+    "ar": {
+      "q": "لأن الإنذارات الخاطئة مزعجة يخفض الفني الحساسية ببساطة. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "لا يجوز تغيير الحساسية إلا بعد فحص من مختص.",
+        "أنظمة الدخول يجوز أن تعمل دون تسجيل.",
+        "المشغّل لا يلزمه إعداد تقييم للمخاطر.",
+        "فقد المفتاح لا يحتاج إلى توثيق."
+      ],
+      "explanation": "الصحيح: لا يجوز تغيير الحساسية إلا بعد فحص من مختص. الأساس القانوني: DIN VDE 0833-3. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R08-0125",
+    "section": "r08",
+    "topic": "Einbruchmeldeanlage",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Für ein Objekt mit hohem Wert wird über eine Aufschaltung zur Leitstelle diskutiert. Welche Aussage trifft zu?",
+      "options": [
+        "Brandschutztüren dürfen dauerhaft offen stehen.",
+        "Technische Anlagen brauchen keine Einweisung des Personals.",
+        "Videoanlagen dürfen ohne Dokumentation betrieben werden.",
+        "Die Aufschaltung verkürzt die Zeit bis zur Intervention und ist zu vereinbaren."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Die Aufschaltung verkürzt die Zeit bis zur Intervention und ist zu vereinbaren. Rechtsgrundlage: DIN VDE 0833-3.",
+      "ref": "DIN VDE 0833-3"
+    },
+    "ar": {
+      "q": "لمنشأة عالية القيمة يُناقش الربط بمركز التحكم. ما الحكم الصحيح؟",
+      "options": [
+        "يجوز ترك أبواب الحماية من الحريق مفتوحة دائماً.",
+        "المنشآت التقنية لا تحتاج إلى تدريب العاملين.",
+        "يجوز تشغيل كاميرات المراقبة دون توثيق.",
+        "الربط يقصر الوقت حتى التدخل ويجب الاتفاق عليه."
+      ],
+      "explanation": "الصحيح: الربط يقصر الوقت حتى التدخل ويجب الاتفاق عليه. الأساس القانوني: DIN VDE 0833-3. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R08-0126",
+    "section": "r08",
+    "topic": "Einbruchmeldeanlage",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Weil Fehlalarme stören, dreht der Techniker die Empfindlichkeit einfach herunter. Fall 2: Für ein Objekt mit hohem Wert wird über eine Aufschaltung zur Leitstelle diskutiert. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Die Aufschaltung verkürzt die Zeit bis zur Intervention und ist zu vereinbaren.",
+        "Zutrittskontrollen brauchen keine Berechtigungskonzepte.",
+        "Die Empfindlichkeit darf nur nach Prüfung durch Fachpersonal verändert werden.",
+        "Alarmanlagen müssen nicht geprüft werden."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Die Empfindlichkeit darf nur nach Prüfung durch Fachpersonal verändert werden. Und: Die Aufschaltung verkürzt die Zeit bis zur Intervention und ist zu vereinbaren. Rechtsgrundlage: DIN VDE 0833-3.",
+      "ref": "DIN VDE 0833-3"
+    },
+    "ar": {
+      "q": "الحالة 1: لأن الإنذارات الخاطئة مزعجة يخفض الفني الحساسية ببساطة. الحالة 2: لمنشأة عالية القيمة يُناقش الربط بمركز التحكم. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "الربط يقصر الوقت حتى التدخل ويجب الاتفاق عليه.",
+        "بوابات الدخول لا تحتاج إلى نظام صلاحيات.",
+        "لا يجوز تغيير الحساسية إلا بعد فحص من مختص.",
+        "لا يلزم فحص أنظمة الإنذار."
+      ],
+      "explanation": "الصحيح عبارتان: لا يجوز تغيير الحساسية إلا بعد فحص من مختص. وأيضاً: الربط يقصر الوقت حتى التدخل ويجب الاتفاق عليه. الأساس القانوني: DIN VDE 0833-3.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R08-0127",
+    "section": "r08",
+    "topic": "Brandmeldeanlage",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Rauchmelder in der Tiefgarage löst am frühen Morgen aus. Was gilt in dieser Situation?",
+      "options": [
+        "Der Brandschutz obliegt allein der Feuerwehr.",
+        "Die Brandmeldeanlage meldet den Alarm an die Feuerwehr und löst die Alarmierung aus.",
+        "Schließanlagen dürfen ohne Verlustkontrolle kopiert werden.",
+        "Sicherheitsbeleuchtung ist in Fluchtwegen entbehrlich."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Die Brandmeldeanlage meldet den Alarm an die Feuerwehr und löst die Alarmierung aus. Rechtsgrundlage: DIN 14675.",
+      "ref": "DIN 14675"
+    },
+    "ar": {
+      "q": "كاشف دخان في المرآب السفلي ينطلق في الصباح الباكر. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الحماية من الحريق مسؤولية الإطفاء وحدها.",
+        "نظام إنذار الحريق ينقل الإنذار إلى الإطفاء ويطلق التنبيه.",
+        "يجوز نسخ مفاتيح الأنظمة دون مراقبة الفقد.",
+        "إضاءة الأمان غير لازمة في مسارات الهروب."
+      ],
+      "explanation": "الصحيح: نظام إنذار الحريق ينقل الإنذار إلى الإطفاء ويطلق التنبيه. الأساس القانوني: DIN 14675. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R08-0128",
+    "section": "r08",
+    "topic": "Brandmeldeanlage",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Handwerker decken während der Renovierung zwei Rauchmelder mit Folie ab. Welche Antwort ist zutreffend?",
+      "options": [
+        "Melder dürfen nicht abgedeckt werden, sonst bleibt der Brand unentdeckt.",
+        "Fluchtwege dürfen jederzeit zugestellt werden.",
+        "Feuerlöscher müssen nicht gekennzeichnet sein.",
+        "Ein Sicherheitskonzept ist nur für Behörden Pflicht."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Melder dürfen nicht abgedeckt werden, sonst bleibt der Brand unentdeckt. Rechtsgrundlage: DIN 14675.",
+      "ref": "DIN 14675"
+    },
+    "ar": {
+      "q": "حرفيون يغطون خلال التجديد كاشفي دخان بورق بلاستيكي. أي إجابة هي الصحيحة؟",
+      "options": [
+        "لا يجوز تغطية الكواشف وإلا بقي الحريق غير مكتشف.",
+        "يجوز إشغال مسارات الهروب في أي وقت.",
+        "طفايات الحريق لا تحتاج إلى تعليم.",
+        "خطة الأمن لازمة للجهات العامة فقط."
+      ],
+      "explanation": "الصحيح: لا يجوز تغطية الكواشف وإلا بقي الحريق غير مكتشف. الأساس القانوني: DIN 14675. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R08-0129",
+    "section": "r08",
+    "topic": "Brandmeldeanlage",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Rauchmelder in der Tiefgarage löst am frühen Morgen aus. Fall 2: Handwerker decken während der Renovierung zwei Rauchmelder mit Folie ab. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Meldeanlagen dürfen ohne Wartung dauerhaft betrieben werden.",
+        "Melder dürfen nicht abgedeckt werden, sonst bleibt der Brand unentdeckt.",
+        "Die Videoaufzeichnung darf unbegrenzt gespeichert werden.",
+        "Die Brandmeldeanlage meldet den Alarm an die Feuerwehr und löst die Alarmierung aus."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Die Brandmeldeanlage meldet den Alarm an die Feuerwehr und löst die Alarmierung aus. Und: Melder dürfen nicht abgedeckt werden, sonst bleibt der Brand unentdeckt. Rechtsgrundlage: DIN 14675.",
+      "ref": "DIN 14675"
+    },
+    "ar": {
+      "q": "الحالة 1: كاشف دخان في المرآب السفلي ينطلق في الصباح الباكر. الحالة 2: حرفيون يغطون خلال التجديد كاشفي دخان بورق بلاستيكي. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "يجوز تشغيل أنظمة الإنذار دون صيانة باستمرار.",
+        "لا يجوز تغطية الكواشف وإلا بقي الحريق غير مكتشف.",
+        "يجوز تخزين تسجيل الفيديو دون حد.",
+        "نظام إنذار الحريق ينقل الإنذار إلى الإطفاء ويطلق التنبيه."
+      ],
+      "explanation": "الصحيح عبارتان: نظام إنذار الحريق ينقل الإنذار إلى الإطفاء ويطلق التنبيه. وأيضاً: لا يجوز تغطية الكواشف وإلا بقي الحريق غير مكتشف. الأساس القانوني: DIN 14675.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R08-0130",
+    "section": "r08",
+    "topic": "Brandmeldeanlage",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Der Hausmeister prüft einmal im Jahr die Funktion der Brandmeldeanlage. Welche Feststellung ist korrekt?",
+      "options": [
+        "Zutrittssysteme dürfen ohne Protokollierung arbeiten.",
+        "Der Betreiber muss keine Gefährdungsbeurteilung erstellen.",
+        "Wiederkehrende Prüfungen sind zu dokumentieren und Mängel unverzüglich zu beheben.",
+        "Ein Schlüsselverlust muss nicht dokumentiert werden."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Wiederkehrende Prüfungen sind zu dokumentieren und Mängel unverzüglich zu beheben. Rechtsgrundlage: DIN 14675.",
+      "ref": "DIN 14675"
+    },
+    "ar": {
+      "q": "مدير المبنى يفحص مرة في السنة عمل نظام إنذار الحريق. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "أنظمة الدخول يجوز أن تعمل دون تسجيل.",
+        "المشغّل لا يلزمه إعداد تقييم للمخاطر.",
+        "يجب توثيق الفحوص المتكررة وإزالة العيوب فوراً.",
+        "فقد المفتاح لا يحتاج إلى توثيق."
+      ],
+      "explanation": "الصحيح: يجب توثيق الفحوص المتكررة وإزالة العيوب فوراً. الأساس القانوني: DIN 14675. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R08-0131",
+    "section": "r08",
+    "topic": "Brandmeldeanlage",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Nach Bauarbeiten ist der Brandmelder in einem neuen Flur nicht in den Plan aufgenommen. Welche Aussage trifft zu?",
+      "options": [
+        "Brandschutztüren dürfen dauerhaft offen stehen.",
+        "Die Anlage muss an die geänderten Raumverhältnisse angepasst werden.",
+        "Technische Anlagen brauchen keine Einweisung des Personals.",
+        "Videoanlagen dürfen ohne Dokumentation betrieben werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Die Anlage muss an die geänderten Raumverhältnisse angepasst werden. Rechtsgrundlage: DIN 14675.",
+      "ref": "DIN 14675"
+    },
+    "ar": {
+      "q": "بعد أعمال البناء لم يُدرج كاشف الحريق في ممر جديد ضمن المخطط. ما الحكم الصحيح؟",
+      "options": [
+        "يجوز ترك أبواب الحماية من الحريق مفتوحة دائماً.",
+        "يجب تكييف النظام مع ظروف الغرف المتغيرة.",
+        "المنشآت التقنية لا تحتاج إلى تدريب العاملين.",
+        "يجوز تشغيل كاميرات المراقبة دون توثيق."
+      ],
+      "explanation": "الصحيح: يجب تكييف النظام مع ظروف الغرف المتغيرة. الأساس القانوني: DIN 14675. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R08-0132",
+    "section": "r08",
+    "topic": "Brandmeldeanlage",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Der Hausmeister prüft einmal im Jahr die Funktion der Brandmeldeanlage. Fall 2: Nach Bauarbeiten ist der Brandmelder in einem neuen Flur nicht in den Plan aufgenommen. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Wiederkehrende Prüfungen sind zu dokumentieren und Mängel unverzüglich zu beheben.",
+        "Zutrittskontrollen brauchen keine Berechtigungskonzepte.",
+        "Die Anlage muss an die geänderten Raumverhältnisse angepasst werden.",
+        "Alarmanlagen müssen nicht geprüft werden."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Wiederkehrende Prüfungen sind zu dokumentieren und Mängel unverzüglich zu beheben. Und: Die Anlage muss an die geänderten Raumverhältnisse angepasst werden. Rechtsgrundlage: DIN 14675.",
+      "ref": "DIN 14675"
+    },
+    "ar": {
+      "q": "الحالة 1: مدير المبنى يفحص مرة في السنة عمل نظام إنذار الحريق. الحالة 2: بعد أعمال البناء لم يُدرج كاشف الحريق في ممر جديد ضمن المخطط. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "يجب توثيق الفحوص المتكررة وإزالة العيوب فوراً.",
+        "بوابات الدخول لا تحتاج إلى نظام صلاحيات.",
+        "يجب تكييف النظام مع ظروف الغرف المتغيرة.",
+        "لا يلزم فحص أنظمة الإنذار."
+      ],
+      "explanation": "الصحيح عبارتان: يجب توثيق الفحوص المتكررة وإزالة العيوب فوراً. وأيضاً: يجب تكييف النظام مع ظروف الغرف المتغيرة. الأساس القانوني: DIN 14675.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R08-0133",
+    "section": "r08",
+    "topic": "Brandmeldeanlage",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Für die Auslösung eines Alarms wird ein Handfeuermelder ohne Beschriftung angebracht. Was gilt in dieser Situation?",
+      "options": [
+        "Der Brandschutz obliegt allein der Feuerwehr.",
+        "Schließanlagen dürfen ohne Verlustkontrolle kopiert werden.",
+        "Sicherheitsbeleuchtung ist in Fluchtwegen entbehrlich.",
+        "Auslöseeinrichtungen sind sichtbar und dauerhaft zu kennzeichnen."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Auslöseeinrichtungen sind sichtbar und dauerhaft zu kennzeichnen. Rechtsgrundlage: DIN 14675.",
+      "ref": "DIN 14675"
+    },
+    "ar": {
+      "q": "لإطلاق الإنذار يُثبت زر إنذار يدوي دون لافتة. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الحماية من الحريق مسؤولية الإطفاء وحدها.",
+        "يجوز نسخ مفاتيح الأنظمة دون مراقبة الفقد.",
+        "إضاءة الأمان غير لازمة في مسارات الهروب.",
+        "وسائل الإطلاق يجب تعليمها بشكل مرئي ودائم."
+      ],
+      "explanation": "الصحيح: وسائل الإطلاق يجب تعليمها بشكل مرئي ودائم. الأساس القانوني: DIN 14675. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R08-0134",
+    "section": "r08",
+    "topic": "Brandmeldeanlage",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Mitarbeiter bemerkt einen Brand im Archiv und will den Alarm manuell auslösen. Welche Antwort ist zutreffend?",
+      "options": [
+        "Fluchtwege dürfen jederzeit zugestellt werden.",
+        "Feuerlöscher müssen nicht gekennzeichnet sein.",
+        "Dafür ist der nächste Handfeuermelder zu betätigen und anschließend das Gebäude zu verlassen.",
+        "Ein Sicherheitskonzept ist nur für Behörden Pflicht."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Dafür ist der nächste Handfeuermelder zu betätigen und anschließend das Gebäude zu verlassen. Rechtsgrundlage: DIN 14675.",
+      "ref": "DIN 14675"
+    },
+    "ar": {
+      "q": "موظف يلاحظ حريقاً في الأرشيف ويريد إطلاق الإنذار يدوياً. أي إجابة هي الصحيحة؟",
+      "options": [
+        "يجوز إشغال مسارات الهروب في أي وقت.",
+        "طفايات الحريق لا تحتاج إلى تعليم.",
+        "لذلك يُضغط أقرب زر إنذار يدوي ثم تُترك المباني.",
+        "خطة الأمن لازمة للجهات العامة فقط."
+      ],
+      "explanation": "الصحيح: لذلك يُضغط أقرب زر إنذار يدوي ثم تُترك المباني. الأساس القانوني: DIN 14675. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R08-0135",
+    "section": "r08",
+    "topic": "Brandmeldeanlage",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Für die Auslösung eines Alarms wird ein Handfeuermelder ohne Beschriftung angebracht. Fall 2: Ein Mitarbeiter bemerkt einen Brand im Archiv und will den Alarm manuell auslösen. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Meldeanlagen dürfen ohne Wartung dauerhaft betrieben werden.",
+        "Auslöseeinrichtungen sind sichtbar und dauerhaft zu kennzeichnen.",
+        "Die Videoaufzeichnung darf unbegrenzt gespeichert werden.",
+        "Dafür ist der nächste Handfeuermelder zu betätigen und anschließend das Gebäude zu verlassen."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Auslöseeinrichtungen sind sichtbar und dauerhaft zu kennzeichnen. Und: Dafür ist der nächste Handfeuermelder zu betätigen und anschließend das Gebäude zu verlassen. Rechtsgrundlage: DIN 14675.",
+      "ref": "DIN 14675"
+    },
+    "ar": {
+      "q": "الحالة 1: لإطلاق الإنذار يُثبت زر إنذار يدوي دون لافتة. الحالة 2: موظف يلاحظ حريقاً في الأرشيف ويريد إطلاق الإنذار يدوياً. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "يجوز تشغيل أنظمة الإنذار دون صيانة باستمرار.",
+        "وسائل الإطلاق يجب تعليمها بشكل مرئي ودائم.",
+        "يجوز تخزين تسجيل الفيديو دون حد.",
+        "لذلك يُضغط أقرب زر إنذار يدوي ثم تُترك المباني."
+      ],
+      "explanation": "الصحيح عبارتان: وسائل الإطلاق يجب تعليمها بشكل مرئي ودائم. وأيضاً: لذلك يُضغط أقرب زر إنذار يدوي ثم تُترك المباني. الأساس القانوني: DIN 14675.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R08-0136",
+    "section": "r08",
+    "topic": "Videotechnik",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Der Betreiber einer Tiefgarage will Kameras gegen Sachbeschädigung einsetzen. Welche Feststellung ist korrekt?",
+      "options": [
+        "Videoüberwachung ist als präventive Maßnahme zulässig, wenn sie erforderlich bleibt.",
+        "Zutrittssysteme dürfen ohne Protokollierung arbeiten.",
+        "Der Betreiber muss keine Gefährdungsbeurteilung erstellen.",
+        "Ein Schlüsselverlust muss nicht dokumentiert werden."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Videoüberwachung ist als präventive Maßnahme zulässig, wenn sie erforderlich bleibt. Rechtsgrundlage: DSGVO.",
+      "ref": "DSGVO"
+    },
+    "ar": {
+      "q": "مشغّل مرآب سفلي يريد استخدام كاميرات ضد التخريب. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "المراقبة بالفيديو كإجراء وقائي جائزة إذا بقيت لازمة.",
+        "أنظمة الدخول يجوز أن تعمل دون تسجيل.",
+        "المشغّل لا يلزمه إعداد تقييم للمخاطر.",
+        "فقد المفتاح لا يحتاج إلى توثيق."
+      ],
+      "explanation": "الصحيح: المراقبة بالفيديو كإجراء وقائي جائزة إذا بقيت لازمة. الأساس القانوني: DSGVO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R08-0137",
+    "section": "r08",
+    "topic": "Videotechnik",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Eine Kamera im Verkaufsraum ist so eingestellt, dass sie den Nachbarladen mitfilmt. Welche Aussage trifft zu?",
+      "options": [
+        "Brandschutztüren dürfen dauerhaft offen stehen.",
+        "Technische Anlagen brauchen keine Einweisung des Personals.",
+        "Videoanlagen dürfen ohne Dokumentation betrieben werden.",
+        "Der Bildbereich ist auf die eigene Fläche zu begrenzen und technisch abzudecken."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Der Bildbereich ist auf die eigene Fläche zu begrenzen und technisch abzudecken. Rechtsgrundlage: DSGVO.",
+      "ref": "DSGVO"
+    },
+    "ar": {
+      "q": "كاميرا في صالة البيع مضبوطة بحيث تصور المتجر المجاور أيضاً. ما الحكم الصحيح؟",
+      "options": [
+        "يجوز ترك أبواب الحماية من الحريق مفتوحة دائماً.",
+        "المنشآت التقنية لا تحتاج إلى تدريب العاملين.",
+        "يجوز تشغيل كاميرات المراقبة دون توثيق.",
+        "يجب قصر نطاق الصورة على المساحة الخاصة وحجب ما عداها تقنياً."
+      ],
+      "explanation": "الصحيح: يجب قصر نطاق الصورة على المساحة الخاصة وحجب ما عداها تقنياً. الأساس القانوني: DSGVO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R08-0138",
+    "section": "r08",
+    "topic": "Videotechnik",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Der Betreiber einer Tiefgarage will Kameras gegen Sachbeschädigung einsetzen. Fall 2: Eine Kamera im Verkaufsraum ist so eingestellt, dass sie den Nachbarladen mitfilmt. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Der Bildbereich ist auf die eigene Fläche zu begrenzen und technisch abzudecken.",
+        "Zutrittskontrollen brauchen keine Berechtigungskonzepte.",
+        "Videoüberwachung ist als präventive Maßnahme zulässig, wenn sie erforderlich bleibt.",
+        "Alarmanlagen müssen nicht geprüft werden."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Videoüberwachung ist als präventive Maßnahme zulässig, wenn sie erforderlich bleibt. Und: Der Bildbereich ist auf die eigene Fläche zu begrenzen und technisch abzudecken. Rechtsgrundlage: DSGVO.",
+      "ref": "DSGVO"
+    },
+    "ar": {
+      "q": "الحالة 1: مشغّل مرآب سفلي يريد استخدام كاميرات ضد التخريب. الحالة 2: كاميرا في صالة البيع مضبوطة بحيث تصور المتجر المجاور أيضاً. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "يجب قصر نطاق الصورة على المساحة الخاصة وحجب ما عداها تقنياً.",
+        "بوابات الدخول لا تحتاج إلى نظام صلاحيات.",
+        "المراقبة بالفيديو كإجراء وقائي جائزة إذا بقيت لازمة.",
+        "لا يلزم فحص أنظمة الإنذار."
+      ],
+      "explanation": "الصحيح عبارتان: المراقبة بالفيديو كإجراء وقائي جائزة إذا بقيت لازمة. وأيضاً: يجب قصر نطاق الصورة على المساحة الخاصة وحجب ما عداها تقنياً. الأساس القانوني: DSGVO.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R08-0139",
+    "section": "r08",
+    "topic": "Videotechnik",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Der Speicher der Videoanlage läuft voll, weil niemand die Aufnahmen löscht. Was gilt in dieser Situation?",
+      "options": [
+        "Der Brandschutz obliegt allein der Feuerwehr.",
+        "Aufnahmen sind nach Ablauf der festgelegten Frist automatisch zu löschen.",
+        "Schließanlagen dürfen ohne Verlustkontrolle kopiert werden.",
+        "Sicherheitsbeleuchtung ist in Fluchtwegen entbehrlich."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Aufnahmen sind nach Ablauf der festgelegten Frist automatisch zu löschen. Rechtsgrundlage: DSGVO.",
+      "ref": "DSGVO"
+    },
+    "ar": {
+      "q": "ذاكرة نظام الفيديو تمتلئ لأن أحداً لا يحذف التسجيلات. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الحماية من الحريق مسؤولية الإطفاء وحدها.",
+        "يجب حذف التسجيلات آلياً بعد انتهاء المدة المحددة.",
+        "يجوز نسخ مفاتيح الأنظمة دون مراقبة الفقد.",
+        "إضاءة الأمان غير لازمة في مسارات الهروب."
+      ],
+      "explanation": "الصحيح: يجب حذف التسجيلات آلياً بعد انتهاء المدة المحددة. الأساس القانوني: DSGVO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R08-0140",
+    "section": "r08",
+    "topic": "Videotechnik",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Mitarbeiter möchte eine Aufnahme mit einem privaten USB-Stick kopieren. Welche Antwort ist zutreffend?",
+      "options": [
+        "Die private Kopie von Überwachungsmaterial ist unzulässig und zu unterbinden.",
+        "Fluchtwege dürfen jederzeit zugestellt werden.",
+        "Feuerlöscher müssen nicht gekennzeichnet sein.",
+        "Ein Sicherheitskonzept ist nur für Behörden Pflicht."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Die private Kopie von Überwachungsmaterial ist unzulässig und zu unterbinden. Rechtsgrundlage: DSGVO.",
+      "ref": "DSGVO"
+    },
+    "ar": {
+      "q": "موظف يريد نسخ تسجيل على ذاكرة خاصة. أي إجابة هي الصحيحة؟",
+      "options": [
+        "النسخ الخاص لمواد المراقبة غير جائز ويجب منعه.",
+        "يجوز إشغال مسارات الهروب في أي وقت.",
+        "طفايات الحريق لا تحتاج إلى تعليم.",
+        "خطة الأمن لازمة للجهات العامة فقط."
+      ],
+      "explanation": "الصحيح: النسخ الخاص لمواد المراقبة غير جائز ويجب منعه. الأساس القانوني: DSGVO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R08-0141",
+    "section": "r08",
+    "topic": "Videotechnik",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Der Speicher der Videoanlage läuft voll, weil niemand die Aufnahmen löscht. Fall 2: Ein Mitarbeiter möchte eine Aufnahme mit einem privaten USB-Stick kopieren. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Meldeanlagen dürfen ohne Wartung dauerhaft betrieben werden.",
+        "Die private Kopie von Überwachungsmaterial ist unzulässig und zu unterbinden.",
+        "Die Videoaufzeichnung darf unbegrenzt gespeichert werden.",
+        "Aufnahmen sind nach Ablauf der festgelegten Frist automatisch zu löschen."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Aufnahmen sind nach Ablauf der festgelegten Frist automatisch zu löschen. Und: Die private Kopie von Überwachungsmaterial ist unzulässig und zu unterbinden. Rechtsgrundlage: DSGVO.",
+      "ref": "DSGVO"
+    },
+    "ar": {
+      "q": "الحالة 1: ذاكرة نظام الفيديو تمتلئ لأن أحداً لا يحذف التسجيلات. الحالة 2: موظف يريد نسخ تسجيل على ذاكرة خاصة. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "يجوز تشغيل أنظمة الإنذار دون صيانة باستمرار.",
+        "النسخ الخاص لمواد المراقبة غير جائز ويجب منعه.",
+        "يجوز تخزين تسجيل الفيديو دون حد.",
+        "يجب حذف التسجيلات آلياً بعد انتهاء المدة المحددة."
+      ],
+      "explanation": "الصحيح عبارتان: يجب حذف التسجيلات آلياً بعد انتهاء المدة المحددة. وأيضاً: النسخ الخاص لمواد المراقبة غير جائز ويجب منعه. الأساس القانوني: DSGVO.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R08-0142",
+    "section": "r08",
+    "topic": "Videotechnik",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Besucher bittet um Herausgabe einer Szene, in der er selbst zu sehen ist. Welche Feststellung ist korrekt?",
+      "options": [
+        "Zutrittssysteme dürfen ohne Protokollierung arbeiten.",
+        "Der Betreiber muss keine Gefährdungsbeurteilung erstellen.",
+        "Die Herausgabe setzt eine rechtliche Prüfung und die Wahrung fremder Rechte voraus.",
+        "Ein Schlüsselverlust muss nicht dokumentiert werden."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Die Herausgabe setzt eine rechtliche Prüfung und die Wahrung fremder Rechte voraus. Rechtsgrundlage: DSGVO.",
+      "ref": "DSGVO"
+    },
+    "ar": {
+      "q": "زائر يطلب تسليم مشهد يظهر فيه هو نفسه. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "أنظمة الدخول يجوز أن تعمل دون تسجيل.",
+        "المشغّل لا يلزمه إعداد تقييم للمخاطر.",
+        "التسليم يفترض فحصاً قانونياً والحفاظ على حقوق الآخرين.",
+        "فقد المفتاح لا يحتاج إلى توثيق."
+      ],
+      "explanation": "الصحيح: التسليم يفترض فحصاً قانونياً والحفاظ على حقوق الآخرين. الأساس القانوني: DSGVO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R08-0143",
+    "section": "r08",
+    "topic": "Fluchtwege und Brandschutz",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Im Lager wird ein Gang zwischen Regalen als Abkürzung zum Verlassen genutzt. Welche Aussage trifft zu?",
+      "options": [
+        "Brandschutztüren dürfen dauerhaft offen stehen.",
+        "Fluchtwege müssen dauerhaft frei, breit genug und deutlich erkennbar sein.",
+        "Technische Anlagen brauchen keine Einweisung des Personals.",
+        "Videoanlagen dürfen ohne Dokumentation betrieben werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Fluchtwege müssen dauerhaft frei, breit genug und deutlich erkennbar sein. Rechtsgrundlage: ArbStättV.",
+      "ref": "ArbStättV"
+    },
+    "ar": {
+      "q": "في المستودع يُستخدم ممر بين الرفوف كطريق مختصر للخروج. ما الحكم الصحيح؟",
+      "options": [
+        "يجوز ترك أبواب الحماية من الحريق مفتوحة دائماً.",
+        "مسارات الهروب يجب أن تكون حرة باستمرار وعريضة بما يكفي وواضحة.",
+        "المنشآت التقنية لا تحتاج إلى تدريب العاملين.",
+        "يجوز تشغيل كاميرات المراقبة دون توثيق."
+      ],
+      "explanation": "الصحيح: مسارات الهروب يجب أن تكون حرة باستمرار وعريضة بما يكفي وواضحة. الأساس القانوني: ArbStättV. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R08-0144",
+    "section": "r08",
+    "topic": "Videotechnik",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Besucher bittet um Herausgabe einer Szene, in der er selbst zu sehen ist. Fall 2: Im Lager wird ein Gang zwischen Regalen als Abkürzung zum Verlassen genutzt. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Die Herausgabe setzt eine rechtliche Prüfung und die Wahrung fremder Rechte voraus.",
+        "Zutrittskontrollen brauchen keine Berechtigungskonzepte.",
+        "Fluchtwege müssen dauerhaft frei, breit genug und deutlich erkennbar sein.",
+        "Alarmanlagen müssen nicht geprüft werden."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Die Herausgabe setzt eine rechtliche Prüfung und die Wahrung fremder Rechte voraus. Und: Fluchtwege müssen dauerhaft frei, breit genug und deutlich erkennbar sein. Rechtsgrundlage: DSGVO.",
+      "ref": "DSGVO"
+    },
+    "ar": {
+      "q": "الحالة 1: زائر يطلب تسليم مشهد يظهر فيه هو نفسه. الحالة 2: في المستودع يُستخدم ممر بين الرفوف كطريق مختصر للخروج. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "التسليم يفترض فحصاً قانونياً والحفاظ على حقوق الآخرين.",
+        "بوابات الدخول لا تحتاج إلى نظام صلاحيات.",
+        "مسارات الهروب يجب أن تكون حرة باستمرار وعريضة بما يكفي وواضحة.",
+        "لا يلزم فحص أنظمة الإنذار."
+      ],
+      "explanation": "الصحيح عبارتان: التسليم يفترض فحصاً قانونياً والحفاظ على حقوق الآخرين. وأيضاً: مسارات الهروب يجب أن تكون حرة باستمرار وعريضة بما يكفي وواضحة. الأساس القانوني: DSGVO.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R08-0145",
+    "section": "r08",
+    "topic": "Fluchtwege und Brandschutz",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Der Notausgang im Erdgeschoss ist mit einem Vorhängeschloss gesichert. Was gilt in dieser Situation?",
+      "options": [
+        "Der Brandschutz obliegt allein der Feuerwehr.",
+        "Schließanlagen dürfen ohne Verlustkontrolle kopiert werden.",
+        "Sicherheitsbeleuchtung ist in Fluchtwegen entbehrlich.",
+        "Notausgänge müssen jederzeit ohne Schlüssel von innen zu öffnen sein."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Notausgänge müssen jederzeit ohne Schlüssel von innen zu öffnen sein. Rechtsgrundlage: ArbStättV.",
+      "ref": "ArbStättV"
+    },
+    "ar": {
+      "q": "مخرج الطوارئ في الطابق الأرضي مؤمن بقفل معدني. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الحماية من الحريق مسؤولية الإطفاء وحدها.",
+        "يجوز نسخ مفاتيح الأنظمة دون مراقبة الفقد.",
+        "إضاءة الأمان غير لازمة في مسارات الهروب.",
+        "مخارج الطوارئ يجب فتحها من الداخل في أي وقت دون مفتاح."
+      ],
+      "explanation": "الصحيح: مخارج الطوارئ يجب فتحها من الداخل في أي وقت دون مفتاح. الأساس القانوني: ArbStättV. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R08-0146",
+    "section": "r08",
+    "topic": "Fluchtwege und Brandschutz",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "In einem fensterlosen Flur fällt bei Stromausfall die Beleuchtung komplett aus. Welche Antwort ist zutreffend?",
+      "options": [
+        "Fluchtwege dürfen jederzeit zugestellt werden.",
+        "Feuerlöscher müssen nicht gekennzeichnet sein.",
+        "Sicherheitsbeleuchtung muss den Fluchtweg auch dann ausleuchten.",
+        "Ein Sicherheitskonzept ist nur für Behörden Pflicht."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Sicherheitsbeleuchtung muss den Fluchtweg auch dann ausleuchten. Rechtsgrundlage: ASR A3.4.",
+      "ref": "ASR A3.4"
+    },
+    "ar": {
+      "q": "في ممر بلا نوافذ تنقطع الإضاءة تماماً عند انقطاع التيار. أي إجابة هي الصحيحة؟",
+      "options": [
+        "يجوز إشغال مسارات الهروب في أي وقت.",
+        "طفايات الحريق لا تحتاج إلى تعليم.",
+        "إضاءة الأمان يجب أن تنير مسار الهروب في هذه الحالة أيضاً.",
+        "خطة الأمن لازمة للجهات العامة فقط."
+      ],
+      "explanation": "الصحيح: إضاءة الأمان يجب أن تنير مسار الهروب في هذه الحالة أيضاً. الأساس القانوني: ASR A3.4. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R08-0147",
+    "section": "r08",
+    "topic": "Fluchtwege und Brandschutz",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Der Notausgang im Erdgeschoss ist mit einem Vorhängeschloss gesichert. Fall 2: In einem fensterlosen Flur fällt bei Stromausfall die Beleuchtung komplett aus. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Meldeanlagen dürfen ohne Wartung dauerhaft betrieben werden.",
+        "Notausgänge müssen jederzeit ohne Schlüssel von innen zu öffnen sein.",
+        "Die Videoaufzeichnung darf unbegrenzt gespeichert werden.",
+        "Sicherheitsbeleuchtung muss den Fluchtweg auch dann ausleuchten."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Notausgänge müssen jederzeit ohne Schlüssel von innen zu öffnen sein. Und: Sicherheitsbeleuchtung muss den Fluchtweg auch dann ausleuchten. Rechtsgrundlage: ArbStättV.",
+      "ref": "ArbStättV"
+    },
+    "ar": {
+      "q": "الحالة 1: مخرج الطوارئ في الطابق الأرضي مؤمن بقفل معدني. الحالة 2: في ممر بلا نوافذ تنقطع الإضاءة تماماً عند انقطاع التيار. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "يجوز تشغيل أنظمة الإنذار دون صيانة باستمرار.",
+        "مخارج الطوارئ يجب فتحها من الداخل في أي وقت دون مفتاح.",
+        "يجوز تخزين تسجيل الفيديو دون حد.",
+        "إضاءة الأمان يجب أن تنير مسار الهروب في هذه الحالة أيضاً."
+      ],
+      "explanation": "الصحيح عبارتان: مخارج الطوارئ يجب فتحها من الداخل في أي وقت دون مفتاح. وأيضاً: إضاءة الأمان يجب أن تنير مسار الهروب في هذه الحالة أيضاً. الأساس القانوني: ArbStättV.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R08-0148",
+    "section": "r08",
+    "topic": "Fluchtwege und Brandschutz",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein neuer Treppenabgang erhält kein grünes Rettungszeichen über der Tür. Welche Feststellung ist korrekt?",
+      "options": [
+        "Fluchtwege und Notausgänge sind mit genormten Sicherheitszeichen zu markieren.",
+        "Zutrittssysteme dürfen ohne Protokollierung arbeiten.",
+        "Der Betreiber muss keine Gefährdungsbeurteilung erstellen.",
+        "Ein Schlüsselverlust muss nicht dokumentiert werden."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Fluchtwege und Notausgänge sind mit genormten Sicherheitszeichen zu markieren. Rechtsgrundlage: ASR A1.3.",
+      "ref": "ASR A1.3"
+    },
+    "ar": {
+      "q": "مخرج سلّم جديد لا يحصل على علامة إنقاذ خضراء فوق الباب. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "مسارات الهروب ومخارج الطوارئ يجب تعليمها بعلامات سلامة موحدة.",
+        "أنظمة الدخول يجوز أن تعمل دون تسجيل.",
+        "المشغّل لا يلزمه إعداد تقييم للمخاطر.",
+        "فقد المفتاح لا يحتاج إلى توثيق."
+      ],
+      "explanation": "الصحيح: مسارات الهروب ومخارج الطوارئ يجب تعليمها بعلامات سلامة موحدة. الأساس القانوني: ASR A1.3. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R08-0149",
+    "section": "r08",
+    "topic": "Fluchtwege und Brandschutz",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Betrieb vergrößert die Lagerfläche und verengt dabei den einzigen Fluchtweg. Welche Aussage trifft zu?",
+      "options": [
+        "Brandschutztüren dürfen dauerhaft offen stehen.",
+        "Technische Anlagen brauchen keine Einweisung des Personals.",
+        "Videoanlagen dürfen ohne Dokumentation betrieben werden.",
+        "Bauliche Änderungen dürfen die erforderliche Fluchtwegbreite nicht unterschreiten."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Bauliche Änderungen dürfen die erforderliche Fluchtwegbreite nicht unterschreiten. Rechtsgrundlage: ArbStättV.",
+      "ref": "ArbStättV"
+    },
+    "ar": {
+      "q": "مؤسسة توسع مساحة التخزين وتضيّق بذلك مسار الهروب الوحيد. ما الحكم الصحيح؟",
+      "options": [
+        "يجوز ترك أبواب الحماية من الحريق مفتوحة دائماً.",
+        "المنشآت التقنية لا تحتاج إلى تدريب العاملين.",
+        "يجوز تشغيل كاميرات المراقبة دون توثيق.",
+        "التغييرات الإنشائية يجب ألا تقل عن عرض مسار الهروب المطلوب."
+      ],
+      "explanation": "الصحيح: التغييرات الإنشائية يجب ألا تقل عن عرض مسار الهروب المطلوب. الأساس القانوني: ArbStättV. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R08-0150",
+    "section": "r08",
+    "topic": "Fluchtwege und Brandschutz",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein neuer Treppenabgang erhält kein grünes Rettungszeichen über der Tür. Fall 2: Ein Betrieb vergrößert die Lagerfläche und verengt dabei den einzigen Fluchtweg. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Bauliche Änderungen dürfen die erforderliche Fluchtwegbreite nicht unterschreiten.",
+        "Zutrittskontrollen brauchen keine Berechtigungskonzepte.",
+        "Fluchtwege und Notausgänge sind mit genormten Sicherheitszeichen zu markieren.",
+        "Alarmanlagen müssen nicht geprüft werden."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Fluchtwege und Notausgänge sind mit genormten Sicherheitszeichen zu markieren. Und: Bauliche Änderungen dürfen die erforderliche Fluchtwegbreite nicht unterschreiten. Rechtsgrundlage: ASR A1.3.",
+      "ref": "ASR A1.3"
+    },
+    "ar": {
+      "q": "الحالة 1: مخرج سلّم جديد لا يحصل على علامة إنقاذ خضراء فوق الباب. الحالة 2: مؤسسة توسع مساحة التخزين وتضيّق بذلك مسار الهروب الوحيد. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "التغييرات الإنشائية يجب ألا تقل عن عرض مسار الهروب المطلوب.",
+        "بوابات الدخول لا تحتاج إلى نظام صلاحيات.",
+        "مسارات الهروب ومخارج الطوارئ يجب تعليمها بعلامات سلامة موحدة.",
+        "لا يلزم فحص أنظمة الإنذار."
+      ],
+      "explanation": "الصحيح عبارتان: مسارات الهروب ومخارج الطوارئ يجب تعليمها بعلامات سلامة موحدة. وأيضاً: التغييرات الإنشائية يجب ألا تقل عن عرض مسار الهروب المطلوب. الأساس القانوني: ASR A1.3.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R08-0151",
+    "section": "r08",
+    "topic": "Fluchtwege und Brandschutz",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Neue Mitarbeiter erfahren erst zufällig, wo sich der Sammelplatz befindet. Was gilt in dieser Situation?",
+      "options": [
+        "Der Brandschutz obliegt allein der Feuerwehr.",
+        "Die Brandschutzordnung ist bekannt zu machen und in der Unterweisung zu behandeln.",
+        "Schließanlagen dürfen ohne Verlustkontrolle kopiert werden.",
+        "Sicherheitsbeleuchtung ist in Fluchtwegen entbehrlich."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Die Brandschutzordnung ist bekannt zu machen und in der Unterweisung zu behandeln. Rechtsgrundlage: DIN 14096.",
+      "ref": "DIN 14096"
+    },
+    "ar": {
+      "q": "موظفون جدد يعرفون مكان التجمع بالصدفة فقط. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الحماية من الحريق مسؤولية الإطفاء وحدها.",
+        "لائحة الحماية من الحريق يجب التعريف بها ومعالجتها في التوجيه.",
+        "يجوز نسخ مفاتيح الأنظمة دون مراقبة الفقد.",
+        "إضاءة الأمان غير لازمة في مسارات الهروب."
+      ],
+      "explanation": "الصحيح: لائحة الحماية من الحريق يجب التعريف بها ومعالجتها في التوجيه. الأساس القانوني: DIN 14096. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R08-0152",
+    "section": "r08",
+    "topic": "Feuerlöscher",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Im Teeküchenbereich hängt der Feuerlöscher hinter einem Stapel Kartons. Welche Antwort ist zutreffend?",
+      "options": [
+        "Löschgeräte müssen sichtbar, erreichbar und unverstellt angebracht sein.",
+        "Fluchtwege dürfen jederzeit zugestellt werden.",
+        "Feuerlöscher müssen nicht gekennzeichnet sein.",
+        "Ein Sicherheitskonzept ist nur für Behörden Pflicht."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Löschgeräte müssen sichtbar, erreichbar und unverstellt angebracht sein. Rechtsgrundlage: DIN EN 3.",
+      "ref": "DIN EN 3"
+    },
+    "ar": {
+      "q": "في منطقة المطبخ الصغير توجد طفاية الحريق خلف كومة صناديق. أي إجابة هي الصحيحة؟",
+      "options": [
+        "أجهزة الإطفاء يجب أن تكون مرئية ومتاحة وغير محجوبة.",
+        "يجوز إشغال مسارات الهروب في أي وقت.",
+        "طفايات الحريق لا تحتاج إلى تعليم.",
+        "خطة الأمن لازمة للجهات العامة فقط."
+      ],
+      "explanation": "الصحيح: أجهزة الإطفاء يجب أن تكون مرئية ومتاحة وغير محجوبة. الأساس القانوني: DIN EN 3. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R08-0153",
+    "section": "r08",
+    "topic": "Fluchtwege und Brandschutz",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Neue Mitarbeiter erfahren erst zufällig, wo sich der Sammelplatz befindet. Fall 2: Im Teeküchenbereich hängt der Feuerlöscher hinter einem Stapel Kartons. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Meldeanlagen dürfen ohne Wartung dauerhaft betrieben werden.",
+        "Löschgeräte müssen sichtbar, erreichbar und unverstellt angebracht sein.",
+        "Die Videoaufzeichnung darf unbegrenzt gespeichert werden.",
+        "Die Brandschutzordnung ist bekannt zu machen und in der Unterweisung zu behandeln."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Die Brandschutzordnung ist bekannt zu machen und in der Unterweisung zu behandeln. Und: Löschgeräte müssen sichtbar, erreichbar und unverstellt angebracht sein. Rechtsgrundlage: DIN 14096.",
+      "ref": "DIN 14096"
+    },
+    "ar": {
+      "q": "الحالة 1: موظفون جدد يعرفون مكان التجمع بالصدفة فقط. الحالة 2: في منطقة المطبخ الصغير توجد طفاية الحريق خلف كومة صناديق. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "يجوز تشغيل أنظمة الإنذار دون صيانة باستمرار.",
+        "أجهزة الإطفاء يجب أن تكون مرئية ومتاحة وغير محجوبة.",
+        "يجوز تخزين تسجيل الفيديو دون حد.",
+        "لائحة الحماية من الحريق يجب التعريف بها ومعالجتها في التوجيه."
+      ],
+      "explanation": "الصحيح عبارتان: لائحة الحماية من الحريق يجب التعريف بها ومعالجتها في التوجيه. وأيضاً: أجهزة الإطفاء يجب أن تكون مرئية ومتاحة وغير محجوبة. الأساس القانوني: DIN 14096.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R08-0154",
+    "section": "r08",
+    "topic": "Feuerlöscher",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Der Prüfaufkleber des Feuerlöschers im Flur ist seit vier Jahren abgelaufen. Welche Feststellung ist korrekt?",
+      "options": [
+        "Zutrittssysteme dürfen ohne Protokollierung arbeiten.",
+        "Der Betreiber muss keine Gefährdungsbeurteilung erstellen.",
+        "Feuerlöscher sind durch befähigte Personen prüfen zu lassen und zu kennzeichnen.",
+        "Ein Schlüsselverlust muss nicht dokumentiert werden."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Feuerlöscher sind durch befähigte Personen prüfen zu lassen und zu kennzeichnen. Rechtsgrundlage: DIN 14406-4.",
+      "ref": "DIN 14406-4"
+    },
+    "ar": {
+      "q": "ملصق فحص طفاية الحريق في الممر منتهٍ منذ أربع سنوات. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "أنظمة الدخول يجوز أن تعمل دون تسجيل.",
+        "المشغّل لا يلزمه إعداد تقييم للمخاطر.",
+        "يجب فحص طفايات الحريق من قبل أشخاص مؤهلين وتعليمها.",
+        "فقد المفتاح لا يحتاج إلى توثيق."
+      ],
+      "explanation": "الصحيح: يجب فحص طفايات الحريق من قبل أشخاص مؤهلين وتعليمها. الأساس القانوني: DIN 14406-4. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R08-0155",
+    "section": "r08",
+    "topic": "Feuerlöscher",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Fettbrand auf dem Herd wird mit einem Wasserstrahl angegriffen. Welche Aussage trifft zu?",
+      "options": [
+        "Brandschutztüren dürfen dauerhaft offen stehen.",
+        "Fettbrände sind mit geeigneten Mitteln wie Fettbrandlöschern zu bekämpfen.",
+        "Technische Anlagen brauchen keine Einweisung des Personals.",
+        "Videoanlagen dürfen ohne Dokumentation betrieben werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Fettbrände sind mit geeigneten Mitteln wie Fettbrandlöschern zu bekämpfen. Rechtsgrundlage: DIN EN 3.",
+      "ref": "DIN EN 3"
+    },
+    "ar": {
+      "q": "حريق زيت على الموقد يُهاجم بنفاثة ماء. ما الحكم الصحيح؟",
+      "options": [
+        "يجوز ترك أبواب الحماية من الحريق مفتوحة دائماً.",
+        "حرائق الزيت تُكافح بوسائل مناسبة مثل طفايات الزيت.",
+        "المنشآت التقنية لا تحتاج إلى تدريب العاملين.",
+        "يجوز تشغيل كاميرات المراقبة دون توثيق."
+      ],
+      "explanation": "الصحيح: حرائق الزيت تُكافح بوسائل مناسبة مثل طفايات الزيت. الأساس القانوني: DIN EN 3. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R08-0156",
+    "section": "r08",
+    "topic": "Feuerlöscher",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Der Prüfaufkleber des Feuerlöschers im Flur ist seit vier Jahren abgelaufen. Fall 2: Ein Fettbrand auf dem Herd wird mit einem Wasserstrahl angegriffen. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Feuerlöscher sind durch befähigte Personen prüfen zu lassen und zu kennzeichnen.",
+        "Zutrittskontrollen brauchen keine Berechtigungskonzepte.",
+        "Fettbrände sind mit geeigneten Mitteln wie Fettbrandlöschern zu bekämpfen.",
+        "Alarmanlagen müssen nicht geprüft werden."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Feuerlöscher sind durch befähigte Personen prüfen zu lassen und zu kennzeichnen. Und: Fettbrände sind mit geeigneten Mitteln wie Fettbrandlöschern zu bekämpfen. Rechtsgrundlage: DIN 14406-4.",
+      "ref": "DIN 14406-4"
+    },
+    "ar": {
+      "q": "الحالة 1: ملصق فحص طفاية الحريق في الممر منتهٍ منذ أربع سنوات. الحالة 2: حريق زيت على الموقد يُهاجم بنفاثة ماء. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "يجب فحص طفايات الحريق من قبل أشخاص مؤهلين وتعليمها.",
+        "بوابات الدخول لا تحتاج إلى نظام صلاحيات.",
+        "حرائق الزيت تُكافح بوسائل مناسبة مثل طفايات الزيت.",
+        "لا يلزم فحص أنظمة الإنذار."
+      ],
+      "explanation": "الصحيح عبارتان: يجب فحص طفايات الحريق من قبل أشخاص مؤهلين وتعليمها. وأيضاً: حرائق الزيت تُكافح بوسائل مناسبة مثل طفايات الزيت. الأساس القانوني: DIN 14406-4.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R08-0157",
+    "section": "r08",
+    "topic": "Feuerlöscher",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Serverschrank brennt, der Mitarbeiter greift zum nächstbesten Wasserlöscher. Was gilt in dieser Situation?",
+      "options": [
+        "Der Brandschutz obliegt allein der Feuerwehr.",
+        "Schließanlagen dürfen ohne Verlustkontrolle kopiert werden.",
+        "Sicherheitsbeleuchtung ist in Fluchtwegen entbehrlich.",
+        "Bei elektrischen Anlagen ist ein für Spannung geeignetes Löschmittel zu wählen."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Bei elektrischen Anlagen ist ein für Spannung geeignetes Löschmittel zu wählen. Rechtsgrundlage: DIN EN 3.",
+      "ref": "DIN EN 3"
+    },
+    "ar": {
+      "q": "خزانة خوادم تحترق فيأخذ الموظف أقرب طفاية ماء. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الحماية من الحريق مسؤولية الإطفاء وحدها.",
+        "يجوز نسخ مفاتيح الأنظمة دون مراقبة الفقد.",
+        "إضاءة الأمان غير لازمة في مسارات الهروب.",
+        "في المنشآت الكهربائية يجب اختيار وسيط إطفاء مناسب للجهد."
+      ],
+      "explanation": "الصحيح: في المنشآت الكهربائية يجب اختيار وسيط إطفاء مناسب للجهد. الأساس القانوني: DIN EN 3. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R08-0158",
+    "section": "r08",
+    "topic": "Feuerlöscher",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Für die neue Produktionshalle fehlt eine Festlegung, welche Löscherart nötig ist. Welche Antwort ist zutreffend?",
+      "options": [
+        "Fluchtwege dürfen jederzeit zugestellt werden.",
+        "Feuerlöscher müssen nicht gekennzeichnet sein.",
+        "Die Auswahl richtet sich nach Brandklasse, Umgebung und Löschvermögen.",
+        "Ein Sicherheitskonzept ist nur für Behörden Pflicht."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Die Auswahl richtet sich nach Brandklasse, Umgebung und Löschvermögen. Rechtsgrundlage: DIN EN 3.",
+      "ref": "DIN EN 3"
+    },
+    "ar": {
+      "q": "للصالة الإنتاجية الجديدة لا يوجد تحديد لنوع الطفاية اللازم. أي إجابة هي الصحيحة؟",
+      "options": [
+        "يجوز إشغال مسارات الهروب في أي وقت.",
+        "طفايات الحريق لا تحتاج إلى تعليم.",
+        "يُختار النوع وفق فئة الحريق والبيئة وقدرة الإطفاء.",
+        "خطة الأمن لازمة للجهات العامة فقط."
+      ],
+      "explanation": "الصحيح: يُختار النوع وفق فئة الحريق والبيئة وقدرة الإطفاء. الأساس القانوني: DIN EN 3. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R08-0159",
+    "section": "r08",
+    "topic": "Feuerlöscher",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Serverschrank brennt, der Mitarbeiter greift zum nächstbesten Wasserlöscher. Fall 2: Für die neue Produktionshalle fehlt eine Festlegung, welche Löscherart nötig ist. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Meldeanlagen dürfen ohne Wartung dauerhaft betrieben werden.",
+        "Bei elektrischen Anlagen ist ein für Spannung geeignetes Löschmittel zu wählen.",
+        "Die Videoaufzeichnung darf unbegrenzt gespeichert werden.",
+        "Die Auswahl richtet sich nach Brandklasse, Umgebung und Löschvermögen."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Bei elektrischen Anlagen ist ein für Spannung geeignetes Löschmittel zu wählen. Und: Die Auswahl richtet sich nach Brandklasse, Umgebung und Löschvermögen. Rechtsgrundlage: DIN EN 3.",
+      "ref": "DIN EN 3"
+    },
+    "ar": {
+      "q": "الحالة 1: خزانة خوادم تحترق فيأخذ الموظف أقرب طفاية ماء. الحالة 2: للصالة الإنتاجية الجديدة لا يوجد تحديد لنوع الطفاية اللازم. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "يجوز تشغيل أنظمة الإنذار دون صيانة باستمرار.",
+        "في المنشآت الكهربائية يجب اختيار وسيط إطفاء مناسب للجهد.",
+        "يجوز تخزين تسجيل الفيديو دون حد.",
+        "يُختار النوع وفق فئة الحريق والبيئة وقدرة الإطفاء."
+      ],
+      "explanation": "الصحيح عبارتان: في المنشآت الكهربائية يجب اختيار وسيط إطفاء مناسب للجهد. وأيضاً: يُختار النوع وفق فئة الحريق والبيئة وقدرة الإطفاء. الأساس القانوني: DIN EN 3.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R08-0160",
+    "section": "r08",
+    "topic": "Sicherheitskonzept",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Betreiber legt schriftlich fest, wer nachts für Alarme zuständig ist. Welche Feststellung ist korrekt?",
+      "options": [
+        "Ein Sicherheitskonzept ordnet Maßnahmen, Zuständigkeiten und Abläufe verbindlich.",
+        "Zutrittssysteme dürfen ohne Protokollierung arbeiten.",
+        "Der Betreiber muss keine Gefährdungsbeurteilung erstellen.",
+        "Ein Schlüsselverlust muss nicht dokumentiert werden."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Ein Sicherheitskonzept ordnet Maßnahmen, Zuständigkeiten und Abläufe verbindlich. Rechtsgrundlage: DIN 77200.",
+      "ref": "DIN 77200"
+    },
+    "ar": {
+      "q": "مشغّل يحدد كتابياً من المسؤول عن الإنذارات ليلاً. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "الخطة الأمنية تنظم الإجراءات والمسؤوليات وسير العمل بشكل ملزم.",
+        "أنظمة الدخول يجوز أن تعمل دون تسجيل.",
+        "المشغّل لا يلزمه إعداد تقييم للمخاطر.",
+        "فقد المفتاح لا يحتاج إلى توثيق."
+      ],
+      "explanation": "الصحيح: الخطة الأمنية تنظم الإجراءات والمسؤوليات وسير العمل بشكل ملزم. الأساس القانوني: DIN 77200. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R08-0161",
+    "section": "r08",
+    "topic": "Sicherheitskonzept",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Bei der Planung werden Wert der Güter und die Lage des Objekts gegenübergestellt. Welche Aussage trifft zu?",
+      "options": [
+        "Brandschutztüren dürfen dauerhaft offen stehen.",
+        "Technische Anlagen brauchen keine Einweisung des Personals.",
+        "Videoanlagen dürfen ohne Dokumentation betrieben werden.",
+        "Der Schutzbedarf ergibt sich aus Werten, Gefährdung und möglichen Folgen."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Der Schutzbedarf ergibt sich aus Werten, Gefährdung und möglichen Folgen. Rechtsgrundlage: DIN 77200.",
+      "ref": "DIN 77200"
+    },
+    "ar": {
+      "q": "عند التخطيط تُقارن قيمة الأصول وموقع المنشأة. ما الحكم الصحيح؟",
+      "options": [
+        "يجوز ترك أبواب الحماية من الحريق مفتوحة دائماً.",
+        "المنشآت التقنية لا تحتاج إلى تدريب العاملين.",
+        "يجوز تشغيل كاميرات المراقبة دون توثيق.",
+        "تستمد حاجة الحماية من القيم والمخاطر والآثار المحتملة."
+      ],
+      "explanation": "الصحيح: تستمد حاجة الحماية من القيم والمخاطر والآثار المحتملة. الأساس القانوني: DIN 77200. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R08-0162",
+    "section": "r08",
+    "topic": "Sicherheitskonzept",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Betreiber legt schriftlich fest, wer nachts für Alarme zuständig ist. Fall 2: Bei der Planung werden Wert der Güter und die Lage des Objekts gegenübergestellt. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Der Schutzbedarf ergibt sich aus Werten, Gefährdung und möglichen Folgen.",
+        "Zutrittskontrollen brauchen keine Berechtigungskonzepte.",
+        "Ein Sicherheitskonzept ordnet Maßnahmen, Zuständigkeiten und Abläufe verbindlich.",
+        "Alarmanlagen müssen nicht geprüft werden."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Ein Sicherheitskonzept ordnet Maßnahmen, Zuständigkeiten und Abläufe verbindlich. Und: Der Schutzbedarf ergibt sich aus Werten, Gefährdung und möglichen Folgen. Rechtsgrundlage: DIN 77200.",
+      "ref": "DIN 77200"
+    },
+    "ar": {
+      "q": "الحالة 1: مشغّل يحدد كتابياً من المسؤول عن الإنذارات ليلاً. الحالة 2: عند التخطيط تُقارن قيمة الأصول وموقع المنشأة. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "تستمد حاجة الحماية من القيم والمخاطر والآثار المحتملة.",
+        "بوابات الدخول لا تحتاج إلى نظام صلاحيات.",
+        "الخطة الأمنية تنظم الإجراءات والمسؤوليات وسير العمل بشكل ملزم.",
+        "لا يلزم فحص أنظمة الإنذار."
+      ],
+      "explanation": "الصحيح عبارتان: الخطة الأمنية تنظم الإجراءات والمسؤوليات وسير العمل بشكل ملزم. وأيضاً: تستمد حاجة الحماية من القيم والمخاطر والآثار المحتملة. الأساس القانوني: DIN 77200.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R08-0163",
+    "section": "r08",
+    "topic": "Sicherheitskonzept",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Alarm erreicht den Wachmann, der keine Anweisung für die nächste Handlung hat. Was gilt in dieser Situation?",
+      "options": [
+        "Der Brandschutz obliegt allein der Feuerwehr.",
+        "Die Alarmkette muss jeden Schritt vom Melder bis zur Reaktion festlegen.",
+        "Schließanlagen dürfen ohne Verlustkontrolle kopiert werden.",
+        "Sicherheitsbeleuchtung ist in Fluchtwegen entbehrlich."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Die Alarmkette muss jeden Schritt vom Melder bis zur Reaktion festlegen. Rechtsgrundlage: DIN 77200.",
+      "ref": "DIN 77200"
+    },
+    "ar": {
+      "q": "إنذار يصل إلى الحارس الذي لا يملك تعليماً للخطوة التالية. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الحماية من الحريق مسؤولية الإطفاء وحدها.",
+        "سلسلة الإنذار يجب أن تحدد كل خطوة من الكاشف إلى الاستجابة.",
+        "يجوز نسخ مفاتيح الأنظمة دون مراقبة الفقد.",
+        "إضاءة الأمان غير لازمة في مسارات الهروب."
+      ],
+      "explanation": "الصحيح: سلسلة الإنذار يجب أن تحدد كل خطوة من الكاشف إلى الاستجابة. الأساس القانوني: DIN 77200. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R08-0164",
+    "section": "r08",
+    "topic": "Sicherheitskonzept",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Der Betreiber verzichtet auf mechanische Sicherungen und verlässt sich nur auf Kameras. Welche Antwort ist zutreffend?",
+      "options": [
+        "Mechanik, Elektronik und Personal wirken nur im Zusammenspiel zuverlässig.",
+        "Fluchtwege dürfen jederzeit zugestellt werden.",
+        "Feuerlöscher müssen nicht gekennzeichnet sein.",
+        "Ein Sicherheitskonzept ist nur für Behörden Pflicht."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Mechanik, Elektronik und Personal wirken nur im Zusammenspiel zuverlässig. Rechtsgrundlage: DIN 77200.",
+      "ref": "DIN 77200"
+    },
+    "ar": {
+      "q": "المشغّل يستغني عن التأمين الميكانيكي ويتكل فقط على الكاميرات. أي إجابة هي الصحيحة؟",
+      "options": [
+        "الميكانيكا والإلكترونيات والأفراد تعمل بثبات فقط بالتفاعل.",
+        "يجوز إشغال مسارات الهروب في أي وقت.",
+        "طفايات الحريق لا تحتاج إلى تعليم.",
+        "خطة الأمن لازمة للجهات العامة فقط."
+      ],
+      "explanation": "الصحيح: الميكانيكا والإلكترونيات والأفراد تعمل بثبات فقط بالتفاعل. الأساس القانوني: DIN 77200. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R08-0165",
+    "section": "r08",
+    "topic": "Sicherheitskonzept",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Alarm erreicht den Wachmann, der keine Anweisung für die nächste Handlung hat. Fall 2: Der Betreiber verzichtet auf mechanische Sicherungen und verlässt sich nur auf Kameras. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Meldeanlagen dürfen ohne Wartung dauerhaft betrieben werden.",
+        "Mechanik, Elektronik und Personal wirken nur im Zusammenspiel zuverlässig.",
+        "Die Videoaufzeichnung darf unbegrenzt gespeichert werden.",
+        "Die Alarmkette muss jeden Schritt vom Melder bis zur Reaktion festlegen."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Die Alarmkette muss jeden Schritt vom Melder bis zur Reaktion festlegen. Und: Mechanik, Elektronik und Personal wirken nur im Zusammenspiel zuverlässig. Rechtsgrundlage: DIN 77200.",
+      "ref": "DIN 77200"
+    },
+    "ar": {
+      "q": "الحالة 1: إنذار يصل إلى الحارس الذي لا يملك تعليماً للخطوة التالية. الحالة 2: المشغّل يستغني عن التأمين الميكانيكي ويتكل فقط على الكاميرات. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "يجوز تشغيل أنظمة الإنذار دون صيانة باستمرار.",
+        "الميكانيكا والإلكترونيات والأفراد تعمل بثبات فقط بالتفاعل.",
+        "يجوز تخزين تسجيل الفيديو دون حد.",
+        "سلسلة الإنذار يجب أن تحدد كل خطوة من الكاشف إلى الاستجابة."
+      ],
+      "explanation": "الصحيح عبارتان: سلسلة الإنذار يجب أن تحدد كل خطوة من الكاشف إلى الاستجابة. وأيضاً: الميكانيكا والإلكترونيات والأفراد تعمل بثبات فقط بالتفاعل. الأساس القانوني: DIN 77200.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R08-0166",
+    "section": "r08",
+    "topic": "Sicherheitskonzept",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Sicherheitsdienst bestreift zwei Objekte mit unterschiedlichem Risiko im gleichen Takt. Welche Feststellung ist korrekt?",
+      "options": [
+        "Zutrittssysteme dürfen ohne Protokollierung arbeiten.",
+        "Der Betreiber muss keine Gefährdungsbeurteilung erstellen.",
+        "Die Streifenfrequenz ist am Schutzbedarf des jeweiligen Objekts auszurichten.",
+        "Ein Schlüsselverlust muss nicht dokumentiert werden."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Die Streifenfrequenz ist am Schutzbedarf des jeweiligen Objekts auszurichten. Rechtsgrundlage: DIN 77200.",
+      "ref": "DIN 77200"
+    },
+    "ar": {
+      "q": "خدمة أمن تجول في منشأتين بمخاطر مختلفة بالوتيرة نفسها. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "أنظمة الدخول يجوز أن تعمل دون تسجيل.",
+        "المشغّل لا يلزمه إعداد تقييم للمخاطر.",
+        "تحدد وتيرة الجولات وفق حاجة الحماية لكل منشأة.",
+        "فقد المفتاح لا يحتاج إلى توثيق."
+      ],
+      "explanation": "الصحيح: تحدد وتيرة الجولات وفق حاجة الحماية لكل منشأة. الأساس القانوني: DIN 77200. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R08-0167",
+    "section": "r08",
+    "topic": "Sicherheitskonzept",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Nach einem Einbruch werden die Maßnahmen nicht überprüft, obwohl die Täter unerkannt blieben. Welche Aussage trifft zu?",
+      "options": [
+        "Brandschutztüren dürfen dauerhaft offen stehen.",
+        "Sicherheitskonzepte sind nach Ereignissen zu überprüfen und anzupassen.",
+        "Technische Anlagen brauchen keine Einweisung des Personals.",
+        "Videoanlagen dürfen ohne Dokumentation betrieben werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Sicherheitskonzepte sind nach Ereignissen zu überprüfen und anzupassen. Rechtsgrundlage: DIN 77200.",
+      "ref": "DIN 77200"
+    },
+    "ar": {
+      "q": "بعد اقتحام لا تُراجع الإجراءات رغم بقاء الجناة مجهولين. ما الحكم الصحيح؟",
+      "options": [
+        "يجوز ترك أبواب الحماية من الحريق مفتوحة دائماً.",
+        "الخطط الأمنية تُراجع بعد الأحداث وتُعدّل.",
+        "المنشآت التقنية لا تحتاج إلى تدريب العاملين.",
+        "يجوز تشغيل كاميرات المراقبة دون توثيق."
+      ],
+      "explanation": "الصحيح: الخطط الأمنية تُراجع بعد الأحداث وتُعدّل. الأساس القانوني: DIN 77200. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R08-0168",
+    "section": "r08",
+    "topic": "Sicherheitskonzept",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Sicherheitsdienst bestreift zwei Objekte mit unterschiedlichem Risiko im gleichen Takt. Fall 2: Nach einem Einbruch werden die Maßnahmen nicht überprüft, obwohl die Täter unerkannt blieben. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Die Streifenfrequenz ist am Schutzbedarf des jeweiligen Objekts auszurichten.",
+        "Zutrittskontrollen brauchen keine Berechtigungskonzepte.",
+        "Sicherheitskonzepte sind nach Ereignissen zu überprüfen und anzupassen.",
+        "Alarmanlagen müssen nicht geprüft werden."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Die Streifenfrequenz ist am Schutzbedarf des jeweiligen Objekts auszurichten. Und: Sicherheitskonzepte sind nach Ereignissen zu überprüfen und anzupassen. Rechtsgrundlage: DIN 77200.",
+      "ref": "DIN 77200"
+    },
+    "ar": {
+      "q": "الحالة 1: خدمة أمن تجول في منشأتين بمخاطر مختلفة بالوتيرة نفسها. الحالة 2: بعد اقتحام لا تُراجع الإجراءات رغم بقاء الجناة مجهولين. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "تحدد وتيرة الجولات وفق حاجة الحماية لكل منشأة.",
+        "بوابات الدخول لا تحتاج إلى نظام صلاحيات.",
+        "الخطط الأمنية تُراجع بعد الأحداث وتُعدّل.",
+        "لا يلزم فحص أنظمة الإنذار."
+      ],
+      "explanation": "الصحيح عبارتان: تحدد وتيرة الجولات وفق حاجة الحماية لكل منشأة. وأيضاً: الخطط الأمنية تُراجع بعد الأحداث وتُعدّل. الأساس القانوني: DIN 77200.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R08-0169",
+    "section": "r08",
+    "topic": "Gefährdungsanalyse",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein neuer Standort wird vor der Eröffnung auf mögliche Angriffe untersucht. Was gilt in dieser Situation?",
+      "options": [
+        "Der Brandschutz obliegt allein der Feuerwehr.",
+        "Schließanlagen dürfen ohne Verlustkontrolle kopiert werden.",
+        "Sicherheitsbeleuchtung ist in Fluchtwegen entbehrlich.",
+        "Eine Gefährdungsanalyse erfasst mögliche Ereignisse und ihre Auswirkungen."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Eine Gefährdungsanalyse erfasst mögliche Ereignisse und ihre Auswirkungen. Rechtsgrundlage: DIN EN 31010.",
+      "ref": "DIN EN 31010"
+    },
+    "ar": {
+      "q": "موقع جديد يُفحص قبل الافتتاح بحثاً عن هجمات محتملة. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الحماية من الحريق مسؤولية الإطفاء وحدها.",
+        "يجوز نسخ مفاتيح الأنظمة دون مراقبة الفقد.",
+        "إضاءة الأمان غير لازمة في مسارات الهروب.",
+        "تحليل المخاطر يسجل الأحداث المحتملة وآثارها."
+      ],
+      "explanation": "الصحيح: تحليل المخاطر يسجل الأحداث المحتملة وآثارها. الأساس القانوني: DIN EN 31010. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R08-0170",
+    "section": "r08",
+    "topic": "Gefährdungsanalyse",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Das Team bewertet, wie wahrscheinlich ein Einbruch an dieser Stelle ist. Welche Antwort ist zutreffend?",
+      "options": [
+        "Fluchtwege dürfen jederzeit zugestellt werden.",
+        "Feuerlöscher müssen nicht gekennzeichnet sein.",
+        "Die Eintrittswahrscheinlichkeit ist neben der Schadenshöhe zu bewerten.",
+        "Ein Sicherheitskonzept ist nur für Behörden Pflicht."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Die Eintrittswahrscheinlichkeit ist neben der Schadenshöhe zu bewerten. Rechtsgrundlage: DIN EN 31010.",
+      "ref": "DIN EN 31010"
+    },
+    "ar": {
+      "q": "الفريق يقيّم مدى احتمال وقوع اقتحام في هذا الموقع. أي إجابة هي الصحيحة؟",
+      "options": [
+        "يجوز إشغال مسارات الهروب في أي وقت.",
+        "طفايات الحريق لا تحتاج إلى تعليم.",
+        "يجب تقييم احتمال الحدوث إلى جانب حجم الضرر.",
+        "خطة الأمن لازمة للجهات العامة فقط."
+      ],
+      "explanation": "الصحيح: يجب تقييم احتمال الحدوث إلى جانب حجم الضرر. الأساس القانوني: DIN EN 31010. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R08-0171",
+    "section": "r08",
+    "topic": "Gefährdungsanalyse",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein neuer Standort wird vor der Eröffnung auf mögliche Angriffe untersucht. Fall 2: Das Team bewertet, wie wahrscheinlich ein Einbruch an dieser Stelle ist. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Meldeanlagen dürfen ohne Wartung dauerhaft betrieben werden.",
+        "Eine Gefährdungsanalyse erfasst mögliche Ereignisse und ihre Auswirkungen.",
+        "Die Videoaufzeichnung darf unbegrenzt gespeichert werden.",
+        "Die Eintrittswahrscheinlichkeit ist neben der Schadenshöhe zu bewerten."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Eine Gefährdungsanalyse erfasst mögliche Ereignisse und ihre Auswirkungen. Und: Die Eintrittswahrscheinlichkeit ist neben der Schadenshöhe zu bewerten. Rechtsgrundlage: DIN EN 31010.",
+      "ref": "DIN EN 31010"
+    },
+    "ar": {
+      "q": "الحالة 1: موقع جديد يُفحص قبل الافتتاح بحثاً عن هجمات محتملة. الحالة 2: الفريق يقيّم مدى احتمال وقوع اقتحام في هذا الموقع. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "يجوز تشغيل أنظمة الإنذار دون صيانة باستمرار.",
+        "تحليل المخاطر يسجل الأحداث المحتملة وآثارها.",
+        "يجوز تخزين تسجيل الفيديو دون حد.",
+        "يجب تقييم احتمال الحدوث إلى جانب حجم الضرر."
+      ],
+      "explanation": "الصحيح عبارتان: تحليل المخاطر يسجل الأحداث المحتملة وآثارها. وأيضاً: يجب تقييم احتمال الحدوث إلى جانب حجم الضرر. الأساس القانوني: DIN EN 31010.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R08-0172",
+    "section": "r08",
+    "topic": "Gefährdungsanalyse",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Für ein Logistikzentrum werden Täterwege, Anfahrtszeiten und Tatgelegenheiten geprüft. Welche Feststellung ist korrekt?",
+      "options": [
+        "Die Analyse betrachtet Tathergang, Gelegenheit und mögliche Schwachstellen.",
+        "Zutrittssysteme dürfen ohne Protokollierung arbeiten.",
+        "Der Betreiber muss keine Gefährdungsbeurteilung erstellen.",
+        "Ein Schlüsselverlust muss nicht dokumentiert werden."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Die Analyse betrachtet Tathergang, Gelegenheit und mögliche Schwachstellen. Rechtsgrundlage: DIN EN 31010.",
+      "ref": "DIN EN 31010"
+    },
+    "ar": {
+      "q": "لمركز لوجستي تُفحص طرق الجناة وأزمنة الوصول وفرص الجريمة. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "يحلل التقييم مسار الجريمة والفرصة ونقاط الضعف المحتملة.",
+        "أنظمة الدخول يجوز أن تعمل دون تسجيل.",
+        "المشغّل لا يلزمه إعداد تقييم للمخاطر.",
+        "فقد المفتاح لا يحتاج إلى توثيق."
+      ],
+      "explanation": "الصحيح: يحلل التقييم مسار الجريمة والفرصة ونقاط الضعف المحتملة. الأساس القانوني: DIN EN 31010. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R08-0173",
+    "section": "r08",
+    "topic": "Gefährdungsanalyse",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Verantwortlicher entscheidet über Maßnahmen, ohne die Analyse zu dokumentieren. Welche Aussage trifft zu?",
+      "options": [
+        "Brandschutztüren dürfen dauerhaft offen stehen.",
+        "Technische Anlagen brauchen keine Einweisung des Personals.",
+        "Videoanlagen dürfen ohne Dokumentation betrieben werden.",
+        "Maßnahmen müssen nachvollziehbar aus der Analyse abgeleitet und begründet werden."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Maßnahmen müssen nachvollziehbar aus der Analyse abgeleitet und begründet werden. Rechtsgrundlage: DIN EN 31010.",
+      "ref": "DIN EN 31010"
+    },
+    "ar": {
+      "q": "مسؤول يقرر الإجراءات دون توثيق التحليل. ما الحكم الصحيح؟",
+      "options": [
+        "يجوز ترك أبواب الحماية من الحريق مفتوحة دائماً.",
+        "المنشآت التقنية لا تحتاج إلى تدريب العاملين.",
+        "يجوز تشغيل كاميرات المراقبة دون توثيق.",
+        "يجب استنباط الإجراءات من التحليل بشكل قابل للتتبع وتبريرها."
+      ],
+      "explanation": "الصحيح: يجب استنباط الإجراءات من التحليل بشكل قابل للتتبع وتبريرها. الأساس القانوني: DIN EN 31010. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R08-0174",
+    "section": "r08",
+    "topic": "Gefährdungsanalyse",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Für ein Logistikzentrum werden Täterwege, Anfahrtszeiten und Tatgelegenheiten geprüft. Fall 2: Ein Verantwortlicher entscheidet über Maßnahmen, ohne die Analyse zu dokumentieren. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Maßnahmen müssen nachvollziehbar aus der Analyse abgeleitet und begründet werden.",
+        "Zutrittskontrollen brauchen keine Berechtigungskonzepte.",
+        "Die Analyse betrachtet Tathergang, Gelegenheit und mögliche Schwachstellen.",
+        "Alarmanlagen müssen nicht geprüft werden."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Die Analyse betrachtet Tathergang, Gelegenheit und mögliche Schwachstellen. Und: Maßnahmen müssen nachvollziehbar aus der Analyse abgeleitet und begründet werden. Rechtsgrundlage: DIN EN 31010.",
+      "ref": "DIN EN 31010"
+    },
+    "ar": {
+      "q": "الحالة 1: لمركز لوجستي تُفحص طرق الجناة وأزمنة الوصول وفرص الجريمة. الحالة 2: مسؤول يقرر الإجراءات دون توثيق التحليل. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "يجب استنباط الإجراءات من التحليل بشكل قابل للتتبع وتبريرها.",
+        "بوابات الدخول لا تحتاج إلى نظام صلاحيات.",
+        "يحلل التقييم مسار الجريمة والفرصة ونقاط الضعف المحتملة.",
+        "لا يلزم فحص أنظمة الإنذار."
+      ],
+      "explanation": "الصحيح عبارتان: يحلل التقييم مسار الجريمة والفرصة ونقاط الضعف المحتملة. وأيضاً: يجب استنباط الإجراءات من التحليل بشكل قابل للتتبع وتبريرها. الأساس القانوني: DIN EN 31010.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R08-0175",
+    "section": "r08",
+    "topic": "Gefährdungsanalyse",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Kunde fragt, warum im Empfangsbereich eine Schleuse eingebaut wurde. Was gilt in dieser Situation?",
+      "options": [
+        "Der Brandschutz obliegt allein der Feuerwehr.",
+        "Bauliche Maßnahmen folgen aus dem festgestellten Schutzbedarf des Bereichs.",
+        "Schließanlagen dürfen ohne Verlustkontrolle kopiert werden.",
+        "Sicherheitsbeleuchtung ist in Fluchtwegen entbehrlich."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Bauliche Maßnahmen folgen aus dem festgestellten Schutzbedarf des Bereichs. Rechtsgrundlage: DIN EN 31010.",
+      "ref": "DIN EN 31010"
+    },
+    "ar": {
+      "q": "عميل يسأل لماذا أُدخلت بوابة في منطقة الاستقبال. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الحماية من الحريق مسؤولية الإطفاء وحدها.",
+        "الإجراءات الإنشائية تنتج عن حاجة الحماية المحددة للمنطقة.",
+        "يجوز نسخ مفاتيح الأنظمة دون مراقبة الفقد.",
+        "إضاءة الأمان غير لازمة في مسارات الهروب."
+      ],
+      "explanation": "الصحيح: الإجراءات الإنشائية تنتج عن حاجة الحماية المحددة للمنطقة. الأساس القانوني: DIN EN 31010. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
   }
 ]

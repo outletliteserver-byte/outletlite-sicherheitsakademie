@@ -1,0 +1,452 @@
+[
+  {
+    "id": "MO-ORA-130",
+    "section": "r05",
+    "level": 3,
+    "situation": "Zwei Polizeibeamte erscheinen um 22 Uhr im Foyer eines Bürogebäudes und verlangen die Herausgabe der Festplatte mit den Videos aus der Eingangskamera. Ein richterlicher Beschluss liegt nicht vor. Der Wachmann ruft seinen Objektleiter an.",
+    "situationAr": "يحضر شرطيان الساعة العاشرة مساء إلى بهو مبنى إداري ويطلبان تسليم القرص الصلب الذي يحوي تسجيلات كاميرا المدخل. ولا يوجد قرار قضائي بذلك. ويتصل حارس الأمن بمدير الموقع.",
+    "question": "Wie verhalten Sie sich bei der Beschlagnahme der Videoaufzeichnung, und welche Rechte und Grenzen gelten?",
+    "questionAr": "كيف تتصرف عند مصادرة تسجيل الفيديو, وما الحقوق والحدود التي تنطبق?",
+    "expected": [
+      "Polizeibeamte dürfen Beweismittel nach § 94 StPO sicherstellen, die Herausgabe erfolgt gegen Empfangsbescheinigung und mit Protokoll.",
+      "Für die Durchsuchung von Räumen ist grundsätzlich eine richterliche Anordnung nach §§ 102 und 105 StPO erforderlich, bei Gefahr im Verzug entscheidet die Staatsanwaltschaft.",
+      "Der Wachmann prüft Dienstausweis und Beschluss, dokumentiert Namen, Uhrzeit und Gegenstand und verständigt unverzüglich den Objektleiter.",
+      "Er leistet keinen Widerstand, öffnet aber keine Privaträume und löscht keine Daten, weil er sich sonst der Strafvereitelung nach § 258 StPO schuldig machen kann."
+    ],
+    "expectedAr": [
+      "يجوز لرجال الشرطة تأمين الأدلة وفق المادة 94 من قانون الإجراءات الجنائية, ويتم التسليم مقابل إيصال استلام مع إعداد محضر.",
+      "يُشترط من حيث المبدأ إذن قضائي لتفتيش الغرف وفق المادتين 102 و105 من قانون الإجراءات الجنائية, وفي حالة الخطر الوشيك تقرر النيابة العامة.",
+      "يتحقق حارس الأمن من بطاقة الخدمة ومن القرار, ويدوّن الأسماء والوقت والأشياء المطلوبة, ويبلغ مدير الموقع فوراً.",
+      "لا يقاوم الشرطة, لكنه لا يفتح الغرف الخاصة ولا يحذف أي بيانات, لأنه قد يقع بذلك تحت عقوبة إعاقة إثبات وفق المادة 258 من قانون الإجراءات الجنائية."
+    ],
+    "criteria": [
+      "Erkennt die Voraussetzungen der Sicherstellung nach § 94 StPO und die Zuständigkeit der Polizei.",
+      "Nennt die Dokumentationspflichten und die Grenzen ohne richterlichen Beschluss."
+    ],
+    "criteriaAr": [
+      "يدرك شروط التأمين وفق المادة 94 من قانون الإجراءات الجنائية واختصاص الشرطة.",
+      "يذكر واجبات التوثيق والحدود في حال عدم وجود قرار قضائي."
+    ],
+    "ref": "§ 94 StPO; §§ 102-105 StPO; Art. 13 GG"
+  },
+  {
+    "id": "MO-ORA-131",
+    "section": "r06",
+    "level": 2,
+    "situation": "Der Objektleiter stellt beim Schichtwechsel fest, dass zwei Mitarbeiter einer beauftragten Subunternehmerfirma weder Unterrichtungsnachweis noch Sachkundeprüfung vorlegen können. Sie stehen bereits seit vier Stunden im Empfangsdienst.",
+    "situationAr": "يكتشف مدير الموقع عند تبديل الوردية أن موظفين من شركة متعاقدة من الباطن لا يستطيعان تقديم إثبات التدريب ولا شهادة اجتياز اختبار الكفاءة. وهما يعملان في خدمة الاستقبال منذ أربع ساعات.",
+    "question": "Wie bewerten Sie den Einsatz der beiden Subunternehmer, und welche Maßnahmen sind jetzt erforderlich?",
+    "questionAr": "كيف تقيّم تشغيل الموظفين من الشركة المتعاقدة من الباطن, وما الإجراءات المطلوبة الآن?",
+    "expected": [
+      "Der Empfangsdienst mit Publikumsverkehr gehört zu den sachkundepflichtigen Tätigkeiten, die eine bestandene Sachkundeprüfung nach § 34a GewO verlangen.",
+      "Der Einsatz ohne nachgewiesene Qualifikation ist sofort zu beenden, die beiden Kräfte werden aus dem Dienst genommen und durch qualifiziertes Personal ersetzt.",
+      "Der Auftraggeber und die zuständige Behörde sind zu informieren, weil der Verstoß nach § 144 GewO als Ordnungswidrigkeit geahndet werden kann.",
+      "Die Subunternehmerfirma muss die Nachweise und die Anmeldung im Bewacherregister nach § 11b GewO vorlegen, bevor ihre Kräfte wieder eingesetzt werden."
+    ],
+    "expectedAr": [
+      "تُعد خدمة الاستقبال مع التعامل مع الجمهور من الأعمال التي تتطلب شهادة اجتياز اختبار الكفاءة وفق المادة 34a من قانون الصناعة والتجارة.",
+      "يجب إنهاء التشغيل فوراً لعدم إثبات المؤهل, ويُسحب الموظفان من الخدمة ويُستبدلان بعاملين مؤهلين.",
+      "يجب إبلاغ العميل المتعاقد والجهة المختصة, لأن المخالفة وفق المادة 144 من قانون الصناعة والتجارة قد تُعاقب بغرامة إدارية.",
+      "على الشركة المتعاقدة من الباطن تقديم الإثباتات وتسجيل عمالها في سجل الحراس وفق المادة 11b من قانون الصناعة والتجارة قبل إعادة تشغيلهم."
+    ],
+    "criteria": [
+      "Erkennt die Qualifikationspflichten nach § 34a GewO und der BewachV.",
+      "Nennt die erforderlichen Sofortmaßnahmen und Meldepflichten."
+    ],
+    "criteriaAr": [
+      "يدرك واجبات التأهيل وفق المادة 34a من قانون الصناعة والتجارة ولائحة الحراسة.",
+      "يذكر الإجراءات الفورية المطلوبة وواجبات الإبلاغ."
+    ],
+    "ref": "§ 34a GewO; § 11b GewO; § 16 BewachV"
+  },
+  {
+    "id": "MO-ORA-132",
+    "section": "r07",
+    "level": 3,
+    "situation": "Der Filialleiter eines Supermarkts bittet den Sicherheitsdienst, eine versteckte Kamera im Pausenraum zu installieren, weil dort Lebensmittel verschwinden. Die Mitarbeiter sind nicht informiert, und ein Betriebsrat existiert nicht.",
+    "situationAr": "يطلب مدير أحد فروع السوبرماركت من خدمة الأمن تركيب كاميرا مخفية في غرفة الاستراحة, لأن مواد غذائية تختفي هناك. الموظفون غير مُبلَّغين, ولا يوجد مجلس عمال.",
+    "question": "Ist die heimliche Videoüberwachung der Beschäftigten zulässig, und wie ist die Rechtslage?",
+    "questionAr": "هل تُعد المراقبة السرية بالفيديو للموظفين مسموحة, وما الوضع القانوني?",
+    "expected": [
+      "Die heimliche Überwachung von Beschäftigten ist nach § 26 BDSG nur bei einem konkreten Verdacht und als letztes Mittel zulässig, nicht auf Vorrat.",
+      "Erforderlich sind eine dokumentierte Interessenabwägung, die Beachtung von Art. 6 DSGVO und die Beteiligung des Betriebsrats nach § 87 BetrVG.",
+      "Eine offene und gekennzeichnete Überwachung hat Vorrang, weil der Pausenraum ein hochsensibler Bereich mit starkem Persönlichkeitsbezug ist.",
+      "Bei einem Verstoß drohen Bußgelder nach Art. 83 DSGVO, Beweisverwertungsverbote und Schadensersatzansprüche der Beschäftigten nach Art. 82 DSGVO."
+    ],
+    "expectedAr": [
+      "لا تُسمح المراقبة السرية للموظفين وفق المادة 26 من قانون حماية البيانات الاتحادي إلا عند وجود شبهة محددة وكإجراء أخير, وليس بشكل استباقي.",
+      "يلزم إجراء موازنة مصالح موثقة, ومراعاة المادة 6 من اللائحة العامة لحماية البيانات, ومشاركة مجلس العمال وفق المادة 87 من قانون تنظيم العمل.",
+      "تكون المراقبة العلنية والمعلَّمة أولى بالأولوية, لأن غرفة الاستراحة منطقة شديدة الحساسية وترتبط ارتباطاً قوياً بالشخصية.",
+      "في حال المخالفة تهدد غرامات إدارية وفق المادة 83 من اللائحة العامة لحماية البيانات, وحظر استخدام الأدلة, ومطالبات تعويض للموظفين وفق المادة 82 منها."
+    ],
+    "criteria": [
+      "Erkennt, dass eine heimliche Überwachung nur bei konkretem Verdacht und mit engen Grenzen zulässig ist.",
+      "Nennt die Pflicht zur Interessenabwägung und die Beteiligung des Betriebsrats."
+    ],
+    "criteriaAr": [
+      "يدرك أن المراقبة السرية لا تُسمح إلا عند شبهة محددة وبحدود ضيقة.",
+      "يذكر واجب موازنة المصالح ومشاركة مجلس العمال."
+    ],
+    "ref": "§ 26 BDSG; Art. 6 DSGVO; § 87 BetrVG"
+  },
+  {
+    "id": "MO-ORA-133",
+    "section": "r08",
+    "level": 2,
+    "situation": "Beim Verlassen eines Einkaufszentrums bemerkt der Wachmann gegen 23 Uhr, dass der Generalschlüssel mit 40 Schlüsseln nicht mehr am Bund hängt. Er könnte im Gebäude oder auf dem Parkplatz verloren gegangen sein.",
+    "situationAr": "عند مغادرته مركز تسوق حوالي الساعة الحادية عشرة مساء يلاحظ حارس الأمن أن المفتاح الرئيسي الشامل الذي يضم 40 مفتاحاً لم يعد معلقاً في حلقة المفاتيح. وقد يكون قد فُقد داخل المبنى أو في موقف السيارات.",
+    "question": "Welche Sofortmaßnahmen ergreifen Sie nach dem Verlust des Generalschlüssels?",
+    "questionAr": "ما الإجراءات الفورية التي تتخذها بعد فقدان المفتاح الرئيسي الشامل?",
+    "expected": [
+      "Der Verlust wird sofort dem Objektleiter und dem Auftraggeber gemeldet und im Wachbuch mit Uhrzeit, Ort und Schlüsselnummer dokumentiert.",
+      "Der mögliche Verlustbereich wird abgesucht, der Vorfall im System erfasst und der Zutritt über die betroffenen Türen bis zur Klärung besonders überwacht.",
+      "Bei begründeter Gefahr ist die Schließanlage kurzfristig umzustellen oder auszutauschen, weil ein Generalschlüssel den Zugang zu allen Bereichen öffnet.",
+      "Haftungsfragen richten sich nach § 823 BGB und dem Arbeitsvertrag, deshalb sind Versicherung und Geschäftsführung unverzüglich zu informieren."
+    ],
+    "expectedAr": [
+      "يُبلَّغ مدير الموقع والعميل المتعاقد فوراً بفقدان المفتاح, ويُوثَّق الحادث في سجل الحراسة مع الوقت والمكان ورقم المفتاح.",
+      "يُفتَّش النطاق المحتمل للفقدان, ويُسجَّل الحادث في النظام, وتُراقَب الأبواب المتأثرة بشكل خاص حتى توضيح الأمر.",
+      "عند وجود خطر مبرر يجب تغيير نظام الأقفال أو استبداله في أقرب وقت, لأن المفتاح الرئيسي الشامل يفتح الوصول إلى جميع المناطق.",
+      "تخضع مسائل المسؤولية للمادة 823 من القانون المدني ولعقد العمل, لذلك يجب إبلاغ شركة التأمين والإدارة التنفيذية فوراً."
+    ],
+    "criteria": [
+      "Erkennt die Notwendigkeit einer sofortigen Meldung und lückenlosen Dokumentation.",
+      "Nennt technische und organisatorische Folgemaßnahmen wie den Austausch der Schließanlage."
+    ],
+    "criteriaAr": [
+      "يدرك ضرورة الإبلاغ الفوري والتوثيق الكامل.",
+      "يذكر الإجراءات اللاحقة التقنية والتنظيمية مثل استبدال نظام الأقفال."
+    ],
+    "ref": "§ 823 BGB; DIN 18252; DGUV Vorschrift 1"
+  },
+  {
+    "id": "MO-ORA-134",
+    "section": "r09",
+    "level": 3,
+    "situation": "Ein Besucher mit dunkler Hautfarbe beschwert sich am Empfang, ein Mitarbeiter des Sicherheitsdienstes habe ihn abgewiesen und gesagt, hier hätten nur deutsche Geschäftspartner Zutritt. Der Besucher ist im System angemeldet.",
+    "situationAr": "يشتكي زائر ذو بشرة داكنة عند الاستقبال من أن موظفاً في خدمة الأمن رفض دخوله وقال إنه لا يُسمح بالدخول إلا لشركاء أعمال ألمان. والزائر مسجل في النظام.",
+    "question": "Wie bewerten Sie das Verhalten des Mitarbeiters, und welche Maßnahmen folgen?",
+    "questionAr": "كيف تقيّم سلوك الموظف, وما الإجراءات التالية?",
+    "expected": [
+      "Die Äußerung ist eine rassistische Diskriminierung und verstößt gegen das Benachteiligungsverbot des § 3 AGG sowie gegen Art. 3 GG.",
+      "Der Besucher erhält sofort Zutritt, eine Entschuldigung und eine sachliche Erklärung, sein Anliegen wird ernst genommen und dokumentiert.",
+      "Der Vorfall wird dem Objektleiter und der Geschäftsführung gemeldet, der Mitarbeiter wird angehört und arbeitsrechtlich ermahnt oder abgemahnt.",
+      "Der Besucher kann Ansprüche nach § 21 AGG geltend machen, deshalb sind Gesprächsprotokoll, Zeugen und der genaue Hergang zu sichern."
+    ],
+    "expectedAr": [
+      "يُعد هذا التعبير تمييزاً عنصرياً, ويخالف حظر التمييز في المادة 3 من قانون المساواة في المعاملة وكذلك المادة 3 من الدستور.",
+      "يُسمح للزائر بالدخول فوراً, ويحصل على اعتذار وتوضيح موضوعي, ويُؤخذ طلبه على محمل الجد ويُوثَّق.",
+      "يُبلَّغ مدير الموقع والإدارة التنفيذية بالحادث, ويُستمع إلى الموظف, ويُتخذ إجراء عمالي بتنبيه أو إنذار كتابي.",
+      "يمكن للزائر المطالبة بحقوقه وفق المادة 21 من قانون المساواة في المعاملة, لذلك يجب حفظ محضر المحادثة والشهود وتسلسل الأحداث بدقة."
+    ],
+    "criteria": [
+      "Erkennt den Verstoß gegen das AGG und benennt die Diskriminierung klar.",
+      "Nennt angemessene Sofortmaßnahmen und die arbeitsrechtlichen Folgen."
+    ],
+    "criteriaAr": [
+      "يدرك المخالفة لقانون المساواة في المعاملة ويصف التمييز بوضوح.",
+      "يذكر الإجراءات الفورية المناسبة والنتائج العمالية."
+    ],
+    "ref": "§ 3 AGG; § 21 AGG; Art. 3 GG"
+  },
+  {
+    "id": "MO-ORA-135",
+    "section": "r10",
+    "level": 2,
+    "situation": "Eine Mitarbeiterin teilt dem Objektleiter mit, dass sie schwanger ist. Im Dienstplan steht sie weiterhin für drei Nachtschichten von 22 bis 6 Uhr. Eine Gefährdungsbeurteilung wurde nicht angepasst.",
+    "situationAr": "تُبلغ موظفة مدير الموقع بأنها حامل. ومع ذلك تظل مدرجة في جدول الخدمة لثلاث ورديات ليلية من الساعة العاشرة مساء حتى السادسة صباحاً. ولم يُحدَّث تقييم المخاطر.",
+    "question": "Darf die schwangere Mitarbeiterin weiter im Nachtdienst eingesetzt werden, und was ist zu tun?",
+    "questionAr": "هل يجوز الاستمرار في تشغيل الموظفة الحامل في العمل الليلي, وما الذي يجب فعله?",
+    "expected": [
+      "Schwangere dürfen nach § 8 MuSchG grundsätzlich nicht zwischen 20 und 6 Uhr beschäftigt werden, Ausnahmen gelten nur für bestimmte Branchen.",
+      "Der Arbeitgeber muss die Gefährdungsbeurteilung unverzüglich anpassen und die werdende Mutter über die Schutzmaßnahmen belehren.",
+      "Die Mitarbeiterin ist auf einen geeigneten Tagarbeitsplatz umzusetzen, notfalls gilt bei fortbestehender Gefahr ein Beschäftigungsverbot mit Lohnersatz.",
+      "Die Maßnahmen sind zu dokumentieren, der Betriebsrat ist zu beteiligen und die Mitteilung der Schwangerschaft ist freiwillig, aber für den Schutz nötig."
+    ],
+    "expectedAr": [
+      "لا يجوز من حيث المبدأ تشغيل الحوامل بين الساعة الثامنة مساء والسادسة صباحاً وفق المادة 8 من قانون حماية الأمومة, ولا تُطبق الاستثناءات إلا على قطاعات معينة.",
+      "يجب على صاحب العمل تحديث تقييم المخاطر فوراً وتوعية الأم الحامل بإجراءات الحماية.",
+      "يجب نقل الموظفة إلى مكان عمل نهاري مناسب, وفي حال استمرار الخطر يُطبق حظر تشغيل مع تعويض الأجر.",
+      "يجب توثيق الإجراءات ومشاركة مجلس العمال, والإبلاغ عن الحمل اختياري لكنه ضروري للحماية."
+    ],
+    "criteria": [
+      "Erkennt das Nachtarbeitsverbot für Schwangere und die Pflicht zur Anpassung der Gefährdungsbeurteilung.",
+      "Nennt die Umsetzung auf einen geeigneten Arbeitsplatz und die Dokumentation."
+    ],
+    "criteriaAr": [
+      "يدرك حظر العمل الليلي على الحوامل وواجب تحديث تقييم المخاطر.",
+      "يذكر النقل إلى مكان عمل مناسب والتوثيق."
+    ],
+    "ref": "§ 8 MuSchG; § 3 MuSchG; § 6 ArbZG"
+  },
+  {
+    "id": "MO-ORA-136",
+    "section": "r11",
+    "level": 3,
+    "situation": "Ein 54-jähriger Mitarbeiter klagt während der Schicht über starke Brustschmerzen, Atemnot und Übelkeit. Er ist blass, schwitzt stark und sackt auf einem Stuhl zusammen. Der Wachmann ist allein am Empfang.",
+    "situationAr": "يشتكي موظف يبلغ من العمر 54 عاماً أثناء ورديته من ألم شديد في الصدر وضيق في التنفس وغثيان. وهو شاحب ويتصبب عرقاً شديداً وينهار على كرسي. وحارس الأمن وحيد في الاستقبال.",
+    "question": "Welche Erstmaßnahmen leiten Sie ein, und wie setzen Sie den Notruf richtig ab?",
+    "questionAr": "ما الإجراءات الأولى التي تبدأ بها, وكيف تُجري مكالمة الطوارئ بشكل صحيح?",
+    "expected": [
+      "Der Mitarbeiter wird nicht allein gelassen, beengende Kleidung wird geöffnet und er wird beruhigt in eine halbsitzende Position gebracht.",
+      "Sofort Notruf 112 mit Ort, Name, Beschwerden, Bewusstsein, Atmung, Rückrufnummer und Zufahrt, danach werden Rückfragen abgewartet.",
+      "Bewusstsein und Atmung werden laufend kontrolliert, bei Atemstillstand beginnt die Herz-Lungen-Wiederbelebung mit 30 zu 2 und der AED wird geholt.",
+      "Bis zum Eintreffen des Rettungsdienstes werden Zeiten, Maßnahmen und Veränderungen dokumentiert und die Übergabe wird vorbereitet."
+    ],
+    "expectedAr": [
+      "لا يُترك الموظف وحده, وتُفتح الملابس الضاغطة, ويُهدَّأ ويُجلس في وضع شبه جالس.",
+      "تُجرى مكالمة الطوارئ 112 فوراً مع ذكر المكان والاسم والأعراض والوعي والتنفس ورقم الاتصال ومسار الوصول, ثم يُنتظر الرد على الأسئلة.",
+      "تُراقَب علامات الوعي والتنفس باستمرار, وعند توقف التنفس يبدأ الإنعاش القلبي الرئوي بنسبة 30 إلى 2 ويُجلب جهاز إزالة الرجفان.",
+      "حتى وصول خدمة الإسعاف تُوثَّق الأوقات والإجراءات والتغيرات, ويُهيَّأ تسليم الحالة."
+    ],
+    "criteria": [
+      "Erkennt die Gefahrenzeichen des Herzinfarkts und die Pflicht zur Hilfeleistung nach § 323c StGB.",
+      "Nennt die vollständigen Angaben des Notrufs und die laufende Kontrolle der Vitalfunktionen."
+    ],
+    "criteriaAr": [
+      "يدرك علامات الخطر للنوبة القلبية وواجب المساعدة وفق المادة 323c من القانون الجنائي.",
+      "يذكر البيانات الكاملة لمكالمة الطوارئ والمراقبة المستمرة للوظائف الحيوية."
+    ],
+    "ref": "§ 323c StGB; § 10 ArbSchG; ERC-Leitlinie 2021"
+  },
+  {
+    "id": "MO-ORA-137",
+    "section": "r12",
+    "level": 2,
+    "situation": "Ein Wachmann arbeitet in seiner Freizeit regelmäßig für ein konkurrierendes Bewachungsunternehmen im selben Stadtgebiet. Sein Arbeitsvertrag enthält ein Verbot von Nebentätigkeiten bei Wettbewerbern. Der Objektleiter erfährt davon durch einen Kollegen.",
+    "situationAr": "يعمل حارس أمن في وقت فراغه بانتظام لدى شركة حراسة منافسة في نفس منطقة المدينة. ويتضمن عقد عمله حظراً للعمل الإضافي لدى المنافسين. ويعلم مدير الموقع بذلك من خلال زميل.",
+    "question": "Wie ist die Nebentätigkeit zu bewerten, und welche Schritte sind einzuleiten?",
+    "questionAr": "كيف يُقيَّم العمل الإضافي, وما الخطوات التي يجب اتخاذها?",
+    "expected": [
+      "Eine Nebentätigkeit ist anzeigepflichtig, und bei einem Wettbewerber im selben Gebiet liegt ein Verstoß gegen das vertragliche Wettbewerbsverbot vor.",
+      "Der Objektleiter klärt den Sachverhalt mit Anhörung des Mitarbeiters und prüft Arbeitszeiten, Ruhezeiten und mögliche Interessenkonflikte.",
+      "Bei einem erheblichen Verstoß kommen Abmahnung oder außerordentliche Kündigung nach § 626 BGB in Betracht, abhängig von Dauer und Schwere.",
+      "Der Auftraggeber ist zu informieren, wenn Daten oder Objektkenntnisse betroffen sind, und die Zuverlässigkeit nach § 34a GewO ist zu prüfen."
+    ],
+    "expectedAr": [
+      "يجب الإبلاغ عن العمل الإضافي, وفي حال العمل لدى منافس في نفس المنطقة تُعد مخالفة لحظر المنافسة التعاقدي.",
+      "يوضح مدير الموقع الواقعة بعد الاستماع إلى الموظف, ويفحص أوقات العمل وأوقات الراحة وتضارب المصالح المحتمل.",
+      "في حال مخالفة جسيمة يمكن النظر في إنذار كتابي أو إنهاء فوري لعقد العمل وفق المادة 626 من القانون المدني, حسب المدة والخطورة.",
+      "يجب إبلاغ العميل المتعاقد إذا تعلق الأمر ببيانات أو معرفة بالمواقع, ويجب فحص الموثوقية وفق المادة 34a من قانون الصناعة والتجارة."
+    ],
+    "criteria": [
+      "Erkennt den Interessenkonflikt und die Anzeigepflicht bei Nebentätigkeiten.",
+      "Nennt die arbeitsrechtlichen Schritte und die Prüfung der Zuverlässigkeit."
+    ],
+    "criteriaAr": [
+      "يدرك تضارب المصالح وواجب الإبلاغ عن العمل الإضافي.",
+      "يذكر الخطوات العمالية وفحص الموثوقية."
+    ],
+    "ref": "§ 60 HGB; § 626 BGB; § 34a GewO"
+  },
+  {
+    "id": "MO-ORA-138",
+    "section": "r01",
+    "level": 3,
+    "situation": "Ein Mann in dunkler Jacke mit der Aufschrift Polizei fordert im Einkaufszentrum von einem Jugendlichen den Ausweis und droht mit einer Festnahme. Ein echter Dienstausweis wird auf Nachfrage nicht gezeigt.",
+    "situationAr": "رجل يرتدي سترة داكنة عليها كلمة بوليس يطلب في مركز تسوق من شاب إبراز هويته ويهدده بالاعتقال. وعند السؤال لا يُظهر بطاقة خدمة حقيقية.",
+    "question": "Wie erkennen Sie die Amtsanmaßung, und wie handeln Sie in dieser Situation?",
+    "questionAr": "كيف تتعرف على انتحال الصفة الرسمية, وكيف تتصرف في هذه الحالة?",
+    "expected": [
+      "Wer sich ohne Befugnis als Polizeibeamter ausgibt und Amtshandlungen vornimmt, begeht Amtsanmaßung nach § 132 StGB.",
+      "Der echte Polizeibeamte weist sich unaufgefordert mit Dienstausweis aus, ein fehlender Ausweis und Druckmittel sind typische Warnzeichen.",
+      "Der Sicherheitsmitarbeiter verständigt sofort die Polizei über 110, hält den Mann unauffällig im Blick und dokumentiert Aussehen und Fahrzeug.",
+      "Er greift nicht selbst ein, sondern übernimmt nur Notwehr oder Nothilfe nach § 32 StGB, wenn eine Person unmittelbar gefährdet wird."
+    ],
+    "expectedAr": [
+      "من ينتحل صفة شرطي دون صلاحية ويقوم بأعمال رسمية يرتكب جريمة انتحال السلطة وفق المادة 132 من القانون الجنائي.",
+      "يُظهر الشرطي الحقيقي بطاقة خدمته من تلقاء نفسه, وعدم إظهار البطاقة واستخدام أساليب الضغط من العلامات التحذيرية النموذجية.",
+      "يبلغ موظف الأمن الشرطة فوراً على الرقم 110, ويراقب الرجل دون لفت الانتباه, ويدوّن مظهره ومركبته.",
+      "لا يتدخل بنفسه, بل يقتصر على الدفاع عن النفس أو مساعدة الغير وفق المادة 32 من القانون الجنائي إذا كان شخص ما في خطر مباشر."
+    ],
+    "criteria": [
+      "Erkennt die Merkmale der Amtsanmaßung nach § 132 StGB und die Warnzeichen.",
+      "Nennt das richtige Vorgehen mit Polizeiruf und zurückhaltender Beobachtung."
+    ],
+    "criteriaAr": [
+      "يدرك خصائص انتحال السلطة وفق المادة 132 من القانون الجنائي والعلامات التحذيرية.",
+      "يذكر الإجراء الصحيح بالاتصال بالشرطة والمراقبة المتحفظة."
+    ],
+    "ref": "§ 132 StGB; § 32 StGB; § 132a StGB"
+  },
+  {
+    "id": "MO-ORA-139",
+    "section": "r02",
+    "level": 2,
+    "situation": "Ein Mitarbeiter meldet am Morgen, dass in sein Auto auf dem Firmenparkplatz eingebrochen wurde. Die Seitenscheibe ist zertrümmert, ein Laptop und eine Geldbörse fehlen. Der Parkplatz ist videoüberwacht.",
+    "situationAr": "يبلغ موظف في الصباح بأن سيارة كانت واقفة في موقف الشركة قد تعرضت للاقتحام. الزجاج الجانبي محطم, وحاسوب محمول ومحفظة مفقودان. وموقف السيارات تحت مراقبة الفيديو.",
+    "question": "Welche Maßnahmen ergreifen Sie nach der Meldung des Diebstahls?",
+    "questionAr": "ما الإجراءات التي تتخذها بعد الإبلاغ عن السرقة?",
+    "expected": [
+      "Der Tatort wird abgesperrt und nicht verändert, damit Spuren wie Werkzeugabdrücke, Fingerabdrücke und Glasreste erhalten bleiben.",
+      "Die Polizei wird über 110 verständigt, der Vorfall im Wachbuch mit Zeit, Ort und Schadenshöhe dokumentiert.",
+      "Die Videoaufzeichnung wird gesichert und für die Polizei bereitgehalten, ohne dass Inhalte an Unbefugte weitergegeben werden.",
+      "Der Mitarbeiter erhält eine Kopie der Meldung für die Versicherung, und der Parkplatz wird bis zur Auswertung verstärkt bestreift."
+    ],
+    "expectedAr": [
+      "يُغلق مسرح الجريمة ولا يُغيَّر فيه شيء, للحفاظ على الآثار مثل آثار الأدوات وبصمات الأصابع وبقايا الزجاج.",
+      "تُبلَّغ الشرطة على الرقم 110, ويُوثَّق الحادث في سجل الحراسة مع الوقت والمكان وحجم الضرر.",
+      "يُؤمَّن تسجيل الفيديو ويُحفظ للشرطة, دون تسليم محتوياته إلى غير المصرح لهم.",
+      "يحصل الموظف على نسخة من البلاغ لشركة التأمين, ويُكثَّف الدوريات على الموقف حتى انتهاء التقييم."
+    ],
+    "criteria": [
+      "Erkennt die Bedeutung der Spurensicherung am Tatort.",
+      "Nennt die Meldung an die Polizei und die Sicherung der Videoaufzeichnung."
+    ],
+    "criteriaAr": [
+      "يدرك أهمية تأمين الآثار في مسرح الجريمة.",
+      "يذكر إبلاغ الشرطة وتأمين تسجيل الفيديو."
+    ],
+    "ref": "§ 242 StGB; § 243 StGB; § 823 BGB"
+  },
+  {
+    "id": "MO-ORA-140",
+    "section": "r03",
+    "level": 3,
+    "situation": "Ein Besucher legt am Empfang einen Firmenausweis vor, auf dem ein anderes Foto als sein Gesicht zu sehen ist. Die Nummer gehört zu einem Mitarbeiter, der laut System im Urlaub ist. Der Besucher will in die Serverräume.",
+    "situationAr": "يقدم زائر عند الاستقبال بطاقة هوية لشركة تحمل صورة مختلفة عن وجهه. والرقم يعود إلى موظف موجود في إجازة حسب النظام. والزائر يريد الدخول إلى غرف الخوادم.",
+    "question": "Wie beurteilen Sie die Lage, und welche Maßnahmen ergreifen Sie?",
+    "questionAr": "كيف تقيّم الوضع, وما الإجراءات التي تتخذها?",
+    "expected": [
+      "Das Vorlegen eines veränderten Ausweises zur Täuschung im Rechtsverkehr kann Urkundenfälschung nach § 267 StGB sein.",
+      "Der Zutritt wird verweigert, der Ausweis wird nicht ausgehändigt, sondern mit Handschuhen gesichert und die Polizei wird verständigt.",
+      "Der Mitarbeiter, auf dessen Namen der Ausweis lautet, wird informiert, ebenso der Objektleiter und die IT-Sicherheit.",
+      "Der Besucher wird höflich zum Warten aufgefordert, aber nicht festgehalten, weil ein Festhalten nur nach § 127 StPO bei frischer Tat zulässig ist."
+    ],
+    "expectedAr": [
+      "تقديم بطاقة معدلة بقصد الخداع في التعامل القانوني قد يُعد تزويراً للمستندات وفق المادة 267 من القانون الجنائي.",
+      "يُرفض الدخول, ولا تُعاد البطاقة, بل تُؤمَّن بقفازات وتُبلَّغ الشرطة.",
+      "يُبلَّغ الموظف الذي تحمل البطاقة اسمه, وكذلك مدير الموقع وأمن تقنية المعلومات.",
+      "يُطلب من الزائر الانتظار بأدب, لكن لا يُحتجز, لأن الاحتجاز لا يجوز إلا وفق المادة 127 من قانون الإجراءات الجنائية في حالة الجرم المشهود."
+    ],
+    "criteria": [
+      "Erkennt die Urkundenfälschung und die Gefahr eines unbefugten Zutritts zu sicherheitsrelevanten Bereichen.",
+      "Nennt die Sicherung des Beweismittels und die Grenzen eines Festhaltens."
+    ],
+    "criteriaAr": [
+      "يدرك تزوير المستندات وخطر الدخول غير المصرح به إلى مناطق حساسة أمنياً.",
+      "يذكر تأمين الدليل وحدود الاحتجاز."
+    ],
+    "ref": "§ 267 StGB; § 127 StPO; § 34a GewO"
+  },
+  {
+    "id": "MO-ORA-141",
+    "section": "r05",
+    "level": 3,
+    "situation": "Bei der Streife im Keller eines leerstehenden Gebäudeteils findet der Wachmann eine Kiste mit scharfer Munition und mehrere Patronenhülsen. Die Kiste ist beschädigt, einzelne Patronen liegen auf dem Boden.",
+    "situationAr": "أثناء دورية في قبو جزء خالٍ من المبنى يعثر حارس الأمن على صندوق يحتوي ذخيرة حية وعدة أغلفة طلقات فارغة. والصندوق تالف, وبعض الطلقات ملقاة على الأرض.",
+    "question": "Wie verhalten Sie sich beim Fund von Munition, und welche Vorschriften sind zu beachten?",
+    "questionAr": "كيف تتصرف عند العثور على ذخيرة, وما اللوائح التي يجب مراعاتها?",
+    "expected": [
+      "Die Munition wird nicht berührt oder bewegt, der Fundort wird abgesperrt und der Bereich für Unbefugte gesperrt.",
+      "Die Polizei wird über 110 verständigt, weil der Umgang mit Munition nach § 2 WaffG erlaubnispflichtig ist.",
+      "Der Fund wird im Wachbuch dokumentiert, Fotos werden nur aus sicherer Entfernung gemacht und der Auftraggeber wird informiert.",
+      "Bis zum Eintreffen der Polizei bleibt der Bereich geräumt, und die Kollegen werden vor dem Betreten gewarnt."
+    ],
+    "expectedAr": [
+      "لا تُلمس الذخيرة ولا تُحرَّك, ويُغلق مكان العثور ويُمنع دخول غير المصرح لهم إلى المنطقة.",
+      "تُبلَّغ الشرطة على الرقم 110, لأن التعامل مع الذخيرة يتطلب ترخيصاً وفق المادة 2 من قانون الأسلحة.",
+      "يُوثَّق العثور في سجل الحراسة, وتُلتقط الصور من مسافة آمنة فقط, ويُبلَّغ العميل المتعاقد.",
+      "حتى وصول الشرطة تبقى المنطقة خالية, ويُحذَّر الزملاء من الدخول."
+    ],
+    "criteria": [
+      "Erkennt die Gefahr durch Munition und die Pflicht zur Meldung an die Polizei.",
+      "Nennt die Absperrung des Fundorts und die Dokumentation."
+    ],
+    "criteriaAr": [
+      "يدرك الخطر الناتج عن الذخيرة وواجب إبلاغ الشرطة.",
+      "يذكر إغلاق مكان العثور والتوثيق."
+    ],
+    "ref": "§ 2 WaffG; § 3 WaffG; § 52 WaffG"
+  },
+  {
+    "id": "MO-ORA-142",
+    "section": "r07",
+    "level": 2,
+    "situation": "Ein Kunde verlangt die sofortige Löschung aller Daten, die das Bewachungsunternehmen über ihn gespeichert hat. Darunter sind Rechnungen und Einsatzberichte aus einem Schadensfall, die noch der Aufbewahrungspflicht unterliegen.",
+    "situationAr": "يطلب عميل حذف جميع البيانات التي خزنتها شركة الحراسة عنه فوراً. ومن بينها فواتير وتقارير عمليات من حادث ضرر لا تزال خاضعة لواجب الاحتفاظ القانوني.",
+    "question": "Muss das Unternehmen alle Daten löschen, und wie ist der Konflikt mit der Aufbewahrungspflicht zu lösen?",
+    "questionAr": "هل يجب على الشركة حذف جميع البيانات, وكيف يُحل التنازع مع واجب الاحتفاظ?",
+    "expected": [
+      "Die Löschung richtet sich nach Art. 17 DSGVO, doch die Aufbewahrungspflicht nach § 257 HGB und § 147 AO geht als gesetzliche Verarbeitung vor.",
+      "Die Daten werden für die Dauer der gesetzlichen Frist aufbewahrt und danach gelöscht, eine frühere Löschung ist unzulässig.",
+      "Der Kunde wird transparent informiert, welche Daten gelöscht wurden und welche aufgrund gesetzlicher Pflichten weiter gespeichert bleiben.",
+      "Die Verarbeitung wird auf das notwendige Maß beschränkt und der Vorgang im Verzeichnis der Verarbeitungstätigkeiten dokumentiert."
+    ],
+    "expectedAr": [
+      "يخضع الحذف للمادة 17 من اللائحة العامة لحماية البيانات, لكن واجب الاحتفاظ وفق المادة 257 من القانون التجاري والمادة 147 من قانون الضرائب له الأولوية كمعالجة قانونية.",
+      "تُحفظ البيانات لمدة المدة القانونية ثم تُحذف, ولا يجوز حذفها قبل ذلك.",
+      "يُبلَّغ العميل بشفافية بالبيانات التي حُذفت وبالبيانات التي تبقى محفوظة بسبب واجبات قانونية.",
+      "تُقيَّد المعالجة بالحد الضروري, وتُوثَّق الواقعة في سجل أنشطة المعالجة."
+    ],
+    "criteria": [
+      "Erkennt den Vorrang gesetzlicher Aufbewahrungspflichten gegenüber dem Löschverlangen.",
+      "Nennt die Pflicht zur transparenten Information des Kunden."
+    ],
+    "criteriaAr": [
+      "يدرك أولوية واجبات الاحتفاظ القانونية على طلب الحذف.",
+      "يذكر واجب إبلاغ العميل بشفافية."
+    ],
+    "ref": "Art. 17 DSGVO; Art. 6 Abs. 1 lit. c DSGVO; § 257 HGB"
+  },
+  {
+    "id": "MO-ORA-143",
+    "section": "r12",
+    "level": 2,
+    "situation": "Zwei Mitarbeiter der zuständigen Aufsichtsbehörde erscheinen unangekündigt in der Zentrale und verlangen Einsicht in Dienstanweisungen, Wachbücher und die Nachweise der eingesetzten Wachleute. Die Geschäftsführung ist nicht anwesend.",
+    "situationAr": "يحضر موظفان من الجهة الرقابية المختصة دون إشعار مسبق إلى المركز الإداري ويطلبان الاطلاع على تعليمات الخدمة وسجلات الحراسة وإثباتات حراس الأمن العاملين. والإدارة التنفيذية غير موجودة.",
+    "question": "Wie verhalten Sie sich bei der Behördenkontrolle, und welche Unterlagen dürfen eingesehen werden?",
+    "questionAr": "كيف تتصرف في التفتيش السلطوي, وما الوثائق التي يجوز الاطلاع عليها?",
+    "expected": [
+      "Die Behörde darf nach § 34a GewO und § 21 BewachV die Dienstanweisung, Bücher und Nachweise prüfen, die Kontrolle wird höflich unterstützt.",
+      "Die Kontrolleure weisen sich aus, Namen und Behörde werden notiert und die Geschäftsführung wird unverzüglich verständigt.",
+      "Nur die verlangten Unterlagen werden vorgelegt, Kundendaten und personenbezogene Daten werden nicht ungeprüft herausgegeben.",
+      "Der Verlauf der Kontrolle wird mit Zeit, Namen und Feststellungen dokumentiert, ein Protokoll wird angefordert."
+    ],
+    "expectedAr": [
+      "يجوز للجهة وفق المادة 34a من قانون الصناعة والتجارة والمادة 21 من لائحة الحراسة فحص تعليمات الخدمة والسجلات والإثباتات, ويُقدَّم الدعم للتفتيش بأدب.",
+      "يُظهر المفتشون هوياتهم, وتُدوَّن أسماؤهم والجهة التي ينتمون إليها, وتُبلَّغ الإدارة التنفيذية فوراً.",
+      "تُقدَّم فقط الوثائق المطلوبة, ولا تُسلَّم بيانات العملاء والبيانات الشخصية دون فحص.",
+      "يُوثَّق سير التفتيش مع الوقت والأسماء والملاحظات, ويُطلب محضر رسمي."
+    ],
+    "criteria": [
+      "Erkennt die Prüfungsbefugnis der Behörde und die Pflicht zur Mitwirkung.",
+      "Nennt die Verständigung der Geschäftsführung und die Dokumentation."
+    ],
+    "criteriaAr": [
+      "يدرك صلاحية الجهة الرقابية في الفحص وواجب التعاون.",
+      "يذكر إبلاغ الإدارة التنفيذية والتوثيق."
+    ],
+    "ref": "§ 34a GewO; § 11b GewO; § 21 BewachV"
+  },
+  {
+    "id": "MO-ORA-144",
+    "section": "r09",
+    "level": 3,
+    "situation": "Ein Besucher möchte den Gebetsraum barfuß betreten und legt seine Schuhe vor der Tür ab. Der Sicherheitsmitarbeiter verlangt, dass er die Schuhe wieder anzieht, weil die Hausordnung das Tragen von Schuhen vorschreibt. Es entsteht ein lauter Streit.",
+    "situationAr": "يريد زائر دخول غرفة الصلاة حافياً ويضع حذاءه أمام الباب. ويطلب موظف الأمن منه إعادة ارتداء حذائه لأن لائحة المبنى تنص على ارتداء الأحذية. وينشأ جدال بصوت مرتفع.",
+    "question": "Wie lösen Sie den kulturellen Konflikt, und welche Grundsätze beachten Sie?",
+    "questionAr": "كيف تحل النزاع الثقافي, وما المبادئ التي تراعيها?",
+    "expected": [
+      "Der Mitarbeiter bleibt ruhig und respektvoll, spricht in kurzen Sätzen und erklärt die Regel sachlich, ohne den Glauben des Besuchers zu bewerten.",
+      "Er sucht eine praktische Lösung, etwa einen anderen Raum oder eine Ausnahme mit Zustimmung des Hausherrn, statt auf seinem Recht zu beharren.",
+      "Kulturelle Unterschiede werden als Normalität behandelt, Vorurteile und abwertende Bemerkungen sind zu unterlassen, Art. 3 GG und § 3 AGG gelten.",
+      "Bei Eskalation wird der Objektleiter hinzugezogen, der Vorfall dokumentiert und die Hausordnung auf Verständlichkeit und Verhältnismäßigkeit geprüft."
+    ],
+    "expectedAr": [
+      "يبقى الموظف هادئاً ومحترماً, ويتحدث بجمل قصيرة, ويشرح القاعدة بموضوعية دون تقييم معتقد الزائر.",
+      "يبحث عن حل عملي, مثل غرفة أخرى أو استثناء بموافقة صاحب المبنى, بدلاً من التمسك بحقه.",
+      "تُعامل الاختلافات الثقافية كأمر طبيعي, ويجب تجنب الأحكام المسبقة والعبارات المهينة, وتنطبق المادة 3 من الدستور والمادة 3 من قانون المساواة في المعاملة.",
+      "عند التصعيد يُستدعى مدير الموقع, وتُوثَّق الواقعة, وتُراجع لائحة المبنى من حيث الوضوح والتناسب."
+    ],
+    "criteria": [
+      "Erkennt die kulturelle Dimension des Konflikts und handelt deeskalierend.",
+      "Nennt die Grundsätze von Respekt, Neutralität und Verhältnismäßigkeit."
+    ],
+    "criteriaAr": [
+      "يدرك البعد الثقافي للنزاع ويتصرف بأسلوب تهدئة.",
+      "يذكر مبادئ الاحترام والحياد والتناسب."
+    ],
+    "ref": "Art. 3 GG; § 3 AGG; Art. 1 GG"
+  }
+]

@@ -117,3 +117,87 @@ Ein Mitarbeiter trinkt Alkohol im Dienst. :: يشرب موظف كحولاً في
 Ein Wachmann ist übermüdet. :: يعاني حارس من إرهاق شديد. :: Müdigkeit erhöht die Unfallgefahr und muss ernst genommen werden. :: الإرهاق يزيد خطر الحوادث ويجب أخذه بجدية.
 @Arbeitsschutzorganisation|2|ArbSchG
 Ein Betrieb ändert die Arbeitsabläufe. :: تغير مؤسسة إجراءات العمل. :: Bei Änderungen sind die Gefährdungsbeurteilung und die Unterweisung anzupassen. :: عند التغييرات يجب تحديث تقييم المخاطر والتدريب.
+@Pflichten des Arbeitgebers ArbSchG|1|§ 3 ArbSchG
+Ein Sicherheitsunternehmen setzt Wachpersonal an verschiedenen Objekten im Stadtgebiet ein. :: توظف شركة أمن حراساً في مواقع مختلفة داخل المدينة. :: Der Arbeitgeber ist verpflichtet, die erforderlichen Arbeitsschutzmaßnahmen zu treffen und die Sicherheit der Beschäftigten zu gewährleisten. :: يلتزم صاحب العمل باتخاذ تدابير حماية العمل اللازمة وضمان سلامة العاملين.
+@Pflichten des Arbeitgebers ArbSchG|2|§ 4 ArbSchG
+Bei der Planung eines neuen Objektdienstes erkennt die Leitung eine mögliche Alleinarbeit in der Nacht. :: عند التخطيط لخدمة موقع جديدة تكتشف الإدارة احتمال عمل فردي ليلاً. :: Arbeitsschutzmaßnahmen müssen Gefahren an der Quelle beseitigen und den Stand der Technik sowie arbeitsmedizinische Erkenntnisse berücksichtigen. :: يجب أن تزيل تدابير حماية العمل المخاطر من مصدرها وأن تراعي أحدث التقنيات والمعارف الطبية المهنية.
+@Pflichten des Arbeitnehmers ArbSchG|1|§ 15 ArbSchG
+Ein Wachmann erhält vom Vorgesetzten die Weisung, bei Kontrollgängen die Warnweste zu tragen. :: يتلقى حارس تعليمات من المشرف بارتداء سترة التحذير أثناء جولات التفتيش. :: Beschäftigte sind verpflichtet, nach Weisung des Arbeitgebers für ihre Sicherheit und die Sicherheit Dritter zu sorgen. :: يلتزم العاملون وفق تعليمات صاحب العمل بالعناية بسلامتهم وسلامة الآخرين.
+@Pflichten des Arbeitnehmers ArbSchG|2|§ 17 ArbSchG
+Ein Mitarbeiter bemerkt am Einsatzfahrzeug abgefahrene Reifen, meldet dies aber nicht. :: يلاحظ موظف أن إطارات سيارة المهمة مستهلكة لكنه لا يبلغ عن ذلك. :: Beschäftigte müssen dem Arbeitgeber oder dem Vorgesetzten jede festgestellte unmittelbare Gefahr unverzüglich melden. :: يجب على العاملين إبلاغ صاحب العمل أو المشرف فوراً بكل خطر مباشر يتم اكتشافه.
+@Arbeitszeit und Ruhezeit|1|§ 3 ArbZG
+Ein Wachmann übernimmt eine Tagschicht im Empfangsdienst eines Bürohauses. :: يتولى حارس وردية نهارية في خدمة استقبال مبنى مكاتب. :: Die werktägliche Arbeitszeit der Arbeitnehmer darf acht Stunden nicht überschreiten und kann nur befristet verlängert werden. :: لا يجوز أن يتجاوز وقت العمل اليومي للعاملين ثماني ساعات ولا يجوز تمديده إلا بشكل مؤقت.
+@Arbeitszeit und Ruhezeit|2|§ 4 ArbZG
+Ein Sicherheitsmitarbeiter arbeitet im Werksschutz eine Schicht von insgesamt neun Stunden. :: يعمل موظف أمن في حماية منشأة وردية مدتها تسع ساعات إجمالاً. :: Bei einer Arbeitszeit von mehr als sechs bis zu neun Stunden ist eine Ruhepause von insgesamt mindestens 30 Minuten zu gewähren. :: عند وقت عمل يزيد على ست ساعات وحتى تسع ساعات يجب منح استراحة لا تقل في مجموعها عن 30 دقيقة.
+@Arbeitszeit und Ruhezeit|2|§ 5 ArbZG
+Ein Wachmann beendet seine Spätschicht im Museum um 23 Uhr und soll am nächsten Morgen wieder beginnen. :: ينهي حارس ورديته المسائية في متحف الساعة 23 ويجب أن يبدأ صباح اليوم التالي. :: Nach Beendigung der täglichen Arbeitszeit müssen Arbeitnehmer eine ununterbrochene Ruhezeit von mindestens elf Stunden erhalten. :: بعد انتهاء وقت العمل اليومي يجب أن يحصل العاملون على راحة متواصلة لا تقل عن إحدى عشرة ساعة.
+@Arbeitszeit und Ruhezeit|3|§ 3 ArbZG
+Ein Objektleiter plant wegen Personalausfalls zehnstündige Schichten für eine ganze Woche. :: يخطط مسؤول موقع بسبب نقص الموظفين لورديات من عشر ساعات طوال أسبوع كامل. :: Eine Verlängerung auf bis zu zehn Stunden ist nur zulässig, wenn innerhalb von sechs Monaten ein Ausgleich auf durchschnittlich acht Stunden erfolgt. :: لا يجوز التمديد حتى عشر ساعات إلا إذا تم التعويض خلال ستة أشهر إلى متوسط ثماني ساعات.
+@Nachtarbeit|2|§ 6 ArbZG
+Ein Sicherheitsmitarbeiter arbeitet regelmäßig von 22 Uhr bis 6 Uhr in einem Logistikzentrum. :: يعمل موظف أمن بانتظام من الساعة 22 حتى 6 في مركز لوجستي. :: Nachtarbeitnehmer haben Anspruch auf einen angemessenen Ausgleich in Freizeit oder Entgelt nach den gesetzlichen Vorgaben. :: يحق للعاملين الليليين الحصول على تعويض مناسب بوقت راحة أو أجر وفق المتطلبات القانونية.
+@Nachtarbeit|3|§ 6 ArbZG
+Ein Nachtwächter klagt nach Monaten über Schlafstörungen und Konzentrationsprobleme. :: يشتكي حارس ليلي بعد أشهر من اضطرابات النوم ومشاكل التركيز. :: Nachtarbeitnehmer sind berechtigt, sich vor Beginn und regelmäßig arbeitsmedizinisch untersuchen zu lassen. :: يحق للعاملين الليليين الخضوع لفحص طبي مهني قبل البدء وبشكل منتظم.
+@Jugendarbeitsschutz|1|§ 8 JArbSchG
+Ein 17-jähriger Auszubildender soll im Sicherheitsdienst eines Supermarktes eingesetzt werden. :: سيتم تشغيل متدرب يبلغ 17 عاماً في خدمة أمن متجر كبير. :: Jugendliche dürfen nicht mehr als acht Stunden täglich und nicht mehr als 40 Stunden wöchentlich beschäftigt werden. :: لا يجوز تشغيل الأحداث أكثر من ثماني ساعات يومياً ولا أكثر من 40 ساعة أسبوعياً.
+@Jugendarbeitsschutz|2|§ 14 JArbSchG
+Ein Jugendlicher soll an einem Samstag im Wachdienst einer Veranstaltung arbeiten. :: يجب أن يعمل حدث يوم سبت في خدمة حراسة فعالية. :: Die Beschäftigung Jugendlicher an Samstagen ist nur in zulässigen Ausnahmebereichen erlaubt und muss ausgeglichen werden. :: تشغيل الأحداث يوم السبت مسموح فقط في مجالات استثنائية مسموح بها ويجب تعويضه.
+@Mutterschutz|1|§ 3 MuSchG
+Eine schwangere Sicherheitsmitarbeiterin arbeitet im Pfortendienst einer Klinik. :: تعمل موظفة أمن حامل في خدمة بوابة عيادة. :: Der Arbeitgeber muss den Arbeitsplatz so gestalten, dass Leben und Gesundheit von Mutter und Kind geschützt sind. :: يجب على صاحب العمل تهيئة مكان العمل بحيث تكون حياة الأم والطفل وصحتهما محميتين.
+@Mutterschutz|2|§ 11 MuSchG
+Eine Mitarbeiterin möchte nach der Entbindung frühzeitig wieder im Kontrollraum arbeiten. :: ترغب موظفة بعد الولادة في العودة مبكراً للعمل في غرفة المراقبة. :: In den ersten acht Wochen nach der Entbindung besteht ein grundsätzliches Beschäftigungsverbot für die Mutter. :: خلال الأسابيع الثمانية الأولى بعد الولادة يوجد حظر تشغيل أساسي للأم.
+@PSA Auswahl und Benutzung|1|DGUV Vorschrift 1
+Ein Wachmann wird bei winterlichen Streifengängen auf einem Baustellengelände eingesetzt. :: يُكلف حارس بجولات تفتيش شتوية في موقع بناء. :: Der Arbeitgeber hat geeignete persönliche Schutzausrüstung auszuwählen und den Beschäftigten kostenlos bereitzustellen. :: يجب على صاحب العمل اختيار معدات الوقاية الشخصية المناسبة وتوفيرها للعاملين مجاناً.
+@PSA Auswahl und Benutzung|2|DGUV Vorschrift 1
+Ein Mitarbeiter trägt im lauten Technikraum des Rechenzentrums keinen Gehörschutz. :: لا يرتدي موظف واقي سمع في الغرفة التقنية الصاخبة لمركز بيانات. :: Beschäftigte müssen die bereitgestellte persönliche Schutzausrüstung bestimmungsgemäß benutzen und pfleglich behandeln. :: يجب على العاملين استخدام معدات الوقاية الشخصية المتوفرة حسب التعليمات والعناية بها.
+@PSA Auswahl und Benutzung|2|PSA-Benutzungsverordnung
+Bei einer Veranstaltung werden Schnittschutzhandschuhe für das Aufbauen von Absperrgittern benötigt. :: في فعالية هناك حاجة إلى قفازات مقاومة للقطع عند تركيب حواجز. :: Die Auswahl der PSA muss nach Gefährdungsbeurteilung, Passform und Schutzwirkung erfolgen und auf CE-Kennzeichnung achten. :: يجب اختيار معدات الوقاية حسب تقييم المخاطر والمقاس وتأثير الحماية مع مراعاة علامة CE.
+@PSA Auswahl und Benutzung|3|DGUV Vorschrift 1
+Ein Sicherheitsmitarbeiter setzt einen beschädigten Schutzhelm nach einem Stoß weiter ein. :: يواصل موظف أمن استخدام خوذة حماية متضررة بعد اصطدام. :: Beschädigte oder abgenutzte PSA darf nicht weiter benutzt werden und ist unverzüglich zu ersetzen. :: لا يجوز الاستمرار في استخدام معدات الوقاية التالفة أو المستهلكة ويجب استبدالها فوراً.
+@DGUV Vorschrift 1 Unterweisung|1|DGUV Vorschrift 1
+Ein neuer Mitarbeiter beginnt seinen ersten Dienst im Objektschutz eines Einkaufszentrums. :: يبدأ موظف جديد خدمته الأولى في حماية موقع مركز تسوق. :: Der Unternehmer hat die Versicherten über Sicherheit und Gesundheitsschutz bei der Arbeit ausreichend und angemessen zu unterweisen. :: يجب على صاحب العمل تدريب المؤمن عليهم بشكل كافٍ ومناسب على السلامة والصحة المهنية في العمل.
+@DGUV Vorschrift 1 Unterweisung|2|DGUV Vorschrift 1
+Nach der Einführung neuer Funkgeräte wird die Bedienung im Team geändert. :: بعد إدخال أجهزة لاسلكية جديدة يتغير أسلوب التشغيل داخل الفريق. :: Unterweisungen müssen während der Arbeitszeit erfolgen und bei Änderungen der Arbeitsbedingungen wiederholt werden. :: يجب أن تتم التعليمات أثناء وقت العمل وأن تتكرر عند تغير ظروف العمل.
+@DGUV Vorschrift 1 Erste Hilfe|1|DGUV Vorschrift 1
+In einem kleinen Wachraum steht kein Verbandskasten und niemand kennt den Standort des Materials. :: في غرفة حراسة صغيرة لا توجد حقيبة إسعافات أولية ولا أحد يعرف مكان المواد. :: Der Unternehmer muss für eine wirksame Erste Hilfe sorgen und die erforderlichen Einrichtungen und Mittel bereitstellen. :: يجب على صاحب العمل ضمان إسعافات أولية فعالة وتوفير المرافق والوسائل اللازمة.
+@DGUV Vorschrift 1 Erste Hilfe|2|DGUV Vorschrift 1
+Bei einer Schicht mit 25 Beschäftigten auf einem Festivalgelände gibt es nur einen ausgebildeten Ersthelfer. :: في وردية تضم 25 موظفاً في موقع مهرجان يوجد مسعف أولي مدرب واحد فقط. :: Es müssen genügend Ersthelfer im Betrieb vorhanden sein, in der Regel mindestens ein Ersthelfer bei zwei bis zwanzig Versicherten. :: يجب توفر عدد كافٍ من المسعفين الأوليين, وعادة مسعف واحد على الأقل لكل اثنين إلى عشرين مؤمناً عليهم.
+@Betriebsanweisung und BetrSichV|2|BetrSichV
+Ein Unternehmen setzt an der Zufahrt eine elektrische Schranke mit Antrieb ein. :: تستخدم شركة بوابة كهربائية ذات محرك عند المدخل. :: Der Arbeitgeber muss bei der Verwendung von Arbeitsmitteln die Gefährdungen beurteilen und notwendige Schutzmaßnahmen aus der Gefährdungsbeurteilung ableiten. :: يجب على صاحب العمل عند استخدام معدات العمل تقييم المخاطر واستخلاص تدابير الحماية اللازمة من تقييم المخاطر.
+@Betriebsanweisung und BetrSichV|2|BetrSichV
+Für die Nutzung des Dienstfahrzeugs liegen im Wachbüro keine verständlichen Hinweise vor. :: لا توجد في مكتب الحراسة إرشادات مفهومة لاستخدام سيارة الخدمة. :: Eine Betriebsanweisung muss in verständlicher Form und Sprache die Gefahren und Schutzmaßnahmen für die Nutzung des Arbeitsmittels festlegen. :: يجب أن تحدد تعليمات التشغيل بشكل مفهوم وبلغة واضحة المخاطر وتدابير الحماية لاستخدام معدة العمل.
+@Betriebsanweisung und BetrSichV|3|BetrSichV
+Nach einem Beinaheunfall an der Schrankenanlage bleibt die alte Arbeitsanweisung unverändert im Ordner. :: بعد حادث كاد يقع عند نظام البوابة تبقى تعليمات العمل القديمة دون تغيير في الملف. :: Betriebsanweisungen müssen bei Änderungen der Arbeitsbedingungen oder neuen Erkenntnissen überprüft und aktualisiert werden. :: يجب مراجعة تعليمات التشغيل وتحديثها عند تغير ظروف العمل أو ظهور معارف جديدة.
+@Gefährdungsbeurteilung|1|§ 5 ArbSchG
+Ein Sicherheitsdienst übernimmt erstmalig die Bewachung eines Chemielagers. :: تتولى شركة حراسة لأول مرة حماية مستودع مواد كيميائية. :: Der Arbeitgeber hat durch eine Gefährdungsbeurteilung zu ermitteln, welche Arbeitsschutzmaßnahmen erforderlich sind. :: يجب على صاحب العمل تحديد تدابير حماية العمل اللازمة من خلال تقييم المخاطر.
+@Gefährdungsbeurteilung|2|§ 6 ArbSchG
+Für den neuen Streifendienst im Hafenbereich werden Tätigkeiten mit Absturzgefahr geplant. :: يُخطط لمهام في خدمة الدوريات بمنطقة الميناء تتضمن خطر السقوط. :: Der Arbeitgeber muss die Gefährdungen je nach Art der Tätigkeit ermitteln und geeignete Maßnahmen festlegen. :: يجب على صاحب العمل تحديد المخاطر بحسب نوع النشاط ووضع التدابير المناسبة.
+@Gefährdungsbeurteilung|3|§ 5 ArbSchG
+Nach einem Überfall im Kassenbereich bleibt die bestehende Gefährdungsbeurteilung unverändert. :: بعد اعتداء في منطقة الصندوق تبقى وثيقة تقييم المخاطر الحالية دون تغيير. :: Die Gefährdungsbeurteilung ist bei Änderungen der Arbeitsbedingungen oder neuen Erkenntnissen unverzüglich zu aktualisieren. :: يجب تحديث تقييم المخاطر فوراً عند تغير ظروف العمل أو ظهور معارف جديدة.
+@Ergonomisches Arbeiten|2|ArbStättV
+Ein Wachmann sitzt zwölf Stunden im Leitstand auf einem nicht verstellbaren Stuhl. :: يجلس حارس اثنتي عشرة ساعة في غرفة التحكم على كرسي غير قابل للتعديل. :: Arbeitsplätze sind so zu gestalten, dass Gesundheitsgefahren vermieden werden und ergonomische Anforderungen erfüllt sind. :: يجب تصميم أماكن العمل بحيث تُتجنب المخاطر الصحية وتُلبى المتطلبات الإرغونومية.
+@Ergonomisches Arbeiten|2|LastenhandhabV
+Beim Aufbau von mobilen Absperrgittern hebt ein Mitarbeiter schwere Elemente allein. :: أثناء تركيب حواجز متنقلة يرفع موظف عناصر ثقيلة بمفرده. :: Bei manueller Lastenhandhabung sind geeignete Hilfsmittel zu nutzen und ungünstige Körperhaltungen zu vermeiden. :: عند المناولة اليدوية للأحمال يجب استخدام وسائل مساعدة مناسبة وتجنب وضعيات الجسم الضارة.
+@Brandschutzklassen|1|DIN EN 2
+Im Büro des Objektschutzes beginnt Papier in einem Abfalleimer zu brennen. :: في مكتب حماية الموقع تبدأ أوراق بالاشتعال في سلة نفايات. :: Brände der Klasse A betreffen feste Stoffe wie Holz, Papier oder Textilien, die normalerweise Glut bilden. :: حرائق الفئة A تتعلق بمواد صلبة مثل الخشب أو الورق أو المنسوجات التي تكوّن عادة جمراً.
+@Brandschutzklassen|1|DIN EN 2
+In einer Werkstatt läuft Benzin aus und entzündet sich auf dem Boden. :: في ورشة عمل يتسرب بنزين ويشتعل على الأرض. :: Brände der Klasse B betreffen flüssige oder flüssig werdende Stoffe wie Benzin, Lacke oder Öle. :: حرائق الفئة B تتعلق بمواد سائلة أو تصبح سائلة مثل البنزين أو الطلاء أو الزيوت.
+@Brandschutzklassen|2|DIN EN 2
+An einer Gasleitung im Außenbereich tritt Propan aus und fängt Feuer. :: يتسرب غاز البروبان من خط غاز في منطقة خارجية ويشتعل. :: Brände der Klasse C betreffen Gase wie Propan, Butan oder Erdgas und erfordern besonderes Vorgehen. :: حرائق الفئة C تتعلق بغازات مثل البروبان أو البوتان أو الغاز الطبيعي وتتطلب إجراءً خاصاً.
+@Brandschutzklassen|2|DIN EN 2
+Bei Schleifarbeiten in einer Metallwerkstatt entzündet sich feiner Magnesiumstaub. :: أثناء أعمال جلخ في ورشة معادن يشتعل غبار مغنيسيوم ناعم. :: Brände der Klasse D betreffen Metalle wie Magnesium oder Aluminium und dürfen nicht mit Wasser gelöscht werden. :: حرائق الفئة D تتعلق بمعادن مثل المغنيسيوم أو الألمنيوم ولا يجوز إطفاؤها بالماء.
+@Brandschutzklassen|2|DIN EN 2
+In der Kantinenküche gerät heißes Frittierfett in Brand. :: في مطبخ الكافتيريا يشتعل زيت قلي ساخن. :: Brände der Klasse F betreffen Speiseöle und Fette und benötigen spezielle Fettbrandlöscher. :: حرائق الفئة F تتعلق بزيوت ودهون الطعام وتحتاج إلى طفايات خاصة بحرائق الدهون.
+@Feuerlöscher Bedienung|1|DGUV Information 205-001
+Ein Wachmann entdeckt einen kleinen Entstehungsbrand im Kopierraum und greift zum Feuerlöscher. :: يكتشف حارس حريقاً صغيراً في بدايته بغرفة النسخ ويمسك بطفاية الحريق. :: Beim Einsatz eines Feuerlöschers gilt die Reihenfolge sichern, Alarmieren, löschen mit Stoßstößen aus sicherer Entfernung. :: عند استخدام طفاية الحريق يكون الترتيب التأمين ثم الإنذار ثم الإطفاء بدفعات من مسافة آمنة.
+@Feuerlöscher Bedienung|2|DGUV Information 205-001
+Beim Löschen eines Papierkorbs hält ein Mitarbeiter den Löscherstrahl nur auf die Flammen. :: أثناء إطفاء سلة أوراق يوجه موظف تيار الطفاية إلى اللهب فقط. :: Der Löschstrahl muss auf den Brandherd gerichtet werden und der Wind ist beim Löschen im Rücken zu beachten. :: يجب توجيه تيار الإطفاء إلى مصدر الحريق ومراعاة أن تكون الرياح في الظهر أثناء الإطفاء.
+@Brandmeldeanlage Verhalten|1|DIN 14675
+Im Einkaufszentrum löst die Brandmeldeanlage einen lauten Alarm aus. :: يطلق نظام إنذار الحريق إنذاراً عالياً في مركز تسوق. :: Bei Alarm ist die ausgelöste Meldergruppe zu prüfen, der Bereich zu erkunden und die Feuerwehr entsprechend der Einsatzordnung zu unterstützen. :: عند الإنذار يجب فحص مجموعة الكاشف المفعلة واستطلاع المنطقة ودعم Feuerwehr وفق خطة التدخل.
+@Brandmeldeanlage Verhalten|2|DIN 14675
+Ein Wachmann stellt nach Alarm fest, dass nur verbrannter Toast in der Teeküche die Ursache war. :: يتبين للحارس بعد الإنذار أن سبب الإنذار كان خبزاً محروقاً في المطبخ الصغير. :: Ein Fehlalarm darf erst nach eindeutiger Ursachenermittlung zurückgestellt werden und muss im Wachbuch dokumentiert werden. :: لا يجوز إعادة ضبط الإنذار الخاطئ إلا بعد تحديد السبب بوضوح ويجب توثيقه في دفتر الحراسة.
+@Flucht- und Rettungsplan|1|ASR A2.3
+Bei einer Evakuierungsübung findet ein neuer Mitarbeiter den Sammelplatz nicht. :: أثناء تمرين إخلاء لا يجد موظف جديد نقطة التجمع. :: Flucht- und Rettungspläne müssen gut sichtbar ausgehängt sein und den Verlauf der Fluchtwege sowie den Sammelplatz zeigen. :: يجب تعليق مخططات الهروب والإنقاذ في مكان واضح وأن تُظهر مسار طرق الهروب ونقطة التجمع.
+@Flucht- und Rettungsplan|2|ASR A2.3
+Im Lagerraum werden Kartons vor einer Notausgangstür abgestellt. :: توضع صناديق كرتون أمام باب خروج طوارئ في غرفة التخزين. :: Fluchtwege und Notausgänge müssen jederzeit freigehalten werden und dürfen nicht verstellt oder verschlossen sein. :: يجب إبقاء طرق الهروب ومخارج الطوارئ خالية دائماً ولا يجوز إعاقة الوصول إليها أو إغلاقها.
+@Elektrische Gefährdungen|2|DGUV Vorschrift 3
+Im Sicherheitsbüro ist das Gehäuse eines Mehrfachsteckers gerissen und Funken sind sichtbar. :: في مكتب الأمن غلاف مشترك كهربائي متشقق وتظهر شرارات. :: Defekte elektrische Betriebsmittel müssen sofort außer Betrieb genommen und dürfen erst nach fachgerechter Prüfung wieder verwendet werden. :: يجب إخراج المعدات الكهربائية المعيبة من الخدمة فوراً ولا يجوز استخدامها مجدداً إلا بعد فحص فني سليم.

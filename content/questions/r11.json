@@ -3076,5 +3076,3234 @@
       0,
       2
     ]
+  },
+  {
+    "id": "SK-R11-0082",
+    "section": "r11",
+    "topic": "Bewusstseinskontrolle",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Mitarbeiter liegt reglos nach einem Stolpersturz im Lager. Was gilt in dieser Situation?",
+      "options": [
+        "Erste Hilfe leistet nur der Arzt.",
+        "Bewusstsein wird durch lautes Ansprechen und vorsichtiges Rütteln an den Schultern geprüft.",
+        "Ein Schockzustand ist ungefährlich.",
+        "Verbände dürfen nicht keimfrei sein."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Bewusstsein wird durch lautes Ansprechen und vorsichtiges Rütteln an den Schultern geprüft. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "موظف ملقى بلا حركة بعد سقوط في المستودع. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الإسعافات الأولية يقدمها الطبيب فقط.",
+        "يتم فحص الوعي بالنداء بصوت عال وهز الكتفين بحذر.",
+        "حالة الصدمة غير خطرة.",
+        "يجوز أن تكون الضمادات غير معقمة."
+      ],
+      "explanation": "الصحيح: يتم فحص الوعي بالنداء بصوت عال وهز الكتفين بحذر. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R11-0083",
+    "section": "r11",
+    "topic": "Atemkontrolle",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Eine Person reagiert nicht auf Ansprache im Eingangsbereich. Welche Antwort ist zutreffend?",
+      "options": [
+        "Bei Bewusstlosigkeit wird die Atmung maximal zehn Sekunden durch Sehen, Hören und Fühlen geprüft.",
+        "Bei Verdacht auf Wirbelsäulenverletzung darf der Verletzte bewegt werden.",
+        "Die Unfallstelle muss nicht abgesichert werden.",
+        "Die 112 ist nur für Feuerwehr zuständig."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Bei Bewusstlosigkeit wird die Atmung maximal zehn Sekunden durch Sehen, Hören und Fühlen geprüft. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "شخص لا يستجيب للنداء في منطقة المدخل. أي إجابة هي الصحيحة؟",
+      "options": [
+        "عند فقدان الوعي يُفحص التنفس لمدة أقصاها عشر ثوان بالرؤية والسماع والإحساس.",
+        "عند الاشتباه في إصابة العمود الفقري يجوز تحريك المصاب.",
+        "لا يلزم تأمين مكان الحادث.",
+        "الرقم 112 مخصص للإطفاء فقط."
+      ],
+      "explanation": "الصحيح: عند فقدان الوعي يُفحص التنفس لمدة أقصاها عشر ثوان بالرؤية والسماع والإحساس. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R11-0084",
+    "section": "r11",
+    "topic": "Bewusstseinskontrolle",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Mitarbeiter liegt reglos nach einem Stolpersturz im Lager. Fall 2: Eine Person reagiert nicht auf Ansprache im Eingangsbereich. Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Ein Bewusstloser muss sofort aufgerichtet werden.",
+        "Bei Bewusstlosigkeit wird die Atmung maximal zehn Sekunden durch Sehen, Hören und Fühlen geprüft.",
+        "Bei Atemstillstand ist Zuwarten richtig.",
+        "Bewusstsein wird durch lautes Ansprechen und vorsichtiges Rütteln an den Schultern geprüft."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Bewusstsein wird durch lautes Ansprechen und vorsichtiges Rütteln an den Schultern geprüft. Und: Bei Bewusstlosigkeit wird die Atmung maximal zehn Sekunden durch Sehen, Hören und Fühlen geprüft. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "الحالة 1: موظف ملقى بلا حركة بعد سقوط في المستودع. الحالة 2: شخص لا يستجيب للنداء في منطقة المدخل. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "يجب إجلاس فاقد الوعي فوراً.",
+        "عند فقدان الوعي يُفحص التنفس لمدة أقصاها عشر ثوان بالرؤية والسماع والإحساس.",
+        "عند توقف التنفس الانتظار هو الصواب.",
+        "يتم فحص الوعي بالنداء بصوت عال وهز الكتفين بحذر."
+      ],
+      "explanation": "الصحيح عبارتان: يتم فحص الوعي بالنداء بصوت عال وهز الكتفين بحذر. وأيضاً: عند فقدان الوعي يُفحص التنفس لمدة أقصاها عشر ثوان بالرؤية والسماع والإحساس. الأساس القانوني: Erste-Hilfe-Leitlinien.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R11-0085",
+    "section": "r11",
+    "topic": "Stabile Seitenlage",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein bewusstloser Gast atmet normal, hat aber erbrochen. Welche Feststellung ist korrekt?",
+      "options": [
+        "Wunden dürfen mit den Fingern gereinigt werden.",
+        "Der Notruf darf erst nach Rücksprache mit dem Vorgesetzten erfolgen.",
+        "Die stabile Seitenlage hält die Atemwege frei und verhindert das Einatmen von Erbrochenem.",
+        "Ein Verletzter darf ohne Atemkontrolle bewegt werden."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Die stabile Seitenlage hält die Atemwege frei und verhindert das Einatmen von Erbrochenem. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "ضيف فاقد للوعي يتنفس بشكل طبيعي لكنه تقيأ. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "يجوز تنظيف الجروح بالأصابع.",
+        "لا يجوز نداء الطوارئ إلا بعد استشارة المسؤول.",
+        "وضعية الإفاقة الجانبية تبقي مجرى التنفس مفتوحاً وتمنع استنشاق القيء.",
+        "يجوز تحريك المصاب دون فحص التنفس."
+      ],
+      "explanation": "الصحيح: وضعية الإفاقة الجانبية تبقي مجرى التنفس مفتوحاً وتمنع استنشاق القيء. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R11-0086",
+    "section": "r11",
+    "topic": "Notruf 112",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Nach einem schweren Unfall soll ein Kollege Hilfe holen. Welche Aussage trifft zu?",
+      "options": [
+        "Kaltes Wasser ist bei Verbrennungen das beste Mittel.",
+        "Der Notruf 112 nennt Ort, Ereignis, Zahl der Betroffenen, Verletzungen und wartet auf Rückfragen.",
+        "Ein Unfall muss nicht dokumentiert werden.",
+        "Die Rettung darf zugunsten der Fotodokumentation verzögert werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Der Notruf 112 nennt Ort, Ereignis, Zahl der Betroffenen, Verletzungen und wartet auf Rückfragen. Rechtsgrundlage: Notruf-System.",
+      "ref": "Notruf-System"
+    },
+    "ar": {
+      "q": "بعد حادث خطير يجب على زميل طلب المساعدة. ما الحكم الصحيح؟",
+      "options": [
+        "الماء البارد أفضل علاج للحروق.",
+        "بلاغ الطوارئ 112 يذكر المكان والحدث وعدد المصابين والإصابات وينتظر الأسئلة.",
+        "لا يلزم توثيق الحادث.",
+        "يجوز تأخير الإنقاذ من أجل توثيق الصور."
+      ],
+      "explanation": "الصحيح: بلاغ الطوارئ 112 يذكر المكان والحدث وعدد المصابين والإصابات وينتظر الأسئلة. الأساس القانوني: Notruf-System. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R11-0087",
+    "section": "r11",
+    "topic": "Stabile Seitenlage",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein bewusstloser Gast atmet normal, hat aber erbrochen. Fall 2: Nach einem schweren Unfall soll ein Kollege Hilfe holen. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Die stabile Seitenlage hält die Atemwege frei und verhindert das Einatmen von Erbrochenem.",
+        "Ein Betroffener darf zum Trinken gezwungen werden.",
+        "Der Notruf 112 nennt Ort, Ereignis, Zahl der Betroffenen, Verletzungen und wartet auf Rückfragen.",
+        "Die stabile Seitenlage ist bei Atmung nicht nötig."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Die stabile Seitenlage hält die Atemwege frei und verhindert das Einatmen von Erbrochenem. Und: Der Notruf 112 nennt Ort, Ereignis, Zahl der Betroffenen, Verletzungen und wartet auf Rückfragen. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "الحالة 1: ضيف فاقد للوعي يتنفس بشكل طبيعي لكنه تقيأ. الحالة 2: بعد حادث خطير يجب على زميل طلب المساعدة. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "وضعية الإفاقة الجانبية تبقي مجرى التنفس مفتوحاً وتمنع استنشاق القيء.",
+        "يجوز إجبار المصاب على الشرب.",
+        "بلاغ الطوارئ 112 يذكر المكان والحدث وعدد المصابين والإصابات وينتظر الأسئلة.",
+        "وضعية الاستلقاء الجانبي غير لازمة عند وجود تنفس."
+      ],
+      "explanation": "الصحيح عبارتان: وضعية الإفاقة الجانبية تبقي مجرى التنفس مفتوحاً وتمنع استنشاق القيء. وأيضاً: بلاغ الطوارئ 112 يذكر المكان والحدث وعدد المصابين والإصابات وينتظر الأسئلة. الأساس القانوني: Erste-Hilfe-Leitlinien.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R11-0088",
+    "section": "r11",
+    "topic": "Herzdruckmassage",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Besucher ist bewusstlos und atmet nicht normal. Was gilt in dieser Situation?",
+      "options": [
+        "Erste Hilfe leistet nur der Arzt.",
+        "Ein Schockzustand ist ungefährlich.",
+        "Verbände dürfen nicht keimfrei sein.",
+        "Die Herzdruckmassage erfolgt in der Mitte des Brustkorbs mit 100 bis 120 Druckstößen pro Minute."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Die Herzdruckmassage erfolgt in der Mitte des Brustkorbs mit 100 bis 120 Druckstößen pro Minute. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "زائر فاقد الوعي ولا يتنفس بشكل طبيعي. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الإسعافات الأولية يقدمها الطبيب فقط.",
+        "حالة الصدمة غير خطرة.",
+        "يجوز أن تكون الضمادات غير معقمة.",
+        "يتم الضغط على الصدر في منتصف عظمة القص بمعدل 100 إلى 120 ضغطة في الدقيقة."
+      ],
+      "explanation": "الصحيح: يتم الضغط على الصدر في منتصف عظمة القص بمعدل 100 إلى 120 ضغطة في الدقيقة. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R11-0089",
+    "section": "r11",
+    "topic": "Defibrillator AED",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Im Foyer hängt ein automatisierter externer Defibrillator. Welche Antwort ist zutreffend?",
+      "options": [
+        "Bei Verdacht auf Wirbelsäulenverletzung darf der Verletzte bewegt werden.",
+        "Die Unfallstelle muss nicht abgesichert werden.",
+        "Ein AED gibt Sprachansagen und darf von Ersthelfern genutzt werden, sobald er verfügbar ist.",
+        "Die 112 ist nur für Feuerwehr zuständig."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Ein AED gibt Sprachansagen und darf von Ersthelfern genutzt werden, sobald er verfügbar ist. Rechtsgrundlage: MedProdG.",
+      "ref": "MedProdG"
+    },
+    "ar": {
+      "q": "يوجد جهاز مزيل رجفان خارجي آلي في الردهة. أي إجابة هي الصحيحة؟",
+      "options": [
+        "عند الاشتباه في إصابة العمود الفقري يجوز تحريك المصاب.",
+        "لا يلزم تأمين مكان الحادث.",
+        "جهاز AED يعطي تعليمات صوتية ويجوز لمسعف أول استخدامه فور توفره.",
+        "الرقم 112 مخصص للإطفاء فقط."
+      ],
+      "explanation": "الصحيح: جهاز AED يعطي تعليمات صوتية ويجوز لمسعف أول استخدامه فور توفره. الأساس القانوني: MedProdG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R11-0090",
+    "section": "r11",
+    "topic": "Herzdruckmassage",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Besucher ist bewusstlos und atmet nicht normal. Fall 2: Im Foyer hängt ein automatisierter externer Defibrillator. Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Ein Bewusstloser muss sofort aufgerichtet werden.",
+        "Die Herzdruckmassage erfolgt in der Mitte des Brustkorbs mit 100 bis 120 Druckstößen pro Minute.",
+        "Bei Atemstillstand ist Zuwarten richtig.",
+        "Ein AED gibt Sprachansagen und darf von Ersthelfern genutzt werden, sobald er verfügbar ist."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Die Herzdruckmassage erfolgt in der Mitte des Brustkorbs mit 100 bis 120 Druckstößen pro Minute. Und: Ein AED gibt Sprachansagen und darf von Ersthelfern genutzt werden, sobald er verfügbar ist. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "الحالة 1: زائر فاقد الوعي ولا يتنفس بشكل طبيعي. الحالة 2: يوجد جهاز مزيل رجفان خارجي آلي في الردهة. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "يجب إجلاس فاقد الوعي فوراً.",
+        "يتم الضغط على الصدر في منتصف عظمة القص بمعدل 100 إلى 120 ضغطة في الدقيقة.",
+        "عند توقف التنفس الانتظار هو الصواب.",
+        "جهاز AED يعطي تعليمات صوتية ويجوز لمسعف أول استخدامه فور توفره."
+      ],
+      "explanation": "الصحيح عبارتان: يتم الضغط على الصدر في منتصف عظمة القص بمعدل 100 إلى 120 ضغطة في الدقيقة. وأيضاً: جهاز AED يعطي تعليمات صوتية ويجوز لمسعف أول استخدامه فور توفره. الأساس القانوني: Erste-Hilfe-Leitlinien.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R11-0091",
+    "section": "r11",
+    "topic": "Starke Blutung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Handwerker hat eine stark blutende Schnittwunde am Unterarm. Welche Feststellung ist korrekt?",
+      "options": [
+        "Starke Blutungen werden zuerst durch direkten Druck mit sauberem Material gestoppt.",
+        "Wunden dürfen mit den Fingern gereinigt werden.",
+        "Der Notruf darf erst nach Rücksprache mit dem Vorgesetzten erfolgen.",
+        "Ein Verletzter darf ohne Atemkontrolle bewegt werden."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Starke Blutungen werden zuerst durch direkten Druck mit sauberem Material gestoppt. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "عامل لديه جرح قطع ينزف بشدة في الساعد. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "يتم إيقاف النزيف الشديد أولاً بالضغط المباشر بمواد نظيفة.",
+        "يجوز تنظيف الجروح بالأصابع.",
+        "لا يجوز نداء الطوارئ إلا بعد استشارة المسؤول.",
+        "يجوز تحريك المصاب دون فحص التنفس."
+      ],
+      "explanation": "الصحيح: يتم إيقاف النزيف الشديد أولاً بالضغط المباشر بمواد نظيفة. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R11-0092",
+    "section": "r11",
+    "topic": "Druckverband",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Nach einem Glasbruch blutet eine Wunde trotz Druck weiter. Welche Aussage trifft zu?",
+      "options": [
+        "Kaltes Wasser ist bei Verbrennungen das beste Mittel.",
+        "Ein Unfall muss nicht dokumentiert werden.",
+        "Die Rettung darf zugunsten der Fotodokumentation verzögert werden.",
+        "Ein Druckverband mit Auflage, Druckkörper und Befestigung hilft, eine starke Blutung zu kontrollieren."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Ein Druckverband mit Auflage, Druckkörper und Befestigung hilft, eine starke Blutung zu kontrollieren. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "بعد كسر زجاج يستمر الجرح بالنزيف رغم الضغط. ما الحكم الصحيح؟",
+      "options": [
+        "الماء البارد أفضل علاج للحروق.",
+        "لا يلزم توثيق الحادث.",
+        "يجوز تأخير الإنقاذ من أجل توثيق الصور.",
+        "الضماد الضاغط بوسادة وجسم ضغط وتثبيت يساعد على التحكم بالنزيف الشديد."
+      ],
+      "explanation": "الصحيح: الضماد الضاغط بوسادة وجسم ضغط وتثبيت يساعد على التحكم بالنزيف الشديد. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R11-0093",
+    "section": "r11",
+    "topic": "Starke Blutung",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Handwerker hat eine stark blutende Schnittwunde am Unterarm. Fall 2: Nach einem Glasbruch blutet eine Wunde trotz Druck weiter. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Ein Druckverband mit Auflage, Druckkörper und Befestigung hilft, eine starke Blutung zu kontrollieren.",
+        "Ein Betroffener darf zum Trinken gezwungen werden.",
+        "Starke Blutungen werden zuerst durch direkten Druck mit sauberem Material gestoppt.",
+        "Die stabile Seitenlage ist bei Atmung nicht nötig."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Starke Blutungen werden zuerst durch direkten Druck mit sauberem Material gestoppt. Und: Ein Druckverband mit Auflage, Druckkörper und Befestigung hilft, eine starke Blutung zu kontrollieren. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "الحالة 1: عامل لديه جرح قطع ينزف بشدة في الساعد. الحالة 2: بعد كسر زجاج يستمر الجرح بالنزيف رغم الضغط. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "الضماد الضاغط بوسادة وجسم ضغط وتثبيت يساعد على التحكم بالنزيف الشديد.",
+        "يجوز إجبار المصاب على الشرب.",
+        "يتم إيقاف النزيف الشديد أولاً بالضغط المباشر بمواد نظيفة.",
+        "وضعية الاستلقاء الجانبي غير لازمة عند وجود تنفس."
+      ],
+      "explanation": "الصحيح عبارتان: يتم إيقاف النزيف الشديد أولاً بالضغط المباشر بمواد نظيفة. وأيضاً: الضماد الضاغط بوسادة وجسم ضغط وتثبيت يساعد على التحكم بالنزيف الشديد. الأساس القانوني: Erste-Hilfe-Leitlinien.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R11-0094",
+    "section": "r11",
+    "topic": "Schocklage",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Eine verletzte Person ist blass, kalt und unruhig. Was gilt in dieser Situation?",
+      "options": [
+        "Erste Hilfe leistet nur der Arzt.",
+        "Bei Schockzeichen wird die Person flach gelagert und warm gehalten, sofern keine andere Lagerung nötig ist.",
+        "Ein Schockzustand ist ungefährlich.",
+        "Verbände dürfen nicht keimfrei sein."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Bei Schockzeichen wird die Person flach gelagert und warm gehalten, sofern keine andere Lagerung nötig ist. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "شخص مصاب شاحب وبارد ومضطرب. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الإسعافات الأولية يقدمها الطبيب فقط.",
+        "عند علامات الصدمة يُمدد الشخص بشكل مسطح ويُحفظ دافئاً ما لم تكن هناك حاجة لوضعية أخرى.",
+        "حالة الصدمة غير خطرة.",
+        "يجوز أن تكون الضمادات غير معقمة."
+      ],
+      "explanation": "الصحيح: عند علامات الصدمة يُمدد الشخص بشكل مسطح ويُحفظ دافئاً ما لم تكن هناك حاجة لوضعية أخرى. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R11-0095",
+    "section": "r11",
+    "topic": "Verbrennung",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Mitarbeiter verbrennt sich die Hand an heißem Dampf. Welche Antwort ist zutreffend?",
+      "options": [
+        "Kleine Verbrennungen werden sofort mit handwarmem Wasser gekühlt, nicht mit Eis oder Hausmitteln.",
+        "Bei Verdacht auf Wirbelsäulenverletzung darf der Verletzte bewegt werden.",
+        "Die Unfallstelle muss nicht abgesichert werden.",
+        "Die 112 ist nur für Feuerwehr zuständig."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Kleine Verbrennungen werden sofort mit handwarmem Wasser gekühlt, nicht mit Eis oder Hausmitteln. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "موظف يحرق يده ببخار ساخن. أي إجابة هي الصحيحة؟",
+      "options": [
+        "تُبرَّد الحروق الصغيرة فوراً بماء فاتر وليس بالثلج أو وصفات منزلية.",
+        "عند الاشتباه في إصابة العمود الفقري يجوز تحريك المصاب.",
+        "لا يلزم تأمين مكان الحادث.",
+        "الرقم 112 مخصص للإطفاء فقط."
+      ],
+      "explanation": "الصحيح: تُبرَّد الحروق الصغيرة فوراً بماء فاتر وليس بالثلج أو وصفات منزلية. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R11-0096",
+    "section": "r11",
+    "topic": "Schocklage",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Eine verletzte Person ist blass, kalt und unruhig. Fall 2: Ein Mitarbeiter verbrennt sich die Hand an heißem Dampf. Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Ein Bewusstloser muss sofort aufgerichtet werden.",
+        "Kleine Verbrennungen werden sofort mit handwarmem Wasser gekühlt, nicht mit Eis oder Hausmitteln.",
+        "Bei Atemstillstand ist Zuwarten richtig.",
+        "Bei Schockzeichen wird die Person flach gelagert und warm gehalten, sofern keine andere Lagerung nötig ist."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Bei Schockzeichen wird die Person flach gelagert und warm gehalten, sofern keine andere Lagerung nötig ist. Und: Kleine Verbrennungen werden sofort mit handwarmem Wasser gekühlt, nicht mit Eis oder Hausmitteln. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "الحالة 1: شخص مصاب شاحب وبارد ومضطرب. الحالة 2: موظف يحرق يده ببخار ساخن. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "يجب إجلاس فاقد الوعي فوراً.",
+        "تُبرَّد الحروق الصغيرة فوراً بماء فاتر وليس بالثلج أو وصفات منزلية.",
+        "عند توقف التنفس الانتظار هو الصواب.",
+        "عند علامات الصدمة يُمدد الشخص بشكل مسطح ويُحفظ دافئاً ما لم تكن هناك حاجة لوضعية أخرى."
+      ],
+      "explanation": "الصحيح عبارتان: عند علامات الصدمة يُمدد الشخص بشكل مسطح ويُحفظ دافئاً ما لم تكن هناك حاجة لوضعية أخرى. وأيضاً: تُبرَّد الحروق الصغيرة فوراً بماء فاتر وليس بالثلج أو وصفات منزلية. الأساس القانوني: Erste-Hilfe-Leitlinien.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R11-0097",
+    "section": "r11",
+    "topic": "Verätzung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Reinigungsmittel spritzt einem Kollegen ins Auge. Welche Feststellung ist korrekt?",
+      "options": [
+        "Wunden dürfen mit den Fingern gereinigt werden.",
+        "Der Notruf darf erst nach Rücksprache mit dem Vorgesetzten erfolgen.",
+        "Bei Verätzungen im Auge wird sofort mit viel Wasser gespült und der Notruf organisiert.",
+        "Ein Verletzter darf ohne Atemkontrolle bewegt werden."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Bei Verätzungen im Auge wird sofort mit viel Wasser gespült und der Notruf organisiert. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "تناثر منظف في عين زميل. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "يجوز تنظيف الجروح بالأصابع.",
+        "لا يجوز نداء الطوارئ إلا بعد استشارة المسؤول.",
+        "عند الحروق الكيميائية في العين يُغسل العين فوراً بكمية كبيرة من الماء ويُطلب الإسعاف.",
+        "يجوز تحريك المصاب دون فحص التنفس."
+      ],
+      "explanation": "الصحيح: عند الحروق الكيميائية في العين يُغسل العين فوراً بكمية كبيرة من الماء ويُطلب الإسعاف. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R11-0098",
+    "section": "r11",
+    "topic": "Nasenbluten",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Besucher hat starkes Nasenbluten nach einem Stoß. Welche Aussage trifft zu?",
+      "options": [
+        "Kaltes Wasser ist bei Verbrennungen das beste Mittel.",
+        "Bei Nasenbluten sitzt die Person nach vorn gebeugt und drückt die Nasenflügel zusammen.",
+        "Ein Unfall muss nicht dokumentiert werden.",
+        "Die Rettung darf zugunsten der Fotodokumentation verzögert werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Bei Nasenbluten sitzt die Person nach vorn gebeugt und drückt die Nasenflügel zusammen. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "زائر يعاني نزيف أنف شديد بعد اصطدام. ما الحكم الصحيح؟",
+      "options": [
+        "الماء البارد أفضل علاج للحروق.",
+        "عند نزيف الأنف يجلس الشخص منحنياً للأمام ويضغط جانبي الأنف.",
+        "لا يلزم توثيق الحادث.",
+        "يجوز تأخير الإنقاذ من أجل توثيق الصور."
+      ],
+      "explanation": "الصحيح: عند نزيف الأنف يجلس الشخص منحنياً للأمام ويضغط جانبي الأنف. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R11-0099",
+    "section": "r11",
+    "topic": "Verätzung",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Reinigungsmittel spritzt einem Kollegen ins Auge. Fall 2: Ein Besucher hat starkes Nasenbluten nach einem Stoß. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Bei Verätzungen im Auge wird sofort mit viel Wasser gespült und der Notruf organisiert.",
+        "Ein Betroffener darf zum Trinken gezwungen werden.",
+        "Bei Nasenbluten sitzt die Person nach vorn gebeugt und drückt die Nasenflügel zusammen.",
+        "Die stabile Seitenlage ist bei Atmung nicht nötig."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Bei Verätzungen im Auge wird sofort mit viel Wasser gespült und der Notruf organisiert. Und: Bei Nasenbluten sitzt die Person nach vorn gebeugt und drückt die Nasenflügel zusammen. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "الحالة 1: تناثر منظف في عين زميل. الحالة 2: زائر يعاني نزيف أنف شديد بعد اصطدام. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "عند الحروق الكيميائية في العين يُغسل العين فوراً بكمية كبيرة من الماء ويُطلب الإسعاف.",
+        "يجوز إجبار المصاب على الشرب.",
+        "عند نزيف الأنف يجلس الشخص منحنياً للأمام ويضغط جانبي الأنف.",
+        "وضعية الاستلقاء الجانبي غير لازمة عند وجود تنفس."
+      ],
+      "explanation": "الصحيح عبارتان: عند الحروق الكيميائية في العين يُغسل العين فوراً بكمية كبيرة من الماء ويُطلب الإسعاف. وأيضاً: عند نزيف الأنف يجلس الشخص منحنياً للأمام ويضغط جانبي الأنف. الأساس القانوني: Erste-Hilfe-Leitlinien.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R11-0100",
+    "section": "r11",
+    "topic": "Krampfanfall",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Eine Person krampft plötzlich auf dem Boden. Was gilt in dieser Situation?",
+      "options": [
+        "Erste Hilfe leistet nur der Arzt.",
+        "Ein Schockzustand ist ungefährlich.",
+        "Verbände dürfen nicht keimfrei sein.",
+        "Während eines Krampfanfalls schützt man vor Verletzungen und hält keine Gegenstände in den Mund."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Während eines Krampfanfalls schützt man vor Verletzungen und hält keine Gegenstände in den Mund. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "شخص يتشنج فجأة على الأرض. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الإسعافات الأولية يقدمها الطبيب فقط.",
+        "حالة الصدمة غير خطرة.",
+        "يجوز أن تكون الضمادات غير معقمة.",
+        "أثناء نوبة التشنج تُحمى الشخص من الإصابات ولا توضع أي أدوات في الفم."
+      ],
+      "explanation": "الصحيح: أثناء نوبة التشنج تُحمى الشخص من الإصابات ولا توضع أي أدوات في الفم. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R11-0101",
+    "section": "r11",
+    "topic": "Schlaganfall",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Gast kann plötzlich einen Arm nicht heben und spricht undeutlich. Welche Antwort ist zutreffend?",
+      "options": [
+        "Bei Verdacht auf Wirbelsäulenverletzung darf der Verletzte bewegt werden.",
+        "Die Unfallstelle muss nicht abgesichert werden.",
+        "Bei Schlaganfallzeichen zählt jede Minute und der Notruf 112 muss sofort erfolgen.",
+        "Die 112 ist nur für Feuerwehr zuständig."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Bei Schlaganfallzeichen zählt jede Minute und der Notruf 112 muss sofort erfolgen. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "ضيف لا يستطيع فجأة رفع ذراعه ويتكلم بشكل غير واضح. أي إجابة هي الصحيحة؟",
+      "options": [
+        "عند الاشتباه في إصابة العمود الفقري يجوز تحريك المصاب.",
+        "لا يلزم تأمين مكان الحادث.",
+        "عند علامات السكتة الدماغية كل دقيقة مهمة ويجب الاتصال فوراً بالطوارئ 112.",
+        "الرقم 112 مخصص للإطفاء فقط."
+      ],
+      "explanation": "الصحيح: عند علامات السكتة الدماغية كل دقيقة مهمة ويجب الاتصال فوراً بالطوارئ 112. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R11-0102",
+    "section": "r11",
+    "topic": "Krampfanfall",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Eine Person krampft plötzlich auf dem Boden. Fall 2: Ein Gast kann plötzlich einen Arm nicht heben und spricht undeutlich. Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Ein Bewusstloser muss sofort aufgerichtet werden.",
+        "Während eines Krampfanfalls schützt man vor Verletzungen und hält keine Gegenstände in den Mund.",
+        "Bei Atemstillstand ist Zuwarten richtig.",
+        "Bei Schlaganfallzeichen zählt jede Minute und der Notruf 112 muss sofort erfolgen."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Während eines Krampfanfalls schützt man vor Verletzungen und hält keine Gegenstände in den Mund. Und: Bei Schlaganfallzeichen zählt jede Minute und der Notruf 112 muss sofort erfolgen. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "الحالة 1: شخص يتشنج فجأة على الأرض. الحالة 2: ضيف لا يستطيع فجأة رفع ذراعه ويتكلم بشكل غير واضح. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "يجب إجلاس فاقد الوعي فوراً.",
+        "أثناء نوبة التشنج تُحمى الشخص من الإصابات ولا توضع أي أدوات في الفم.",
+        "عند توقف التنفس الانتظار هو الصواب.",
+        "عند علامات السكتة الدماغية كل دقيقة مهمة ويجب الاتصال فوراً بالطوارئ 112."
+      ],
+      "explanation": "الصحيح عبارتان: أثناء نوبة التشنج تُحمى الشخص من الإصابات ولا توضع أي أدوات في الفم. وأيضاً: عند علامات السكتة الدماغية كل دقيقة مهمة ويجب الاتصال فوراً بالطوارئ 112. الأساس القانوني: Erste-Hilfe-Leitlinien.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R11-0103",
+    "section": "r11",
+    "topic": "Herzinfarkt",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Mitarbeiter klagt über starken Druck in der Brust und Atemnot. Welche Feststellung ist korrekt?",
+      "options": [
+        "Bei Verdacht auf Herzinfarkt wird die Person ruhig gelagert, beengende Kleidung geöffnet und der Notruf gewählt.",
+        "Wunden dürfen mit den Fingern gereinigt werden.",
+        "Der Notruf darf erst nach Rücksprache mit dem Vorgesetzten erfolgen.",
+        "Ein Verletzter darf ohne Atemkontrolle bewegt werden."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Bei Verdacht auf Herzinfarkt wird die Person ruhig gelagert, beengende Kleidung geöffnet und der Notruf gewählt. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "موظف يشتكي من ضغط شديد في الصدر وضيق تنفس. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "عند الاشتباه بنوبة قلبية يُوضع الشخص بوضعية مريحة وتُفتح الملابس الضيقة ويُطلب الإسعاف.",
+        "يجوز تنظيف الجروح بالأصابع.",
+        "لا يجوز نداء الطوارئ إلا بعد استشارة المسؤول.",
+        "يجوز تحريك المصاب دون فحص التنفس."
+      ],
+      "explanation": "الصحيح: عند الاشتباه بنوبة قلبية يُوضع الشخص بوضعية مريحة وتُفتح الملابس الضيقة ويُطلب الإسعاف. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R11-0104",
+    "section": "r11",
+    "topic": "Unterkühlung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Eine Person liegt bei Kälte lange im Außenbereich. Welche Aussage trifft zu?",
+      "options": [
+        "Kaltes Wasser ist bei Verbrennungen das beste Mittel.",
+        "Ein Unfall muss nicht dokumentiert werden.",
+        "Die Rettung darf zugunsten der Fotodokumentation verzögert werden.",
+        "Unterkühlte Personen werden schonend warm gehalten und schnelle Bewegungen werden vermieden."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Unterkühlte Personen werden schonend warm gehalten und schnelle Bewegungen werden vermieden. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "شخص ملقى في منطقة خارجية باردة لفترة طويلة. ما الحكم الصحيح؟",
+      "options": [
+        "الماء البارد أفضل علاج للحروق.",
+        "لا يلزم توثيق الحادث.",
+        "يجوز تأخير الإنقاذ من أجل توثيق الصور.",
+        "يُدفأ المصابون بانخفاض حرارة الجسم بلطف ويُتجنب تحريكهم بسرعة."
+      ],
+      "explanation": "الصحيح: يُدفأ المصابون بانخفاض حرارة الجسم بلطف ويُتجنب تحريكهم بسرعة. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R11-0105",
+    "section": "r11",
+    "topic": "Herzinfarkt",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Mitarbeiter klagt über starken Druck in der Brust und Atemnot. Fall 2: Eine Person liegt bei Kälte lange im Außenbereich. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Unterkühlte Personen werden schonend warm gehalten und schnelle Bewegungen werden vermieden.",
+        "Ein Betroffener darf zum Trinken gezwungen werden.",
+        "Bei Verdacht auf Herzinfarkt wird die Person ruhig gelagert, beengende Kleidung geöffnet und der Notruf gewählt.",
+        "Die stabile Seitenlage ist bei Atmung nicht nötig."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Bei Verdacht auf Herzinfarkt wird die Person ruhig gelagert, beengende Kleidung geöffnet und der Notruf gewählt. Und: Unterkühlte Personen werden schonend warm gehalten und schnelle Bewegungen werden vermieden. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "الحالة 1: موظف يشتكي من ضغط شديد في الصدر وضيق تنفس. الحالة 2: شخص ملقى في منطقة خارجية باردة لفترة طويلة. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "يُدفأ المصابون بانخفاض حرارة الجسم بلطف ويُتجنب تحريكهم بسرعة.",
+        "يجوز إجبار المصاب على الشرب.",
+        "عند الاشتباه بنوبة قلبية يُوضع الشخص بوضعية مريحة وتُفتح الملابس الضيقة ويُطلب الإسعاف.",
+        "وضعية الاستلقاء الجانبي غير لازمة عند وجود تنفس."
+      ],
+      "explanation": "الصحيح عبارتان: عند الاشتباه بنوبة قلبية يُوضع الشخص بوضعية مريحة وتُفتح الملابس الضيقة ويُطلب الإسعاف. وأيضاً: يُدفأ المصابون بانخفاض حرارة الجسم بلطف ويُتجنب تحريكهم بسرعة. الأساس القانوني: Erste-Hilfe-Leitlinien.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R11-0106",
+    "section": "r11",
+    "topic": "Hitzschlag",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Bei einer Sommerveranstaltung kollabiert ein Besucher in der Sonne. Was gilt in dieser Situation?",
+      "options": [
+        "Erste Hilfe leistet nur der Arzt.",
+        "Bei Hitzschlag wird die Person in den Schatten gebracht, gekühlt und sofort medizinisch versorgt.",
+        "Ein Schockzustand ist ungefährlich.",
+        "Verbände dürfen nicht keimfrei sein."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Bei Hitzschlag wird die Person in den Schatten gebracht, gekühlt und sofort medizinisch versorgt. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "ينهار زائر تحت الشمس في فعالية صيفية. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الإسعافات الأولية يقدمها الطبيب فقط.",
+        "عند ضربة الشمس يُنقل الشخص إلى الظل ويُبرَّد ويُقدَّم له علاج طبي فوراً.",
+        "حالة الصدمة غير خطرة.",
+        "يجوز أن تكون الضمادات غير معقمة."
+      ],
+      "explanation": "الصحيح: عند ضربة الشمس يُنقل الشخص إلى الظل ويُبرَّد ويُقدَّم له علاج طبي فوراً. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R11-0107",
+    "section": "r11",
+    "topic": "Knochenbruch",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Nach einem Sturz liegt der Arm eines Kollegen unnatürlich verdreht. Welche Antwort ist zutreffend?",
+      "options": [
+        "Bei Verdacht auf Knochenbruch wird die betroffene Stelle ruhiggestellt und nicht eingerenkt.",
+        "Bei Verdacht auf Wirbelsäulenverletzung darf der Verletzte bewegt werden.",
+        "Die Unfallstelle muss nicht abgesichert werden.",
+        "Die 112 ist nur für Feuerwehr zuständig."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Bei Verdacht auf Knochenbruch wird die betroffene Stelle ruhiggestellt und nicht eingerenkt. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "بعد سقوط تبدو ذراع زميل ملتوية بشكل غير طبيعي. أي إجابة هي الصحيحة؟",
+      "options": [
+        "عند الاشتباه بكسر عظم تُثبَّت المنطقة المصابة ولا يُعاد تحريكها لمكانها.",
+        "عند الاشتباه في إصابة العمود الفقري يجوز تحريك المصاب.",
+        "لا يلزم تأمين مكان الحادث.",
+        "الرقم 112 مخصص للإطفاء فقط."
+      ],
+      "explanation": "الصحيح: عند الاشتباه بكسر عظم تُثبَّت المنطقة المصابة ولا يُعاد تحريكها لمكانها. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R11-0108",
+    "section": "r11",
+    "topic": "Hitzschlag",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Bei einer Sommerveranstaltung kollabiert ein Besucher in der Sonne. Fall 2: Nach einem Sturz liegt der Arm eines Kollegen unnatürlich verdreht. Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Ein Bewusstloser muss sofort aufgerichtet werden.",
+        "Bei Verdacht auf Knochenbruch wird die betroffene Stelle ruhiggestellt und nicht eingerenkt.",
+        "Bei Atemstillstand ist Zuwarten richtig.",
+        "Bei Hitzschlag wird die Person in den Schatten gebracht, gekühlt und sofort medizinisch versorgt."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Bei Hitzschlag wird die Person in den Schatten gebracht, gekühlt und sofort medizinisch versorgt. Und: Bei Verdacht auf Knochenbruch wird die betroffene Stelle ruhiggestellt und nicht eingerenkt. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "الحالة 1: ينهار زائر تحت الشمس في فعالية صيفية. الحالة 2: بعد سقوط تبدو ذراع زميل ملتوية بشكل غير طبيعي. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "يجب إجلاس فاقد الوعي فوراً.",
+        "عند الاشتباه بكسر عظم تُثبَّت المنطقة المصابة ولا يُعاد تحريكها لمكانها.",
+        "عند توقف التنفس الانتظار هو الصواب.",
+        "عند ضربة الشمس يُنقل الشخص إلى الظل ويُبرَّد ويُقدَّم له علاج طبي فوراً."
+      ],
+      "explanation": "الصحيح عبارتان: عند ضربة الشمس يُنقل الشخص إلى الظل ويُبرَّد ويُقدَّم له علاج طبي فوراً. وأيضاً: عند الاشتباه بكسر عظم تُثبَّت المنطقة المصابة ولا يُعاد تحريكها لمكانها. الأساس القانوني: Erste-Hilfe-Leitlinien.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R11-0109",
+    "section": "r11",
+    "topic": "Verschlucken",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Besucher verschluckt sich und kann nicht mehr sprechen. Welche Feststellung ist korrekt?",
+      "options": [
+        "Wunden dürfen mit den Fingern gereinigt werden.",
+        "Der Notruf darf erst nach Rücksprache mit dem Vorgesetzten erfolgen.",
+        "Bei schwerer Verstopfung der Atemwege werden bis zu fünf Schläge zwischen die Schulterblätter gegeben.",
+        "Ein Verletzter darf ohne Atemkontrolle bewegt werden."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Bei schwerer Verstopfung der Atemwege werden bis zu fünf Schläge zwischen die Schulterblätter gegeben. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "زائر يشرَق ولا يستطيع الكلام. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "يجوز تنظيف الجروح بالأصابع.",
+        "لا يجوز نداء الطوارئ إلا بعد استشارة المسؤول.",
+        "عند انسداد مجرى التنفس الشديد تُعطى حتى خمس ضربات بين لوحي الكتف.",
+        "يجوز تحريك المصاب دون فحص التنفس."
+      ],
+      "explanation": "الصحيح: عند انسداد مجرى التنفس الشديد تُعطى حتى خمس ضربات بين لوحي الكتف. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R11-0110",
+    "section": "r11",
+    "topic": "Vergiftung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Kind findet im Technikraum eine offene Chemikalienflasche. Welche Aussage trifft zu?",
+      "options": [
+        "Kaltes Wasser ist bei Verbrennungen das beste Mittel.",
+        "Bei Vergiftungen zählt die Sicherstellung des Stoffes und der sofortige Notruf oder Giftnotruf.",
+        "Ein Unfall muss nicht dokumentiert werden.",
+        "Die Rettung darf zugunsten der Fotodokumentation verzögert werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Bei Vergiftungen zählt die Sicherstellung des Stoffes und der sofortige Notruf oder Giftnotruf. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "يجد طفل زجاجة مواد كيميائية مفتوحة في غرفة التقنية. ما الحكم الصحيح؟",
+      "options": [
+        "الماء البارد أفضل علاج للحروق.",
+        "عند التسمم يكون تأمين المادة والاتصال فوراً بالطوارئ أو مركز السموم أمراً مهماً.",
+        "لا يلزم توثيق الحادث.",
+        "يجوز تأخير الإنقاذ من أجل توثيق الصور."
+      ],
+      "explanation": "الصحيح: عند التسمم يكون تأمين المادة والاتصال فوراً بالطوارئ أو مركز السموم أمراً مهماً. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R11-0111",
+    "section": "r11",
+    "topic": "Verschlucken",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Besucher verschluckt sich und kann nicht mehr sprechen. Fall 2: Ein Kind findet im Technikraum eine offene Chemikalienflasche. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Bei schwerer Verstopfung der Atemwege werden bis zu fünf Schläge zwischen die Schulterblätter gegeben.",
+        "Ein Betroffener darf zum Trinken gezwungen werden.",
+        "Bei Vergiftungen zählt die Sicherstellung des Stoffes und der sofortige Notruf oder Giftnotruf.",
+        "Die stabile Seitenlage ist bei Atmung nicht nötig."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Bei schwerer Verstopfung der Atemwege werden bis zu fünf Schläge zwischen die Schulterblätter gegeben. Und: Bei Vergiftungen zählt die Sicherstellung des Stoffes und der sofortige Notruf oder Giftnotruf. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "الحالة 1: زائر يشرَق ولا يستطيع الكلام. الحالة 2: يجد طفل زجاجة مواد كيميائية مفتوحة في غرفة التقنية. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "عند انسداد مجرى التنفس الشديد تُعطى حتى خمس ضربات بين لوحي الكتف.",
+        "يجوز إجبار المصاب على الشرب.",
+        "عند التسمم يكون تأمين المادة والاتصال فوراً بالطوارئ أو مركز السموم أمراً مهماً.",
+        "وضعية الاستلقاء الجانبي غير لازمة عند وجود تنفس."
+      ],
+      "explanation": "الصحيح عبارتان: عند انسداد مجرى التنفس الشديد تُعطى حتى خمس ضربات بين لوحي الكتف. وأيضاً: عند التسمم يكون تأمين المادة والاتصال فوراً بالطوارئ أو مركز السموم أمراً مهماً. الأساس القانوني: Erste-Hilfe-Leitlinien.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R11-0112",
+    "section": "r11",
+    "topic": "Wundversorgung",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Eine kleine Schnittwunde blutet leicht nach einer Kontrolle. Was gilt in dieser Situation?",
+      "options": [
+        "Erste Hilfe leistet nur der Arzt.",
+        "Ein Schockzustand ist ungefährlich.",
+        "Verbände dürfen nicht keimfrei sein.",
+        "Kleine Wunden werden sauber abgedeckt, wobei Einmalhandschuhe den Eigenschutz verbessern."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Kleine Wunden werden sauber abgedeckt, wobei Einmalhandschuhe den Eigenschutz verbessern. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "جرح قطع صغير ينزف قليلاً بعد عملية تفتيش. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الإسعافات الأولية يقدمها الطبيب فقط.",
+        "حالة الصدمة غير خطرة.",
+        "يجوز أن تكون الضمادات غير معقمة.",
+        "تُغطى الجروح الصغيرة بشكل نظيف وتساعد القفازات ذات الاستخدام الواحد على حماية المسعف."
+      ],
+      "explanation": "الصحيح: تُغطى الجروح الصغيرة بشكل نظيف وتساعد القفازات ذات الاستخدام الواحد على حماية المسعف. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R11-0113",
+    "section": "r11",
+    "topic": "Eigenschutz",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Vor der Ersten Hilfe betritt ein Wachmann einen Unfallort mit Glassplittern. Welche Antwort ist zutreffend?",
+      "options": [
+        "Bei Verdacht auf Wirbelsäulenverletzung darf der Verletzte bewegt werden.",
+        "Die Unfallstelle muss nicht abgesichert werden.",
+        "Eigenschutz hat Vorrang, deshalb werden Gefahrenstelle gesichert und Handschuhe getragen.",
+        "Die 112 ist nur für Feuerwehr zuständig."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Eigenschutz hat Vorrang, deshalb werden Gefahrenstelle gesichert und Handschuhe getragen. Rechtsgrundlage: DGUV Vorschrift 1.",
+      "ref": "DGUV Vorschrift 1"
+    },
+    "ar": {
+      "q": "قبل الإسعاف يدخل حارس موقع حادث به شظايا زجاج. أي إجابة هي الصحيحة؟",
+      "options": [
+        "عند الاشتباه في إصابة العمود الفقري يجوز تحريك المصاب.",
+        "لا يلزم تأمين مكان الحادث.",
+        "سلامة المسعف لها الأولوية لذلك تُؤمَّن منطقة الخطر وتُرتدى القفازات.",
+        "الرقم 112 مخصص للإطفاء فقط."
+      ],
+      "explanation": "الصحيح: سلامة المسعف لها الأولوية لذلك تُؤمَّن منطقة الخطر وتُرتدى القفازات. الأساس القانوني: DGUV Vorschrift 1. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R11-0114",
+    "section": "r11",
+    "topic": "Wundversorgung",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Eine kleine Schnittwunde blutet leicht nach einer Kontrolle. Fall 2: Vor der Ersten Hilfe betritt ein Wachmann einen Unfallort mit Glassplittern. Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Ein Bewusstloser muss sofort aufgerichtet werden.",
+        "Kleine Wunden werden sauber abgedeckt, wobei Einmalhandschuhe den Eigenschutz verbessern.",
+        "Bei Atemstillstand ist Zuwarten richtig.",
+        "Eigenschutz hat Vorrang, deshalb werden Gefahrenstelle gesichert und Handschuhe getragen."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Kleine Wunden werden sauber abgedeckt, wobei Einmalhandschuhe den Eigenschutz verbessern. Und: Eigenschutz hat Vorrang, deshalb werden Gefahrenstelle gesichert und Handschuhe getragen. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "الحالة 1: جرح قطع صغير ينزف قليلاً بعد عملية تفتيش. الحالة 2: قبل الإسعاف يدخل حارس موقع حادث به شظايا زجاج. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "يجب إجلاس فاقد الوعي فوراً.",
+        "تُغطى الجروح الصغيرة بشكل نظيف وتساعد القفازات ذات الاستخدام الواحد على حماية المسعف.",
+        "عند توقف التنفس الانتظار هو الصواب.",
+        "سلامة المسعف لها الأولوية لذلك تُؤمَّن منطقة الخطر وتُرتدى القفازات."
+      ],
+      "explanation": "الصحيح عبارتان: تُغطى الجروح الصغيرة بشكل نظيف وتساعد القفازات ذات الاستخدام الواحد على حماية المسعف. وأيضاً: سلامة المسعف لها الأولوية لذلك تُؤمَّن منطقة الخطر وتُرتدى القفازات. الأساس القانوني: Erste-Hilfe-Leitlinien.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R11-0115",
+    "section": "r11",
+    "topic": "Dokumentation Erste Hilfe",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Nach einer Versorgung im Betrieb fragt die Leitung nach dem Vorfall. Welche Feststellung ist korrekt?",
+      "options": [
+        "Erste-Hilfe-Leistungen werden im Verbandbuch oder Meldeformular dokumentiert.",
+        "Wunden dürfen mit den Fingern gereinigt werden.",
+        "Der Notruf darf erst nach Rücksprache mit dem Vorgesetzten erfolgen.",
+        "Ein Verletzter darf ohne Atemkontrolle bewegt werden."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Erste-Hilfe-Leistungen werden im Verbandbuch oder Meldeformular dokumentiert. Rechtsgrundlage: DGUV Vorschrift 1.",
+      "ref": "DGUV Vorschrift 1"
+    },
+    "ar": {
+      "q": "بعد إسعاف داخل المنشأة تسأل الإدارة عن الحادث. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "تُوثَّق إجراءات الإسعاف الأولي في دفتر الإسعافات أو نموذج البلاغ.",
+        "يجوز تنظيف الجروح بالأصابع.",
+        "لا يجوز نداء الطوارئ إلا بعد استشارة المسؤول.",
+        "يجوز تحريك المصاب دون فحص التنفس."
+      ],
+      "explanation": "الصحيح: تُوثَّق إجراءات الإسعاف الأولي في دفتر الإسعافات أو نموذج البلاغ. الأساس القانوني: DGUV Vorschrift 1. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R11-0116",
+    "section": "r11",
+    "topic": "Helmabnahme",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Motorradfahrer liegt bewusstlos nach einem Unfall am Tor. Welche Aussage trifft zu?",
+      "options": [
+        "Kaltes Wasser ist bei Verbrennungen das beste Mittel.",
+        "Ein Unfall muss nicht dokumentiert werden.",
+        "Die Rettung darf zugunsten der Fotodokumentation verzögert werden.",
+        "Die Helmabnahme erfolgt nur zu zweit, wenn die Atemwege nicht frei sind oder keine Atmung vorliegt."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Die Helmabnahme erfolgt nur zu zweit, wenn die Atemwege nicht frei sind oder keine Atmung vorliegt. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "سائق دراجة نارية ملقى فاقد الوعي بعد حادث عند البوابة. ما الحكم الصحيح؟",
+      "options": [
+        "الماء البارد أفضل علاج للحروق.",
+        "لا يلزم توثيق الحادث.",
+        "يجوز تأخير الإنقاذ من أجل توثيق الصور.",
+        "تُنزع الخوذة فقط من قبل شخصين إذا لم يكن مجرى التنفس مفتوحاً أو لم يكن هناك تنفس."
+      ],
+      "explanation": "الصحيح: تُنزع الخوذة فقط من قبل شخصين إذا لم يكن مجرى التنفس مفتوحاً أو لم يكن هناك تنفس. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R11-0117",
+    "section": "r11",
+    "topic": "Dokumentation Erste Hilfe",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Nach einer Versorgung im Betrieb fragt die Leitung nach dem Vorfall. Fall 2: Ein Motorradfahrer liegt bewusstlos nach einem Unfall am Tor. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Die Helmabnahme erfolgt nur zu zweit, wenn die Atemwege nicht frei sind oder keine Atmung vorliegt.",
+        "Ein Betroffener darf zum Trinken gezwungen werden.",
+        "Erste-Hilfe-Leistungen werden im Verbandbuch oder Meldeformular dokumentiert.",
+        "Die stabile Seitenlage ist bei Atmung nicht nötig."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Erste-Hilfe-Leistungen werden im Verbandbuch oder Meldeformular dokumentiert. Und: Die Helmabnahme erfolgt nur zu zweit, wenn die Atemwege nicht frei sind oder keine Atmung vorliegt. Rechtsgrundlage: DGUV Vorschrift 1.",
+      "ref": "DGUV Vorschrift 1"
+    },
+    "ar": {
+      "q": "الحالة 1: بعد إسعاف داخل المنشأة تسأل الإدارة عن الحادث. الحالة 2: سائق دراجة نارية ملقى فاقد الوعي بعد حادث عند البوابة. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "تُنزع الخوذة فقط من قبل شخصين إذا لم يكن مجرى التنفس مفتوحاً أو لم يكن هناك تنفس.",
+        "يجوز إجبار المصاب على الشرب.",
+        "تُوثَّق إجراءات الإسعاف الأولي في دفتر الإسعافات أو نموذج البلاغ.",
+        "وضعية الاستلقاء الجانبي غير لازمة عند وجود تنفس."
+      ],
+      "explanation": "الصحيح عبارتان: تُوثَّق إجراءات الإسعاف الأولي في دفتر الإسعافات أو نموذج البلاغ. وأيضاً: تُنزع الخوذة فقط من قبل شخصين إذا لم يكن مجرى التنفس مفتوحاً أو لم يكن هناك تنفس. الأساس القانوني: DGUV Vorschrift 1.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R11-0118",
+    "section": "r11",
+    "topic": "Wiederbelebung Kind",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Kind wird bewusstlos im Schwimmbadbereich gefunden. Was gilt in dieser Situation?",
+      "options": [
+        "Erste Hilfe leistet nur der Arzt.",
+        "Bei Kindern beginnt die Reanimation nach den bekannten Regeln mit besonderer Aufmerksamkeit auf Beatmung.",
+        "Ein Schockzustand ist ungefährlich.",
+        "Verbände dürfen nicht keimfrei sein."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Bei Kindern beginnt die Reanimation nach den bekannten Regeln mit besonderer Aufmerksamkeit auf Beatmung. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "يُعثر على طفل فاقد الوعي في منطقة المسبح. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الإسعافات الأولية يقدمها الطبيب فقط.",
+        "عند الأطفال يبدأ الإنعاش وفق القواعد المعروفة مع اهتمام خاص بالتهوية.",
+        "حالة الصدمة غير خطرة.",
+        "يجوز أن تكون الضمادات غير معقمة."
+      ],
+      "explanation": "الصحيح: عند الأطفال يبدأ الإنعاش وفق القواعد المعروفة مع اهتمام خاص بالتهوية. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R11-0119",
+    "section": "r11",
+    "topic": "Psychische Betreuung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Eine Zeugin zittert nach einem Überfall stark. Welche Antwort ist zutreffend?",
+      "options": [
+        "Psychische Erste Hilfe bedeutet ruhige Betreuung, Schutz vor Reizen und klare Informationen.",
+        "Bei Verdacht auf Wirbelsäulenverletzung darf der Verletzte bewegt werden.",
+        "Die Unfallstelle muss nicht abgesichert werden.",
+        "Die 112 ist nur für Feuerwehr zuständig."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Psychische Erste Hilfe bedeutet ruhige Betreuung, Schutz vor Reizen und klare Informationen. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "ترتجف شاهدة بشدة بعد عملية سطو. أي إجابة هي الصحيحة؟",
+      "options": [
+        "الإسعاف النفسي الأولي يعني رعاية هادئة وحماية من المؤثرات ومعلومات واضحة.",
+        "عند الاشتباه في إصابة العمود الفقري يجوز تحريك المصاب.",
+        "لا يلزم تأمين مكان الحادث.",
+        "الرقم 112 مخصص للإطفاء فقط."
+      ],
+      "explanation": "الصحيح: الإسعاف النفسي الأولي يعني رعاية هادئة وحماية من المؤثرات ومعلومات واضحة. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R11-0120",
+    "section": "r11",
+    "topic": "Wiederbelebung Kind",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Kind wird bewusstlos im Schwimmbadbereich gefunden. Fall 2: Eine Zeugin zittert nach einem Überfall stark. Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Ein Bewusstloser muss sofort aufgerichtet werden.",
+        "Psychische Erste Hilfe bedeutet ruhige Betreuung, Schutz vor Reizen und klare Informationen.",
+        "Bei Atemstillstand ist Zuwarten richtig.",
+        "Bei Kindern beginnt die Reanimation nach den bekannten Regeln mit besonderer Aufmerksamkeit auf Beatmung."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Bei Kindern beginnt die Reanimation nach den bekannten Regeln mit besonderer Aufmerksamkeit auf Beatmung. Und: Psychische Erste Hilfe bedeutet ruhige Betreuung, Schutz vor Reizen und klare Informationen. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "الحالة 1: يُعثر على طفل فاقد الوعي في منطقة المسبح. الحالة 2: ترتجف شاهدة بشدة بعد عملية سطو. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "يجب إجلاس فاقد الوعي فوراً.",
+        "الإسعاف النفسي الأولي يعني رعاية هادئة وحماية من المؤثرات ومعلومات واضحة.",
+        "عند توقف التنفس الانتظار هو الصواب.",
+        "عند الأطفال يبدأ الإنعاش وفق القواعد المعروفة مع اهتمام خاص بالتهوية."
+      ],
+      "explanation": "الصحيح عبارتان: عند الأطفال يبدأ الإنعاش وفق القواعد المعروفة مع اهتمام خاص بالتهوية. وأيضاً: الإسعاف النفسي الأولي يعني رعاية هادئة وحماية من المؤثرات ومعلومات واضحة. الأساس القانوني: Erste-Hilfe-Leitlinien.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R11-0121",
+    "section": "r11",
+    "topic": "Rettungsgriff",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Eine Person muss aus einem Gefahrenbereich gezogen werden. Welche Feststellung ist korrekt?",
+      "options": [
+        "Wunden dürfen mit den Fingern gereinigt werden.",
+        "Der Notruf darf erst nach Rücksprache mit dem Vorgesetzten erfolgen.",
+        "Beim Rettungsgriff wird die eigene Sicherheit beachtet und die Person möglichst schonend bewegt.",
+        "Ein Verletzter darf ohne Atemkontrolle bewegt werden."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Beim Rettungsgriff wird die eigene Sicherheit beachtet und die Person möglichst schonend bewegt. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "يجب سحب شخص من منطقة خطر. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "يجوز تنظيف الجروح بالأصابع.",
+        "لا يجوز نداء الطوارئ إلا بعد استشارة المسؤول.",
+        "عند مسكة الإنقاذ تُراعى سلامة المنقذ ويُحرَّك الشخص بأقل ضرر ممكن.",
+        "يجوز تحريك المصاب دون فحص التنفس."
+      ],
+      "explanation": "الصحيح: عند مسكة الإنقاذ تُراعى سلامة المنقذ ويُحرَّك الشخص بأقل ضرر ممكن. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R11-0122",
+    "section": "r11",
+    "topic": "Erste-Hilfe-Material",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Bei einer Schichtkontrolle fehlt Verbandmaterial im Kasten. Welche Aussage trifft zu?",
+      "options": [
+        "Kaltes Wasser ist bei Verbrennungen das beste Mittel.",
+        "Verbandkästen müssen vollständig und gut erreichbar sein.",
+        "Ein Unfall muss nicht dokumentiert werden.",
+        "Die Rettung darf zugunsten der Fotodokumentation verzögert werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Verbandkästen müssen vollständig und gut erreichbar sein. Rechtsgrundlage: DGUV Vorschrift 1.",
+      "ref": "DGUV Vorschrift 1"
+    },
+    "ar": {
+      "q": "أثناء تفتيش المناوبة ينقص مواد تضميد من الصندوق. ما الحكم الصحيح؟",
+      "options": [
+        "الماء البارد أفضل علاج للحروق.",
+        "يجب أن تكون صناديق الإسعاف مكتملة ويسهل الوصول إليها.",
+        "لا يلزم توثيق الحادث.",
+        "يجوز تأخير الإنقاذ من أجل توثيق الصور."
+      ],
+      "explanation": "الصحيح: يجب أن تكون صناديق الإسعاف مكتملة ويسهل الوصول إليها. الأساس القانوني: DGUV Vorschrift 1. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R11-0123",
+    "section": "r11",
+    "topic": "Rettungsgriff",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Eine Person muss aus einem Gefahrenbereich gezogen werden. Fall 2: Bei einer Schichtkontrolle fehlt Verbandmaterial im Kasten. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Beim Rettungsgriff wird die eigene Sicherheit beachtet und die Person möglichst schonend bewegt.",
+        "Ein Betroffener darf zum Trinken gezwungen werden.",
+        "Verbandkästen müssen vollständig und gut erreichbar sein.",
+        "Die stabile Seitenlage ist bei Atmung nicht nötig."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Beim Rettungsgriff wird die eigene Sicherheit beachtet und die Person möglichst schonend bewegt. Und: Verbandkästen müssen vollständig und gut erreichbar sein. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "الحالة 1: يجب سحب شخص من منطقة خطر. الحالة 2: أثناء تفتيش المناوبة ينقص مواد تضميد من الصندوق. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "عند مسكة الإنقاذ تُراعى سلامة المنقذ ويُحرَّك الشخص بأقل ضرر ممكن.",
+        "يجوز إجبار المصاب على الشرب.",
+        "يجب أن تكون صناديق الإسعاف مكتملة ويسهل الوصول إليها.",
+        "وضعية الاستلقاء الجانبي غير لازمة عند وجود تنفس."
+      ],
+      "explanation": "الصحيح عبارتان: عند مسكة الإنقاذ تُراعى سلامة المنقذ ويُحرَّك الشخص بأقل ضرر ممكن. وأيضاً: يجب أن تكون صناديق الإسعاف مكتملة ويسهل الوصول إليها. الأساس القانوني: Erste-Hilfe-Leitlinien.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R11-0124",
+    "section": "r11",
+    "topic": "Meldekette",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Nach einem Arbeitsunfall wissen Kollegen nicht, wen sie informieren sollen. Was gilt in dieser Situation?",
+      "options": [
+        "Erste Hilfe leistet nur der Arzt.",
+        "Ein Schockzustand ist ungefährlich.",
+        "Verbände dürfen nicht keimfrei sein.",
+        "Eine klare Meldekette legt fest, wer intern und extern bei Notfällen informiert wird."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Eine klare Meldekette legt fest, wer intern und extern bei Notfällen informiert wird. Rechtsgrundlage: DGUV Vorschrift 1.",
+      "ref": "DGUV Vorschrift 1"
+    },
+    "ar": {
+      "q": "بعد حادث عمل لا يعرف الزملاء من يجب إبلاغه. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الإسعافات الأولية يقدمها الطبيب فقط.",
+        "حالة الصدمة غير خطرة.",
+        "يجوز أن تكون الضمادات غير معقمة.",
+        "تحدد سلسلة الإبلاغ الواضحة من يُبلَّغ داخلياً وخارجياً عند الطوارئ."
+      ],
+      "explanation": "الصحيح: تحدد سلسلة الإبلاغ الواضحة من يُبلَّغ داخلياً وخارجياً عند الطوارئ. الأساس القانوني: DGUV Vorschrift 1. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R11-0125",
+    "section": "r11",
+    "topic": "Patientenbeobachtung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Verletzter ist ansprechbar, wirkt aber zunehmend müde. Welche Antwort ist zutreffend?",
+      "options": [
+        "Bei Verdacht auf Wirbelsäulenverletzung darf der Verletzte bewegt werden.",
+        "Die Unfallstelle muss nicht abgesichert werden.",
+        "Bis zum Eintreffen des Rettungsdienstes werden Bewusstsein, Atmung und Zustand regelmäßig kontrolliert.",
+        "Die 112 ist nur für Feuerwehr zuständig."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Bis zum Eintreffen des Rettungsdienstes werden Bewusstsein, Atmung und Zustand regelmäßig kontrolliert. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "مصاب يستجيب للكلام لكنه يبدو أكثر نعاساً تدريجياً. أي إجابة هي الصحيحة؟",
+      "options": [
+        "عند الاشتباه في إصابة العمود الفقري يجوز تحريك المصاب.",
+        "لا يلزم تأمين مكان الحادث.",
+        "حتى وصول الإسعاف تُراقب حالة الوعي والتنفس والوضع بانتظام.",
+        "الرقم 112 مخصص للإطفاء فقط."
+      ],
+      "explanation": "الصحيح: حتى وصول الإسعاف تُراقب حالة الوعي والتنفس والوضع بانتظام. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R11-0126",
+    "section": "r11",
+    "topic": "Meldekette",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Nach einem Arbeitsunfall wissen Kollegen nicht, wen sie informieren sollen. Fall 2: Ein Verletzter ist ansprechbar, wirkt aber zunehmend müde. Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Ein Bewusstloser muss sofort aufgerichtet werden.",
+        "Eine klare Meldekette legt fest, wer intern und extern bei Notfällen informiert wird.",
+        "Bei Atemstillstand ist Zuwarten richtig.",
+        "Bis zum Eintreffen des Rettungsdienstes werden Bewusstsein, Atmung und Zustand regelmäßig kontrolliert."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Eine klare Meldekette legt fest, wer intern und extern bei Notfällen informiert wird. Und: Bis zum Eintreffen des Rettungsdienstes werden Bewusstsein, Atmung und Zustand regelmäßig kontrolliert. Rechtsgrundlage: DGUV Vorschrift 1.",
+      "ref": "DGUV Vorschrift 1"
+    },
+    "ar": {
+      "q": "الحالة 1: بعد حادث عمل لا يعرف الزملاء من يجب إبلاغه. الحالة 2: مصاب يستجيب للكلام لكنه يبدو أكثر نعاساً تدريجياً. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "يجب إجلاس فاقد الوعي فوراً.",
+        "تحدد سلسلة الإبلاغ الواضحة من يُبلَّغ داخلياً وخارجياً عند الطوارئ.",
+        "عند توقف التنفس الانتظار هو الصواب.",
+        "حتى وصول الإسعاف تُراقب حالة الوعي والتنفس والوضع بانتظام."
+      ],
+      "explanation": "الصحيح عبارتان: تحدد سلسلة الإبلاغ الواضحة من يُبلَّغ داخلياً وخارجياً عند الطوارئ. وأيضاً: حتى وصول الإسعاف تُراقب حالة الوعي والتنفس والوضع بانتظام. الأساس القانوني: DGUV Vorschrift 1.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R11-0127",
+    "section": "r11",
+    "topic": "Lagerung Atemnot",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Eine Person sitzt nach dem Treppensteigen und bekommt kaum Luft. Welche Feststellung ist korrekt?",
+      "options": [
+        "Bei Atemnot hilft eine aufrechte Lagerung mit abgestützten Armen, sofern die Person bei Bewusstsein ist.",
+        "Wunden dürfen mit den Fingern gereinigt werden.",
+        "Der Notruf darf erst nach Rücksprache mit dem Vorgesetzten erfolgen.",
+        "Ein Verletzter darf ohne Atemkontrolle bewegt werden."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Bei Atemnot hilft eine aufrechte Lagerung mit abgestützten Armen, sofern die Person bei Bewusstsein ist. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "شخص يجلس بعد صعود الدرج ولا يستطيع التنفس جيداً. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "عند ضيق التنفس يساعد وضع الجلوس المستقيم مع إسناد الذراعين إذا كان الشخص واعياً.",
+        "يجوز تنظيف الجروح بالأصابع.",
+        "لا يجوز نداء الطوارئ إلا بعد استشارة المسؤول.",
+        "يجوز تحريك المصاب دون فحص التنفس."
+      ],
+      "explanation": "الصحيح: عند ضيق التنفس يساعد وضع الجلوس المستقيم مع إسناد الذراعين إذا كان الشخص واعياً. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R11-0128",
+    "section": "r11",
+    "topic": "Stumpfe Verletzung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Nach einem Schlag schwillt das Knie stark an. Welche Aussage trifft zu?",
+      "options": [
+        "Kaltes Wasser ist bei Verbrennungen das beste Mittel.",
+        "Ein Unfall muss nicht dokumentiert werden.",
+        "Die Rettung darf zugunsten der Fotodokumentation verzögert werden.",
+        "Bei stumpfen Verletzungen helfen Kühlen, Schonung und Beobachtung auf zunehmende Schmerzen."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Bei stumpfen Verletzungen helfen Kühlen, Schonung und Beobachtung auf zunehmende Schmerzen. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "بعد ضربة تتورم الركبة بشدة. ما الحكم الصحيح؟",
+      "options": [
+        "الماء البارد أفضل علاج للحروق.",
+        "لا يلزم توثيق الحادث.",
+        "يجوز تأخير الإنقاذ من أجل توثيق الصور.",
+        "عند الإصابات الرضية يساعد التبريد والراحة ومراقبة زيادة الألم."
+      ],
+      "explanation": "الصحيح: عند الإصابات الرضية يساعد التبريد والراحة ومراقبة زيادة الألم. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R11-0129",
+    "section": "r11",
+    "topic": "Lagerung Atemnot",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Eine Person sitzt nach dem Treppensteigen und bekommt kaum Luft. Fall 2: Nach einem Schlag schwillt das Knie stark an. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Bei stumpfen Verletzungen helfen Kühlen, Schonung und Beobachtung auf zunehmende Schmerzen.",
+        "Ein Betroffener darf zum Trinken gezwungen werden.",
+        "Bei Atemnot hilft eine aufrechte Lagerung mit abgestützten Armen, sofern die Person bei Bewusstsein ist.",
+        "Die stabile Seitenlage ist bei Atmung nicht nötig."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Bei Atemnot hilft eine aufrechte Lagerung mit abgestützten Armen, sofern die Person bei Bewusstsein ist. Und: Bei stumpfen Verletzungen helfen Kühlen, Schonung und Beobachtung auf zunehmende Schmerzen. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "الحالة 1: شخص يجلس بعد صعود الدرج ولا يستطيع التنفس جيداً. الحالة 2: بعد ضربة تتورم الركبة بشدة. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "عند الإصابات الرضية يساعد التبريد والراحة ومراقبة زيادة الألم.",
+        "يجوز إجبار المصاب على الشرب.",
+        "عند ضيق التنفس يساعد وضع الجلوس المستقيم مع إسناد الذراعين إذا كان الشخص واعياً.",
+        "وضعية الاستلقاء الجانبي غير لازمة عند وجود تنفس."
+      ],
+      "explanation": "الصحيح عبارتان: عند ضيق التنفس يساعد وضع الجلوس المستقيم مع إسناد الذراعين إذا كان الشخص واعياً. وأيضاً: عند الإصابات الرضية يساعد التبريد والراحة ومراقبة زيادة الألم. الأساس القانوني: Erste-Hilfe-Leitlinien.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R11-0130",
+    "section": "r11",
+    "topic": "Fremdkörper Wunde",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Nagel steckt tief in der Hand eines Mitarbeiters. Was gilt in dieser Situation?",
+      "options": [
+        "Erste Hilfe leistet nur der Arzt.",
+        "Große Fremdkörper werden nicht entfernt, sondern stabilisiert und medizinisch versorgt.",
+        "Ein Schockzustand ist ungefährlich.",
+        "Verbände dürfen nicht keimfrei sein."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Große Fremdkörper werden nicht entfernt, sondern stabilisiert und medizinisch versorgt. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "مسمار مغروز بعمق في يد موظف. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الإسعافات الأولية يقدمها الطبيب فقط.",
+        "لا تُزال الأجسام الغريبة الكبيرة بل تُثبَّت وتُعالَج طبياً.",
+        "حالة الصدمة غير خطرة.",
+        "يجوز أن تكون الضمادات غير معقمة."
+      ],
+      "explanation": "الصحيح: لا تُزال الأجسام الغريبة الكبيرة بل تُثبَّت وتُعالَج طبياً. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R11-0131",
+    "section": "r11",
+    "topic": "Augenverletzung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Bei Schleifarbeiten gerät ein Splitter in die Nähe des Auges. Welche Antwort ist zutreffend?",
+      "options": [
+        "Augenverletzungen werden locker abgedeckt und beide Augen möglichst ruhig gehalten.",
+        "Bei Verdacht auf Wirbelsäulenverletzung darf der Verletzte bewegt werden.",
+        "Die Unfallstelle muss nicht abgesichert werden.",
+        "Die 112 ist nur für Feuerwehr zuständig."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Augenverletzungen werden locker abgedeckt und beide Augen möglichst ruhig gehalten. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "أثناء أعمال طحن تصل شظية قرب العين. أي إجابة هي الصحيحة؟",
+      "options": [
+        "تُغطى إصابات العين بشكل خفيف ويُفضَّل الحفاظ على هدوء العينين.",
+        "عند الاشتباه في إصابة العمود الفقري يجوز تحريك المصاب.",
+        "لا يلزم تأمين مكان الحادث.",
+        "الرقم 112 مخصص للإطفاء فقط."
+      ],
+      "explanation": "الصحيح: تُغطى إصابات العين بشكل خفيف ويُفضَّل الحفاظ على هدوء العينين. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R11-0132",
+    "section": "r11",
+    "topic": "Fremdkörper Wunde",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Nagel steckt tief in der Hand eines Mitarbeiters. Fall 2: Bei Schleifarbeiten gerät ein Splitter in die Nähe des Auges. Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Ein Bewusstloser muss sofort aufgerichtet werden.",
+        "Augenverletzungen werden locker abgedeckt und beide Augen möglichst ruhig gehalten.",
+        "Bei Atemstillstand ist Zuwarten richtig.",
+        "Große Fremdkörper werden nicht entfernt, sondern stabilisiert und medizinisch versorgt."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Große Fremdkörper werden nicht entfernt, sondern stabilisiert und medizinisch versorgt. Und: Augenverletzungen werden locker abgedeckt und beide Augen möglichst ruhig gehalten. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "الحالة 1: مسمار مغروز بعمق في يد موظف. الحالة 2: أثناء أعمال طحن تصل شظية قرب العين. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "يجب إجلاس فاقد الوعي فوراً.",
+        "تُغطى إصابات العين بشكل خفيف ويُفضَّل الحفاظ على هدوء العينين.",
+        "عند توقف التنفس الانتظار هو الصواب.",
+        "لا تُزال الأجسام الغريبة الكبيرة بل تُثبَّت وتُعالَج طبياً."
+      ],
+      "explanation": "الصحيح عبارتان: لا تُزال الأجسام الغريبة الكبيرة بل تُثبَّت وتُعالَج طبياً. وأيضاً: تُغطى إصابات العين بشكل خفيف ويُفضَّل الحفاظ على هدوء العينين. الأساس القانوني: Erste-Hilfe-Leitlinien.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R11-0133",
+    "section": "r11",
+    "topic": "Diabetes Notfall",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Wachmann wirkt verwirrt, schwitzt und zittert. Welche Feststellung ist korrekt?",
+      "options": [
+        "Wunden dürfen mit den Fingern gereinigt werden.",
+        "Der Notruf darf erst nach Rücksprache mit dem Vorgesetzten erfolgen.",
+        "Bei Verdacht auf Unterzuckerung darf eine ansprechbare Person Zucker oder ein süßes Getränk erhalten.",
+        "Ein Verletzter darf ohne Atemkontrolle bewegt werden."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Bei Verdacht auf Unterzuckerung darf eine ansprechbare Person Zucker oder ein süßes Getränk erhalten. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "يبدو حارس مرتبكاً ويتعرق ويرتجف. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "يجوز تنظيف الجروح بالأصابع.",
+        "لا يجوز نداء الطوارئ إلا بعد استشارة المسؤول.",
+        "عند الاشتباه بنقص السكر يجوز إعطاء شخص واعٍ سكراً أو مشروباً حلواً.",
+        "يجوز تحريك المصاب دون فحص التنفس."
+      ],
+      "explanation": "الصحيح: عند الاشتباه بنقص السكر يجوز إعطاء شخص واعٍ سكراً أو مشروباً حلواً. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R11-0134",
+    "section": "r11",
+    "topic": "Asthmaanfall",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Besucher ringt pfeifend nach Luft. Welche Aussage trifft zu?",
+      "options": [
+        "Kaltes Wasser ist bei Verbrennungen das beste Mittel.",
+        "Bei Atemnot durch Asthma hilft Ruhe, aufrechte Position und die eigene Notfallmedikation des Betroffenen.",
+        "Ein Unfall muss nicht dokumentiert werden.",
+        "Die Rettung darf zugunsten der Fotodokumentation verzögert werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Bei Atemnot durch Asthma hilft Ruhe, aufrechte Position und die eigene Notfallmedikation des Betroffenen. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "زائر يلهث مع صفير عند التنفس. ما الحكم الصحيح؟",
+      "options": [
+        "الماء البارد أفضل علاج للحروق.",
+        "عند ضيق التنفس بسبب الربو تساعد الراحة والوضعية المستقيمة ودواء الطوارئ الخاص بالمصاب.",
+        "لا يلزم توثيق الحادث.",
+        "يجوز تأخير الإنقاذ من أجل توثيق الصور."
+      ],
+      "explanation": "الصحيح: عند ضيق التنفس بسبب الربو تساعد الراحة والوضعية المستقيمة ودواء الطوارئ الخاص بالمصاب. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R11-0135",
+    "section": "r11",
+    "topic": "Diabetes Notfall",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Wachmann wirkt verwirrt, schwitzt und zittert. Fall 2: Ein Besucher ringt pfeifend nach Luft. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Bei Verdacht auf Unterzuckerung darf eine ansprechbare Person Zucker oder ein süßes Getränk erhalten.",
+        "Ein Betroffener darf zum Trinken gezwungen werden.",
+        "Bei Atemnot durch Asthma hilft Ruhe, aufrechte Position und die eigene Notfallmedikation des Betroffenen.",
+        "Die stabile Seitenlage ist bei Atmung nicht nötig."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Bei Verdacht auf Unterzuckerung darf eine ansprechbare Person Zucker oder ein süßes Getränk erhalten. Und: Bei Atemnot durch Asthma hilft Ruhe, aufrechte Position und die eigene Notfallmedikation des Betroffenen. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "الحالة 1: يبدو حارس مرتبكاً ويتعرق ويرتجف. الحالة 2: زائر يلهث مع صفير عند التنفس. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "عند الاشتباه بنقص السكر يجوز إعطاء شخص واعٍ سكراً أو مشروباً حلواً.",
+        "يجوز إجبار المصاب على الشرب.",
+        "عند ضيق التنفس بسبب الربو تساعد الراحة والوضعية المستقيمة ودواء الطوارئ الخاص بالمصاب.",
+        "وضعية الاستلقاء الجانبي غير لازمة عند وجود تنفس."
+      ],
+      "explanation": "الصحيح عبارتان: عند الاشتباه بنقص السكر يجوز إعطاء شخص واعٍ سكراً أو مشروباً حلواً. وأيضاً: عند ضيق التنفس بسبب الربو تساعد الراحة والوضعية المستقيمة ودواء الطوارئ الخاص بالمصاب. الأساس القانوني: Erste-Hilfe-Leitlinien.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R11-0136",
+    "section": "r11",
+    "topic": "Epilepsie Nachsorge",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Nach einem Krampfanfall ist die Person erschöpft und desorientiert. Was gilt in dieser Situation?",
+      "options": [
+        "Erste Hilfe leistet nur der Arzt.",
+        "Ein Schockzustand ist ungefährlich.",
+        "Verbände dürfen nicht keimfrei sein.",
+        "Nach dem Anfall bleibt man bei der Person, kontrolliert die Atmung und bietet Schutz vor Blicken."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Nach dem Anfall bleibt man bei der Person, kontrolliert die Atmung und bietet Schutz vor Blicken. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "بعد نوبة تشنج يكون الشخص مرهقاً ومشوشاً. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الإسعافات الأولية يقدمها الطبيب فقط.",
+        "حالة الصدمة غير خطرة.",
+        "يجوز أن تكون الضمادات غير معقمة.",
+        "بعد النوبة يبقى المسعف مع الشخص ويراقب التنفس ويوفر له الحماية من الفضول."
+      ],
+      "explanation": "الصحيح: بعد النوبة يبقى المسعف مع الشخص ويراقب التنفس ويوفر له الحماية من الفضول. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R11-0137",
+    "section": "r11",
+    "topic": "Sonnenstich",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Ordner arbeitet lange ohne Kopfbedeckung in der Sonne. Welche Antwort ist zutreffend?",
+      "options": [
+        "Bei Verdacht auf Wirbelsäulenverletzung darf der Verletzte bewegt werden.",
+        "Die Unfallstelle muss nicht abgesichert werden.",
+        "Bei Sonnenstich wird der Kopf gekühlt und die Person aus der Sonne gebracht.",
+        "Die 112 ist nur für Feuerwehr zuständig."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Bei Sonnenstich wird der Kopf gekühlt und die Person aus der Sonne gebracht. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "يعمل منظم لفترة طويلة تحت الشمس دون غطاء رأس. أي إجابة هي الصحيحة؟",
+      "options": [
+        "عند الاشتباه في إصابة العمود الفقري يجوز تحريك المصاب.",
+        "لا يلزم تأمين مكان الحادث.",
+        "عند إصابة الرأس بالشمس يُبرَّد الرأس ويُنقل الشخص بعيداً عن الشمس.",
+        "الرقم 112 مخصص للإطفاء فقط."
+      ],
+      "explanation": "الصحيح: عند إصابة الرأس بالشمس يُبرَّد الرأس ويُنقل الشخص بعيداً عن الشمس. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R11-0138",
+    "section": "r11",
+    "topic": "Epilepsie Nachsorge",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Nach einem Krampfanfall ist die Person erschöpft und desorientiert. Fall 2: Ein Ordner arbeitet lange ohne Kopfbedeckung in der Sonne. Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Ein Bewusstloser muss sofort aufgerichtet werden.",
+        "Nach dem Anfall bleibt man bei der Person, kontrolliert die Atmung und bietet Schutz vor Blicken.",
+        "Bei Atemstillstand ist Zuwarten richtig.",
+        "Bei Sonnenstich wird der Kopf gekühlt und die Person aus der Sonne gebracht."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Nach dem Anfall bleibt man bei der Person, kontrolliert die Atmung und bietet Schutz vor Blicken. Und: Bei Sonnenstich wird der Kopf gekühlt und die Person aus der Sonne gebracht. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "الحالة 1: بعد نوبة تشنج يكون الشخص مرهقاً ومشوشاً. الحالة 2: يعمل منظم لفترة طويلة تحت الشمس دون غطاء رأس. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "يجب إجلاس فاقد الوعي فوراً.",
+        "بعد النوبة يبقى المسعف مع الشخص ويراقب التنفس ويوفر له الحماية من الفضول.",
+        "عند توقف التنفس الانتظار هو الصواب.",
+        "عند إصابة الرأس بالشمس يُبرَّد الرأس ويُنقل الشخص بعيداً عن الشمس."
+      ],
+      "explanation": "الصحيح عبارتان: بعد النوبة يبقى المسعف مع الشخص ويراقب التنفس ويوفر له الحماية من الفضول. وأيضاً: عند إصابة الرأس بالشمس يُبرَّد الرأس ويُنقل الشخص بعيداً عن الشمس. الأساس القانوني: Erste-Hilfe-Leitlinien.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R11-0139",
+    "section": "r11",
+    "topic": "Stromunfall",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Kollege berührt ein defektes Kabel und verkrampft. Welche Feststellung ist korrekt?",
+      "options": [
+        "Bei Stromunfällen wird zuerst die Stromquelle abgeschaltet, bevor Hilfe geleistet wird.",
+        "Wunden dürfen mit den Fingern gereinigt werden.",
+        "Der Notruf darf erst nach Rücksprache mit dem Vorgesetzten erfolgen.",
+        "Ein Verletzter darf ohne Atemkontrolle bewegt werden."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Bei Stromunfällen wird zuerst die Stromquelle abgeschaltet, bevor Hilfe geleistet wird. Rechtsgrundlage: DGUV Vorschrift 1.",
+      "ref": "DGUV Vorschrift 1"
+    },
+    "ar": {
+      "q": "يلمس زميل كابلاً معطوباً ويتشنج. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "في حوادث الكهرباء تُفصل مصدر التيار أولاً قبل تقديم المساعدة.",
+        "يجوز تنظيف الجروح بالأصابع.",
+        "لا يجوز نداء الطوارئ إلا بعد استشارة المسؤول.",
+        "يجوز تحريك المصاب دون فحص التنفس."
+      ],
+      "explanation": "الصحيح: في حوادث الكهرباء تُفصل مصدر التيار أولاً قبل تقديم المساعدة. الأساس القانوني: DGUV Vorschrift 1. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R11-0140",
+    "section": "r11",
+    "topic": "Erfrierung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Im Winter sind Finger eines Besuchers weiß und gefühllos. Welche Aussage trifft zu?",
+      "options": [
+        "Kaltes Wasser ist bei Verbrennungen das beste Mittel.",
+        "Ein Unfall muss nicht dokumentiert werden.",
+        "Die Rettung darf zugunsten der Fotodokumentation verzögert werden.",
+        "Erfrierungen werden langsam und schonend erwärmt, Reiben ist zu vermeiden."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Erfrierungen werden langsam und schonend erwärmt, Reiben ist zu vermeiden. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "في الشتاء تصبح أصابع زائر بيضاء وعديمة الإحساس. ما الحكم الصحيح؟",
+      "options": [
+        "الماء البارد أفضل علاج للحروق.",
+        "لا يلزم توثيق الحادث.",
+        "يجوز تأخير الإنقاذ من أجل توثيق الصور.",
+        "تُدفأ قضمة الصقيع ببطء ولطف ويجب تجنب الفرك."
+      ],
+      "explanation": "الصحيح: تُدفأ قضمة الصقيع ببطء ولطف ويجب تجنب الفرك. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R11-0141",
+    "section": "r11",
+    "topic": "Stromunfall",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Kollege berührt ein defektes Kabel und verkrampft. Fall 2: Im Winter sind Finger eines Besuchers weiß und gefühllos. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Erfrierungen werden langsam und schonend erwärmt, Reiben ist zu vermeiden.",
+        "Ein Betroffener darf zum Trinken gezwungen werden.",
+        "Bei Stromunfällen wird zuerst die Stromquelle abgeschaltet, bevor Hilfe geleistet wird.",
+        "Die stabile Seitenlage ist bei Atmung nicht nötig."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Bei Stromunfällen wird zuerst die Stromquelle abgeschaltet, bevor Hilfe geleistet wird. Und: Erfrierungen werden langsam und schonend erwärmt, Reiben ist zu vermeiden. Rechtsgrundlage: DGUV Vorschrift 1.",
+      "ref": "DGUV Vorschrift 1"
+    },
+    "ar": {
+      "q": "الحالة 1: يلمس زميل كابلاً معطوباً ويتشنج. الحالة 2: في الشتاء تصبح أصابع زائر بيضاء وعديمة الإحساس. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "تُدفأ قضمة الصقيع ببطء ولطف ويجب تجنب الفرك.",
+        "يجوز إجبار المصاب على الشرب.",
+        "في حوادث الكهرباء تُفصل مصدر التيار أولاً قبل تقديم المساعدة.",
+        "وضعية الاستلقاء الجانبي غير لازمة عند وجود تنفس."
+      ],
+      "explanation": "الصحيح عبارتان: في حوادث الكهرباء تُفصل مصدر التيار أولاً قبل تقديم المساعدة. وأيضاً: تُدفأ قضمة الصقيع ببطء ولطف ويجب تجنب الفرك. الأساس القانوني: DGUV Vorschrift 1.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R11-0142",
+    "section": "r11",
+    "topic": "Panikattacke",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Eine Person hyperventiliert nach einem Streit am Empfang. Was gilt in dieser Situation?",
+      "options": [
+        "Erste Hilfe leistet nur der Arzt.",
+        "Bei Panik hilft ruhiges Ansprechen, langsames Atmen und eine reizarme Umgebung.",
+        "Ein Schockzustand ist ungefährlich.",
+        "Verbände dürfen nicht keimfrei sein."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Bei Panik hilft ruhiges Ansprechen, langsames Atmen und eine reizarme Umgebung. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "شخص يفرط في التنفس بعد شجار عند الاستقبال. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الإسعافات الأولية يقدمها الطبيب فقط.",
+        "عند نوبة الهلع يساعد الكلام الهادئ والتنفس البطيء وبيئة قليلة المثيرات.",
+        "حالة الصدمة غير خطرة.",
+        "يجوز أن تكون الضمادات غير معقمة."
+      ],
+      "explanation": "الصحيح: عند نوبة الهلع يساعد الكلام الهادئ والتنفس البطيء وبيئة قليلة المثيرات. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R11-0143",
+    "section": "r11",
+    "topic": "Verletztenbefragung",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Der Verletzte ist wach, kann aber nur kurz antworten. Welche Antwort ist zutreffend?",
+      "options": [
+        "Die Befragung soll knapp sein und nach Schmerzen, Allergien und Medikamenten fragen.",
+        "Bei Verdacht auf Wirbelsäulenverletzung darf der Verletzte bewegt werden.",
+        "Die Unfallstelle muss nicht abgesichert werden.",
+        "Die 112 ist nur für Feuerwehr zuständig."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Die Befragung soll knapp sein und nach Schmerzen, Allergien und Medikamenten fragen. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "المصاب واعٍ لكنه يستطيع الإجابة لفترة قصيرة فقط. أي إجابة هي الصحيحة؟",
+      "options": [
+        "يجب أن يكون السؤال موجزاً ويسأل عن الألم والحساسية والأدوية.",
+        "عند الاشتباه في إصابة العمود الفقري يجوز تحريك المصاب.",
+        "لا يلزم تأمين مكان الحادث.",
+        "الرقم 112 مخصص للإطفاء فقط."
+      ],
+      "explanation": "الصحيح: يجب أن يكون السؤال موجزاً ويسأل عن الألم والحساسية والأدوية. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R11-0144",
+    "section": "r11",
+    "topic": "Panikattacke",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Eine Person hyperventiliert nach einem Streit am Empfang. Fall 2: Der Verletzte ist wach, kann aber nur kurz antworten. Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Ein Bewusstloser muss sofort aufgerichtet werden.",
+        "Die Befragung soll knapp sein und nach Schmerzen, Allergien und Medikamenten fragen.",
+        "Bei Atemstillstand ist Zuwarten richtig.",
+        "Bei Panik hilft ruhiges Ansprechen, langsames Atmen und eine reizarme Umgebung."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Bei Panik hilft ruhiges Ansprechen, langsames Atmen und eine reizarme Umgebung. Und: Die Befragung soll knapp sein und nach Schmerzen, Allergien und Medikamenten fragen. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "الحالة 1: شخص يفرط في التنفس بعد شجار عند الاستقبال. الحالة 2: المصاب واعٍ لكنه يستطيع الإجابة لفترة قصيرة فقط. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "يجب إجلاس فاقد الوعي فوراً.",
+        "يجب أن يكون السؤال موجزاً ويسأل عن الألم والحساسية والأدوية.",
+        "عند توقف التنفس الانتظار هو الصواب.",
+        "عند نوبة الهلع يساعد الكلام الهادئ والتنفس البطيء وبيئة قليلة المثيرات."
+      ],
+      "explanation": "الصحيح عبارتان: عند نوبة الهلع يساعد الكلام الهادئ والتنفس البطيء وبيئة قليلة المثيرات. وأيضاً: يجب أن يكون السؤال موجزاً ويسأل عن الألم والحساسية والأدوية. الأساس القانوني: Erste-Hilfe-Leitlinien.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R11-0145",
+    "section": "r11",
+    "topic": "Schädelverletzung",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Nach einem Sturz klagt ein Gast über Übelkeit und Kopfschmerz. Welche Feststellung ist korrekt?",
+      "options": [
+        "Wunden dürfen mit den Fingern gereinigt werden.",
+        "Der Notruf darf erst nach Rücksprache mit dem Vorgesetzten erfolgen.",
+        "Bei Kopfverletzung mit Warnzeichen muss medizinische Hilfe veranlasst werden.",
+        "Ein Verletzter darf ohne Atemkontrolle bewegt werden."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Bei Kopfverletzung mit Warnzeichen muss medizinische Hilfe veranlasst werden. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "بعد سقوط يشتكي ضيف من غثيان وصداع. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "يجوز تنظيف الجروح بالأصابع.",
+        "لا يجوز نداء الطوارئ إلا بعد استشارة المسؤول.",
+        "عند إصابة الرأس مع علامات تحذيرية يجب طلب المساعدة الطبية.",
+        "يجوز تحريك المصاب دون فحص التنفس."
+      ],
+      "explanation": "الصحيح: عند إصابة الرأس مع علامات تحذيرية يجب طلب المساعدة الطبية. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R11-0146",
+    "section": "r11",
+    "topic": "Tierbiss",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Wachhund beißt einen Eindringling in den Arm. Welche Aussage trifft zu?",
+      "options": [
+        "Kaltes Wasser ist bei Verbrennungen das beste Mittel.",
+        "Bisswunden werden gereinigt, abgedeckt und ärztlich beurteilt wegen Infektionsgefahr.",
+        "Ein Unfall muss nicht dokumentiert werden.",
+        "Die Rettung darf zugunsten der Fotodokumentation verzögert werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Bisswunden werden gereinigt, abgedeckt und ärztlich beurteilt wegen Infektionsgefahr. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "كلب حراسة يعض متسللاً في ذراعه. ما الحكم الصحيح؟",
+      "options": [
+        "الماء البارد أفضل علاج للحروق.",
+        "تُنظف عضات الحيوانات وتُغطى وتُفحص طبياً بسبب خطر العدوى.",
+        "لا يلزم توثيق الحادث.",
+        "يجوز تأخير الإنقاذ من أجل توثيق الصور."
+      ],
+      "explanation": "الصحيح: تُنظف عضات الحيوانات وتُغطى وتُفحص طبياً بسبب خطر العدوى. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R11-0147",
+    "section": "r11",
+    "topic": "Schädelverletzung",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Nach einem Sturz klagt ein Gast über Übelkeit und Kopfschmerz. Fall 2: Ein Wachhund beißt einen Eindringling in den Arm. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Bei Kopfverletzung mit Warnzeichen muss medizinische Hilfe veranlasst werden.",
+        "Ein Betroffener darf zum Trinken gezwungen werden.",
+        "Bisswunden werden gereinigt, abgedeckt und ärztlich beurteilt wegen Infektionsgefahr.",
+        "Die stabile Seitenlage ist bei Atmung nicht nötig."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Bei Kopfverletzung mit Warnzeichen muss medizinische Hilfe veranlasst werden. Und: Bisswunden werden gereinigt, abgedeckt und ärztlich beurteilt wegen Infektionsgefahr. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "الحالة 1: بعد سقوط يشتكي ضيف من غثيان وصداع. الحالة 2: كلب حراسة يعض متسللاً في ذراعه. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "عند إصابة الرأس مع علامات تحذيرية يجب طلب المساعدة الطبية.",
+        "يجوز إجبار المصاب على الشرب.",
+        "تُنظف عضات الحيوانات وتُغطى وتُفحص طبياً بسبب خطر العدوى.",
+        "وضعية الاستلقاء الجانبي غير لازمة عند وجود تنفس."
+      ],
+      "explanation": "الصحيح عبارتان: عند إصابة الرأس مع علامات تحذيرية يجب طلب المساعدة الطبية. وأيضاً: تُنظف عضات الحيوانات وتُغطى وتُفحص طبياً بسبب خطر العدوى. الأساس القانوني: Erste-Hilfe-Leitlinien.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R11-0148",
+    "section": "r11",
+    "topic": "Vergiftete Atmosphäre",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Im Keller riecht es stark nach Gas. Was gilt in dieser Situation?",
+      "options": [
+        "Erste Hilfe leistet nur der Arzt.",
+        "Ein Schockzustand ist ungefährlich.",
+        "Verbände dürfen nicht keimfrei sein.",
+        "Bei Gasgeruch darf der Raum nur ohne Eigengefährdung betreten und muss gelüftet und gemeldet werden."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Bei Gasgeruch darf der Raum nur ohne Eigengefährdung betreten und muss gelüftet und gemeldet werden. Rechtsgrundlage: DGUV Vorschrift 1.",
+      "ref": "DGUV Vorschrift 1"
+    },
+    "ar": {
+      "q": "توجد رائحة غاز قوية في القبو. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الإسعافات الأولية يقدمها الطبيب فقط.",
+        "حالة الصدمة غير خطرة.",
+        "يجوز أن تكون الضمادات غير معقمة.",
+        "عند وجود رائحة غاز لا يجوز دخول المكان إلا دون تعريض النفس للخطر ويجب التهوية والإبلاغ."
+      ],
+      "explanation": "الصحيح: عند وجود رائحة غاز لا يجوز دخول المكان إلا دون تعريض النفس للخطر ويجب التهوية والإبلاغ. الأساس القانوني: DGUV Vorschrift 1. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R11-0149",
+    "section": "r11",
+    "topic": "Ersthelfer Auffrischen",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Sicherheitsmitarbeiter hat lange keinen Erste-Hilfe-Kurs besucht. Welche Antwort ist zutreffend?",
+      "options": [
+        "Bei Verdacht auf Wirbelsäulenverletzung darf der Verletzte bewegt werden.",
+        "Die Unfallstelle muss nicht abgesichert werden.",
+        "Erste-Hilfe-Kenntnisse sollen regelmäßig aufgefrischt werden, damit im Notfall sicher gehandelt wird.",
+        "Die 112 ist nur für Feuerwehr zuständig."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Erste-Hilfe-Kenntnisse sollen regelmäßig aufgefrischt werden, damit im Notfall sicher gehandelt wird. Rechtsgrundlage: DGUV Vorschrift 1.",
+      "ref": "DGUV Vorschrift 1"
+    },
+    "ar": {
+      "q": "موظف أمن لم يحضر دورة إسعافات أولية منذ مدة طويلة. أي إجابة هي الصحيحة؟",
+      "options": [
+        "عند الاشتباه في إصابة العمود الفقري يجوز تحريك المصاب.",
+        "لا يلزم تأمين مكان الحادث.",
+        "يجب تحديث معرفة الإسعافات الأولية بانتظام للتصرف بأمان في الطوارئ.",
+        "الرقم 112 مخصص للإطفاء فقط."
+      ],
+      "explanation": "الصحيح: يجب تحديث معرفة الإسعافات الأولية بانتظام للتصرف بأمان في الطوارئ. الأساس القانوني: DGUV Vorschrift 1. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R11-0150",
+    "section": "r11",
+    "topic": "Vergiftete Atmosphäre",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Im Keller riecht es stark nach Gas. Fall 2: Ein Sicherheitsmitarbeiter hat lange keinen Erste-Hilfe-Kurs besucht. Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Ein Bewusstloser muss sofort aufgerichtet werden.",
+        "Bei Gasgeruch darf der Raum nur ohne Eigengefährdung betreten und muss gelüftet und gemeldet werden.",
+        "Bei Atemstillstand ist Zuwarten richtig.",
+        "Erste-Hilfe-Kenntnisse sollen regelmäßig aufgefrischt werden, damit im Notfall sicher gehandelt wird."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Bei Gasgeruch darf der Raum nur ohne Eigengefährdung betreten und muss gelüftet und gemeldet werden. Und: Erste-Hilfe-Kenntnisse sollen regelmäßig aufgefrischt werden, damit im Notfall sicher gehandelt wird. Rechtsgrundlage: DGUV Vorschrift 1.",
+      "ref": "DGUV Vorschrift 1"
+    },
+    "ar": {
+      "q": "الحالة 1: توجد رائحة غاز قوية في القبو. الحالة 2: موظف أمن لم يحضر دورة إسعافات أولية منذ مدة طويلة. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "يجب إجلاس فاقد الوعي فوراً.",
+        "عند وجود رائحة غاز لا يجوز دخول المكان إلا دون تعريض النفس للخطر ويجب التهوية والإبلاغ.",
+        "عند توقف التنفس الانتظار هو الصواب.",
+        "يجب تحديث معرفة الإسعافات الأولية بانتظام للتصرف بأمان في الطوارئ."
+      ],
+      "explanation": "الصحيح عبارتان: عند وجود رائحة غاز لا يجوز دخول المكان إلا دون تعريض النفس للخطر ويجب التهوية والإبلاغ. وأيضاً: يجب تحديث معرفة الإسعافات الأولية بانتظام للتصرف بأمان في الطوارئ. الأساس القانوني: DGUV Vorschrift 1.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R11-0151",
+    "section": "r11",
+    "topic": "Mehrere Verletzte",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Bei einer Veranstaltung werden mehrere Personen verletzt. Welche Feststellung ist korrekt?",
+      "options": [
+        "Bei mehreren Verletzten wird zuerst ein Überblick gewonnen und die Hilfe nach Dringlichkeit priorisiert.",
+        "Wunden dürfen mit den Fingern gereinigt werden.",
+        "Der Notruf darf erst nach Rücksprache mit dem Vorgesetzten erfolgen.",
+        "Ein Verletzter darf ohne Atemkontrolle bewegt werden."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Bei mehreren Verletzten wird zuerst ein Überblick gewonnen und die Hilfe nach Dringlichkeit priorisiert. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "يُصاب عدة أشخاص في فعالية. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "عند وجود عدة مصابين يتم أولاً أخذ نظرة عامة ثم ترتيب المساعدة حسب الأولوية.",
+        "يجوز تنظيف الجروح بالأصابع.",
+        "لا يجوز نداء الطوارئ إلا بعد استشارة المسؤول.",
+        "يجوز تحريك المصاب دون فحص التنفس."
+      ],
+      "explanation": "الصحيح: عند وجود عدة مصابين يتم أولاً أخذ نظرة عامة ثم ترتيب المساعدة حسب الأولوية. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R11-0152",
+    "section": "r11",
+    "topic": "Bewusstlosigkeit Atmung vorhanden",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Eine Person reagiert nicht, aber der Brustkorb hebt sich sichtbar. Welche Aussage trifft zu?",
+      "options": [
+        "Kaltes Wasser ist bei Verbrennungen das beste Mittel.",
+        "Ein Unfall muss nicht dokumentiert werden.",
+        "Die Rettung darf zugunsten der Fotodokumentation verzögert werden.",
+        "Wenn eine bewusstlose Person normal atmet, ist die stabile Seitenlage die richtige Maßnahme."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Wenn eine bewusstlose Person normal atmet, ist die stabile Seitenlage die richtige Maßnahme. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "شخص لا يستجيب لكن صدره يرتفع بشكل واضح. ما الحكم الصحيح؟",
+      "options": [
+        "الماء البارد أفضل علاج للحروق.",
+        "لا يلزم توثيق الحادث.",
+        "يجوز تأخير الإنقاذ من أجل توثيق الصور.",
+        "إذا كان الشخص فاقد الوعي ويتنفس بشكل طبيعي فالوضعية الجانبية المستقرة هي الإجراء الصحيح."
+      ],
+      "explanation": "الصحيح: إذا كان الشخص فاقد الوعي ويتنفس بشكل طبيعي فالوضعية الجانبية المستقرة هي الإجراء الصحيح. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R11-0153",
+    "section": "r11",
+    "topic": "Mehrere Verletzte",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Bei einer Veranstaltung werden mehrere Personen verletzt. Fall 2: Eine Person reagiert nicht, aber der Brustkorb hebt sich sichtbar. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Wenn eine bewusstlose Person normal atmet, ist die stabile Seitenlage die richtige Maßnahme.",
+        "Ein Betroffener darf zum Trinken gezwungen werden.",
+        "Bei mehreren Verletzten wird zuerst ein Überblick gewonnen und die Hilfe nach Dringlichkeit priorisiert.",
+        "Die stabile Seitenlage ist bei Atmung nicht nötig."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Bei mehreren Verletzten wird zuerst ein Überblick gewonnen und die Hilfe nach Dringlichkeit priorisiert. Und: Wenn eine bewusstlose Person normal atmet, ist die stabile Seitenlage die richtige Maßnahme. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "الحالة 1: يُصاب عدة أشخاص في فعالية. الحالة 2: شخص لا يستجيب لكن صدره يرتفع بشكل واضح. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "إذا كان الشخص فاقد الوعي ويتنفس بشكل طبيعي فالوضعية الجانبية المستقرة هي الإجراء الصحيح.",
+        "يجوز إجبار المصاب على الشرب.",
+        "عند وجود عدة مصابين يتم أولاً أخذ نظرة عامة ثم ترتيب المساعدة حسب الأولوية.",
+        "وضعية الاستلقاء الجانبي غير لازمة عند وجود تنفس."
+      ],
+      "explanation": "الصحيح عبارتان: عند وجود عدة مصابين يتم أولاً أخذ نظرة عامة ثم ترتيب المساعدة حسب الأولوية. وأيضاً: إذا كان الشخص فاقد الوعي ويتنفس بشكل طبيعي فالوضعية الجانبية المستقرة هي الإجراء الصحيح. الأساس القانوني: Erste-Hilfe-Leitlinien.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R11-0154",
+    "section": "r11",
+    "topic": "Blutung am Kopf",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Nach einem Schlag blutet eine Kopfplatzwunde stark. Was gilt in dieser Situation?",
+      "options": [
+        "Erste Hilfe leistet nur der Arzt.",
+        "Kopfplatzwunden können stark bluten und werden mit sauberem Druckverband versorgt.",
+        "Ein Schockzustand ist ungefährlich.",
+        "Verbände dürfen nicht keimfrei sein."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Kopfplatzwunden können stark bluten und werden mit sauberem Druckverband versorgt. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "بعد ضربة ينزف جرح في الرأس بشدة. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الإسعافات الأولية يقدمها الطبيب فقط.",
+        "يمكن أن تنزف جروح الرأس بشدة وتُعالج بضماد ضاغط نظيف.",
+        "حالة الصدمة غير خطرة.",
+        "يجوز أن تكون الضمادات غير معقمة."
+      ],
+      "explanation": "الصحيح: يمكن أن تنزف جروح الرأس بشدة وتُعالج بضماد ضاغط نظيف. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R11-0155",
+    "section": "r11",
+    "topic": "Rauchgas",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Eine Person wurde aus einem verrauchten Raum gerettet. Welche Antwort ist zutreffend?",
+      "options": [
+        "Nach Rauchgasexposition muss auch bei scheinbarer Besserung medizinische Kontrolle erfolgen.",
+        "Bei Verdacht auf Wirbelsäulenverletzung darf der Verletzte bewegt werden.",
+        "Die Unfallstelle muss nicht abgesichert werden.",
+        "Die 112 ist nur für Feuerwehr zuständig."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Nach Rauchgasexposition muss auch bei scheinbarer Besserung medizinische Kontrolle erfolgen. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "تم إنقاذ شخص من غرفة مليئة بالدخان. أي إجابة هي الصحيحة؟",
+      "options": [
+        "بعد استنشاق دخان يجب إجراء فحص طبي حتى لو بدا التحسن ظاهرياً.",
+        "عند الاشتباه في إصابة العمود الفقري يجوز تحريك المصاب.",
+        "لا يلزم تأمين مكان الحادث.",
+        "الرقم 112 مخصص للإطفاء فقط."
+      ],
+      "explanation": "الصحيح: بعد استنشاق دخان يجب إجراء فحص طبي حتى لو بدا التحسن ظاهرياً. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R11-0156",
+    "section": "r11",
+    "topic": "Blutung am Kopf",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Nach einem Schlag blutet eine Kopfplatzwunde stark. Fall 2: Eine Person wurde aus einem verrauchten Raum gerettet. Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Ein Bewusstloser muss sofort aufgerichtet werden.",
+        "Nach Rauchgasexposition muss auch bei scheinbarer Besserung medizinische Kontrolle erfolgen.",
+        "Bei Atemstillstand ist Zuwarten richtig.",
+        "Kopfplatzwunden können stark bluten und werden mit sauberem Druckverband versorgt."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Kopfplatzwunden können stark bluten und werden mit sauberem Druckverband versorgt. Und: Nach Rauchgasexposition muss auch bei scheinbarer Besserung medizinische Kontrolle erfolgen. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "الحالة 1: بعد ضربة ينزف جرح في الرأس بشدة. الحالة 2: تم إنقاذ شخص من غرفة مليئة بالدخان. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "يجب إجلاس فاقد الوعي فوراً.",
+        "بعد استنشاق دخان يجب إجراء فحص طبي حتى لو بدا التحسن ظاهرياً.",
+        "عند توقف التنفس الانتظار هو الصواب.",
+        "يمكن أن تنزف جروح الرأس بشدة وتُعالج بضماد ضاغط نظيف."
+      ],
+      "explanation": "الصحيح عبارتان: يمكن أن تنزف جروح الرأس بشدة وتُعالج بضماد ضاغط نظيف. وأيضاً: بعد استنشاق دخان يجب إجراء فحص طبي حتى لو بدا التحسن ظاهرياً. الأساس القانوني: Erste-Hilfe-Leitlinien.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R11-0157",
+    "section": "r11",
+    "topic": "Verletzung dokumentieren Zeitpunkt",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Kollege meldet einen kleinen Unfall erst Stunden später. Welche Feststellung ist korrekt?",
+      "options": [
+        "Wunden dürfen mit den Fingern gereinigt werden.",
+        "Der Notruf darf erst nach Rücksprache mit dem Vorgesetzten erfolgen.",
+        "Unfälle sollen möglichst zeitnah dokumentiert werden, damit Angaben genau bleiben.",
+        "Ein Verletzter darf ohne Atemkontrolle bewegt werden."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Unfälle sollen möglichst zeitnah dokumentiert werden, damit Angaben genau bleiben. Rechtsgrundlage: DGUV Vorschrift 1.",
+      "ref": "DGUV Vorschrift 1"
+    },
+    "ar": {
+      "q": "يبلغ زميل عن حادث بسيط بعد ساعات. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "يجوز تنظيف الجروح بالأصابع.",
+        "لا يجوز نداء الطوارئ إلا بعد استشارة المسؤول.",
+        "يجب توثيق الحوادث في أقرب وقت ممكن حتى تبقى المعلومات دقيقة.",
+        "يجوز تحريك المصاب دون فحص التنفس."
+      ],
+      "explanation": "الصحيح: يجب توثيق الحوادث في أقرب وقت ممكن حتى تبقى المعلومات دقيقة. الأساس القانوني: DGUV Vorschrift 1. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R11-0158",
+    "section": "r11",
+    "topic": "Handschuhe wechseln",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Nach der Versorgung einer blutenden Wunde will der Helfer den nächsten Einsatz machen. Welche Aussage trifft zu?",
+      "options": [
+        "Kaltes Wasser ist bei Verbrennungen das beste Mittel.",
+        "Kontaminierte Einmalhandschuhe werden gewechselt und die Hände gereinigt.",
+        "Ein Unfall muss nicht dokumentiert werden.",
+        "Die Rettung darf zugunsten der Fotodokumentation verzögert werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Kontaminierte Einmalhandschuhe werden gewechselt und die Hände gereinigt. Rechtsgrundlage: DGUV Vorschrift 1.",
+      "ref": "DGUV Vorschrift 1"
+    },
+    "ar": {
+      "q": "بعد علاج جرح نازف يريد المسعف القيام بالمهمة التالية. ما الحكم الصحيح؟",
+      "options": [
+        "الماء البارد أفضل علاج للحروق.",
+        "تُستبدل القفازات الملوثة ذات الاستخدام الواحد وتُنظف اليدان.",
+        "لا يلزم توثيق الحادث.",
+        "يجوز تأخير الإنقاذ من أجل توثيق الصور."
+      ],
+      "explanation": "الصحيح: تُستبدل القفازات الملوثة ذات الاستخدام الواحد وتُنظف اليدان. الأساس القانوني: DGUV Vorschrift 1. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R11-0159",
+    "section": "r11",
+    "topic": "Verletzung dokumentieren Zeitpunkt",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Kollege meldet einen kleinen Unfall erst Stunden später. Fall 2: Nach der Versorgung einer blutenden Wunde will der Helfer den nächsten Einsatz machen. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Unfälle sollen möglichst zeitnah dokumentiert werden, damit Angaben genau bleiben.",
+        "Ein Betroffener darf zum Trinken gezwungen werden.",
+        "Kontaminierte Einmalhandschuhe werden gewechselt und die Hände gereinigt.",
+        "Die stabile Seitenlage ist bei Atmung nicht nötig."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Unfälle sollen möglichst zeitnah dokumentiert werden, damit Angaben genau bleiben. Und: Kontaminierte Einmalhandschuhe werden gewechselt und die Hände gereinigt. Rechtsgrundlage: DGUV Vorschrift 1.",
+      "ref": "DGUV Vorschrift 1"
+    },
+    "ar": {
+      "q": "الحالة 1: يبلغ زميل عن حادث بسيط بعد ساعات. الحالة 2: بعد علاج جرح نازف يريد المسعف القيام بالمهمة التالية. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "يجب توثيق الحوادث في أقرب وقت ممكن حتى تبقى المعلومات دقيقة.",
+        "يجوز إجبار المصاب على الشرب.",
+        "تُستبدل القفازات الملوثة ذات الاستخدام الواحد وتُنظف اليدان.",
+        "وضعية الاستلقاء الجانبي غير لازمة عند وجود تنفس."
+      ],
+      "explanation": "الصحيح عبارتان: يجب توثيق الحوادث في أقرب وقت ممكن حتى تبقى المعلومات دقيقة. وأيضاً: تُستبدل القفازات الملوثة ذات الاستخدام الواحد وتُنظف اليدان. الأساس القانوني: DGUV Vorschrift 1.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R11-0160",
+    "section": "r11",
+    "topic": "Notfallcheck",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Helfer kommt zu einer gestürzten Person auf dem Parkplatz. Was gilt in dieser Situation?",
+      "options": [
+        "Erste Hilfe leistet nur der Arzt.",
+        "Ein Schockzustand ist ungefährlich.",
+        "Verbände dürfen nicht keimfrei sein.",
+        "Der Notfallcheck prüft Bewusstsein, Atmung und lebensbedrohliche Blutungen."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Der Notfallcheck prüft Bewusstsein, Atmung und lebensbedrohliche Blutungen. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "يصل مسعف إلى شخص سقط في موقف السيارات. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الإسعافات الأولية يقدمها الطبيب فقط.",
+        "حالة الصدمة غير خطرة.",
+        "يجوز أن تكون الضمادات غير معقمة.",
+        "يفحص تقييم الطوارئ الوعي والتنفس والنزيف المهدد للحياة."
+      ],
+      "explanation": "الصحيح: يفحص تقييم الطوارئ الوعي والتنفس والنزيف المهدد للحياة. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R11-0161",
+    "section": "r11",
+    "topic": "Erbrechen bewusstlos",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein bewusstloser Patient erbricht in Rückenlage. Welche Antwort ist zutreffend?",
+      "options": [
+        "Bei Verdacht auf Wirbelsäulenverletzung darf der Verletzte bewegt werden.",
+        "Die Unfallstelle muss nicht abgesichert werden.",
+        "Bei Erbrechen in Bewusstlosigkeit wird der Kopf zur Seite gedreht oder die Seitenlage hergestellt.",
+        "Die 112 ist nur für Feuerwehr zuständig."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Bei Erbrechen in Bewusstlosigkeit wird der Kopf zur Seite gedreht oder die Seitenlage hergestellt. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "مريض فاقد الوعي يتقيأ وهو مستلقٍ على ظهره. أي إجابة هي الصحيحة؟",
+      "options": [
+        "عند الاشتباه في إصابة العمود الفقري يجوز تحريك المصاب.",
+        "لا يلزم تأمين مكان الحادث.",
+        "عند التقيؤ أثناء فقدان الوعي يُدار الرأس جانباً أو تُتخذ وضعية الإفاقة الجانبية.",
+        "الرقم 112 مخصص للإطفاء فقط."
+      ],
+      "explanation": "الصحيح: عند التقيؤ أثناء فقدان الوعي يُدار الرأس جانباً أو تُتخذ وضعية الإفاقة الجانبية. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R11-0162",
+    "section": "r11",
+    "topic": "Notfallcheck",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Helfer kommt zu einer gestürzten Person auf dem Parkplatz. Fall 2: Ein bewusstloser Patient erbricht in Rückenlage. Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Ein Bewusstloser muss sofort aufgerichtet werden.",
+        "Der Notfallcheck prüft Bewusstsein, Atmung und lebensbedrohliche Blutungen.",
+        "Bei Atemstillstand ist Zuwarten richtig.",
+        "Bei Erbrechen in Bewusstlosigkeit wird der Kopf zur Seite gedreht oder die Seitenlage hergestellt."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Der Notfallcheck prüft Bewusstsein, Atmung und lebensbedrohliche Blutungen. Und: Bei Erbrechen in Bewusstlosigkeit wird der Kopf zur Seite gedreht oder die Seitenlage hergestellt. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "الحالة 1: يصل مسعف إلى شخص سقط في موقف السيارات. الحالة 2: مريض فاقد الوعي يتقيأ وهو مستلقٍ على ظهره. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "يجب إجلاس فاقد الوعي فوراً.",
+        "يفحص تقييم الطوارئ الوعي والتنفس والنزيف المهدد للحياة.",
+        "عند توقف التنفس الانتظار هو الصواب.",
+        "عند التقيؤ أثناء فقدان الوعي يُدار الرأس جانباً أو تُتخذ وضعية الإفاقة الجانبية."
+      ],
+      "explanation": "الصحيح عبارتان: يفحص تقييم الطوارئ الوعي والتنفس والنزيف المهدد للحياة. وأيضاً: عند التقيؤ أثناء فقدان الوعي يُدار الرأس جانباً أو تُتخذ وضعية الإفاقة الجانبية. الأساس القانوني: Erste-Hilfe-Leitlinien.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R11-0163",
+    "section": "r11",
+    "topic": "Kühlpack",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Besucher hat sich den Knöchel verstaucht. Welche Feststellung ist korrekt?",
+      "options": [
+        "Ein Kühlpack wird nicht direkt auf die Haut gelegt, sondern mit Tuch umwickelt.",
+        "Wunden dürfen mit den Fingern gereinigt werden.",
+        "Der Notruf darf erst nach Rücksprache mit dem Vorgesetzten erfolgen.",
+        "Ein Verletzter darf ohne Atemkontrolle bewegt werden."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Ein Kühlpack wird nicht direkt auf die Haut gelegt, sondern mit Tuch umwickelt. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "التوت قدم زائر. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "لا يوضع الكمادة الباردة مباشرة على الجلد بل تُلف بقطعة قماش.",
+        "يجوز تنظيف الجروح بالأصابع.",
+        "لا يجوز نداء الطوارئ إلا بعد استشارة المسؤول.",
+        "يجوز تحريك المصاب دون فحص التنفس."
+      ],
+      "explanation": "الصحيح: لا يوضع الكمادة الباردة مباشرة على الجلد بل تُلف بقطعة قماش. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R11-0164",
+    "section": "r11",
+    "topic": "Rettungsdienst einweisen",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Der Rettungswagen erreicht das große Werksgelände. Welche Aussage trifft zu?",
+      "options": [
+        "Kaltes Wasser ist bei Verbrennungen das beste Mittel.",
+        "Ein Unfall muss nicht dokumentiert werden.",
+        "Die Rettung darf zugunsten der Fotodokumentation verzögert werden.",
+        "Ein Einweiser lotst den Rettungsdienst schnell und sicher zur Einsatzstelle."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Ein Einweiser lotst den Rettungsdienst schnell und sicher zur Einsatzstelle. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "تصل سيارة الإسعاف إلى موقع مصنع كبير. ما الحكم الصحيح؟",
+      "options": [
+        "الماء البارد أفضل علاج للحروق.",
+        "لا يلزم توثيق الحادث.",
+        "يجوز تأخير الإنقاذ من أجل توثيق الصور.",
+        "يقوم شخص بالتوجيه بإرشاد الإسعاف بسرعة وأمان إلى مكان الحادث."
+      ],
+      "explanation": "الصحيح: يقوم شخص بالتوجيه بإرشاد الإسعاف بسرعة وأمان إلى مكان الحادث. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R11-0165",
+    "section": "r11",
+    "topic": "Kühlpack",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Besucher hat sich den Knöchel verstaucht. Fall 2: Der Rettungswagen erreicht das große Werksgelände. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Ein Einweiser lotst den Rettungsdienst schnell und sicher zur Einsatzstelle.",
+        "Ein Betroffener darf zum Trinken gezwungen werden.",
+        "Ein Kühlpack wird nicht direkt auf die Haut gelegt, sondern mit Tuch umwickelt.",
+        "Die stabile Seitenlage ist bei Atmung nicht nötig."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Ein Kühlpack wird nicht direkt auf die Haut gelegt, sondern mit Tuch umwickelt. Und: Ein Einweiser lotst den Rettungsdienst schnell und sicher zur Einsatzstelle. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "الحالة 1: التوت قدم زائر. الحالة 2: تصل سيارة الإسعاف إلى موقع مصنع كبير. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "يقوم شخص بالتوجيه بإرشاد الإسعاف بسرعة وأمان إلى مكان الحادث.",
+        "يجوز إجبار المصاب على الشرب.",
+        "لا يوضع الكمادة الباردة مباشرة على الجلد بل تُلف بقطعة قماش.",
+        "وضعية الاستلقاء الجانبي غير لازمة عند وجود تنفس."
+      ],
+      "explanation": "الصحيح عبارتان: لا يوضع الكمادة الباردة مباشرة على الجلد بل تُلف بقطعة قماش. وأيضاً: يقوم شخص بالتوجيه بإرشاد الإسعاف بسرعة وأمان إلى مكان الحادث. الأساس القانوني: Erste-Hilfe-Leitlinien.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R11-0166",
+    "section": "r11",
+    "topic": "Schwangere Notfall",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Eine schwangere Besucherin klagt über starke Schmerzen und Schwindel. Was gilt in dieser Situation?",
+      "options": [
+        "Erste Hilfe leistet nur der Arzt.",
+        "Bei Notfällen in der Schwangerschaft wird sofort der Rettungsdienst gerufen und die Person ruhig gelagert.",
+        "Ein Schockzustand ist ungefährlich.",
+        "Verbände dürfen nicht keimfrei sein."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Bei Notfällen in der Schwangerschaft wird sofort der Rettungsdienst gerufen und die Person ruhig gelagert. Rechtsgrundlage: Erste-Hilfe-Leitlinien.",
+      "ref": "Erste-Hilfe-Leitlinien"
+    },
+    "ar": {
+      "q": "تزور سيدة حامل وتشكو من آلام شديدة ودوار. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الإسعافات الأولية يقدمها الطبيب فقط.",
+        "في طوارئ الحمل يُطلب الإسعاف فوراً وتُوضع المصابة بوضعية هادئة.",
+        "حالة الصدمة غير خطرة.",
+        "يجوز أن تكون الضمادات غير معقمة."
+      ],
+      "explanation": "الصحيح: في طوارئ الحمل يُطلب الإسعاف فوراً وتُوضع المصابة بوضعية هادئة. الأساس القانوني: Erste-Hilfe-Leitlinien. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
   }
 ]

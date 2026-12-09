@@ -107,3 +107,118 @@ Ein Ersthelfer hat Angst vor Fehlern. :: يخاف مسعف من الأخطاء. 
 Der Rettungsdienst trifft ein. :: تصل خدمة الإنقاذ. :: Der Ersthelfer übergibt die Informationen und bleibt für Rückfragen verfügbar. :: يسلّم المسعف المعلومات ويبقى متاحاً للاستفسارات.
 @Dokumentation und Nachsorge|2|Erste-Hilfe-Leitlinien
 Ein Ersthelfer ist selbst verletzt. :: المسعف نفسه مصاب. :: Eigenschutz geht vor; die Rettungskette kann auch durch andere Personen unterstützt werden. :: حماية النفس أولاً ويمكن أن تساعد سلسلة الإنقاذ أشخاصاً آخرين.
+
+@Bewusstseinskontrolle|1|Erste-Hilfe-Leitlinien
+Ein Mitarbeiter liegt reglos nach einem Stolpersturz im Lager. :: موظف ملقى بلا حركة بعد سقوط في المستودع. :: Bewusstsein wird durch lautes Ansprechen und vorsichtiges Rütteln an den Schultern geprüft. :: يتم فحص الوعي بالنداء بصوت عال وهز الكتفين بحذر.
+@Atemkontrolle|1|Erste-Hilfe-Leitlinien
+Eine Person reagiert nicht auf Ansprache im Eingangsbereich. :: شخص لا يستجيب للنداء في منطقة المدخل. :: Bei Bewusstlosigkeit wird die Atmung maximal zehn Sekunden durch Sehen, Hören und Fühlen geprüft. :: عند فقدان الوعي يُفحص التنفس لمدة أقصاها عشر ثوان بالرؤية والسماع والإحساس.
+@Stabile Seitenlage|1|Erste-Hilfe-Leitlinien
+Ein bewusstloser Gast atmet normal, hat aber erbrochen. :: ضيف فاقد للوعي يتنفس بشكل طبيعي لكنه تقيأ. :: Die stabile Seitenlage hält die Atemwege frei und verhindert das Einatmen von Erbrochenem. :: وضعية الإفاقة الجانبية تبقي مجرى التنفس مفتوحاً وتمنع استنشاق القيء.
+@Notruf 112|1|Notruf-System
+Nach einem schweren Unfall soll ein Kollege Hilfe holen. :: بعد حادث خطير يجب على زميل طلب المساعدة. :: Der Notruf 112 nennt Ort, Ereignis, Zahl der Betroffenen, Verletzungen und wartet auf Rückfragen. :: بلاغ الطوارئ 112 يذكر المكان والحدث وعدد المصابين والإصابات وينتظر الأسئلة.
+@Herzdruckmassage|2|Erste-Hilfe-Leitlinien
+Ein Besucher ist bewusstlos und atmet nicht normal. :: زائر فاقد الوعي ولا يتنفس بشكل طبيعي. :: Die Herzdruckmassage erfolgt in der Mitte des Brustkorbs mit 100 bis 120 Druckstößen pro Minute. :: يتم الضغط على الصدر في منتصف عظمة القص بمعدل 100 إلى 120 ضغطة في الدقيقة.
+@Defibrillator AED|2|MedProdG
+Im Foyer hängt ein automatisierter externer Defibrillator. :: يوجد جهاز مزيل رجفان خارجي آلي في الردهة. :: Ein AED gibt Sprachansagen und darf von Ersthelfern genutzt werden, sobald er verfügbar ist. :: جهاز AED يعطي تعليمات صوتية ويجوز لمسعف أول استخدامه فور توفره.
+@Starke Blutung|2|Erste-Hilfe-Leitlinien
+Ein Handwerker hat eine stark blutende Schnittwunde am Unterarm. :: عامل لديه جرح قطع ينزف بشدة في الساعد. :: Starke Blutungen werden zuerst durch direkten Druck mit sauberem Material gestoppt. :: يتم إيقاف النزيف الشديد أولاً بالضغط المباشر بمواد نظيفة.
+@Druckverband|2|Erste-Hilfe-Leitlinien
+Nach einem Glasbruch blutet eine Wunde trotz Druck weiter. :: بعد كسر زجاج يستمر الجرح بالنزيف رغم الضغط. :: Ein Druckverband mit Auflage, Druckkörper und Befestigung hilft, eine starke Blutung zu kontrollieren. :: الضماد الضاغط بوسادة وجسم ضغط وتثبيت يساعد على التحكم بالنزيف الشديد.
+@Schocklage|2|Erste-Hilfe-Leitlinien
+Eine verletzte Person ist blass, kalt und unruhig. :: شخص مصاب شاحب وبارد ومضطرب. :: Bei Schockzeichen wird die Person flach gelagert und warm gehalten, sofern keine andere Lagerung nötig ist. :: عند علامات الصدمة يُمدد الشخص بشكل مسطح ويُحفظ دافئاً ما لم تكن هناك حاجة لوضعية أخرى.
+@Verbrennung|1|Erste-Hilfe-Leitlinien
+Ein Mitarbeiter verbrennt sich die Hand an heißem Dampf. :: موظف يحرق يده ببخار ساخن. :: Kleine Verbrennungen werden sofort mit handwarmem Wasser gekühlt, nicht mit Eis oder Hausmitteln. :: تُبرَّد الحروق الصغيرة فوراً بماء فاتر وليس بالثلج أو وصفات منزلية.
+@Verätzung|2|Erste-Hilfe-Leitlinien
+Reinigungsmittel spritzt einem Kollegen ins Auge. :: تناثر منظف في عين زميل. :: Bei Verätzungen im Auge wird sofort mit viel Wasser gespült und der Notruf organisiert. :: عند الحروق الكيميائية في العين يُغسل العين فوراً بكمية كبيرة من الماء ويُطلب الإسعاف.
+@Nasenbluten|1|Erste-Hilfe-Leitlinien
+Ein Besucher hat starkes Nasenbluten nach einem Stoß. :: زائر يعاني نزيف أنف شديد بعد اصطدام. :: Bei Nasenbluten sitzt die Person nach vorn gebeugt und drückt die Nasenflügel zusammen. :: عند نزيف الأنف يجلس الشخص منحنياً للأمام ويضغط جانبي الأنف.
+@Krampfanfall|2|Erste-Hilfe-Leitlinien
+Eine Person krampft plötzlich auf dem Boden. :: شخص يتشنج فجأة على الأرض. :: Während eines Krampfanfalls schützt man vor Verletzungen und hält keine Gegenstände in den Mund. :: أثناء نوبة التشنج تُحمى الشخص من الإصابات ولا توضع أي أدوات في الفم.
+@Schlaganfall|2|Erste-Hilfe-Leitlinien
+Ein Gast kann plötzlich einen Arm nicht heben und spricht undeutlich. :: ضيف لا يستطيع فجأة رفع ذراعه ويتكلم بشكل غير واضح. :: Bei Schlaganfallzeichen zählt jede Minute und der Notruf 112 muss sofort erfolgen. :: عند علامات السكتة الدماغية كل دقيقة مهمة ويجب الاتصال فوراً بالطوارئ 112.
+@Herzinfarkt|2|Erste-Hilfe-Leitlinien
+Ein Mitarbeiter klagt über starken Druck in der Brust und Atemnot. :: موظف يشتكي من ضغط شديد في الصدر وضيق تنفس. :: Bei Verdacht auf Herzinfarkt wird die Person ruhig gelagert, beengende Kleidung geöffnet und der Notruf gewählt. :: عند الاشتباه بنوبة قلبية يُوضع الشخص بوضعية مريحة وتُفتح الملابس الضيقة ويُطلب الإسعاف.
+@Unterkühlung|2|Erste-Hilfe-Leitlinien
+Eine Person liegt bei Kälte lange im Außenbereich. :: شخص ملقى في منطقة خارجية باردة لفترة طويلة. :: Unterkühlte Personen werden schonend warm gehalten und schnelle Bewegungen werden vermieden. :: يُدفأ المصابون بانخفاض حرارة الجسم بلطف ويُتجنب تحريكهم بسرعة.
+@Hitzschlag|2|Erste-Hilfe-Leitlinien
+Bei einer Sommerveranstaltung kollabiert ein Besucher in der Sonne. :: ينهار زائر تحت الشمس في فعالية صيفية. :: Bei Hitzschlag wird die Person in den Schatten gebracht, gekühlt und sofort medizinisch versorgt. :: عند ضربة الشمس يُنقل الشخص إلى الظل ويُبرَّد ويُقدَّم له علاج طبي فوراً.
+@Knochenbruch|2|Erste-Hilfe-Leitlinien
+Nach einem Sturz liegt der Arm eines Kollegen unnatürlich verdreht. :: بعد سقوط تبدو ذراع زميل ملتوية بشكل غير طبيعي. :: Bei Verdacht auf Knochenbruch wird die betroffene Stelle ruhiggestellt und nicht eingerenkt. :: عند الاشتباه بكسر عظم تُثبَّت المنطقة المصابة ولا يُعاد تحريكها لمكانها.
+@Verschlucken|1|Erste-Hilfe-Leitlinien
+Ein Besucher verschluckt sich und kann nicht mehr sprechen. :: زائر يشرَق ولا يستطيع الكلام. :: Bei schwerer Verstopfung der Atemwege werden bis zu fünf Schläge zwischen die Schulterblätter gegeben. :: عند انسداد مجرى التنفس الشديد تُعطى حتى خمس ضربات بين لوحي الكتف.
+@Vergiftung|2|Erste-Hilfe-Leitlinien
+Ein Kind findet im Technikraum eine offene Chemikalienflasche. :: يجد طفل زجاجة مواد كيميائية مفتوحة في غرفة التقنية. :: Bei Vergiftungen zählt die Sicherstellung des Stoffes und der sofortige Notruf oder Giftnotruf. :: عند التسمم يكون تأمين المادة والاتصال فوراً بالطوارئ أو مركز السموم أمراً مهماً.
+@Wundversorgung|1|Erste-Hilfe-Leitlinien
+Eine kleine Schnittwunde blutet leicht nach einer Kontrolle. :: جرح قطع صغير ينزف قليلاً بعد عملية تفتيش. :: Kleine Wunden werden sauber abgedeckt, wobei Einmalhandschuhe den Eigenschutz verbessern. :: تُغطى الجروح الصغيرة بشكل نظيف وتساعد القفازات ذات الاستخدام الواحد على حماية المسعف.
+@Eigenschutz|1|DGUV Vorschrift 1
+Vor der Ersten Hilfe betritt ein Wachmann einen Unfallort mit Glassplittern. :: قبل الإسعاف يدخل حارس موقع حادث به شظايا زجاج. :: Eigenschutz hat Vorrang, deshalb werden Gefahrenstelle gesichert und Handschuhe getragen. :: سلامة المسعف لها الأولوية لذلك تُؤمَّن منطقة الخطر وتُرتدى القفازات.
+@Dokumentation Erste Hilfe|2|DGUV Vorschrift 1
+Nach einer Versorgung im Betrieb fragt die Leitung nach dem Vorfall. :: بعد إسعاف داخل المنشأة تسأل الإدارة عن الحادث. :: Erste-Hilfe-Leistungen werden im Verbandbuch oder Meldeformular dokumentiert. :: تُوثَّق إجراءات الإسعاف الأولي في دفتر الإسعافات أو نموذج البلاغ.
+@Helmabnahme|3|Erste-Hilfe-Leitlinien
+Ein Motorradfahrer liegt bewusstlos nach einem Unfall am Tor. :: سائق دراجة نارية ملقى فاقد الوعي بعد حادث عند البوابة. :: Die Helmabnahme erfolgt nur zu zweit, wenn die Atemwege nicht frei sind oder keine Atmung vorliegt. :: تُنزع الخوذة فقط من قبل شخصين إذا لم يكن مجرى التنفس مفتوحاً أو لم يكن هناك تنفس.
+@Wiederbelebung Kind|3|Erste-Hilfe-Leitlinien
+Ein Kind wird bewusstlos im Schwimmbadbereich gefunden. :: يُعثر على طفل فاقد الوعي في منطقة المسبح. :: Bei Kindern beginnt die Reanimation nach den bekannten Regeln mit besonderer Aufmerksamkeit auf Beatmung. :: عند الأطفال يبدأ الإنعاش وفق القواعد المعروفة مع اهتمام خاص بالتهوية.
+@Psychische Betreuung|2|Erste-Hilfe-Leitlinien
+Eine Zeugin zittert nach einem Überfall stark. :: ترتجف شاهدة بشدة بعد عملية سطو. :: Psychische Erste Hilfe bedeutet ruhige Betreuung, Schutz vor Reizen und klare Informationen. :: الإسعاف النفسي الأولي يعني رعاية هادئة وحماية من المؤثرات ومعلومات واضحة.
+@Rettungsgriff|2|Erste-Hilfe-Leitlinien
+Eine Person muss aus einem Gefahrenbereich gezogen werden. :: يجب سحب شخص من منطقة خطر. :: Beim Rettungsgriff wird die eigene Sicherheit beachtet und die Person möglichst schonend bewegt. :: عند مسكة الإنقاذ تُراعى سلامة المنقذ ويُحرَّك الشخص بأقل ضرر ممكن.
+@Erste-Hilfe-Material|1|DGUV Vorschrift 1
+Bei einer Schichtkontrolle fehlt Verbandmaterial im Kasten. :: أثناء تفتيش المناوبة ينقص مواد تضميد من الصندوق. :: Verbandkästen müssen vollständig und gut erreichbar sein. :: يجب أن تكون صناديق الإسعاف مكتملة ويسهل الوصول إليها.
+@Meldekette|2|DGUV Vorschrift 1
+Nach einem Arbeitsunfall wissen Kollegen nicht, wen sie informieren sollen. :: بعد حادث عمل لا يعرف الزملاء من يجب إبلاغه. :: Eine klare Meldekette legt fest, wer intern und extern bei Notfällen informiert wird. :: تحدد سلسلة الإبلاغ الواضحة من يُبلَّغ داخلياً وخارجياً عند الطوارئ.
+@Patientenbeobachtung|2|Erste-Hilfe-Leitlinien
+Ein Verletzter ist ansprechbar, wirkt aber zunehmend müde. :: مصاب يستجيب للكلام لكنه يبدو أكثر نعاساً تدريجياً. :: Bis zum Eintreffen des Rettungsdienstes werden Bewusstsein, Atmung und Zustand regelmäßig kontrolliert. :: حتى وصول الإسعاف تُراقب حالة الوعي والتنفس والوضع بانتظام.
+@Lagerung Atemnot|2|Erste-Hilfe-Leitlinien
+Eine Person sitzt nach dem Treppensteigen und bekommt kaum Luft. :: شخص يجلس بعد صعود الدرج ولا يستطيع التنفس جيداً. :: Bei Atemnot hilft eine aufrechte Lagerung mit abgestützten Armen, sofern die Person bei Bewusstsein ist. :: عند ضيق التنفس يساعد وضع الجلوس المستقيم مع إسناد الذراعين إذا كان الشخص واعياً.
+@Stumpfe Verletzung|2|Erste-Hilfe-Leitlinien
+Nach einem Schlag schwillt das Knie stark an. :: بعد ضربة تتورم الركبة بشدة. :: Bei stumpfen Verletzungen helfen Kühlen, Schonung und Beobachtung auf zunehmende Schmerzen. :: عند الإصابات الرضية يساعد التبريد والراحة ومراقبة زيادة الألم.
+@Fremdkörper Wunde|2|Erste-Hilfe-Leitlinien
+Ein Nagel steckt tief in der Hand eines Mitarbeiters. :: مسمار مغروز بعمق في يد موظف. :: Große Fremdkörper werden nicht entfernt, sondern stabilisiert und medizinisch versorgt. :: لا تُزال الأجسام الغريبة الكبيرة بل تُثبَّت وتُعالَج طبياً.
+@Augenverletzung|2|Erste-Hilfe-Leitlinien
+Bei Schleifarbeiten gerät ein Splitter in die Nähe des Auges. :: أثناء أعمال طحن تصل شظية قرب العين. :: Augenverletzungen werden locker abgedeckt und beide Augen möglichst ruhig gehalten. :: تُغطى إصابات العين بشكل خفيف ويُفضَّل الحفاظ على هدوء العينين.
+@Diabetes Notfall|3|Erste-Hilfe-Leitlinien
+Ein Wachmann wirkt verwirrt, schwitzt und zittert. :: يبدو حارس مرتبكاً ويتعرق ويرتجف. :: Bei Verdacht auf Unterzuckerung darf eine ansprechbare Person Zucker oder ein süßes Getränk erhalten. :: عند الاشتباه بنقص السكر يجوز إعطاء شخص واعٍ سكراً أو مشروباً حلواً.
+@Asthmaanfall|2|Erste-Hilfe-Leitlinien
+Ein Besucher ringt pfeifend nach Luft. :: زائر يلهث مع صفير عند التنفس. :: Bei Atemnot durch Asthma hilft Ruhe, aufrechte Position und die eigene Notfallmedikation des Betroffenen. :: عند ضيق التنفس بسبب الربو تساعد الراحة والوضعية المستقيمة ودواء الطوارئ الخاص بالمصاب.
+@Epilepsie Nachsorge|2|Erste-Hilfe-Leitlinien
+Nach einem Krampfanfall ist die Person erschöpft und desorientiert. :: بعد نوبة تشنج يكون الشخص مرهقاً ومشوشاً. :: Nach dem Anfall bleibt man bei der Person, kontrolliert die Atmung und bietet Schutz vor Blicken. :: بعد النوبة يبقى المسعف مع الشخص ويراقب التنفس ويوفر له الحماية من الفضول.
+@Sonnenstich|2|Erste-Hilfe-Leitlinien
+Ein Ordner arbeitet lange ohne Kopfbedeckung in der Sonne. :: يعمل منظم لفترة طويلة تحت الشمس دون غطاء رأس. :: Bei Sonnenstich wird der Kopf gekühlt und die Person aus der Sonne gebracht. :: عند إصابة الرأس بالشمس يُبرَّد الرأس ويُنقل الشخص بعيداً عن الشمس.
+@Stromunfall|3|DGUV Vorschrift 1
+Ein Kollege berührt ein defektes Kabel und verkrampft. :: يلمس زميل كابلاً معطوباً ويتشنج. :: Bei Stromunfällen wird zuerst die Stromquelle abgeschaltet, bevor Hilfe geleistet wird. :: في حوادث الكهرباء تُفصل مصدر التيار أولاً قبل تقديم المساعدة.
+@Erfrierung|2|Erste-Hilfe-Leitlinien
+Im Winter sind Finger eines Besuchers weiß und gefühllos. :: في الشتاء تصبح أصابع زائر بيضاء وعديمة الإحساس. :: Erfrierungen werden langsam und schonend erwärmt, Reiben ist zu vermeiden. :: تُدفأ قضمة الصقيع ببطء ولطف ويجب تجنب الفرك.
+@Panikattacke|2|Erste-Hilfe-Leitlinien
+Eine Person hyperventiliert nach einem Streit am Empfang. :: شخص يفرط في التنفس بعد شجار عند الاستقبال. :: Bei Panik hilft ruhiges Ansprechen, langsames Atmen und eine reizarme Umgebung. :: عند نوبة الهلع يساعد الكلام الهادئ والتنفس البطيء وبيئة قليلة المثيرات.
+@Verletztenbefragung|1|Erste-Hilfe-Leitlinien
+Der Verletzte ist wach, kann aber nur kurz antworten. :: المصاب واعٍ لكنه يستطيع الإجابة لفترة قصيرة فقط. :: Die Befragung soll knapp sein und nach Schmerzen, Allergien und Medikamenten fragen. :: يجب أن يكون السؤال موجزاً ويسأل عن الألم والحساسية والأدوية.
+@Schädelverletzung|3|Erste-Hilfe-Leitlinien
+Nach einem Sturz klagt ein Gast über Übelkeit und Kopfschmerz. :: بعد سقوط يشتكي ضيف من غثيان وصداع. :: Bei Kopfverletzung mit Warnzeichen muss medizinische Hilfe veranlasst werden. :: عند إصابة الرأس مع علامات تحذيرية يجب طلب المساعدة الطبية.
+@Tierbiss|2|Erste-Hilfe-Leitlinien
+Ein Wachhund beißt einen Eindringling in den Arm. :: كلب حراسة يعض متسللاً في ذراعه. :: Bisswunden werden gereinigt, abgedeckt und ärztlich beurteilt wegen Infektionsgefahr. :: تُنظف عضات الحيوانات وتُغطى وتُفحص طبياً بسبب خطر العدوى.
+@Vergiftete Atmosphäre|3|DGUV Vorschrift 1
+Im Keller riecht es stark nach Gas. :: توجد رائحة غاز قوية في القبو. :: Bei Gasgeruch darf der Raum nur ohne Eigengefährdung betreten und muss gelüftet und gemeldet werden. :: عند وجود رائحة غاز لا يجوز دخول المكان إلا دون تعريض النفس للخطر ويجب التهوية والإبلاغ.
+@Ersthelfer Auffrischen|1|DGUV Vorschrift 1
+Ein Sicherheitsmitarbeiter hat lange keinen Erste-Hilfe-Kurs besucht. :: موظف أمن لم يحضر دورة إسعافات أولية منذ مدة طويلة. :: Erste-Hilfe-Kenntnisse sollen regelmäßig aufgefrischt werden, damit im Notfall sicher gehandelt wird. :: يجب تحديث معرفة الإسعافات الأولية بانتظام للتصرف بأمان في الطوارئ.
+@Mehrere Verletzte|3|Erste-Hilfe-Leitlinien
+Bei einer Veranstaltung werden mehrere Personen verletzt. :: يُصاب عدة أشخاص في فعالية. :: Bei mehreren Verletzten wird zuerst ein Überblick gewonnen und die Hilfe nach Dringlichkeit priorisiert. :: عند وجود عدة مصابين يتم أولاً أخذ نظرة عامة ثم ترتيب المساعدة حسب الأولوية.
+@Bewusstlosigkeit Atmung vorhanden|1|Erste-Hilfe-Leitlinien
+Eine Person reagiert nicht, aber der Brustkorb hebt sich sichtbar. :: شخص لا يستجيب لكن صدره يرتفع بشكل واضح. :: Wenn eine bewusstlose Person normal atmet, ist die stabile Seitenlage die richtige Maßnahme. :: إذا كان الشخص فاقد الوعي ويتنفس بشكل طبيعي فالوضعية الجانبية المستقرة هي الإجراء الصحيح.
+@Blutung am Kopf|2|Erste-Hilfe-Leitlinien
+Nach einem Schlag blutet eine Kopfplatzwunde stark. :: بعد ضربة ينزف جرح في الرأس بشدة. :: Kopfplatzwunden können stark bluten und werden mit sauberem Druckverband versorgt. :: يمكن أن تنزف جروح الرأس بشدة وتُعالج بضماد ضاغط نظيف.
+@Rauchgas|3|Erste-Hilfe-Leitlinien
+Eine Person wurde aus einem verrauchten Raum gerettet. :: تم إنقاذ شخص من غرفة مليئة بالدخان. :: Nach Rauchgasexposition muss auch bei scheinbarer Besserung medizinische Kontrolle erfolgen. :: بعد استنشاق دخان يجب إجراء فحص طبي حتى لو بدا التحسن ظاهرياً.
+@Verletzung dokumentieren Zeitpunkt|2|DGUV Vorschrift 1
+Ein Kollege meldet einen kleinen Unfall erst Stunden später. :: يبلغ زميل عن حادث بسيط بعد ساعات. :: Unfälle sollen möglichst zeitnah dokumentiert werden, damit Angaben genau bleiben. :: يجب توثيق الحوادث في أقرب وقت ممكن حتى تبقى المعلومات دقيقة.
+@Handschuhe wechseln|1|DGUV Vorschrift 1
+Nach der Versorgung einer blutenden Wunde will der Helfer den nächsten Einsatz machen. :: بعد علاج جرح نازف يريد المسعف القيام بالمهمة التالية. :: Kontaminierte Einmalhandschuhe werden gewechselt und die Hände gereinigt. :: تُستبدل القفازات الملوثة ذات الاستخدام الواحد وتُنظف اليدان.
+@Notfallcheck|1|Erste-Hilfe-Leitlinien
+Ein Helfer kommt zu einer gestürzten Person auf dem Parkplatz. :: يصل مسعف إلى شخص سقط في موقف السيارات. :: Der Notfallcheck prüft Bewusstsein, Atmung und lebensbedrohliche Blutungen. :: يفحص تقييم الطوارئ الوعي والتنفس والنزيف المهدد للحياة.
+@Erbrechen bewusstlos|2|Erste-Hilfe-Leitlinien
+Ein bewusstloser Patient erbricht in Rückenlage. :: مريض فاقد الوعي يتقيأ وهو مستلقٍ على ظهره. :: Bei Erbrechen in Bewusstlosigkeit wird der Kopf zur Seite gedreht oder die Seitenlage hergestellt. :: عند التقيؤ أثناء فقدان الوعي يُدار الرأس جانباً أو تُتخذ وضعية الإفاقة الجانبية.
+@Kühlpack|1|Erste-Hilfe-Leitlinien
+Ein Besucher hat sich den Knöchel verstaucht. :: التوت قدم زائر. :: Ein Kühlpack wird nicht direkt auf die Haut gelegt, sondern mit Tuch umwickelt. :: لا يوضع الكمادة الباردة مباشرة على الجلد بل تُلف بقطعة قماش.
+@Rettungsdienst einweisen|2|Erste-Hilfe-Leitlinien
+Der Rettungswagen erreicht das große Werksgelände. :: تصل سيارة الإسعاف إلى موقع مصنع كبير. :: Ein Einweiser lotst den Rettungsdienst schnell und sicher zur Einsatzstelle. :: يقوم شخص بالتوجيه بإرشاد الإسعاف بسرعة وأمان إلى مكان الحادث.
+@Schwangere Notfall|3|Erste-Hilfe-Leitlinien
+Eine schwangere Besucherin klagt über starke Schmerzen und Schwindel. :: تزور سيدة حامل وتشكو من آلام شديدة ودوار. :: Bei Notfällen in der Schwangerschaft wird sofort der Rettungsdienst gerufen und die Person ruhig gelagert. :: في طوارئ الحمل يُطلب الإسعاف فوراً وتُوضع المصابة بوضعية هادئة.

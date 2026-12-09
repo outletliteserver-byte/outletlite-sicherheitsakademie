@@ -121,3 +121,115 @@ Ein Alarm löst nachts aus. :: ينطلق إنذار ليلاً. :: Die Alarmket
 Ein Betreiber fragt nach dem Schutzbedarf. :: يسأل مشغّل عن حاجة الحماية. :: Der Schutzbedarf ergibt sich aus dem Wert der Güter und dem Gefährdungspotenzial. :: تُستمد حاجة الحماية من قيمة الأصول وإمكانية الخطر.
 @Sicherheitskonzept|3|BGB
 Ein Sicherheitsdienst soll Objekte nachts bestreifen. :: يجب على خدمة أمن تفتيش منشآت ليلاً. :: Die Streifenfrequenz richtet sich nach dem Sicherheitskonzept und dem Schutzbedarf. :: تتحدد وتيرة الجولات وفق الخطة الأمنية وحاجة الحماية.
+@Mechanische Sicherungen|1|DIN EN 1627
+Die Nebeneingangstür eines Lagers besteht nur aus einer dünnen Holzplatte mit einfachem Schloss. :: باب المدخل الجانبي لمستودع مصنوع فقط من لوح خشبي رقيق بقفل بسيط. :: Eine Tür ohne geprüfte Widerstandsklasse bietet nur geringen Schutz gegen Aufhebeln. :: باب دون فئة مقاومة معتمدة يوفر حماية ضعيفة ضد الخلع.
+@Mechanische Sicherungen|2|DIN EN 1627
+Ein Juwelier wählt für die Auslage eine Scheibe, die dem Angriff mit einem Hammer standhält. :: صائغ يختار لواجهة العرض زجاجاً يصمد أمام الهجوم بمطرقة. :: Für höhere Widerstandsklassen sind geprüfte Sicherheitsgläser einzusetzen. :: للفئات الأعلى من المقاومة يجب استخدام زجاج أمني معتمد.
+@Mechanische Sicherungen|2|DIN EN 1627
+Im Erdgeschoss eines Einfamilienhauses bleiben zwei Fenster trotz Abwesenheit gekippt. :: في الطابق الأرضي لمنزل مستقل تبقى نافذتان مفتوحتين جزئياً رغم غياب السكان. :: Gekippte Fenster sind zu schließen, weil sie sonst den Einbruch erleichtern. :: يجب إغلاق النوافذ المفتوحة جزئياً وإلا سهّلت الاقتحام.
+@Mechanische Sicherungen|2|DIN EN 1627
+Ein Ladenbesitzer lässt den Rollladen durch eine stabile Sperre gegen Hochschieben sichern. :: صاحب متجر يؤمّن الستارة المعدنية بقفل متين يمنع رفعها. :: Zusätzliche Verriegelungen erhöhen den Zeitaufwand für den Täter deutlich. :: الأقفال الإضافية تزيد بوضوح الوقت الذي يحتاجه الجاني.
+@Mechanische Sicherungen|3|DIN EN 1627
+Für ein Museum mit wertvollen Exponaten wird ein durchgängiges Sicherungskonzept verlangt. :: لمتحف بمعروضات ثمينة يُطلب مفهوم أمني متكامل. :: Bauteile, Melder und Aufschaltung müssen aufeinander abgestimmt geplant werden. :: يجب تخطيط عناصر البناء والكواشف والربط بشكل متناسق.
+@Mechanische Sicherungen|1|DIN EN 1627
+Ein Fenster im Keller lässt sich von außen mit einem Schraubendreher aufhebeln. :: نافذة في القبو يمكن فتحها من الخارج بمفك براغي. :: Schwache Verschlüsse an erreichbaren Fenstern sind durch geprüfte Beschläge zu ersetzen. :: يجب استبدال الأقفال الضعيفة في النوافذ التي يمكن الوصول إليها بتجهيزات معتمدة.
+@Schließanlagen und Schlüssel|1|BGB
+Ein Mitarbeiter erhält einen Schlüssel, der nur den Sozialraum öffnen soll. :: موظف يتلقى مفتاحاً يجب أن يفتح غرفة الاستراحة فقط. :: Der Schlüssel darf nur die Bereiche öffnen, für die eine Berechtigung besteht. :: يجب ألا يفتح المفتاح إلا المناطق التي توجد لها صلاحية.
+@Schließanlagen und Schlüssel|2|BGB
+Nach dem Ausscheiden eines Mitarbeiters bleibt dessen Schlüssel im Umlauf. :: بعد ترك موظف يبقى مفتاحه متداولاً. :: Beim Ausscheiden sind Schlüssel einzuziehen und die Schließanlage anzupassen. :: عند ترك العمل يجب سحب المفاتيح وتعديل نظام الأقفال.
+@Schließanlagen und Schlüssel|2|BGB
+Der Reserveschlüssel für das Serverzimmer liegt offen in einer Schreibtischschublade. :: المفتاح الاحتياطي لغرفة الخوادم ملقى مفتوحاً في درج مكتب. :: Reserveschlüssel gehören in einen verschlossenen Behältnis mit geregeltem Zugriff. :: المفاتيح الاحتياطية يجب أن تكون في وعاء مغلق بوصول منظم.
+@Schließanlagen und Schlüssel|3|DIN 18252
+Ein Eigentümer will nach einem Mieterwechsel alle Zylinder der Anlage austauschen. :: مالك يريد بعد تغيير مستأجر استبدال جميع أسطوانات النظام. :: Der Austausch ist bei begründetem Verdacht auf Nachschlüssel die sichere Lösung. :: الاستبدال هو الحل الآمن عند الاشتباه المبرر بوجود نسخ مفاتيح.
+@Schließanlagen und Schlüssel|2|BGB
+Die Reinigungsfirma erhält einen Schlüssel, aber keine schriftliche Regelung zur Rückgabe. :: شركة التنظيف تتلقى مفتاحاً دون تنظيم كتابي لإعادته. :: Rückgabe und Haftung sind vertraglich festzulegen, sonst bleibt die Kontrolle unvollständig. :: يجب تحديد الإعادة والمسؤولية تعاقدياً وإلا بقي التحكم ناقصاً.
+@Zutrittskontrolle|1|BGB
+Der Pförtner notiert Namen und Uhrzeit jedes Besuchers in ein Heft. :: البواب يسجل أسماء الزوار ووقت كل منهم في دفتر. :: Eine Besucherliste schafft Nachvollziehbarkeit und ist datenschutzkonform zu führen. :: قائمة الزوار تحقق التتبع ويجب إدارتها وفق حماية البيانات.
+@Zutrittskontrolle|2|DIN EN 60839-11-1
+Ein Dienstleister betritt regelmäßig das Rechenzentrum und erhält einen dauerhaften Ausweis. :: مزود خدمة يدخل مركز البيانات بانتظام ويحصل على بطاقة دائمة. :: Dauerausweise für Externe sind zu befristen und an Weisungen zu binden. :: البطاقات الدائمة للخارجيين يجب تحديدها زمنياً وربطها بالتعليمات.
+@Zutrittskontrolle|2|DIN EN 60839-11-1
+Eine Tür mit Kartenleser wird von zwei Personen gleichzeitig durchschritten. :: باب بقارئ بطاقات يعبره شخصان في الوقت نفسه. :: Vereinzelung verhindert, dass Unbefugte mit fremder Berechtigung eintreten. :: المرور الفردي يمنع دخول غير المصرح لهم بصلاحية شخص آخر.
+@Zutrittskontrolle|3|DIN EN 60839-11-1
+Im Leitstand werden alle Zutrittsereignisse nur eine Woche lang gespeichert. :: في غرفة التحكم تُحفظ جميع أحداث الدخول لأسبوع واحد فقط. :: Die Aufbewahrungsdauer richtet sich nach Zweck und Nachvollziehbarkeit der Sicherheit. :: مدة الحفظ تتحدد وفق الغرض وإمكانية تتبع الأمن.
+@Zutrittskontrolle|2|BGB
+Ein Besucher verliert seine Tageskarte im Aufzug und bittet um Ersatz. :: زائر يفقد بطاقته اليومية في المصعد ويطلب بديلة. :: Die verlorene Karte ist zu sperren, bevor ein neuer Ausweis ausgegeben wird. :: يجب إلغاء البطاقة المفقودة قبل إصدار بطاقة جديدة.
+@Zutrittskontrolle|1|BGB
+Ein Handwerker soll ohne Begleitung durch ein Bürogebäude gehen. :: حرفي يجب أن يعبر مبنى إدارياً دون مرافقة. :: Fremde Personen sind zu begleiten oder auf klar begrenzte Bereiche zu beschränken. :: يجب مرافقة الأشخاص الغرباء أو قصرهم على مناطق محددة بوضوح.
+@Einbruchmeldeanlage|1|DIN VDE 0833-3
+Der Betreiber will wissen, wie eine Einbruchmeldeanlage grundsätzlich wirkt. :: المشغّل يريد معرفة كيف يعمل نظام إنذار الاقتحام أساساً. :: Die Anlage erkennt unbefugtes Eindringen und meldet es an die Alarmorganisation. :: يكتشف النظام الدخول غير المصرح وينقله إلى تنظيم الإنذار.
+@Einbruchmeldeanlage|2|DIN VDE 0833-3
+Ein Bewegungsmelder im Lager reagiert auf einen Luftzug statt auf Personen. :: كاشف حركة في المستودع يتفاعل مع تيار هواء بدلاً من الأشخاص. :: Die Melderart ist passend zum Raum und zur erwarteten Störgröße auszuwählen. :: يجب اختيار نوع الكاشف بما يناسب الغرفة ومصدر الإزعاج المتوقع.
+@Einbruchmeldeanlage|2|DIN VDE 0833-3
+Die Anlage wird morgens vor dem Betreten nicht unscharf geschaltet. :: لا يُلغى تسليح النظام صباحاً قبل الدخول. :: Vor dem Betreten ist die Anlage unscharf zu schalten, sonst entsteht ein Fehlalarm. :: قبل الدخول يجب إلغاء التسليح وإلا نشأ إنذار خاطئ.
+@Einbruchmeldeanlage|2|DIN VDE 0833-3
+Ein Alarm geht nachts in einer Leitstelle ein, die erst am Morgen reagiert. :: إنذار يصل ليلاً إلى مركز تحكم لا يتفاعل قبل الصباح. :: Alarmmeldungen sind sofort zu bearbeiten und die Alarmkette einzuhalten. :: يجب معالجة الإنذارات فوراً والالتزام بسلسلة الإنذار.
+@Einbruchmeldeanlage|3|DIN VDE 0833-3
+Weil Fehlalarme stören, dreht der Techniker die Empfindlichkeit einfach herunter. :: لأن الإنذارات الخاطئة مزعجة يخفض الفني الحساسية ببساطة. :: Die Empfindlichkeit darf nur nach Prüfung durch Fachpersonal verändert werden. :: لا يجوز تغيير الحساسية إلا بعد فحص من مختص.
+@Einbruchmeldeanlage|3|DIN VDE 0833-3
+Für ein Objekt mit hohem Wert wird über eine Aufschaltung zur Leitstelle diskutiert. :: لمنشأة عالية القيمة يُناقش الربط بمركز التحكم. :: Die Aufschaltung verkürzt die Zeit bis zur Intervention und ist zu vereinbaren. :: الربط يقصر الوقت حتى التدخل ويجب الاتفاق عليه.
+@Brandmeldeanlage|1|DIN 14675
+Ein Rauchmelder in der Tiefgarage löst am frühen Morgen aus. :: كاشف دخان في المرآب السفلي ينطلق في الصباح الباكر. :: Die Brandmeldeanlage meldet den Alarm an die Feuerwehr und löst die Alarmierung aus. :: نظام إنذار الحريق ينقل الإنذار إلى الإطفاء ويطلق التنبيه.
+@Brandmeldeanlage|2|DIN 14675
+Handwerker decken während der Renovierung zwei Rauchmelder mit Folie ab. :: حرفيون يغطون خلال التجديد كاشفي دخان بورق بلاستيكي. :: Melder dürfen nicht abgedeckt werden, sonst bleibt der Brand unentdeckt. :: لا يجوز تغطية الكواشف وإلا بقي الحريق غير مكتشف.
+@Brandmeldeanlage|2|DIN 14675
+Der Hausmeister prüft einmal im Jahr die Funktion der Brandmeldeanlage. :: مدير المبنى يفحص مرة في السنة عمل نظام إنذار الحريق. :: Wiederkehrende Prüfungen sind zu dokumentieren und Mängel unverzüglich zu beheben. :: يجب توثيق الفحوص المتكررة وإزالة العيوب فوراً.
+@Brandmeldeanlage|2|DIN 14675
+Nach Bauarbeiten ist der Brandmelder in einem neuen Flur nicht in den Plan aufgenommen. :: بعد أعمال البناء لم يُدرج كاشف الحريق في ممر جديد ضمن المخطط. :: Die Anlage muss an die geänderten Raumverhältnisse angepasst werden. :: يجب تكييف النظام مع ظروف الغرف المتغيرة.
+@Brandmeldeanlage|3|DIN 14675
+Für die Auslösung eines Alarms wird ein Handfeuermelder ohne Beschriftung angebracht. :: لإطلاق الإنذار يُثبت زر إنذار يدوي دون لافتة. :: Auslöseeinrichtungen sind sichtbar und dauerhaft zu kennzeichnen. :: وسائل الإطلاق يجب تعليمها بشكل مرئي ودائم.
+@Brandmeldeanlage|1|DIN 14675
+Ein Mitarbeiter bemerkt einen Brand im Archiv und will den Alarm manuell auslösen. :: موظف يلاحظ حريقاً في الأرشيف ويريد إطلاق الإنذار يدوياً. :: Dafür ist der nächste Handfeuermelder zu betätigen und anschließend das Gebäude zu verlassen. :: لذلك يُضغط أقرب زر إنذار يدوي ثم تُترك المباني.
+@Videotechnik|1|DSGVO
+Der Betreiber einer Tiefgarage will Kameras gegen Sachbeschädigung einsetzen. :: مشغّل مرآب سفلي يريد استخدام كاميرات ضد التخريب. :: Videoüberwachung ist als präventive Maßnahme zulässig, wenn sie erforderlich bleibt. :: المراقبة بالفيديو كإجراء وقائي جائزة إذا بقيت لازمة.
+@Videotechnik|2|DSGVO
+Eine Kamera im Verkaufsraum ist so eingestellt, dass sie den Nachbarladen mitfilmt. :: كاميرا في صالة البيع مضبوطة بحيث تصور المتجر المجاور أيضاً. :: Der Bildbereich ist auf die eigene Fläche zu begrenzen und technisch abzudecken. :: يجب قصر نطاق الصورة على المساحة الخاصة وحجب ما عداها تقنياً.
+@Videotechnik|2|DSGVO
+Der Speicher der Videoanlage läuft voll, weil niemand die Aufnahmen löscht. :: ذاكرة نظام الفيديو تمتلئ لأن أحداً لا يحذف التسجيلات. :: Aufnahmen sind nach Ablauf der festgelegten Frist automatisch zu löschen. :: يجب حذف التسجيلات آلياً بعد انتهاء المدة المحددة.
+@Videotechnik|3|DSGVO
+Ein Mitarbeiter möchte eine Aufnahme mit einem privaten USB-Stick kopieren. :: موظف يريد نسخ تسجيل على ذاكرة خاصة. :: Die private Kopie von Überwachungsmaterial ist unzulässig und zu unterbinden. :: النسخ الخاص لمواد المراقبة غير جائز ويجب منعه.
+@Videotechnik|2|DSGVO
+Ein Besucher bittet um Herausgabe einer Szene, in der er selbst zu sehen ist. :: زائر يطلب تسليم مشهد يظهر فيه هو نفسه. :: Die Herausgabe setzt eine rechtliche Prüfung und die Wahrung fremder Rechte voraus. :: التسليم يفترض فحصاً قانونياً والحفاظ على حقوق الآخرين.
+@Fluchtwege und Brandschutz|1|ArbStättV
+Im Lager wird ein Gang zwischen Regalen als Abkürzung zum Verlassen genutzt. :: في المستودع يُستخدم ممر بين الرفوف كطريق مختصر للخروج. :: Fluchtwege müssen dauerhaft frei, breit genug und deutlich erkennbar sein. :: مسارات الهروب يجب أن تكون حرة باستمرار وعريضة بما يكفي وواضحة.
+@Fluchtwege und Brandschutz|1|ArbStättV
+Der Notausgang im Erdgeschoss ist mit einem Vorhängeschloss gesichert. :: مخرج الطوارئ في الطابق الأرضي مؤمن بقفل معدني. :: Notausgänge müssen jederzeit ohne Schlüssel von innen zu öffnen sein. :: مخارج الطوارئ يجب فتحها من الداخل في أي وقت دون مفتاح.
+@Fluchtwege und Brandschutz|2|ASR A3.4
+In einem fensterlosen Flur fällt bei Stromausfall die Beleuchtung komplett aus. :: في ممر بلا نوافذ تنقطع الإضاءة تماماً عند انقطاع التيار. :: Sicherheitsbeleuchtung muss den Fluchtweg auch dann ausleuchten. :: إضاءة الأمان يجب أن تنير مسار الهروب في هذه الحالة أيضاً.
+@Fluchtwege und Brandschutz|2|ASR A1.3
+Ein neuer Treppenabgang erhält kein grünes Rettungszeichen über der Tür. :: مخرج سلّم جديد لا يحصل على علامة إنقاذ خضراء فوق الباب. :: Fluchtwege und Notausgänge sind mit genormten Sicherheitszeichen zu markieren. :: مسارات الهروب ومخارج الطوارئ يجب تعليمها بعلامات سلامة موحدة.
+@Fluchtwege und Brandschutz|3|ArbStättV
+Ein Betrieb vergrößert die Lagerfläche und verengt dabei den einzigen Fluchtweg. :: مؤسسة توسع مساحة التخزين وتضيّق بذلك مسار الهروب الوحيد. :: Bauliche Änderungen dürfen die erforderliche Fluchtwegbreite nicht unterschreiten. :: التغييرات الإنشائية يجب ألا تقل عن عرض مسار الهروب المطلوب.
+@Fluchtwege und Brandschutz|2|DIN 14096
+Neue Mitarbeiter erfahren erst zufällig, wo sich der Sammelplatz befindet. :: موظفون جدد يعرفون مكان التجمع بالصدفة فقط. :: Die Brandschutzordnung ist bekannt zu machen und in der Unterweisung zu behandeln. :: لائحة الحماية من الحريق يجب التعريف بها ومعالجتها في التوجيه.
+@Feuerlöscher|1|DIN EN 3
+Im Teeküchenbereich hängt der Feuerlöscher hinter einem Stapel Kartons. :: في منطقة المطبخ الصغير توجد طفاية الحريق خلف كومة صناديق. :: Löschgeräte müssen sichtbar, erreichbar und unverstellt angebracht sein. :: أجهزة الإطفاء يجب أن تكون مرئية ومتاحة وغير محجوبة.
+@Feuerlöscher|2|DIN 14406-4
+Der Prüfaufkleber des Feuerlöschers im Flur ist seit vier Jahren abgelaufen. :: ملصق فحص طفاية الحريق في الممر منتهٍ منذ أربع سنوات. :: Feuerlöscher sind durch befähigte Personen prüfen zu lassen und zu kennzeichnen. :: يجب فحص طفايات الحريق من قبل أشخاص مؤهلين وتعليمها.
+@Feuerlöscher|2|DIN EN 3
+Ein Fettbrand auf dem Herd wird mit einem Wasserstrahl angegriffen. :: حريق زيت على الموقد يُهاجم بنفاثة ماء. :: Fettbrände sind mit geeigneten Mitteln wie Fettbrandlöschern zu bekämpfen. :: حرائق الزيت تُكافح بوسائل مناسبة مثل طفايات الزيت.
+@Feuerlöscher|3|DIN EN 3
+Ein Serverschrank brennt, der Mitarbeiter greift zum nächstbesten Wasserlöscher. :: خزانة خوادم تحترق فيأخذ الموظف أقرب طفاية ماء. :: Bei elektrischen Anlagen ist ein für Spannung geeignetes Löschmittel zu wählen. :: في المنشآت الكهربائية يجب اختيار وسيط إطفاء مناسب للجهد.
+@Feuerlöscher|2|DIN EN 3
+Für die neue Produktionshalle fehlt eine Festlegung, welche Löscherart nötig ist. :: للصالة الإنتاجية الجديدة لا يوجد تحديد لنوع الطفاية اللازم. :: Die Auswahl richtet sich nach Brandklasse, Umgebung und Löschvermögen. :: يُختار النوع وفق فئة الحريق والبيئة وقدرة الإطفاء.
+@Sicherheitskonzept|1|DIN 77200
+Ein Betreiber legt schriftlich fest, wer nachts für Alarme zuständig ist. :: مشغّل يحدد كتابياً من المسؤول عن الإنذارات ليلاً. :: Ein Sicherheitskonzept ordnet Maßnahmen, Zuständigkeiten und Abläufe verbindlich. :: الخطة الأمنية تنظم الإجراءات والمسؤوليات وسير العمل بشكل ملزم.
+@Sicherheitskonzept|2|DIN 77200
+Bei der Planung werden Wert der Güter und die Lage des Objekts gegenübergestellt. :: عند التخطيط تُقارن قيمة الأصول وموقع المنشأة. :: Der Schutzbedarf ergibt sich aus Werten, Gefährdung und möglichen Folgen. :: تستمد حاجة الحماية من القيم والمخاطر والآثار المحتملة.
+@Sicherheitskonzept|2|DIN 77200
+Ein Alarm erreicht den Wachmann, der keine Anweisung für die nächste Handlung hat. :: إنذار يصل إلى الحارس الذي لا يملك تعليماً للخطوة التالية. :: Die Alarmkette muss jeden Schritt vom Melder bis zur Reaktion festlegen. :: سلسلة الإنذار يجب أن تحدد كل خطوة من الكاشف إلى الاستجابة.
+@Sicherheitskonzept|2|DIN 77200
+Der Betreiber verzichtet auf mechanische Sicherungen und verlässt sich nur auf Kameras. :: المشغّل يستغني عن التأمين الميكانيكي ويتكل فقط على الكاميرات. :: Mechanik, Elektronik und Personal wirken nur im Zusammenspiel zuverlässig. :: الميكانيكا والإلكترونيات والأفراد تعمل بثبات فقط بالتفاعل.
+@Sicherheitskonzept|3|DIN 77200
+Ein Sicherheitsdienst bestreift zwei Objekte mit unterschiedlichem Risiko im gleichen Takt. :: خدمة أمن تجول في منشأتين بمخاطر مختلفة بالوتيرة نفسها. :: Die Streifenfrequenz ist am Schutzbedarf des jeweiligen Objekts auszurichten. :: تحدد وتيرة الجولات وفق حاجة الحماية لكل منشأة.
+@Sicherheitskonzept|3|DIN 77200
+Nach einem Einbruch werden die Maßnahmen nicht überprüft, obwohl die Täter unerkannt blieben. :: بعد اقتحام لا تُراجع الإجراءات رغم بقاء الجناة مجهولين. :: Sicherheitskonzepte sind nach Ereignissen zu überprüfen und anzupassen. :: الخطط الأمنية تُراجع بعد الأحداث وتُعدّل.
+@Gefährdungsanalyse|1|DIN EN 31010
+Ein neuer Standort wird vor der Eröffnung auf mögliche Angriffe untersucht. :: موقع جديد يُفحص قبل الافتتاح بحثاً عن هجمات محتملة. :: Eine Gefährdungsanalyse erfasst mögliche Ereignisse und ihre Auswirkungen. :: تحليل المخاطر يسجل الأحداث المحتملة وآثارها.
+@Gefährdungsanalyse|2|DIN EN 31010
+Das Team bewertet, wie wahrscheinlich ein Einbruch an dieser Stelle ist. :: الفريق يقيّم مدى احتمال وقوع اقتحام في هذا الموقع. :: Die Eintrittswahrscheinlichkeit ist neben der Schadenshöhe zu bewerten. :: يجب تقييم احتمال الحدوث إلى جانب حجم الضرر.
+@Gefährdungsanalyse|2|DIN EN 31010
+Für ein Logistikzentrum werden Täterwege, Anfahrtszeiten und Tatgelegenheiten geprüft. :: لمركز لوجستي تُفحص طرق الجناة وأزمنة الوصول وفرص الجريمة. :: Die Analyse betrachtet Tathergang, Gelegenheit und mögliche Schwachstellen. :: يحلل التقييم مسار الجريمة والفرصة ونقاط الضعف المحتملة.
+@Gefährdungsanalyse|3|DIN EN 31010
+Ein Verantwortlicher entscheidet über Maßnahmen, ohne die Analyse zu dokumentieren. :: مسؤول يقرر الإجراءات دون توثيق التحليل. :: Maßnahmen müssen nachvollziehbar aus der Analyse abgeleitet und begründet werden. :: يجب استنباط الإجراءات من التحليل بشكل قابل للتتبع وتبريرها.
+@Gefährdungsanalyse|1|DIN EN 31010
+Ein Kunde fragt, warum im Empfangsbereich eine Schleuse eingebaut wurde. :: عميل يسأل لماذا أُدخلت بوابة في منطقة الاستقبال. :: Bauliche Maßnahmen folgen aus dem festgestellten Schutzbedarf des Bereichs. :: الإجراءات الإنشائية تنتج عن حاجة الحماية المحددة للمنطقة.

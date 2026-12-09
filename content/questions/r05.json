@@ -3418,5 +3418,3653 @@
       1,
       3
     ]
+  },
+  {
+    "id": "SK-R05-0091",
+    "section": "r05",
+    "topic": "Vernehmung und Verteidigung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Beschuldigter wird erstmals zu einem Vorwurf befragt, ohne dass ihm der Gegenstand des Verfahrens genannt wurde. Welche Feststellung ist korrekt?",
+      "options": [
+        "Der Beschuldigte muss seine Unschuld beweisen.",
+        "Waffen dürfen ohne Erlaubnis im öffentlichen Raum geführt werden.",
+        "Zu Beginn der Vernehmung ist der Beschuldigte über die ihm zur Last gelegte Tat zu unterrichten.",
+        "Ein Waffenschein ist identisch mit dem kleinen Waffenschein."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Zu Beginn der Vernehmung ist der Beschuldigte über die ihm zur Last gelegte Tat zu unterrichten. Rechtsgrundlage: § 136 Abs. 1 StPO.",
+      "ref": "§ 136 Abs. 1 StPO"
+    },
+    "ar": {
+      "q": "يُستجوب متهم لأول مرة بشأن تهمة دون أن يُذكر له موضوع الإجراء. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "المتهم ملزم بإثبات براءته.",
+        "يجوز حمل الأسلحة في الأماكن العامة دون ترخيص.",
+        "في بداية الاستجواب يجب إبلاغ المتهم بالفعل المنسوب إليه.",
+        "رخصة السلاح هي نفسها الرخصة الصغيرة."
+      ],
+      "explanation": "الصحيح: في بداية الاستجواب يجب إبلاغ المتهم بالفعل المنسوب إليه. الأساس القانوني: § 136 Abs. 1 StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R05-0092",
+    "section": "r05",
+    "topic": "Vernehmung und Verteidigung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Nach der Belehrung möchte ein Beschuldigter Umstände schildern, die ihn entlasten. Welche Aussage trifft zu?",
+      "options": [
+        "Schusswaffen dürfen immer im Dienstwagen geladen bleiben.",
+        "Dem Beschuldigten ist Gelegenheit zu geben, die zu seiner Entlastung dienenden Tatsachen anzuführen.",
+        "Die Belehrung über das Schweigerecht ist entbehrlich.",
+        "Beweismittel dürfen ohne richterliche Anordnung immer verwertet werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Dem Beschuldigten ist Gelegenheit zu geben, die zu seiner Entlastung dienenden Tatsachen anzuführen. Rechtsgrundlage: § 136 Abs. 2 StPO.",
+      "ref": "§ 136 Abs. 2 StPO"
+    },
+    "ar": {
+      "q": "بعد الإرشاد يرغب متهم في سرد ظروف تخدم تبرئته. ما الحكم الصحيح؟",
+      "options": [
+        "يجوز دائماً ترك الأسلحة النارية محملة في سيارة الخدمة.",
+        "يجب منح المتهم الفرصة لذكر الوقائع التي تخدم تبرئته.",
+        "إرشاد المتهم بحق الصمت غير لازم.",
+        "يجوز دائماً استخدام الأدلة دون أمر قضائي."
+      ],
+      "explanation": "الصحيح: يجب منح المتهم الفرصة لذكر الوقائع التي تخدم تبرئته. الأساس القانوني: § 136 Abs. 2 StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R05-0093",
+    "section": "r05",
+    "topic": "Vernehmung und Verteidigung",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Beschuldigter wird erstmals zu einem Vorwurf befragt, ohne dass ihm der Gegenstand des … Fall 2: Nach der Belehrung möchte ein Beschuldigter Umstände schildern, die ihn entlasten. Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Zu Beginn der Vernehmung ist der Beschuldigte über die ihm zur Last gelegte Tat zu unterrichten.",
+        "Eine Durchsuchung ist nur bei Straftaten gegen das Leben zulässig.",
+        "Dem Beschuldigten ist Gelegenheit zu geben, die zu seiner Entlastung dienenden Tatsachen anzuführen.",
+        "Der Verteidiger hat kein Recht auf Akteneinsicht."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Zu Beginn der Vernehmung ist der Beschuldigte über die ihm zur Last gelegte Tat zu unterrichten. Und: Dem Beschuldigten ist Gelegenheit zu geben, die zu seiner Entlastung dienenden Tatsachen anzuführen. Rechtsgrundlage: § 136 Abs. 1 StPO.",
+      "ref": "§ 136 Abs. 1 StPO"
+    },
+    "ar": {
+      "q": "الحالة 1: يُستجوب متهم لأول مرة بشأن تهمة دون أن يُذكر له موضوع الإجراء. الحالة 2: بعد الإرشاد يرغب متهم في سرد ظروف تخدم تبرئته. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "في بداية الاستجواب يجب إبلاغ المتهم بالفعل المنسوب إليه.",
+        "التفتيش جائز فقط في الجرائم ضد الحياة.",
+        "يجب منح المتهم الفرصة لذكر الوقائع التي تخدم تبرئته.",
+        "المحامي لا حق له في الاطلاع على الملف."
+      ],
+      "explanation": "الصحيح عبارتان: في بداية الاستجواب يجب إبلاغ المتهم بالفعل المنسوب إليه. وأيضاً: يجب منح المتهم الفرصة لذكر الوقائع التي تخدم تبرئته. الأساس القانوني: § 136 Abs. 1 StPO.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R05-0094",
+    "section": "r05",
+    "topic": "Vernehmung und Verteidigung",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Polizeibeamter vernimmt einen Beschuldigten, bevor die Ermittlungen abgeschlossen sind. Was gilt in dieser Situation?",
+      "options": [
+        "Zwangsmittel sind im Strafverfahren grundsätzlich verboten.",
+        "Der Haftbefehl wird von der Polizei erlassen.",
+        "Bei Gefahr im Verzug ist jede Maßnahme unbegrenzt erlaubt.",
+        "Auch bei einer Vernehmung durch die Polizei ist der Beschuldigte nach § 136 StPO zu belehren."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Auch bei einer Vernehmung durch die Polizei ist der Beschuldigte nach § 136 StPO zu belehren. Rechtsgrundlage: § 163a StPO.",
+      "ref": "§ 163a StPO"
+    },
+    "ar": {
+      "q": "يستجوب شرطي متهماً قبل انتهاء التحقيقات. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الوسائل القسرية ممنوعة مبدئياً في الإجراءات الجنائية.",
+        "أمر الاعتقال تصدره الشرطة.",
+        "عند خطر التأخير يُسمح بكل إجراء دون حدود.",
+        "يجب إرشاد المتهم أيضاً عند الاستجواب من قبل الشرطة وفق المادة 136 من قانون الإجراءات الجنائية."
+      ],
+      "explanation": "الصحيح: يجب إرشاد المتهم أيضاً عند الاستجواب من قبل الشرطة وفق المادة 136 من قانون الإجراءات الجنائية. الأساس القانوني: § 163a StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R05-0095",
+    "section": "r05",
+    "topic": "Vernehmung und Verteidigung",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Verteidiger möchte an einer richterlichen Vernehmung seines Mandanten teilnehmen. Welche Antwort ist zutreffend?",
+      "options": [
+        "Der kleine Waffenschein berechtigt zum Führen jeder Schusswaffe.",
+        "Die Polizei darf ohne jede Rechtsgrundlage Wohnungen durchsuchen.",
+        "Der Verteidiger hat das Recht, an richterlichen Vernehmungen teilzunehmen und Fragen zu stellen.",
+        "Ein Verteidiger darf bei jeder Vernehmung anwesend sein."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Der Verteidiger hat das Recht, an richterlichen Vernehmungen teilzunehmen und Fragen zu stellen. Rechtsgrundlage: § 168c StPO.",
+      "ref": "§ 168c StPO"
+    },
+    "ar": {
+      "q": "يرغب محامٍ في المشاركة في استجواب قضائي لموكله. أي إجابة هي الصحيحة؟",
+      "options": [
+        "الرخصة الصغيرة تسمح بحمل أي سلاح ناري.",
+        "يجوز للشرطة تفتيش المساكن دون أي أساس قانوني.",
+        "للمحامي الحق في حضور الاستجوابات القضائية وطرح الأسئلة.",
+        "يجوز للمحامي الحضور في كل استجواب."
+      ],
+      "explanation": "الصحيح: للمحامي الحق في حضور الاستجوابات القضائية وطرح الأسئلة. الأساس القانوني: § 168c StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R05-0096",
+    "section": "r05",
+    "topic": "Vernehmung und Verteidigung",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Polizeibeamter vernimmt einen Beschuldigten, bevor die Ermittlungen abgeschlossen sind. Fall 2: Ein Verteidiger möchte an einer richterlichen Vernehmung seines Mandanten teilnehmen. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Die Aussage des Beschuldigten muss wahrheitsgemäß sein.",
+        "Auch bei einer Vernehmung durch die Polizei ist der Beschuldigte nach § 136 StPO zu belehren.",
+        "Festnahmen sind ohne richterliche Prüfung unbegrenzt zulässig.",
+        "Der Verteidiger hat das Recht, an richterlichen Vernehmungen teilzunehmen und Fragen zu stellen."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Auch bei einer Vernehmung durch die Polizei ist der Beschuldigte nach § 136 StPO zu belehren. Und: Der Verteidiger hat das Recht, an richterlichen Vernehmungen teilzunehmen und Fragen zu stellen. Rechtsgrundlage: § 163a StPO.",
+      "ref": "§ 163a StPO"
+    },
+    "ar": {
+      "q": "الحالة 1: يستجوب شرطي متهماً قبل انتهاء التحقيقات. الحالة 2: يرغب محامٍ في المشاركة في استجواب قضائي لموكله. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "أقوال المتهم يجب أن تكون مطابقة للحقيقة.",
+        "يجب إرشاد المتهم أيضاً عند الاستجواب من قبل الشرطة وفق المادة 136 من قانون الإجراءات الجنائية.",
+        "الاعتقالات جائزة دون مراجعة قضائية وبلا حد.",
+        "للمحامي الحق في حضور الاستجوابات القضائية وطرح الأسئلة."
+      ],
+      "explanation": "الصحيح عبارتان: يجب إرشاد المتهم أيضاً عند الاستجواب من قبل الشرطة وفق المادة 136 من قانون الإجراءات الجنائية. وأيضاً: للمحامي الحق في حضور الاستجوابات القضائية وطرح الأسئلة. الأساس القانوني: § 163a StPO.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R05-0097",
+    "section": "r05",
+    "topic": "Vernehmung und Verteidigung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Bei einer Vernehmung des Beschuldigten durch die Polizei erscheint der Verteidiger. Welche Feststellung ist korrekt?",
+      "options": [
+        "Die Anwesenheit des Verteidigers bei der Beschuldigtenvernehmung ist zu gestatten.",
+        "Der Beschuldigte muss seine Unschuld beweisen.",
+        "Waffen dürfen ohne Erlaubnis im öffentlichen Raum geführt werden.",
+        "Ein Waffenschein ist identisch mit dem kleinen Waffenschein."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Die Anwesenheit des Verteidigers bei der Beschuldigtenvernehmung ist zu gestatten. Rechtsgrundlage: § 168d StPO.",
+      "ref": "§ 168d StPO"
+    },
+    "ar": {
+      "q": "يحضر المحامي عند استجواب الشرطة للمتهم. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "يجب السماح بحضور المحامي عند استجواب المتهم.",
+        "المتهم ملزم بإثبات براءته.",
+        "يجوز حمل الأسلحة في الأماكن العامة دون ترخيص.",
+        "رخصة السلاح هي نفسها الرخصة الصغيرة."
+      ],
+      "explanation": "الصحيح: يجب السماح بحضور المحامي عند استجواب المتهم. الأساس القانوني: § 168d StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R05-0098",
+    "section": "r05",
+    "topic": "Zeugen und Beweismittel",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Zeuge soll erstmals vor Gericht aussagen. Welche Aussage trifft zu?",
+      "options": [
+        "Schusswaffen dürfen immer im Dienstwagen geladen bleiben.",
+        "Die Belehrung über das Schweigerecht ist entbehrlich.",
+        "Beweismittel dürfen ohne richterliche Anordnung immer verwertet werden.",
+        "Zeugen sind vor der Vernehmung zur Wahrheit zu ermahnen und über die Folgen falscher Aussagen zu belehren."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Zeugen sind vor der Vernehmung zur Wahrheit zu ermahnen und über die Folgen falscher Aussagen zu belehren. Rechtsgrundlage: § 57 StPO.",
+      "ref": "§ 57 StPO"
+    },
+    "ar": {
+      "q": "يجب على شاهد الإدلاء بأقواله أمام المحكمة لأول مرة. ما الحكم الصحيح؟",
+      "options": [
+        "يجوز دائماً ترك الأسلحة النارية محملة في سيارة الخدمة.",
+        "إرشاد المتهم بحق الصمت غير لازم.",
+        "يجوز دائماً استخدام الأدلة دون أمر قضائي.",
+        "يجب تذكير الشهود قبل الاستجواب بقول الحق وإرشادهم إلى عواقب الأقوال الكاذبة."
+      ],
+      "explanation": "الصحيح: يجب تذكير الشهود قبل الاستجواب بقول الحق وإرشادهم إلى عواقب الأقوال الكاذبة. الأساس القانوني: § 57 StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R05-0099",
+    "section": "r05",
+    "topic": "Vernehmung und Verteidigung",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Bei einer Vernehmung des Beschuldigten durch die Polizei erscheint der Verteidiger. Fall 2: Ein Zeuge soll erstmals vor Gericht aussagen. Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Zeugen sind vor der Vernehmung zur Wahrheit zu ermahnen und über die Folgen falscher Aussagen zu belehren.",
+        "Eine Durchsuchung ist nur bei Straftaten gegen das Leben zulässig.",
+        "Die Anwesenheit des Verteidigers bei der Beschuldigtenvernehmung ist zu gestatten.",
+        "Der Verteidiger hat kein Recht auf Akteneinsicht."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Die Anwesenheit des Verteidigers bei der Beschuldigtenvernehmung ist zu gestatten. Und: Zeugen sind vor der Vernehmung zur Wahrheit zu ermahnen und über die Folgen falscher Aussagen zu belehren. Rechtsgrundlage: § 168d StPO.",
+      "ref": "§ 168d StPO"
+    },
+    "ar": {
+      "q": "الحالة 1: يحضر المحامي عند استجواب الشرطة للمتهم. الحالة 2: يجب على شاهد الإدلاء بأقواله أمام المحكمة لأول مرة. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "يجب تذكير الشهود قبل الاستجواب بقول الحق وإرشادهم إلى عواقب الأقوال الكاذبة.",
+        "التفتيش جائز فقط في الجرائم ضد الحياة.",
+        "يجب السماح بحضور المحامي عند استجواب المتهم.",
+        "المحامي لا حق له في الاطلاع على الملف."
+      ],
+      "explanation": "الصحيح عبارتان: يجب السماح بحضور المحامي عند استجواب المتهم. وأيضاً: يجب تذكير الشهود قبل الاستجواب بقول الحق وإرشادهم إلى عواقب الأقوال الكاذبة. الأساس القانوني: § 168d StPO.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R05-0100",
+    "section": "r05",
+    "topic": "Zeugen und Beweismittel",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Verteidiger befragt eine Zeugin zu ihren Vorstrafen und zu ihrem Familienleben. Was gilt in dieser Situation?",
+      "options": [
+        "Zwangsmittel sind im Strafverfahren grundsätzlich verboten.",
+        "Fragen nach Vorstrafen und persönlichen Verhältnissen sind nur zulässig, wenn sie für die Bewertung der Aussage erforderlich sind.",
+        "Der Haftbefehl wird von der Polizei erlassen.",
+        "Bei Gefahr im Verzug ist jede Maßnahme unbegrenzt erlaubt."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Fragen nach Vorstrafen und persönlichen Verhältnissen sind nur zulässig, wenn sie für die Bewertung der Aussage erforderlich sind. Rechtsgrundlage: § 68a StPO.",
+      "ref": "§ 68a StPO"
+    },
+    "ar": {
+      "q": "يسأل محامٍ شاهدة عن سوابقها وحياتها الأسرية. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الوسائل القسرية ممنوعة مبدئياً في الإجراءات الجنائية.",
+        "الأسئلة عن السوابق والظروف الشخصية جائزة فقط إذا كانت لازمة لتقييم الأقوال.",
+        "أمر الاعتقال تصدره الشرطة.",
+        "عند خطر التأخير يُسمح بكل إجراء دون حدود."
+      ],
+      "explanation": "الصحيح: الأسئلة عن السوابق والظروف الشخصية جائزة فقط إذا كانت لازمة لتقييم الأقوال. الأساس القانوني: § 68a StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R05-0101",
+    "section": "r05",
+    "topic": "Zeugen und Beweismittel",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein niedergelassener Arzt wird zu Angaben über einen Patienten aufgefordert. Welche Antwort ist zutreffend?",
+      "options": [
+        "Berufsgeheimnisträger wie Ärzte dürfen die Aussage verweigern, soweit das Berufsgeheimnis reicht.",
+        "Der kleine Waffenschein berechtigt zum Führen jeder Schusswaffe.",
+        "Die Polizei darf ohne jede Rechtsgrundlage Wohnungen durchsuchen.",
+        "Ein Verteidiger darf bei jeder Vernehmung anwesend sein."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Berufsgeheimnisträger wie Ärzte dürfen die Aussage verweigern, soweit das Berufsgeheimnis reicht. Rechtsgrundlage: § 53 StPO.",
+      "ref": "§ 53 StPO"
+    },
+    "ar": {
+      "q": "يُطلب من طبيب ممارس الإدلاء بمعلومات عن أحد مرضاه. أي إجابة هي الصحيحة؟",
+      "options": [
+        "يجوز لأصحاب الأسرار المهنية كالأطباء الامتناع عن الشهادة بقدر ما يمتد السر المهني.",
+        "الرخصة الصغيرة تسمح بحمل أي سلاح ناري.",
+        "يجوز للشرطة تفتيش المساكن دون أي أساس قانوني.",
+        "يجوز للمحامي الحضور في كل استجواب."
+      ],
+      "explanation": "الصحيح: يجوز لأصحاب الأسرار المهنية كالأطباء الامتناع عن الشهادة بقدر ما يمتد السر المهني. الأساس القانوني: § 53 StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R05-0102",
+    "section": "r05",
+    "topic": "Zeugen und Beweismittel",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Verteidiger befragt eine Zeugin zu ihren Vorstrafen und zu ihrem Familienleben. Fall 2: Ein niedergelassener Arzt wird zu Angaben über einen Patienten aufgefordert. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Die Aussage des Beschuldigten muss wahrheitsgemäß sein.",
+        "Berufsgeheimnisträger wie Ärzte dürfen die Aussage verweigern, soweit das Berufsgeheimnis reicht.",
+        "Festnahmen sind ohne richterliche Prüfung unbegrenzt zulässig.",
+        "Fragen nach Vorstrafen und persönlichen Verhältnissen sind nur zulässig, wenn sie für die Bewertung der Aussage erforderlich sind."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Fragen nach Vorstrafen und persönlichen Verhältnissen sind nur zulässig, wenn sie für die Bewertung der Aussage erforderlich sind. Und: Berufsgeheimnisträger wie Ärzte dürfen die Aussage verweigern, soweit das Berufsgeheimnis reicht. Rechtsgrundlage: § 68a StPO.",
+      "ref": "§ 68a StPO"
+    },
+    "ar": {
+      "q": "الحالة 1: يسأل محامٍ شاهدة عن سوابقها وحياتها الأسرية. الحالة 2: يُطلب من طبيب ممارس الإدلاء بمعلومات عن أحد مرضاه. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "أقوال المتهم يجب أن تكون مطابقة للحقيقة.",
+        "يجوز لأصحاب الأسرار المهنية كالأطباء الامتناع عن الشهادة بقدر ما يمتد السر المهني.",
+        "الاعتقالات جائزة دون مراجعة قضائية وبلا حد.",
+        "الأسئلة عن السوابق والظروف الشخصية جائزة فقط إذا كانت لازمة لتقييم الأقوال."
+      ],
+      "explanation": "الصحيح عبارتان: الأسئلة عن السوابق والظروف الشخصية جائزة فقط إذا كانت لازمة لتقييم الأقوال. وأيضاً: يجوز لأصحاب الأسرار المهنية كالأطباء الامتناع عن الشهادة بقدر ما يمتد السر المهني. الأساس القانوني: § 68a StPO.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R05-0103",
+    "section": "r05",
+    "topic": "Zeugen und Beweismittel",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Zeuge bleibt der Hauptverhandlung ohne Entschuldigung fern. Welche Feststellung ist korrekt?",
+      "options": [
+        "Der Beschuldigte muss seine Unschuld beweisen.",
+        "Waffen dürfen ohne Erlaubnis im öffentlichen Raum geführt werden.",
+        "Ein ordnungsgemäß geladener Zeuge, der ohne Grund ausbleibt, kann mit Ordnungsgeld belegt und vorgeführt werden.",
+        "Ein Waffenschein ist identisch mit dem kleinen Waffenschein."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Ein ordnungsgemäß geladener Zeuge, der ohne Grund ausbleibt, kann mit Ordnungsgeld belegt und vorgeführt werden. Rechtsgrundlage: § 51 StPO.",
+      "ref": "§ 51 StPO"
+    },
+    "ar": {
+      "q": "يتغيب شاهد عن الجلسة الرئيسية دون عذر. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "المتهم ملزم بإثبات براءته.",
+        "يجوز حمل الأسلحة في الأماكن العامة دون ترخيص.",
+        "يجوز معاقبة الشاهد المستدعى نظامياً والذي يتغيب دون عذر بغرامة إدارية وإحضاره.",
+        "رخصة السلاح هي نفسها الرخصة الصغيرة."
+      ],
+      "explanation": "الصحيح: يجوز معاقبة الشاهد المستدعى نظامياً والذي يتغيب دون عذر بغرامة إدارية وإحضاره. الأساس القانوني: § 51 StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R05-0104",
+    "section": "r05",
+    "topic": "Zeugen und Beweismittel",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Zeuge verweigert die Aussage, obwohl ihm kein Verweigerungsrecht zusteht. Welche Aussage trifft zu?",
+      "options": [
+        "Schusswaffen dürfen immer im Dienstwagen geladen bleiben.",
+        "Gegen einen unbegründet schweigenden Zeugen können Ordnungsgeld, Zwangshaft oder Haft zur Erzwingung der Aussage verhängt werden.",
+        "Die Belehrung über das Schweigerecht ist entbehrlich.",
+        "Beweismittel dürfen ohne richterliche Anordnung immer verwertet werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Gegen einen unbegründet schweigenden Zeugen können Ordnungsgeld, Zwangshaft oder Haft zur Erzwingung der Aussage verhängt werden. Rechtsgrundlage: § 70 StPO.",
+      "ref": "§ 70 StPO"
+    },
+    "ar": {
+      "q": "يرفض شاهد الإدلاء بأقواله رغم عدم وجود حق امتناع له. ما الحكم الصحيح؟",
+      "options": [
+        "يجوز دائماً ترك الأسلحة النارية محملة في سيارة الخدمة.",
+        "يجوز توقيع غرامة إدارية أو حبس قهري أو حبس لإجبار الشاهد الممتنع دون سبب على الإدلاء بأقواله.",
+        "إرشاد المتهم بحق الصمت غير لازم.",
+        "يجوز دائماً استخدام الأدلة دون أمر قضائي."
+      ],
+      "explanation": "الصحيح: يجوز توقيع غرامة إدارية أو حبس قهري أو حبس لإجبار الشاهد الممتنع دون سبب على الإدلاء بأقواله. الأساس القانوني: § 70 StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R05-0105",
+    "section": "r05",
+    "topic": "Zeugen und Beweismittel",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Zeuge bleibt der Hauptverhandlung ohne Entschuldigung fern. Fall 2: Ein Zeuge verweigert die Aussage, obwohl ihm kein Verweigerungsrecht zusteht. Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Ein ordnungsgemäß geladener Zeuge, der ohne Grund ausbleibt, kann mit Ordnungsgeld belegt und vorgeführt werden.",
+        "Eine Durchsuchung ist nur bei Straftaten gegen das Leben zulässig.",
+        "Gegen einen unbegründet schweigenden Zeugen können Ordnungsgeld, Zwangshaft oder Haft zur Erzwingung der Aussage verhängt werden.",
+        "Der Verteidiger hat kein Recht auf Akteneinsicht."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Ein ordnungsgemäß geladener Zeuge, der ohne Grund ausbleibt, kann mit Ordnungsgeld belegt und vorgeführt werden. Und: Gegen einen unbegründet schweigenden Zeugen können Ordnungsgeld, Zwangshaft oder Haft zur Erzwingung der Aussage verhängt werden. Rechtsgrundlage: § 51 StPO.",
+      "ref": "§ 51 StPO"
+    },
+    "ar": {
+      "q": "الحالة 1: يتغيب شاهد عن الجلسة الرئيسية دون عذر. الحالة 2: يرفض شاهد الإدلاء بأقواله رغم عدم وجود حق امتناع له. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "يجوز معاقبة الشاهد المستدعى نظامياً والذي يتغيب دون عذر بغرامة إدارية وإحضاره.",
+        "التفتيش جائز فقط في الجرائم ضد الحياة.",
+        "يجوز توقيع غرامة إدارية أو حبس قهري أو حبس لإجبار الشاهد الممتنع دون سبب على الإدلاء بأقواله.",
+        "المحامي لا حق له في الاطلاع على الملف."
+      ],
+      "explanation": "الصحيح عبارتان: يجوز معاقبة الشاهد المستدعى نظامياً والذي يتغيب دون عذر بغرامة إدارية وإحضاره. وأيضاً: يجوز توقيع غرامة إدارية أو حبس قهري أو حبس لإجبار الشاهد الممتنع دون سبب على الإدلاء بأقواله. الأساس القانوني: § 51 StPO.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R05-0106",
+    "section": "r05",
+    "topic": "Zeugen und Beweismittel",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Zeuge soll gegen seinen Willen körperlich untersucht werden. Was gilt in dieser Situation?",
+      "options": [
+        "Zwangsmittel sind im Strafverfahren grundsätzlich verboten.",
+        "Der Haftbefehl wird von der Polizei erlassen.",
+        "Bei Gefahr im Verzug ist jede Maßnahme unbegrenzt erlaubt.",
+        "Bei Zeugen ist eine körperliche Untersuchung nur zulässig, wenn die Feststellung der Tatsache unerlässlich ist."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Bei Zeugen ist eine körperliche Untersuchung nur zulässig, wenn die Feststellung der Tatsache unerlässlich ist. Rechtsgrundlage: § 81c StPO.",
+      "ref": "§ 81c StPO"
+    },
+    "ar": {
+      "q": "يُفترض خضوع شاهد لفحص جسدي ضد إرادته. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الوسائل القسرية ممنوعة مبدئياً في الإجراءات الجنائية.",
+        "أمر الاعتقال تصدره الشرطة.",
+        "عند خطر التأخير يُسمح بكل إجراء دون حدود.",
+        "لا يجوز الفحص الجسدي للشاهد إلا إذا كان إثبات الواقعة أمراً لا بد منه."
+      ],
+      "explanation": "الصحيح: لا يجوز الفحص الجسدي للشاهد إلا إذا كان إثبات الواقعة أمراً لا بد منه. الأساس القانوني: § 81c StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R05-0107",
+    "section": "r05",
+    "topic": "Zeugen und Beweismittel",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Bei einem Beschuldigten soll eine Blutprobe entnommen werden. Welche Antwort ist zutreffend?",
+      "options": [
+        "Der kleine Waffenschein berechtigt zum Führen jeder Schusswaffe.",
+        "Die Polizei darf ohne jede Rechtsgrundlage Wohnungen durchsuchen.",
+        "Die Blutentnahme ist durch einen Arzt vorzunehmen und auch gegen den Willen des Beschuldigten zulässig.",
+        "Ein Verteidiger darf bei jeder Vernehmung anwesend sein."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Die Blutentnahme ist durch einen Arzt vorzunehmen und auch gegen den Willen des Beschuldigten zulässig. Rechtsgrundlage: § 81a StPO.",
+      "ref": "§ 81a StPO"
+    },
+    "ar": {
+      "q": "يُفترض سحب عينة دم من متهم. أي إجابة هي الصحيحة؟",
+      "options": [
+        "الرخصة الصغيرة تسمح بحمل أي سلاح ناري.",
+        "يجوز للشرطة تفتيش المساكن دون أي أساس قانوني.",
+        "يجب أن يجري الطبيب سحب الدم وأن يكون جائزاً حتى ضد إرادة المتهم.",
+        "يجوز للمحامي الحضور في كل استجواب."
+      ],
+      "explanation": "الصحيح: يجب أن يجري الطبيب سحب الدم وأن يكون جائزاً حتى ضد إرادة المتهم. الأساس القانوني: § 81a StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R05-0108",
+    "section": "r05",
+    "topic": "Zeugen und Beweismittel",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Zeuge soll gegen seinen Willen körperlich untersucht werden. Fall 2: Bei einem Beschuldigten soll eine Blutprobe entnommen werden. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Die Aussage des Beschuldigten muss wahrheitsgemäß sein.",
+        "Bei Zeugen ist eine körperliche Untersuchung nur zulässig, wenn die Feststellung der Tatsache unerlässlich ist.",
+        "Festnahmen sind ohne richterliche Prüfung unbegrenzt zulässig.",
+        "Die Blutentnahme ist durch einen Arzt vorzunehmen und auch gegen den Willen des Beschuldigten zulässig."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Bei Zeugen ist eine körperliche Untersuchung nur zulässig, wenn die Feststellung der Tatsache unerlässlich ist. Und: Die Blutentnahme ist durch einen Arzt vorzunehmen und auch gegen den Willen des Beschuldigten zulässig. Rechtsgrundlage: § 81c StPO.",
+      "ref": "§ 81c StPO"
+    },
+    "ar": {
+      "q": "الحالة 1: يُفترض خضوع شاهد لفحص جسدي ضد إرادته. الحالة 2: يُفترض سحب عينة دم من متهم. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "أقوال المتهم يجب أن تكون مطابقة للحقيقة.",
+        "لا يجوز الفحص الجسدي للشاهد إلا إذا كان إثبات الواقعة أمراً لا بد منه.",
+        "الاعتقالات جائزة دون مراجعة قضائية وبلا حد.",
+        "يجب أن يجري الطبيب سحب الدم وأن يكون جائزاً حتى ضد إرادة المتهم."
+      ],
+      "explanation": "الصحيح عبارتان: لا يجوز الفحص الجسدي للشاهد إلا إذا كان إثبات الواقعة أمراً لا بد منه. وأيضاً: يجب أن يجري الطبيب سحب الدم وأن يكون جائزاً حتى ضد إرادة المتهم. الأساس القانوني: § 81c StPO.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R05-0109",
+    "section": "r05",
+    "topic": "Zeugen und Beweismittel",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Die Polizei fotografiert einen Beschuldigten und nimmt seine Fingerabdrücke. Welche Feststellung ist korrekt?",
+      "options": [
+        "Erkennungsdienstliche Maßnahmen sind bei Beschuldigten zulässig, wenn sie zur Identifizierung erforderlich sind.",
+        "Der Beschuldigte muss seine Unschuld beweisen.",
+        "Waffen dürfen ohne Erlaubnis im öffentlichen Raum geführt werden.",
+        "Ein Waffenschein ist identisch mit dem kleinen Waffenschein."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Erkennungsdienstliche Maßnahmen sind bei Beschuldigten zulässig, wenn sie zur Identifizierung erforderlich sind. Rechtsgrundlage: § 81b StPO.",
+      "ref": "§ 81b StPO"
+    },
+    "ar": {
+      "q": "تصور الشرطة متهماً وتأخذ بصماته. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "إجراءات التعرف الجنائي جائزة بحق المتهم إذا لزمت لتحديد هويته.",
+        "المتهم ملزم بإثبات براءته.",
+        "يجوز حمل الأسلحة في الأماكن العامة دون ترخيص.",
+        "رخصة السلاح هي نفسها الرخصة الصغيرة."
+      ],
+      "explanation": "الصحيح: إجراءات التعرف الجنائي جائزة بحق المتهم إذا لزمت لتحديد هويته. الأساس القانوني: § 81b StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R05-0110",
+    "section": "r05",
+    "topic": "Zeugen und Beweismittel",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Zeuge besitzt eine Quittung, die den Tathergang belegen kann. Welche Aussage trifft zu?",
+      "options": [
+        "Schusswaffen dürfen immer im Dienstwagen geladen bleiben.",
+        "Die Belehrung über das Schweigerecht ist entbehrlich.",
+        "Beweismittel dürfen ohne richterliche Anordnung immer verwertet werden.",
+        "Wer einen Gegenstand im Gewahrsam hat, der als Beweismittel dienen kann, muss ihn auf Verlangen herausgeben."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Wer einen Gegenstand im Gewahrsam hat, der als Beweismittel dienen kann, muss ihn auf Verlangen herausgeben. Rechtsgrundlage: § 94 Abs. 2 StPO.",
+      "ref": "§ 94 Abs. 2 StPO"
+    },
+    "ar": {
+      "q": "يمتلك شاهد إيصالاً يمكن أن يثبت مجرى الجريمة. ما الحكم الصحيح؟",
+      "options": [
+        "يجوز دائماً ترك الأسلحة النارية محملة في سيارة الخدمة.",
+        "إرشاد المتهم بحق الصمت غير لازم.",
+        "يجوز دائماً استخدام الأدلة دون أمر قضائي.",
+        "من يحوز شيئاً يمكن أن يخدم كدليل يجب عليه تسليمه عند الطلب."
+      ],
+      "explanation": "الصحيح: من يحوز شيئاً يمكن أن يخدم كدليل يجب عليه تسليمه عند الطلب. الأساس القانوني: § 94 Abs. 2 StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R05-0111",
+    "section": "r05",
+    "topic": "Zeugen und Beweismittel",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Die Polizei fotografiert einen Beschuldigten und nimmt seine Fingerabdrücke. Fall 2: Ein Zeuge besitzt eine Quittung, die den Tathergang belegen kann. Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Wer einen Gegenstand im Gewahrsam hat, der als Beweismittel dienen kann, muss ihn auf Verlangen herausgeben.",
+        "Eine Durchsuchung ist nur bei Straftaten gegen das Leben zulässig.",
+        "Erkennungsdienstliche Maßnahmen sind bei Beschuldigten zulässig, wenn sie zur Identifizierung erforderlich sind.",
+        "Der Verteidiger hat kein Recht auf Akteneinsicht."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Erkennungsdienstliche Maßnahmen sind bei Beschuldigten zulässig, wenn sie zur Identifizierung erforderlich sind. Und: Wer einen Gegenstand im Gewahrsam hat, der als Beweismittel dienen kann, muss ihn auf Verlangen herausgeben. Rechtsgrundlage: § 81b StPO.",
+      "ref": "§ 81b StPO"
+    },
+    "ar": {
+      "q": "الحالة 1: تصور الشرطة متهماً وتأخذ بصماته. الحالة 2: يمتلك شاهد إيصالاً يمكن أن يثبت مجرى الجريمة. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "من يحوز شيئاً يمكن أن يخدم كدليل يجب عليه تسليمه عند الطلب.",
+        "التفتيش جائز فقط في الجرائم ضد الحياة.",
+        "إجراءات التعرف الجنائي جائزة بحق المتهم إذا لزمت لتحديد هويته.",
+        "المحامي لا حق له في الاطلاع على الملف."
+      ],
+      "explanation": "الصحيح عبارتان: إجراءات التعرف الجنائي جائزة بحق المتهم إذا لزمت لتحديد هويته. وأيضاً: من يحوز شيئاً يمكن أن يخدم كدليل يجب عليه تسليمه عند الطلب. الأساس القانوني: § 81b StPO.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R05-0112",
+    "section": "r05",
+    "topic": "Zeugen und Beweismittel",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Betroffener weigert sich, einen beweiserheblichen Datenträger auszuhändigen. Was gilt in dieser Situation?",
+      "options": [
+        "Zwangsmittel sind im Strafverfahren grundsätzlich verboten.",
+        "Verweigert der Verpflichtete die Herausgabe, kann sie mit Zwangsmitteln durchgesetzt werden.",
+        "Der Haftbefehl wird von der Polizei erlassen.",
+        "Bei Gefahr im Verzug ist jede Maßnahme unbegrenzt erlaubt."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Verweigert der Verpflichtete die Herausgabe, kann sie mit Zwangsmitteln durchgesetzt werden. Rechtsgrundlage: § 95 StPO.",
+      "ref": "§ 95 StPO"
+    },
+    "ar": {
+      "q": "يرفض شخص معني تسليم وسيط بيانات ذي دلالة إثباتية. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الوسائل القسرية ممنوعة مبدئياً في الإجراءات الجنائية.",
+        "إذا رفض الملزم التسليم يمكن تنفيذه بوسائل قسرية.",
+        "أمر الاعتقال تصدره الشرطة.",
+        "عند خطر التأخير يُسمح بكل إجراء دون حدود."
+      ],
+      "explanation": "الصحيح: إذا رفض الملزم التسليم يمكن تنفيذه بوسائل قسرية. الأساس القانوني: § 95 StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R05-0113",
+    "section": "r05",
+    "topic": "Durchsuchung und Beschlagnahme",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ermittler wollen Unterlagen aus dem Büro eines Verteidigers sicherstellen. Welche Antwort ist zutreffend?",
+      "options": [
+        "Schriftliche Mitteilungen zwischen Beschuldigtem und Verteidiger unterliegen grundsätzlich einem Beschlagnahmeverbot.",
+        "Der kleine Waffenschein berechtigt zum Führen jeder Schusswaffe.",
+        "Die Polizei darf ohne jede Rechtsgrundlage Wohnungen durchsuchen.",
+        "Ein Verteidiger darf bei jeder Vernehmung anwesend sein."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Schriftliche Mitteilungen zwischen Beschuldigtem und Verteidiger unterliegen grundsätzlich einem Beschlagnahmeverbot. Rechtsgrundlage: § 97 StPO.",
+      "ref": "§ 97 StPO"
+    },
+    "ar": {
+      "q": "يريد محققون ضبط مستندات من مكتب محامٍ للدفاع. أي إجابة هي الصحيحة؟",
+      "options": [
+        "تخضع المراسلات المكتوبة بين المتهم والمحامي مبدئياً لحظر الحجز.",
+        "الرخصة الصغيرة تسمح بحمل أي سلاح ناري.",
+        "يجوز للشرطة تفتيش المساكن دون أي أساس قانوني.",
+        "يجوز للمحامي الحضور في كل استجواب."
+      ],
+      "explanation": "الصحيح: تخضع المراسلات المكتوبة بين المتهم والمحامي مبدئياً لحظر الحجز. الأساس القانوني: § 97 StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R05-0114",
+    "section": "r05",
+    "topic": "Zeugen und Beweismittel",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Betroffener weigert sich, einen beweiserheblichen Datenträger auszuhändigen. Fall 2: Ermittler wollen Unterlagen aus dem Büro eines Verteidigers sicherstellen. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Die Aussage des Beschuldigten muss wahrheitsgemäß sein.",
+        "Schriftliche Mitteilungen zwischen Beschuldigtem und Verteidiger unterliegen grundsätzlich einem Beschlagnahmeverbot.",
+        "Festnahmen sind ohne richterliche Prüfung unbegrenzt zulässig.",
+        "Verweigert der Verpflichtete die Herausgabe, kann sie mit Zwangsmitteln durchgesetzt werden."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Verweigert der Verpflichtete die Herausgabe, kann sie mit Zwangsmitteln durchgesetzt werden. Und: Schriftliche Mitteilungen zwischen Beschuldigtem und Verteidiger unterliegen grundsätzlich einem Beschlagnahmeverbot. Rechtsgrundlage: § 95 StPO.",
+      "ref": "§ 95 StPO"
+    },
+    "ar": {
+      "q": "الحالة 1: يرفض شخص معني تسليم وسيط بيانات ذي دلالة إثباتية. الحالة 2: يريد محققون ضبط مستندات من مكتب محامٍ للدفاع. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "أقوال المتهم يجب أن تكون مطابقة للحقيقة.",
+        "تخضع المراسلات المكتوبة بين المتهم والمحامي مبدئياً لحظر الحجز.",
+        "الاعتقالات جائزة دون مراجعة قضائية وبلا حد.",
+        "إذا رفض الملزم التسليم يمكن تنفيذه بوسائل قسرية."
+      ],
+      "explanation": "الصحيح عبارتان: إذا رفض الملزم التسليم يمكن تنفيذه بوسائل قسرية. وأيضاً: تخضع المراسلات المكتوبة بين المتهم والمحامي مبدئياً لحظر الحجز. الأساس القانوني: § 95 StPO.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R05-0115",
+    "section": "r05",
+    "topic": "Durchsuchung und Beschlagnahme",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Die Polizei findet bei einer Durchsuchung einen Laptop und will ihn sicherstellen. Welche Feststellung ist korrekt?",
+      "options": [
+        "Der Beschuldigte muss seine Unschuld beweisen.",
+        "Waffen dürfen ohne Erlaubnis im öffentlichen Raum geführt werden.",
+        "Die Beschlagnahme ordnet grundsätzlich der Richter an, bei Gefahr im Verzug dürfen Staatsanwaltschaft und Polizei vorläufig handeln.",
+        "Ein Waffenschein ist identisch mit dem kleinen Waffenschein."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Die Beschlagnahme ordnet grundsätzlich der Richter an, bei Gefahr im Verzug dürfen Staatsanwaltschaft und Polizei vorläufig handeln. Rechtsgrundlage: § 98 Abs. 1 StPO.",
+      "ref": "§ 98 Abs. 1 StPO"
+    },
+    "ar": {
+      "q": "تجد الشرطة حاسوباً محمولاً أثناء تفتيش وتريد حجزه. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "المتهم ملزم بإثبات براءته.",
+        "يجوز حمل الأسلحة في الأماكن العامة دون ترخيص.",
+        "يأمر القاضي مبدئياً بالحجز وعند خطر التأخير يجوز للنيابة والشرطة التصرف مؤقتاً.",
+        "رخصة السلاح هي نفسها الرخصة الصغيرة."
+      ],
+      "explanation": "الصحيح: يأمر القاضي مبدئياً بالحجز وعند خطر التأخير يجوز للنيابة والشرطة التصرف مؤقتاً. الأساس القانوني: § 98 Abs. 1 StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R05-0116",
+    "section": "r05",
+    "topic": "Durchsuchung und Beschlagnahme",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Nachbar des Beschuldigten soll durchsucht werden, weil dort Beweise vermutet werden. Welche Aussage trifft zu?",
+      "options": [
+        "Schusswaffen dürfen immer im Dienstwagen geladen bleiben.",
+        "Bei anderen Personen ist eine Durchsuchung nur zulässig, wenn Tatsachen die Annahme rechtfertigen, dass die gesuchte Sache dort liegt.",
+        "Die Belehrung über das Schweigerecht ist entbehrlich.",
+        "Beweismittel dürfen ohne richterliche Anordnung immer verwertet werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Bei anderen Personen ist eine Durchsuchung nur zulässig, wenn Tatsachen die Annahme rechtfertigen, dass die gesuchte Sache dort liegt. Rechtsgrundlage: § 103 StPO.",
+      "ref": "§ 103 StPO"
+    },
+    "ar": {
+      "q": "يُفترض تفتيش منزل جار المتهم لوجود أدلة محتملة. ما الحكم الصحيح؟",
+      "options": [
+        "يجوز دائماً ترك الأسلحة النارية محملة في سيارة الخدمة.",
+        "تفتيش أشخاص آخرين جائز فقط إذا بررت وقائع افتراض وجود الشيء المطلوب لديهم.",
+        "إرشاد المتهم بحق الصمت غير لازم.",
+        "يجوز دائماً استخدام الأدلة دون أمر قضائي."
+      ],
+      "explanation": "الصحيح: تفتيش أشخاص آخرين جائز فقط إذا بررت وقائع افتراض وجود الشيء المطلوب لديهم. الأساس القانوني: § 103 StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R05-0117",
+    "section": "r05",
+    "topic": "Durchsuchung und Beschlagnahme",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Die Polizei findet bei einer Durchsuchung einen Laptop und will ihn sicherstellen. Fall 2: Ein Nachbar des Beschuldigten soll durchsucht werden, weil dort Beweise vermutet werden. Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Die Beschlagnahme ordnet grundsätzlich der Richter an, bei Gefahr im Verzug dürfen Staatsanwaltschaft und Polizei vorläufig handeln.",
+        "Eine Durchsuchung ist nur bei Straftaten gegen das Leben zulässig.",
+        "Bei anderen Personen ist eine Durchsuchung nur zulässig, wenn Tatsachen die Annahme rechtfertigen, dass die gesuchte Sache dort liegt.",
+        "Der Verteidiger hat kein Recht auf Akteneinsicht."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Die Beschlagnahme ordnet grundsätzlich der Richter an, bei Gefahr im Verzug dürfen Staatsanwaltschaft und Polizei vorläufig handeln. Und: Bei anderen Personen ist eine Durchsuchung nur zulässig, wenn Tatsachen die Annahme rechtfertigen, dass die gesuchte Sache dort liegt. Rechtsgrundlage: § 98 Abs. 1 StPO.",
+      "ref": "§ 98 Abs. 1 StPO"
+    },
+    "ar": {
+      "q": "الحالة 1: تجد الشرطة حاسوباً محمولاً أثناء تفتيش وتريد حجزه. الحالة 2: يُفترض تفتيش منزل جار المتهم لوجود أدلة محتملة. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "يأمر القاضي مبدئياً بالحجز وعند خطر التأخير يجوز للنيابة والشرطة التصرف مؤقتاً.",
+        "التفتيش جائز فقط في الجرائم ضد الحياة.",
+        "تفتيش أشخاص آخرين جائز فقط إذا بررت وقائع افتراض وجود الشيء المطلوب لديهم.",
+        "المحامي لا حق له في الاطلاع على الملف."
+      ],
+      "explanation": "الصحيح عبارتان: يأمر القاضي مبدئياً بالحجز وعند خطر التأخير يجوز للنيابة والشرطة التصرف مؤقتاً. وأيضاً: تفتيش أشخاص آخرين جائز فقط إذا بررت وقائع افتراض وجود الشيء المطلوب لديهم. الأساس القانوني: § 98 Abs. 1 StPO.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R05-0118",
+    "section": "r05",
+    "topic": "Durchsuchung und Beschlagnahme",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Eine Wohnung soll um drei Uhr nachts durchsucht werden. Was gilt in dieser Situation?",
+      "options": [
+        "Zwangsmittel sind im Strafverfahren grundsätzlich verboten.",
+        "Der Haftbefehl wird von der Polizei erlassen.",
+        "Bei Gefahr im Verzug ist jede Maßnahme unbegrenzt erlaubt.",
+        "Zur Nachtzeit zwischen einundzwanzig und sechs Uhr ist eine Durchsuchung nur in gesetzlich benannten Fällen zulässig."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Zur Nachtzeit zwischen einundzwanzig und sechs Uhr ist eine Durchsuchung nur in gesetzlich benannten Fällen zulässig. Rechtsgrundlage: § 104 StPO.",
+      "ref": "§ 104 StPO"
+    },
+    "ar": {
+      "q": "يُفترض تفتيش مسكن في الثالثة صباحاً. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الوسائل القسرية ممنوعة مبدئياً في الإجراءات الجنائية.",
+        "أمر الاعتقال تصدره الشرطة.",
+        "عند خطر التأخير يُسمح بكل إجراء دون حدود.",
+        "في وقت الليل بين الحادية والعشرين والسادسة لا يجوز التفتيش إلا في الحالات المحددة قانوناً."
+      ],
+      "explanation": "الصحيح: في وقت الليل بين الحادية والعشرين والسادسة لا يجوز التفتيش إلا في الحالات المحددة قانوناً. الأساس القانوني: § 104 StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R05-0119",
+    "section": "r05",
+    "topic": "Durchsuchung und Beschlagnahme",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Bewohner verlangt nach einer Durchsuchung eine Begründung. Welche Antwort ist zutreffend?",
+      "options": [
+        "Der kleine Waffenschein berechtigt zum Führen jeder Schusswaffe.",
+        "Die Polizei darf ohne jede Rechtsgrundlage Wohnungen durchsuchen.",
+        "Dem Betroffenen ist nach Beendigung der Durchsuchung auf Verlangen eine schriftliche Mitteilung über den Grund zu geben.",
+        "Ein Verteidiger darf bei jeder Vernehmung anwesend sein."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Dem Betroffenen ist nach Beendigung der Durchsuchung auf Verlangen eine schriftliche Mitteilung über den Grund zu geben. Rechtsgrundlage: § 107 StPO.",
+      "ref": "§ 107 StPO"
+    },
+    "ar": {
+      "q": "يطلب ساكن بعد التفتيش بياناً بالأسباب. أي إجابة هي الصحيحة؟",
+      "options": [
+        "الرخصة الصغيرة تسمح بحمل أي سلاح ناري.",
+        "يجوز للشرطة تفتيش المساكن دون أي أساس قانوني.",
+        "يجب إعطاء الشخص المعني بعد انتهاء التفتيش وعند طلبه إخطاراً كتابياً بسببه.",
+        "يجوز للمحامي الحضور في كل استجواب."
+      ],
+      "explanation": "الصحيح: يجب إعطاء الشخص المعني بعد انتهاء التفتيش وعند طلبه إخطاراً كتابياً بسببه. الأساس القانوني: § 107 StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R05-0120",
+    "section": "r05",
+    "topic": "Durchsuchung und Beschlagnahme",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Eine Wohnung soll um drei Uhr nachts durchsucht werden. Fall 2: Ein Bewohner verlangt nach einer Durchsuchung eine Begründung. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Die Aussage des Beschuldigten muss wahrheitsgemäß sein.",
+        "Zur Nachtzeit zwischen einundzwanzig und sechs Uhr ist eine Durchsuchung nur in gesetzlich benannten Fällen zulässig.",
+        "Festnahmen sind ohne richterliche Prüfung unbegrenzt zulässig.",
+        "Dem Betroffenen ist nach Beendigung der Durchsuchung auf Verlangen eine schriftliche Mitteilung über den Grund zu geben."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Zur Nachtzeit zwischen einundzwanzig und sechs Uhr ist eine Durchsuchung nur in gesetzlich benannten Fällen zulässig. Und: Dem Betroffenen ist nach Beendigung der Durchsuchung auf Verlangen eine schriftliche Mitteilung über den Grund zu geben. Rechtsgrundlage: § 104 StPO.",
+      "ref": "§ 104 StPO"
+    },
+    "ar": {
+      "q": "الحالة 1: يُفترض تفتيش مسكن في الثالثة صباحاً. الحالة 2: يطلب ساكن بعد التفتيش بياناً بالأسباب. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "أقوال المتهم يجب أن تكون مطابقة للحقيقة.",
+        "في وقت الليل بين الحادية والعشرين والسادسة لا يجوز التفتيش إلا في الحالات المحددة قانوناً.",
+        "الاعتقالات جائزة دون مراجعة قضائية وبلا حد.",
+        "يجب إعطاء الشخص المعني بعد انتهاء التفتيش وعند طلبه إخطاراً كتابياً بسببه."
+      ],
+      "explanation": "الصحيح عبارتان: في وقت الليل بين الحادية والعشرين والسادسة لا يجوز التفتيش إلا في الحالات المحددة قانوناً. وأيضاً: يجب إعطاء الشخص المعني بعد انتهاء التفتيش وعند طلبه إخطاراً كتابياً بسببه. الأساس القانوني: § 104 StPO.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R05-0121",
+    "section": "r05",
+    "topic": "Durchsuchung und Beschlagnahme",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Über eine Wohnungsdurchsuchung existiert kein Protokoll. Welche Feststellung ist korrekt?",
+      "options": [
+        "Über die Durchsuchung ist eine Niederschrift zu fertigen, welche die beteiligten Amtsträger, die Zeugen und das Ergebnis festhält.",
+        "Der Beschuldigte muss seine Unschuld beweisen.",
+        "Waffen dürfen ohne Erlaubnis im öffentlichen Raum geführt werden.",
+        "Ein Waffenschein ist identisch mit dem kleinen Waffenschein."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Über die Durchsuchung ist eine Niederschrift zu fertigen, welche die beteiligten Amtsträger, die Zeugen und das Ergebnis festhält. Rechtsgrundlage: § 106 StPO.",
+      "ref": "§ 106 StPO"
+    },
+    "ar": {
+      "q": "لا يوجد محضر عن تفتيش مسكن. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "يجب تنظيم محضر عن التفتيش يثبت الموظفين المشاركين والشهود والنتيجة.",
+        "المتهم ملزم بإثبات براءته.",
+        "يجوز حمل الأسلحة في الأماكن العامة دون ترخيص.",
+        "رخصة السلاح هي نفسها الرخصة الصغيرة."
+      ],
+      "explanation": "الصحيح: يجب تنظيم محضر عن التفتيش يثبت الموظفين المشاركين والشهود والنتيجة. الأساس القانوني: § 106 StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R05-0122",
+    "section": "r05",
+    "topic": "Untersuchungshaft",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Beschuldigter hat keinen festen Wohnsitz und kündigt eine Ausreise an. Welche Aussage trifft zu?",
+      "options": [
+        "Schusswaffen dürfen immer im Dienstwagen geladen bleiben.",
+        "Die Belehrung über das Schweigerecht ist entbehrlich.",
+        "Beweismittel dürfen ohne richterliche Anordnung immer verwertet werden.",
+        "Untersuchungshaft setzt neben dringendem Tatverdacht Flucht, Fluchtgefahr oder Verdunkelungsgefahr voraus."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Untersuchungshaft setzt neben dringendem Tatverdacht Flucht, Fluchtgefahr oder Verdunkelungsgefahr voraus. Rechtsgrundlage: § 112 Abs. 2 StPO.",
+      "ref": "§ 112 Abs. 2 StPO"
+    },
+    "ar": {
+      "q": "لا يملك متهم محل إقامة ثابت ويعلن نيته السفر. ما الحكم الصحيح؟",
+      "options": [
+        "يجوز دائماً ترك الأسلحة النارية محملة في سيارة الخدمة.",
+        "إرشاد المتهم بحق الصمت غير لازم.",
+        "يجوز دائماً استخدام الأدلة دون أمر قضائي.",
+        "يفترض الحبس الاحتياطي إضافة إلى الاشتباه الجدي وجود هرب أو خطر هرب أو خطر إخفاء الأدلة."
+      ],
+      "explanation": "الصحيح: يفترض الحبس الاحتياطي إضافة إلى الاشتباه الجدي وجود هرب أو خطر هرب أو خطر إخفاء الأدلة. الأساس القانوني: § 112 Abs. 2 StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R05-0123",
+    "section": "r05",
+    "topic": "Durchsuchung und Beschlagnahme",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Über eine Wohnungsdurchsuchung existiert kein Protokoll. Fall 2: Ein Beschuldigter hat keinen festen Wohnsitz und kündigt eine Ausreise an. Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Untersuchungshaft setzt neben dringendem Tatverdacht Flucht, Fluchtgefahr oder Verdunkelungsgefahr voraus.",
+        "Eine Durchsuchung ist nur bei Straftaten gegen das Leben zulässig.",
+        "Über die Durchsuchung ist eine Niederschrift zu fertigen, welche die beteiligten Amtsträger, die Zeugen und das Ergebnis festhält.",
+        "Der Verteidiger hat kein Recht auf Akteneinsicht."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Über die Durchsuchung ist eine Niederschrift zu fertigen, welche die beteiligten Amtsträger, die Zeugen und das Ergebnis festhält. Und: Untersuchungshaft setzt neben dringendem Tatverdacht Flucht, Fluchtgefahr oder Verdunkelungsgefahr voraus. Rechtsgrundlage: § 106 StPO.",
+      "ref": "§ 106 StPO"
+    },
+    "ar": {
+      "q": "الحالة 1: لا يوجد محضر عن تفتيش مسكن. الحالة 2: لا يملك متهم محل إقامة ثابت ويعلن نيته السفر. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "يفترض الحبس الاحتياطي إضافة إلى الاشتباه الجدي وجود هرب أو خطر هرب أو خطر إخفاء الأدلة.",
+        "التفتيش جائز فقط في الجرائم ضد الحياة.",
+        "يجب تنظيم محضر عن التفتيش يثبت الموظفين المشاركين والشهود والنتيجة.",
+        "المحامي لا حق له في الاطلاع على الملف."
+      ],
+      "explanation": "الصحيح عبارتان: يجب تنظيم محضر عن التفتيش يثبت الموظفين المشاركين والشهود والنتيجة. وأيضاً: يفترض الحبس الاحتياطي إضافة إلى الاشتباه الجدي وجود هرب أو خطر هرب أو خطر إخفاء الأدلة. الأساس القانوني: § 106 StPO.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R05-0124",
+    "section": "r05",
+    "topic": "Untersuchungshaft",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Haftbefehl soll gegen Meldeauflagen außer Vollzug gesetzt werden. Was gilt in dieser Situation?",
+      "options": [
+        "Zwangsmittel sind im Strafverfahren grundsätzlich verboten.",
+        "Die Aussetzung des Haftbefehls ist möglich, wenn der Zweck der Haft durch weniger einschneidende Maßnahmen erreicht wird.",
+        "Der Haftbefehl wird von der Polizei erlassen.",
+        "Bei Gefahr im Verzug ist jede Maßnahme unbegrenzt erlaubt."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Die Aussetzung des Haftbefehls ist möglich, wenn der Zweck der Haft durch weniger einschneidende Maßnahmen erreicht wird. Rechtsgrundlage: § 116 StPO.",
+      "ref": "§ 116 StPO"
+    },
+    "ar": {
+      "q": "يُفترض تعليق تنفيذ أمر الحبس مقابل شروط إبلاغ. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الوسائل القسرية ممنوعة مبدئياً في الإجراءات الجنائية.",
+        "تعليق أمر الحبس ممكن إذا تحقق غرض الحبس بإجراءات أقل قسوة.",
+        "أمر الاعتقال تصدره الشرطة.",
+        "عند خطر التأخير يُسمح بكل إجراء دون حدود."
+      ],
+      "explanation": "الصحيح: تعليق أمر الحبس ممكن إذا تحقق غرض الحبس بإجراءات أقل قسوة. الأساس القانوني: § 116 StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R05-0125",
+    "section": "r05",
+    "topic": "Untersuchungshaft",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Inhaftierter bestreitet die Notwendigkeit seiner Haft. Welche Antwort ist zutreffend?",
+      "options": [
+        "Der Beschuldigte kann jederzeit die Haftprüfung beantragen.",
+        "Der kleine Waffenschein berechtigt zum Führen jeder Schusswaffe.",
+        "Die Polizei darf ohne jede Rechtsgrundlage Wohnungen durchsuchen.",
+        "Ein Verteidiger darf bei jeder Vernehmung anwesend sein."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Der Beschuldigte kann jederzeit die Haftprüfung beantragen. Rechtsgrundlage: § 117 StPO.",
+      "ref": "§ 117 StPO"
+    },
+    "ar": {
+      "q": "يحتج محتجز على ضرورة حبسه. أي إجابة هي الصحيحة؟",
+      "options": [
+        "يمكن للمتهم طلب مراجعة الحبس في أي وقت.",
+        "الرخصة الصغيرة تسمح بحمل أي سلاح ناري.",
+        "يجوز للشرطة تفتيش المساكن دون أي أساس قانوني.",
+        "يجوز للمحامي الحضور في كل استجواب."
+      ],
+      "explanation": "الصحيح: يمكن للمتهم طلب مراجعة الحبس في أي وقت. الأساس القانوني: § 117 StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R05-0126",
+    "section": "r05",
+    "topic": "Untersuchungshaft",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Haftbefehl soll gegen Meldeauflagen außer Vollzug gesetzt werden. Fall 2: Ein Inhaftierter bestreitet die Notwendigkeit seiner Haft. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Die Aussage des Beschuldigten muss wahrheitsgemäß sein.",
+        "Der Beschuldigte kann jederzeit die Haftprüfung beantragen.",
+        "Festnahmen sind ohne richterliche Prüfung unbegrenzt zulässig.",
+        "Die Aussetzung des Haftbefehls ist möglich, wenn der Zweck der Haft durch weniger einschneidende Maßnahmen erreicht wird."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Die Aussetzung des Haftbefehls ist möglich, wenn der Zweck der Haft durch weniger einschneidende Maßnahmen erreicht wird. Und: Der Beschuldigte kann jederzeit die Haftprüfung beantragen. Rechtsgrundlage: § 116 StPO.",
+      "ref": "§ 116 StPO"
+    },
+    "ar": {
+      "q": "الحالة 1: يُفترض تعليق تنفيذ أمر الحبس مقابل شروط إبلاغ. الحالة 2: يحتج محتجز على ضرورة حبسه. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "أقوال المتهم يجب أن تكون مطابقة للحقيقة.",
+        "يمكن للمتهم طلب مراجعة الحبس في أي وقت.",
+        "الاعتقالات جائزة دون مراجعة قضائية وبلا حد.",
+        "تعليق أمر الحبس ممكن إذا تحقق غرض الحبس بإجراءات أقل قسوة."
+      ],
+      "explanation": "الصحيح عبارتان: تعليق أمر الحبس ممكن إذا تحقق غرض الحبس بإجراءات أقل قسوة. وأيضاً: يمكن للمتهم طلب مراجعة الحبس في أي وقت. الأساس القانوني: § 116 StPO.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R05-0127",
+    "section": "r05",
+    "topic": "Untersuchungshaft",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Beschuldigter sitzt seit über sechs Monaten in Untersuchungshaft. Welche Feststellung ist korrekt?",
+      "options": [
+        "Der Beschuldigte muss seine Unschuld beweisen.",
+        "Waffen dürfen ohne Erlaubnis im öffentlichen Raum geführt werden.",
+        "Nach sechs Monaten darf die Untersuchungshaft nur fortbestehen, wenn ein Gericht die Fortdauer aus besonderen Gründen angeordnet hat.",
+        "Ein Waffenschein ist identisch mit dem kleinen Waffenschein."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Nach sechs Monaten darf die Untersuchungshaft nur fortbestehen, wenn ein Gericht die Fortdauer aus besonderen Gründen angeordnet hat. Rechtsgrundlage: § 121 StPO.",
+      "ref": "§ 121 StPO"
+    },
+    "ar": {
+      "q": "يمكث متهم في الحبس الاحتياطي أكثر من ستة أشهر. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "المتهم ملزم بإثبات براءته.",
+        "يجوز حمل الأسلحة في الأماكن العامة دون ترخيص.",
+        "بعد ستة أشهر لا يجوز استمرار الحبس الاحتياطي إلا إذا أمرت محكمة باستمراره لأسباب خاصة.",
+        "رخصة السلاح هي نفسها الرخصة الصغيرة."
+      ],
+      "explanation": "الصحيح: بعد ستة أشهر لا يجوز استمرار الحبس الاحتياطي إلا إذا أمرت محكمة باستمراره لأسباب خاصة. الأساس القانوني: § 121 StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R05-0128",
+    "section": "r05",
+    "topic": "Untersuchungshaft",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Eine Person wurde vorläufig festgenommen und sitzt auf der Wache. Welche Aussage trifft zu?",
+      "options": [
+        "Schusswaffen dürfen immer im Dienstwagen geladen bleiben.",
+        "Der Festgenommene ist unverzüglich, spätestens am Tag nach der Ergreifung, einem Richter vorzuführen.",
+        "Die Belehrung über das Schweigerecht ist entbehrlich.",
+        "Beweismittel dürfen ohne richterliche Anordnung immer verwertet werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Der Festgenommene ist unverzüglich, spätestens am Tag nach der Ergreifung, einem Richter vorzuführen. Rechtsgrundlage: § 128 StPO.",
+      "ref": "§ 128 StPO"
+    },
+    "ar": {
+      "q": "أُعتقل شخص مؤقتاً ويجلس في مركز الشرطة. ما الحكم الصحيح؟",
+      "options": [
+        "يجوز دائماً ترك الأسلحة النارية محملة في سيارة الخدمة.",
+        "يجب تقديم المعتقل إلى القاضي دون تأخير وفي موعد أقصاه اليوم التالي للقبض.",
+        "إرشاد المتهم بحق الصمت غير لازم.",
+        "يجوز دائماً استخدام الأدلة دون أمر قضائي."
+      ],
+      "explanation": "الصحيح: يجب تقديم المعتقل إلى القاضي دون تأخير وفي موعد أقصاه اليوم التالي للقبض. الأساس القانوني: § 128 StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R05-0129",
+    "section": "r05",
+    "topic": "Untersuchungshaft",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Beschuldigter sitzt seit über sechs Monaten in Untersuchungshaft. Fall 2: Eine Person wurde vorläufig festgenommen und sitzt auf der Wache. Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Nach sechs Monaten darf die Untersuchungshaft nur fortbestehen, wenn ein Gericht die Fortdauer aus besonderen Gründen angeordnet hat.",
+        "Eine Durchsuchung ist nur bei Straftaten gegen das Leben zulässig.",
+        "Der Festgenommene ist unverzüglich, spätestens am Tag nach der Ergreifung, einem Richter vorzuführen.",
+        "Der Verteidiger hat kein Recht auf Akteneinsicht."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Nach sechs Monaten darf die Untersuchungshaft nur fortbestehen, wenn ein Gericht die Fortdauer aus besonderen Gründen angeordnet hat. Und: Der Festgenommene ist unverzüglich, spätestens am Tag nach der Ergreifung, einem Richter vorzuführen. Rechtsgrundlage: § 121 StPO.",
+      "ref": "§ 121 StPO"
+    },
+    "ar": {
+      "q": "الحالة 1: يمكث متهم في الحبس الاحتياطي أكثر من ستة أشهر. الحالة 2: أُعتقل شخص مؤقتاً ويجلس في مركز الشرطة. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "بعد ستة أشهر لا يجوز استمرار الحبس الاحتياطي إلا إذا أمرت محكمة باستمراره لأسباب خاصة.",
+        "التفتيش جائز فقط في الجرائم ضد الحياة.",
+        "يجب تقديم المعتقل إلى القاضي دون تأخير وفي موعد أقصاه اليوم التالي للقبض.",
+        "المحامي لا حق له في الاطلاع على الملف."
+      ],
+      "explanation": "الصحيح عبارتان: بعد ستة أشهر لا يجوز استمرار الحبس الاحتياطي إلا إذا أمرت محكمة باستمراره لأسباب خاصة. وأيضاً: يجب تقديم المعتقل إلى القاضي دون تأخير وفي موعد أقصاه اليوم التالي للقبض. الأساس القانوني: § 121 StPO.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R05-0130",
+    "section": "r05",
+    "topic": "Untersuchungshaft",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Haftbefehl wird bei der Festnahme nicht bekannt gegeben. Was gilt in dieser Situation?",
+      "options": [
+        "Zwangsmittel sind im Strafverfahren grundsätzlich verboten.",
+        "Der Haftbefehl wird von der Polizei erlassen.",
+        "Bei Gefahr im Verzug ist jede Maßnahme unbegrenzt erlaubt.",
+        "Der Haftbefehl ist dem Beschuldigten bei der Ergreifung bekannt zu geben und seine Rechte sind zu erläutern."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Der Haftbefehl ist dem Beschuldigten bei der Ergreifung bekannt zu geben und seine Rechte sind zu erläutern. Rechtsgrundlage: § 114a StPO.",
+      "ref": "§ 114a StPO"
+    },
+    "ar": {
+      "q": "لا يُبلَّغ أمر الحبس عند القبض. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الوسائل القسرية ممنوعة مبدئياً في الإجراءات الجنائية.",
+        "أمر الاعتقال تصدره الشرطة.",
+        "عند خطر التأخير يُسمح بكل إجراء دون حدود.",
+        "يجب إبلاغ المتهم بأمر الحبس عند القبض وشرح حقوقه له."
+      ],
+      "explanation": "الصحيح: يجب إبلاغ المتهم بأمر الحبس عند القبض وشرح حقوقه له. الأساس القانوني: § 114a StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R05-0131",
+    "section": "r05",
+    "topic": "Abschluss des Verfahrens",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Ladendiebstahl mit sehr geringem Schaden wird angezeigt. Welche Antwort ist zutreffend?",
+      "options": [
+        "Der kleine Waffenschein berechtigt zum Führen jeder Schusswaffe.",
+        "Die Polizei darf ohne jede Rechtsgrundlage Wohnungen durchsuchen.",
+        "Bei geringer Schuld und fehlendem öffentlichen Interesse kann das Verfahren mit Zustimmung des Gerichts eingestellt werden.",
+        "Ein Verteidiger darf bei jeder Vernehmung anwesend sein."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Bei geringer Schuld und fehlendem öffentlichen Interesse kann das Verfahren mit Zustimmung des Gerichts eingestellt werden. Rechtsgrundlage: § 153 StPO.",
+      "ref": "§ 153 StPO"
+    },
+    "ar": {
+      "q": "يُبلَّغ عن سرقة متجر بضرر ضئيل جداً. أي إجابة هي الصحيحة؟",
+      "options": [
+        "الرخصة الصغيرة تسمح بحمل أي سلاح ناري.",
+        "يجوز للشرطة تفتيش المساكن دون أي أساس قانوني.",
+        "عند قلة الذنب وانعدام المصلحة العامة يمكن إنهاء الإجراءات بموافقة المحكمة.",
+        "يجوز للمحامي الحضور في كل استجواب."
+      ],
+      "explanation": "الصحيح: عند قلة الذنب وانعدام المصلحة العامة يمكن إنهاء الإجراءات بموافقة المحكمة. الأساس القانوني: § 153 StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R05-0132",
+    "section": "r05",
+    "topic": "Untersuchungshaft",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Haftbefehl wird bei der Festnahme nicht bekannt gegeben. Fall 2: Ein Ladendiebstahl mit sehr geringem Schaden wird angezeigt. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Die Aussage des Beschuldigten muss wahrheitsgemäß sein.",
+        "Der Haftbefehl ist dem Beschuldigten bei der Ergreifung bekannt zu geben und seine Rechte sind zu erläutern.",
+        "Festnahmen sind ohne richterliche Prüfung unbegrenzt zulässig.",
+        "Bei geringer Schuld und fehlendem öffentlichen Interesse kann das Verfahren mit Zustimmung des Gerichts eingestellt werden."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Der Haftbefehl ist dem Beschuldigten bei der Ergreifung bekannt zu geben und seine Rechte sind zu erläutern. Und: Bei geringer Schuld und fehlendem öffentlichen Interesse kann das Verfahren mit Zustimmung des Gerichts eingestellt werden. Rechtsgrundlage: § 114a StPO.",
+      "ref": "§ 114a StPO"
+    },
+    "ar": {
+      "q": "الحالة 1: لا يُبلَّغ أمر الحبس عند القبض. الحالة 2: يُبلَّغ عن سرقة متجر بضرر ضئيل جداً. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "أقوال المتهم يجب أن تكون مطابقة للحقيقة.",
+        "يجب إبلاغ المتهم بأمر الحبس عند القبض وشرح حقوقه له.",
+        "الاعتقالات جائزة دون مراجعة قضائية وبلا حد.",
+        "عند قلة الذنب وانعدام المصلحة العامة يمكن إنهاء الإجراءات بموافقة المحكمة."
+      ],
+      "explanation": "الصحيح عبارتان: يجب إبلاغ المتهم بأمر الحبس عند القبض وشرح حقوقه له. وأيضاً: عند قلة الذنب وانعدام المصلحة العامة يمكن إنهاء الإجراءات بموافقة المحكمة. الأساس القانوني: § 114a StPO.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R05-0133",
+    "section": "r05",
+    "topic": "Abschluss des Verfahrens",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Sicherheitsmitarbeiter beobachtet eine Körperverletzung und erstattet Anzeige. Welche Feststellung ist korrekt?",
+      "options": [
+        "Bei zureichenden tatsächlichen Anhaltspunkten für eine Straftat muss die Staatsanwaltschaft einschreiten.",
+        "Der Beschuldigte muss seine Unschuld beweisen.",
+        "Waffen dürfen ohne Erlaubnis im öffentlichen Raum geführt werden.",
+        "Ein Waffenschein ist identisch mit dem kleinen Waffenschein."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Bei zureichenden tatsächlichen Anhaltspunkten für eine Straftat muss die Staatsanwaltschaft einschreiten. Rechtsgrundlage: § 152 Abs. 2 StPO.",
+      "ref": "§ 152 Abs. 2 StPO"
+    },
+    "ar": {
+      "q": "يلاحظ موظف أمن اعتداءً جسدياً ويقدم بلاغاً. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "عند وجود مؤشرات واقعية كافية على جريمة يجب على النيابة التصرف.",
+        "المتهم ملزم بإثبات براءته.",
+        "يجوز حمل الأسلحة في الأماكن العامة دون ترخيص.",
+        "رخصة السلاح هي نفسها الرخصة الصغيرة."
+      ],
+      "explanation": "الصحيح: عند وجود مؤشرات واقعية كافية على جريمة يجب على النيابة التصرف. الأساس القانوني: § 152 Abs. 2 StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R05-0134",
+    "section": "r05",
+    "topic": "Abschluss des Verfahrens",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Die Staatsanwaltschaft ermittelt nur in eine Richtung und ignoriert entlastende Hinweise. Welche Aussage trifft zu?",
+      "options": [
+        "Schusswaffen dürfen immer im Dienstwagen geladen bleiben.",
+        "Die Belehrung über das Schweigerecht ist entbehrlich.",
+        "Beweismittel dürfen ohne richterliche Anordnung immer verwertet werden.",
+        "Die Ermittlungspflicht umfasst auch die Umstände, die für den Beschuldigten sprechen."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Die Ermittlungspflicht umfasst auch die Umstände, die für den Beschuldigten sprechen. Rechtsgrundlage: § 160 StPO.",
+      "ref": "§ 160 StPO"
+    },
+    "ar": {
+      "q": "تحقق النيابة في اتجاه واحد وتتجاهل إشارات مبرئة. ما الحكم الصحيح؟",
+      "options": [
+        "يجوز دائماً ترك الأسلحة النارية محملة في سيارة الخدمة.",
+        "إرشاد المتهم بحق الصمت غير لازم.",
+        "يجوز دائماً استخدام الأدلة دون أمر قضائي.",
+        "يشمل واجب التحقيق أيضاً الظروف التي تخدم المتهم."
+      ],
+      "explanation": "الصحيح: يشمل واجب التحقيق أيضاً الظروف التي تخدم المتهم. الأساس القانوني: § 160 StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R05-0135",
+    "section": "r05",
+    "topic": "Abschluss des Verfahrens",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Sicherheitsmitarbeiter beobachtet eine Körperverletzung und erstattet Anzeige. Fall 2: Die Staatsanwaltschaft ermittelt nur in eine Richtung und ignoriert entlastende Hinweise. Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Die Ermittlungspflicht umfasst auch die Umstände, die für den Beschuldigten sprechen.",
+        "Eine Durchsuchung ist nur bei Straftaten gegen das Leben zulässig.",
+        "Bei zureichenden tatsächlichen Anhaltspunkten für eine Straftat muss die Staatsanwaltschaft einschreiten.",
+        "Der Verteidiger hat kein Recht auf Akteneinsicht."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Bei zureichenden tatsächlichen Anhaltspunkten für eine Straftat muss die Staatsanwaltschaft einschreiten. Und: Die Ermittlungspflicht umfasst auch die Umstände, die für den Beschuldigten sprechen. Rechtsgrundlage: § 152 Abs. 2 StPO.",
+      "ref": "§ 152 Abs. 2 StPO"
+    },
+    "ar": {
+      "q": "الحالة 1: يلاحظ موظف أمن اعتداءً جسدياً ويقدم بلاغاً. الحالة 2: تحقق النيابة في اتجاه واحد وتتجاهل إشارات مبرئة. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "يشمل واجب التحقيق أيضاً الظروف التي تخدم المتهم.",
+        "التفتيش جائز فقط في الجرائم ضد الحياة.",
+        "عند وجود مؤشرات واقعية كافية على جريمة يجب على النيابة التصرف.",
+        "المحامي لا حق له في الاطلاع على الملف."
+      ],
+      "explanation": "الصحيح عبارتان: عند وجود مؤشرات واقعية كافية على جريمة يجب على النيابة التصرف. وأيضاً: يشمل واجب التحقيق أيضاً الظروف التي تخدم المتهم. الأساس القانوني: § 152 Abs. 2 StPO.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R05-0136",
+    "section": "r05",
+    "topic": "Abschluss des Verfahrens",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Polizeibeamter handelt bei Gefahr im Verzug ohne vorherige Anordnung. Was gilt in dieser Situation?",
+      "options": [
+        "Zwangsmittel sind im Strafverfahren grundsätzlich verboten.",
+        "Bei Gefahr im Verzug darf die Polizei die erforderlichen Maßnahmen treffen und muss die Staatsanwaltschaft unterrichten.",
+        "Der Haftbefehl wird von der Polizei erlassen.",
+        "Bei Gefahr im Verzug ist jede Maßnahme unbegrenzt erlaubt."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Bei Gefahr im Verzug darf die Polizei die erforderlichen Maßnahmen treffen und muss die Staatsanwaltschaft unterrichten. Rechtsgrundlage: § 165 StPO.",
+      "ref": "§ 165 StPO"
+    },
+    "ar": {
+      "q": "يتصرف شرطي عند خطر التأخير دون أمر مسبق. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الوسائل القسرية ممنوعة مبدئياً في الإجراءات الجنائية.",
+        "عند خطر التأخير يجوز للشرطة اتخاذ الإجراءات اللازمة وعليها إبلاغ النيابة.",
+        "أمر الاعتقال تصدره الشرطة.",
+        "عند خطر التأخير يُسمح بكل إجراء دون حدود."
+      ],
+      "explanation": "الصحيح: عند خطر التأخير يجوز للشرطة اتخاذ الإجراءات اللازمة وعليها إبلاغ النيابة. الأساس القانوني: § 165 StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R05-0137",
+    "section": "r05",
+    "topic": "Abschluss des Verfahrens",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Die Verteidigung stellt einen Beweisantrag zu einer bereits erwiesenen Tatsache. Welche Antwort ist zutreffend?",
+      "options": [
+        "Ein Beweisantrag kann abgelehnt werden, wenn die Tatsache wahr unterstellt wird oder für die Entscheidung ohne Bedeutung ist.",
+        "Der kleine Waffenschein berechtigt zum Führen jeder Schusswaffe.",
+        "Die Polizei darf ohne jede Rechtsgrundlage Wohnungen durchsuchen.",
+        "Ein Verteidiger darf bei jeder Vernehmung anwesend sein."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Ein Beweisantrag kann abgelehnt werden, wenn die Tatsache wahr unterstellt wird oder für die Entscheidung ohne Bedeutung ist. Rechtsgrundlage: § 244 Abs. 3 StPO.",
+      "ref": "§ 244 Abs. 3 StPO"
+    },
+    "ar": {
+      "q": "يقدم الدفاع طلب إثبات حول واقعة مثبتة بالفعل. أي إجابة هي الصحيحة؟",
+      "options": [
+        "يمكن رفض طلب الإثبات إذا سُلّمت الواقعة كصحيحة أو كانت بلا أهمية للقرار.",
+        "الرخصة الصغيرة تسمح بحمل أي سلاح ناري.",
+        "يجوز للشرطة تفتيش المساكن دون أي أساس قانوني.",
+        "يجوز للمحامي الحضور في كل استجواب."
+      ],
+      "explanation": "الصحيح: يمكن رفض طلب الإثبات إذا سُلّمت الواقعة كصحيحة أو كانت بلا أهمية للقرار. الأساس القانوني: § 244 Abs. 3 StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R05-0138",
+    "section": "r05",
+    "topic": "Abschluss des Verfahrens",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Polizeibeamter handelt bei Gefahr im Verzug ohne vorherige Anordnung. Fall 2: Die Verteidigung stellt einen Beweisantrag zu einer bereits erwiesenen Tatsache. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Die Aussage des Beschuldigten muss wahrheitsgemäß sein.",
+        "Ein Beweisantrag kann abgelehnt werden, wenn die Tatsache wahr unterstellt wird oder für die Entscheidung ohne Bedeutung ist.",
+        "Festnahmen sind ohne richterliche Prüfung unbegrenzt zulässig.",
+        "Bei Gefahr im Verzug darf die Polizei die erforderlichen Maßnahmen treffen und muss die Staatsanwaltschaft unterrichten."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Bei Gefahr im Verzug darf die Polizei die erforderlichen Maßnahmen treffen und muss die Staatsanwaltschaft unterrichten. Und: Ein Beweisantrag kann abgelehnt werden, wenn die Tatsache wahr unterstellt wird oder für die Entscheidung ohne Bedeutung ist. Rechtsgrundlage: § 165 StPO.",
+      "ref": "§ 165 StPO"
+    },
+    "ar": {
+      "q": "الحالة 1: يتصرف شرطي عند خطر التأخير دون أمر مسبق. الحالة 2: يقدم الدفاع طلب إثبات حول واقعة مثبتة بالفعل. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "أقوال المتهم يجب أن تكون مطابقة للحقيقة.",
+        "يمكن رفض طلب الإثبات إذا سُلّمت الواقعة كصحيحة أو كانت بلا أهمية للقرار.",
+        "الاعتقالات جائزة دون مراجعة قضائية وبلا حد.",
+        "عند خطر التأخير يجوز للشرطة اتخاذ الإجراءات اللازمة وعليها إبلاغ النيابة."
+      ],
+      "explanation": "الصحيح عبارتان: عند خطر التأخير يجوز للشرطة اتخاذ الإجراءات اللازمة وعليها إبلاغ النيابة. وأيضاً: يمكن رفض طلب الإثبات إذا سُلّمت الواقعة كصحيحة أو كانت بلا أهمية للقرار. الأساس القانوني: § 165 StPO.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R05-0139",
+    "section": "r05",
+    "topic": "Abschluss des Verfahrens",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Zuschauer will in der Hauptverhandlung selbst Fragen stellen. Welche Feststellung ist korrekt?",
+      "options": [
+        "Der Beschuldigte muss seine Unschuld beweisen.",
+        "Waffen dürfen ohne Erlaubnis im öffentlichen Raum geführt werden.",
+        "Fragen der Verfahrensbeteiligten kann der Vorsitzende zurückweisen, wenn sie ungeeignet sind; Unbeteiligte haben kein Fragerecht.",
+        "Ein Waffenschein ist identisch mit dem kleinen Waffenschein."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Fragen der Verfahrensbeteiligten kann der Vorsitzende zurückweisen, wenn sie ungeeignet sind; Unbeteiligte haben kein Fragerecht. Rechtsgrundlage: § 240 Abs. 2 StPO.",
+      "ref": "§ 240 Abs. 2 StPO"
+    },
+    "ar": {
+      "q": "يريد متفرج طرح أسئلة بنفسه في الجلسة الرئيسية. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "المتهم ملزم بإثبات براءته.",
+        "يجوز حمل الأسلحة في الأماكن العامة دون ترخيص.",
+        "يمكن لرئيس الجلسة رفض أسئلة المشاركين إذا كانت غير مناسبة وليس لغير المشاركين حق السؤال.",
+        "رخصة السلاح هي نفسها الرخصة الصغيرة."
+      ],
+      "explanation": "الصحيح: يمكن لرئيس الجلسة رفض أسئلة المشاركين إذا كانت غير مناسبة وليس لغير المشاركين حق السؤال. الأساس القانوني: § 240 Abs. 2 StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R05-0140",
+    "section": "r05",
+    "topic": "Abschluss des Verfahrens",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Zeuge beruft sich in der Hauptverhandlung auf sein Schweigerecht, seine frühere Aussage soll verlesen werden. Welche Aussage trifft zu?",
+      "options": [
+        "Schusswaffen dürfen immer im Dienstwagen geladen bleiben.",
+        "Die frühere Aussage eines Zeugen, der sein Zeugnisverweigerungsrecht ausübt, darf grundsätzlich nicht verlesen werden.",
+        "Die Belehrung über das Schweigerecht ist entbehrlich.",
+        "Beweismittel dürfen ohne richterliche Anordnung immer verwertet werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Die frühere Aussage eines Zeugen, der sein Zeugnisverweigerungsrecht ausübt, darf grundsätzlich nicht verlesen werden. Rechtsgrundlage: § 252 StPO.",
+      "ref": "§ 252 StPO"
+    },
+    "ar": {
+      "q": "يستند شاهد في الجلسة إلى حقه في الصمت ويُطلب تلاوة أقواله السابقة. ما الحكم الصحيح؟",
+      "options": [
+        "يجوز دائماً ترك الأسلحة النارية محملة في سيارة الخدمة.",
+        "لا يجوز مبدئياً تلاوة أقوال شاهد سابقة يمارس حقه في الامتناع عن الشهادة.",
+        "إرشاد المتهم بحق الصمت غير لازم.",
+        "يجوز دائماً استخدام الأدلة دون أمر قضائي."
+      ],
+      "explanation": "الصحيح: لا يجوز مبدئياً تلاوة أقوال شاهد سابقة يمارس حقه في الامتناع عن الشهادة. الأساس القانوني: § 252 StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R05-0141",
+    "section": "r05",
+    "topic": "Abschluss des Verfahrens",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Zuschauer will in der Hauptverhandlung selbst Fragen stellen. Fall 2: Ein Zeuge beruft sich in der Hauptverhandlung auf sein Schweigerecht, seine frühere Aussage soll … Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Fragen der Verfahrensbeteiligten kann der Vorsitzende zurückweisen, wenn sie ungeeignet sind; Unbeteiligte haben kein Fragerecht.",
+        "Eine Durchsuchung ist nur bei Straftaten gegen das Leben zulässig.",
+        "Die frühere Aussage eines Zeugen, der sein Zeugnisverweigerungsrecht ausübt, darf grundsätzlich nicht verlesen werden.",
+        "Der Verteidiger hat kein Recht auf Akteneinsicht."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Fragen der Verfahrensbeteiligten kann der Vorsitzende zurückweisen, wenn sie ungeeignet sind; Unbeteiligte haben kein Fragerecht. Und: Die frühere Aussage eines Zeugen, der sein Zeugnisverweigerungsrecht ausübt, darf grundsätzlich nicht verlesen werden. Rechtsgrundlage: § 240 Abs. 2 StPO.",
+      "ref": "§ 240 Abs. 2 StPO"
+    },
+    "ar": {
+      "q": "الحالة 1: يريد متفرج طرح أسئلة بنفسه في الجلسة الرئيسية. الحالة 2: يستند شاهد في الجلسة إلى حقه في الصمت ويُطلب تلاوة أقواله السابقة. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "يمكن لرئيس الجلسة رفض أسئلة المشاركين إذا كانت غير مناسبة وليس لغير المشاركين حق السؤال.",
+        "التفتيش جائز فقط في الجرائم ضد الحياة.",
+        "لا يجوز مبدئياً تلاوة أقوال شاهد سابقة يمارس حقه في الامتناع عن الشهادة.",
+        "المحامي لا حق له في الاطلاع على الملف."
+      ],
+      "explanation": "الصحيح عبارتان: يمكن لرئيس الجلسة رفض أسئلة المشاركين إذا كانت غير مناسبة وليس لغير المشاركين حق السؤال. وأيضاً: لا يجوز مبدئياً تلاوة أقوال شاهد سابقة يمارس حقه في الامتناع عن الشهادة. الأساس القانوني: § 240 Abs. 2 StPO.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R05-0142",
+    "section": "r05",
+    "topic": "Abschluss des Verfahrens",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Gericht und Staatsanwaltschaft besprechen mit der Verteidigung ein Geständnis und die zu erwartende Strafe. Was gilt in dieser Situation?",
+      "options": [
+        "Zwangsmittel sind im Strafverfahren grundsätzlich verboten.",
+        "Der Haftbefehl wird von der Polizei erlassen.",
+        "Bei Gefahr im Verzug ist jede Maßnahme unbegrenzt erlaubt.",
+        "Eine Verständigung ist nur über den Verfahrensablauf und die Rechtsfolgen zulässig, nicht über den Schuldspruch."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Eine Verständigung ist nur über den Verfahrensablauf und die Rechtsfolgen zulässig, nicht über den Schuldspruch. Rechtsgrundlage: § 257c StPO.",
+      "ref": "§ 257c StPO"
+    },
+    "ar": {
+      "q": "تناقش المحكمة والنيابة مع الدفاع اعترافاً والعقوبة المتوقعة. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الوسائل القسرية ممنوعة مبدئياً في الإجراءات الجنائية.",
+        "أمر الاعتقال تصدره الشرطة.",
+        "عند خطر التأخير يُسمح بكل إجراء دون حدود.",
+        "التفاهم جائز فقط بشأن سير الإجراءات والنتائج القانونية وليس بشأن الحكم بالإدانة."
+      ],
+      "explanation": "الصحيح: التفاهم جائز فقط بشأن سير الإجراءات والنتائج القانونية وليس بشأن الحكم بالإدانة. الأساس القانوني: § 257c StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R05-0143",
+    "section": "r05",
+    "topic": "Rechtsmittel und Urteil",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Urteil enthält keine Begründung, warum das Gericht den Angeklagten verurteilt hat. Welche Antwort ist zutreffend?",
+      "options": [
+        "Der kleine Waffenschein berechtigt zum Führen jeder Schusswaffe.",
+        "Die Polizei darf ohne jede Rechtsgrundlage Wohnungen durchsuchen.",
+        "Das Urteil muss die für erwiesen erachteten Tatsachen und die Erwägungen zur Beweiswürdigung enthalten.",
+        "Ein Verteidiger darf bei jeder Vernehmung anwesend sein."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Das Urteil muss die für erwiesen erachteten Tatsachen und die Erwägungen zur Beweiswürdigung enthalten. Rechtsgrundlage: § 267 StPO.",
+      "ref": "§ 267 StPO"
+    },
+    "ar": {
+      "q": "لا يتضمن حكم ما سبب إدانة المحكمة للمتهم. أي إجابة هي الصحيحة؟",
+      "options": [
+        "الرخصة الصغيرة تسمح بحمل أي سلاح ناري.",
+        "يجوز للشرطة تفتيش المساكن دون أي أساس قانوني.",
+        "يجب أن يتضمن الحكم الوقائع التي اعتُبرت مثبتة والاعتبارات المتعلقة بتقدير الأدلة.",
+        "يجوز للمحامي الحضور في كل استجواب."
+      ],
+      "explanation": "الصحيح: يجب أن يتضمن الحكم الوقائع التي اعتُبرت مثبتة والاعتبارات المتعلقة بتقدير الأدلة. الأساس القانوني: § 267 StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R05-0144",
+    "section": "r05",
+    "topic": "Abschluss des Verfahrens",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Gericht und Staatsanwaltschaft besprechen mit der Verteidigung ein Geständnis und die zu erwartende … Fall 2: Ein Urteil enthält keine Begründung, warum das Gericht den Angeklagten verurteilt hat. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Die Aussage des Beschuldigten muss wahrheitsgemäß sein.",
+        "Eine Verständigung ist nur über den Verfahrensablauf und die Rechtsfolgen zulässig, nicht über den Schuldspruch.",
+        "Festnahmen sind ohne richterliche Prüfung unbegrenzt zulässig.",
+        "Das Urteil muss die für erwiesen erachteten Tatsachen und die Erwägungen zur Beweiswürdigung enthalten."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Eine Verständigung ist nur über den Verfahrensablauf und die Rechtsfolgen zulässig, nicht über den Schuldspruch. Und: Das Urteil muss die für erwiesen erachteten Tatsachen und die Erwägungen zur Beweiswürdigung enthalten. Rechtsgrundlage: § 257c StPO.",
+      "ref": "§ 257c StPO"
+    },
+    "ar": {
+      "q": "الحالة 1: تناقش المحكمة والنيابة مع الدفاع اعترافاً والعقوبة المتوقعة. الحالة 2: لا يتضمن حكم ما سبب إدانة المحكمة للمتهم. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "أقوال المتهم يجب أن تكون مطابقة للحقيقة.",
+        "التفاهم جائز فقط بشأن سير الإجراءات والنتائج القانونية وليس بشأن الحكم بالإدانة.",
+        "الاعتقالات جائزة دون مراجعة قضائية وبلا حد.",
+        "يجب أن يتضمن الحكم الوقائع التي اعتُبرت مثبتة والاعتبارات المتعلقة بتقدير الأدلة."
+      ],
+      "explanation": "الصحيح عبارتان: التفاهم جائز فقط بشأن سير الإجراءات والنتائج القانونية وليس بشأن الحكم بالإدانة. وأيضاً: يجب أن يتضمن الحكم الوقائع التي اعتُبرت مثبتة والاعتبارات المتعلقة بتقدير الأدلة. الأساس القانوني: § 257c StPO.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R05-0145",
+    "section": "r05",
+    "topic": "Rechtsmittel und Urteil",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Angeklagter will gegen ein Urteil des Amtsgerichts Berufung einlegen. Welche Feststellung ist korrekt?",
+      "options": [
+        "Die Berufung ist binnen einer Woche nach Verkündung schriftlich oder zu Protokoll der Geschäftsstelle einzulegen.",
+        "Der Beschuldigte muss seine Unschuld beweisen.",
+        "Waffen dürfen ohne Erlaubnis im öffentlichen Raum geführt werden.",
+        "Ein Waffenschein ist identisch mit dem kleinen Waffenschein."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Die Berufung ist binnen einer Woche nach Verkündung schriftlich oder zu Protokoll der Geschäftsstelle einzulegen. Rechtsgrundlage: § 314 StPO.",
+      "ref": "§ 314 StPO"
+    },
+    "ar": {
+      "q": "يريد متهم الطعن أمام محكمة أعلى ضد حكم محكمة محلية. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "يجب تقديم الاستئناف خلال أسبوع من النطق بالحكم كتابياً أو في محضر مكتب المحكمة.",
+        "المتهم ملزم بإثبات براءته.",
+        "يجوز حمل الأسلحة في الأماكن العامة دون ترخيص.",
+        "رخصة السلاح هي نفسها الرخصة الصغيرة."
+      ],
+      "explanation": "الصحيح: يجب تقديم الاستئناف خلال أسبوع من النطق بالحكم كتابياً أو في محضر مكتب المحكمة. الأساس القانوني: § 314 StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R05-0146",
+    "section": "r05",
+    "topic": "Rechtsmittel und Urteil",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Die Revision wurde eingelegt, aber nicht begründet. Welche Aussage trifft zu?",
+      "options": [
+        "Schusswaffen dürfen immer im Dienstwagen geladen bleiben.",
+        "Die Belehrung über das Schweigerecht ist entbehrlich.",
+        "Beweismittel dürfen ohne richterliche Anordnung immer verwertet werden.",
+        "Die Revision ist binnen eines Monats nach Zustellung des Urteils zu begründen."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Die Revision ist binnen eines Monats nach Zustellung des Urteils zu begründen. Rechtsgrundlage: § 345 StPO.",
+      "ref": "§ 345 StPO"
+    },
+    "ar": {
+      "q": "قُدم طعن قانوني دون تسبيب. ما الحكم الصحيح؟",
+      "options": [
+        "يجوز دائماً ترك الأسلحة النارية محملة في سيارة الخدمة.",
+        "إرشاد المتهم بحق الصمت غير لازم.",
+        "يجوز دائماً استخدام الأدلة دون أمر قضائي.",
+        "يجب تسبيب الطعن القانوني خلال شهر من تبليغ الحكم."
+      ],
+      "explanation": "الصحيح: يجب تسبيب الطعن القانوني خلال شهر من تبليغ الحكم. الأساس القانوني: § 345 StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R05-0147",
+    "section": "r05",
+    "topic": "Rechtsmittel und Urteil",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Angeklagter will gegen ein Urteil des Amtsgerichts Berufung einlegen. Fall 2: Die Revision wurde eingelegt, aber nicht begründet. Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Die Revision ist binnen eines Monats nach Zustellung des Urteils zu begründen.",
+        "Eine Durchsuchung ist nur bei Straftaten gegen das Leben zulässig.",
+        "Die Berufung ist binnen einer Woche nach Verkündung schriftlich oder zu Protokoll der Geschäftsstelle einzulegen.",
+        "Der Verteidiger hat kein Recht auf Akteneinsicht."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Die Berufung ist binnen einer Woche nach Verkündung schriftlich oder zu Protokoll der Geschäftsstelle einzulegen. Und: Die Revision ist binnen eines Monats nach Zustellung des Urteils zu begründen. Rechtsgrundlage: § 314 StPO.",
+      "ref": "§ 314 StPO"
+    },
+    "ar": {
+      "q": "الحالة 1: يريد متهم الطعن أمام محكمة أعلى ضد حكم محكمة محلية. الحالة 2: قُدم طعن قانوني دون تسبيب. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "يجب تسبيب الطعن القانوني خلال شهر من تبليغ الحكم.",
+        "التفتيش جائز فقط في الجرائم ضد الحياة.",
+        "يجب تقديم الاستئناف خلال أسبوع من النطق بالحكم كتابياً أو في محضر مكتب المحكمة.",
+        "المحامي لا حق له في الاطلاع على الملف."
+      ],
+      "explanation": "الصحيح عبارتان: يجب تقديم الاستئناف خلال أسبوع من النطق بالحكم كتابياً أو في محضر مكتب المحكمة. وأيضاً: يجب تسبيب الطعن القانوني خلال شهر من تبليغ الحكم. الأساس القانوني: § 314 StPO.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R05-0148",
+    "section": "r05",
+    "topic": "Rechtsmittel und Urteil",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Verurteilter legt nach Jahren ein neues Entlastungszeugnis vor. Was gilt in dieser Situation?",
+      "options": [
+        "Zwangsmittel sind im Strafverfahren grundsätzlich verboten.",
+        "Die Wiederaufnahme zugunsten des Verurteilten ist zulässig, wenn neue Tatsachen oder Beweismittel beigebracht werden.",
+        "Der Haftbefehl wird von der Polizei erlassen.",
+        "Bei Gefahr im Verzug ist jede Maßnahme unbegrenzt erlaubt."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Die Wiederaufnahme zugunsten des Verurteilten ist zulässig, wenn neue Tatsachen oder Beweismittel beigebracht werden. Rechtsgrundlage: § 359 StPO.",
+      "ref": "§ 359 StPO"
+    },
+    "ar": {
+      "q": "يقدم محكوم عليه بعد سنوات شهادة تبرئة جديدة. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الوسائل القسرية ممنوعة مبدئياً في الإجراءات الجنائية.",
+        "إعادة النظر لصالح المحكوم عليه جائزة عند تقديم وقائع أو أدلة جديدة.",
+        "أمر الاعتقال تصدره الشرطة.",
+        "عند خطر التأخير يُسمح بكل إجراء دون حدود."
+      ],
+      "explanation": "الصحيح: إعادة النظر لصالح المحكوم عليه جائزة عند تقديم وقائع أو أدلة جديدة. الأساس القانوني: § 359 StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R05-0149",
+    "section": "r05",
+    "topic": "Rechtsmittel und Urteil",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Beschuldigter verursachte unter Alkoholeinfluss einen Unfall. Welche Antwort ist zutreffend?",
+      "options": [
+        "Ist eine Verurteilung zu erwarten, kann die Fahrerlaubnis vorläufig entzogen werden.",
+        "Der kleine Waffenschein berechtigt zum Führen jeder Schusswaffe.",
+        "Die Polizei darf ohne jede Rechtsgrundlage Wohnungen durchsuchen.",
+        "Ein Verteidiger darf bei jeder Vernehmung anwesend sein."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Ist eine Verurteilung zu erwarten, kann die Fahrerlaubnis vorläufig entzogen werden. Rechtsgrundlage: § 111a StPO.",
+      "ref": "§ 111a StPO"
+    },
+    "ar": {
+      "q": "تسبب متهم تحت تأثير الكحول في حادث. أي إجابة هي الصحيحة؟",
+      "options": [
+        "إذا كانت الإدانة متوقعة يمكن سحب رخصة القيادة مؤقتاً.",
+        "الرخصة الصغيرة تسمح بحمل أي سلاح ناري.",
+        "يجوز للشرطة تفتيش المساكن دون أي أساس قانوني.",
+        "يجوز للمحامي الحضور في كل استجواب."
+      ],
+      "explanation": "الصحيح: إذا كانت الإدانة متوقعة يمكن سحب رخصة القيادة مؤقتاً. الأساس القانوني: § 111a StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R05-0150",
+    "section": "r05",
+    "topic": "Rechtsmittel und Urteil",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Verurteilter legt nach Jahren ein neues Entlastungszeugnis vor. Fall 2: Ein Beschuldigter verursachte unter Alkoholeinfluss einen Unfall. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Die Aussage des Beschuldigten muss wahrheitsgemäß sein.",
+        "Ist eine Verurteilung zu erwarten, kann die Fahrerlaubnis vorläufig entzogen werden.",
+        "Festnahmen sind ohne richterliche Prüfung unbegrenzt zulässig.",
+        "Die Wiederaufnahme zugunsten des Verurteilten ist zulässig, wenn neue Tatsachen oder Beweismittel beigebracht werden."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Die Wiederaufnahme zugunsten des Verurteilten ist zulässig, wenn neue Tatsachen oder Beweismittel beigebracht werden. Und: Ist eine Verurteilung zu erwarten, kann die Fahrerlaubnis vorläufig entzogen werden. Rechtsgrundlage: § 359 StPO.",
+      "ref": "§ 359 StPO"
+    },
+    "ar": {
+      "q": "الحالة 1: يقدم محكوم عليه بعد سنوات شهادة تبرئة جديدة. الحالة 2: تسبب متهم تحت تأثير الكحول في حادث. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "أقوال المتهم يجب أن تكون مطابقة للحقيقة.",
+        "إذا كانت الإدانة متوقعة يمكن سحب رخصة القيادة مؤقتاً.",
+        "الاعتقالات جائزة دون مراجعة قضائية وبلا حد.",
+        "إعادة النظر لصالح المحكوم عليه جائزة عند تقديم وقائع أو أدلة جديدة."
+      ],
+      "explanation": "الصحيح عبارتان: إعادة النظر لصالح المحكوم عليه جائزة عند تقديم وقائع أو أدلة جديدة. وأيضاً: إذا كانت الإدانة متوقعة يمكن سحب رخصة القيادة مؤقتاً. الأساس القانوني: § 359 StPO.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R05-0151",
+    "section": "r05",
+    "topic": "Rechtsmittel und Urteil",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Sicherheitsmitarbeiter will einen Diebstahl selbst aufklären und Zeugen vernehmen. Welche Feststellung ist korrekt?",
+      "options": [
+        "Der Beschuldigte muss seine Unschuld beweisen.",
+        "Waffen dürfen ohne Erlaubnis im öffentlichen Raum geführt werden.",
+        "Private Kräfte führen keine strafprozessualen Ermittlungen; sie sichern Beobachtungen und übergeben sie der Polizei.",
+        "Ein Waffenschein ist identisch mit dem kleinen Waffenschein."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Private Kräfte führen keine strafprozessualen Ermittlungen; sie sichern Beobachtungen und übergeben sie der Polizei. Rechtsgrundlage: StPO.",
+      "ref": "StPO"
+    },
+    "ar": {
+      "q": "يريد موظف أمن كشف سرقة بنفسه واستجواب شهود. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "المتهم ملزم بإثبات براءته.",
+        "يجوز حمل الأسلحة في الأماكن العامة دون ترخيص.",
+        "لا يجري حراس الأمن الخاص تحقيقات وفق قانون الإجراءات الجنائية بل يؤمنون الملاحظات ويسلمونها للشرطة.",
+        "رخصة السلاح هي نفسها الرخصة الصغيرة."
+      ],
+      "explanation": "الصحيح: لا يجري حراس الأمن الخاص تحقيقات وفق قانون الإجراءات الجنائية بل يؤمنون الملاحظات ويسلمونها للشرطة. الأساس القانوني: StPO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R05-0152",
+    "section": "r05",
+    "topic": "Waffenrecht Erwerb",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Antragsteller wurde wegen einer vorsätzlichen Tat zu einer Freiheitsstrafe von einem Jahr verurteilt. Welche Aussage trifft zu?",
+      "options": [
+        "Schusswaffen dürfen immer im Dienstwagen geladen bleiben.",
+        "Eine rechtskräftige Verurteilung zu einer Freiheitsstrafe von mindestens einem Jahr lässt in der Regel die Zuverlässigkeit entfallen.",
+        "Die Belehrung über das Schweigerecht ist entbehrlich.",
+        "Beweismittel dürfen ohne richterliche Anordnung immer verwertet werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Eine rechtskräftige Verurteilung zu einer Freiheitsstrafe von mindestens einem Jahr lässt in der Regel die Zuverlässigkeit entfallen. Rechtsgrundlage: § 5 Abs. 1 WaffG.",
+      "ref": "§ 5 Abs. 1 WaffG"
+    },
+    "ar": {
+      "q": "أُدين مقدم طلب بجريمة عمدية وحُكم عليه بالسجن سنة. ما الحكم الصحيح؟",
+      "options": [
+        "يجوز دائماً ترك الأسلحة النارية محملة في سيارة الخدمة.",
+        "الإدانة النهائية بعقوبة سجن لا تقل عن سنة تُسقط الموثوقية في العادة.",
+        "إرشاد المتهم بحق الصمت غير لازم.",
+        "يجوز دائماً استخدام الأدلة دون أمر قضائي."
+      ],
+      "explanation": "الصحيح: الإدانة النهائية بعقوبة سجن لا تقل عن سنة تُسقط الموثوقية في العادة. الأساس القانوني: § 5 Abs. 1 WaffG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R05-0153",
+    "section": "r05",
+    "topic": "Rechtsmittel und Urteil",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Sicherheitsmitarbeiter will einen Diebstahl selbst aufklären und Zeugen vernehmen. Fall 2: Ein Antragsteller wurde wegen einer vorsätzlichen Tat zu einer Freiheitsstrafe von einem Jahr … Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Private Kräfte führen keine strafprozessualen Ermittlungen; sie sichern Beobachtungen und übergeben sie der Polizei.",
+        "Eine Durchsuchung ist nur bei Straftaten gegen das Leben zulässig.",
+        "Eine rechtskräftige Verurteilung zu einer Freiheitsstrafe von mindestens einem Jahr lässt in der Regel die Zuverlässigkeit entfallen.",
+        "Der Verteidiger hat kein Recht auf Akteneinsicht."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Private Kräfte führen keine strafprozessualen Ermittlungen; sie sichern Beobachtungen und übergeben sie der Polizei. Und: Eine rechtskräftige Verurteilung zu einer Freiheitsstrafe von mindestens einem Jahr lässt in der Regel die Zuverlässigkeit entfallen. Rechtsgrundlage: StPO.",
+      "ref": "StPO"
+    },
+    "ar": {
+      "q": "الحالة 1: يريد موظف أمن كشف سرقة بنفسه واستجواب شهود. الحالة 2: أُدين مقدم طلب بجريمة عمدية وحُكم عليه بالسجن سنة. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "لا يجري حراس الأمن الخاص تحقيقات وفق قانون الإجراءات الجنائية بل يؤمنون الملاحظات ويسلمونها للشرطة.",
+        "التفتيش جائز فقط في الجرائم ضد الحياة.",
+        "الإدانة النهائية بعقوبة سجن لا تقل عن سنة تُسقط الموثوقية في العادة.",
+        "المحامي لا حق له في الاطلاع على الملف."
+      ],
+      "explanation": "الصحيح عبارتان: لا يجري حراس الأمن الخاص تحقيقات وفق قانون الإجراءات الجنائية بل يؤمنون الملاحظات ويسلمونها للشرطة. وأيضاً: الإدانة النهائية بعقوبة سجن لا تقل عن سنة تُسقط الموثوقية في العادة. الأساس القانوني: StPO.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R05-0154",
+    "section": "r05",
+    "topic": "Waffenrecht Erwerb",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Antragsteller ist seit Jahren alkoholabhängig und hat sich nicht behandeln lassen. Was gilt in dieser Situation?",
+      "options": [
+        "Zwangsmittel sind im Strafverfahren grundsätzlich verboten.",
+        "Der Haftbefehl wird von der Polizei erlassen.",
+        "Bei Gefahr im Verzug ist jede Maßnahme unbegrenzt erlaubt.",
+        "Wer alkohol- oder drogenabhängig ist, gilt regelmäßig als persönlich ungeeignet für den Umgang mit Waffen."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Wer alkohol- oder drogenabhängig ist, gilt regelmäßig als persönlich ungeeignet für den Umgang mit Waffen. Rechtsgrundlage: § 6 Abs. 1 WaffG.",
+      "ref": "§ 6 Abs. 1 WaffG"
+    },
+    "ar": {
+      "q": "مقدم طلب مدمن على الكحول منذ سنوات ولم يخضع للعلاج. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الوسائل القسرية ممنوعة مبدئياً في الإجراءات الجنائية.",
+        "أمر الاعتقال تصدره الشرطة.",
+        "عند خطر التأخير يُسمح بكل إجراء دون حدود.",
+        "من يعاني إدمان الكحول أو المخدرات يُعد عادة غير مؤهل شخصياً للتعامل مع الأسلحة."
+      ],
+      "explanation": "الصحيح: من يعاني إدمان الكحول أو المخدرات يُعد عادة غير مؤهل شخصياً للتعامل مع الأسلحة. الأساس القانوني: § 6 Abs. 1 WaffG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R05-0155",
+    "section": "r05",
+    "topic": "Waffenrecht Erwerb",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Sammler historischer Gewehre möchte eine Waffenbesitzkarte. Welche Antwort ist zutreffend?",
+      "options": [
+        "Der kleine Waffenschein berechtigt zum Führen jeder Schusswaffe.",
+        "Die Polizei darf ohne jede Rechtsgrundlage Wohnungen durchsuchen.",
+        "Als anerkannte Bedürfnisse gelten insbesondere Sportschützen, Jäger, Sammler und Waffensachverständige.",
+        "Ein Verteidiger darf bei jeder Vernehmung anwesend sein."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Als anerkannte Bedürfnisse gelten insbesondere Sportschützen, Jäger, Sammler und Waffensachverständige. Rechtsgrundlage: § 8 WaffG.",
+      "ref": "§ 8 WaffG"
+    },
+    "ar": {
+      "q": "يريد جامع بنادق تاريخية الحصول على بطاقة حيازة سلاح. أي إجابة هي الصحيحة؟",
+      "options": [
+        "الرخصة الصغيرة تسمح بحمل أي سلاح ناري.",
+        "يجوز للشرطة تفتيش المساكن دون أي أساس قانوني.",
+        "تُعد الحاجة معترفاً بها خاصة للرماة الرياضيين والصيادين والجامعين والخبراء الفنيين في الأسلحة.",
+        "يجوز للمحامي الحضور في كل استجواب."
+      ],
+      "explanation": "الصحيح: تُعد الحاجة معترفاً بها خاصة للرماة الرياضيين والصيادين والجامعين والخبراء الفنيين في الأسلحة. الأساس القانوني: § 8 WaffG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R05-0156",
+    "section": "r05",
+    "topic": "Waffenrecht Erwerb",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Antragsteller ist seit Jahren alkoholabhängig und hat sich nicht behandeln lassen. Fall 2: Ein Sammler historischer Gewehre möchte eine Waffenbesitzkarte. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Die Aussage des Beschuldigten muss wahrheitsgemäß sein.",
+        "Wer alkohol- oder drogenabhängig ist, gilt regelmäßig als persönlich ungeeignet für den Umgang mit Waffen.",
+        "Festnahmen sind ohne richterliche Prüfung unbegrenzt zulässig.",
+        "Als anerkannte Bedürfnisse gelten insbesondere Sportschützen, Jäger, Sammler und Waffensachverständige."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Wer alkohol- oder drogenabhängig ist, gilt regelmäßig als persönlich ungeeignet für den Umgang mit Waffen. Und: Als anerkannte Bedürfnisse gelten insbesondere Sportschützen, Jäger, Sammler und Waffensachverständige. Rechtsgrundlage: § 6 Abs. 1 WaffG.",
+      "ref": "§ 6 Abs. 1 WaffG"
+    },
+    "ar": {
+      "q": "الحالة 1: مقدم طلب مدمن على الكحول منذ سنوات ولم يخضع للعلاج. الحالة 2: يريد جامع بنادق تاريخية الحصول على بطاقة حيازة سلاح. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "أقوال المتهم يجب أن تكون مطابقة للحقيقة.",
+        "من يعاني إدمان الكحول أو المخدرات يُعد عادة غير مؤهل شخصياً للتعامل مع الأسلحة.",
+        "الاعتقالات جائزة دون مراجعة قضائية وبلا حد.",
+        "تُعد الحاجة معترفاً بها خاصة للرماة الرياضيين والصيادين والجامعين والخبراء الفنيين في الأسلحة."
+      ],
+      "explanation": "الصحيح عبارتان: من يعاني إدمان الكحول أو المخدرات يُعد عادة غير مؤهل شخصياً للتعامل مع الأسلحة. وأيضاً: تُعد الحاجة معترفاً بها خاصة للرماة الرياضيين والصيادين والجامعين والخبراء الفنيين في الأسلحة. الأساس القانوني: § 6 Abs. 1 WaffG.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R05-0157",
+    "section": "r05",
+    "topic": "Waffenrecht Erwerb",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Sportschütze hat eine Waffe bestellt, bevor sie in seiner Waffenbesitzkarte eingetragen war. Welche Feststellung ist korrekt?",
+      "options": [
+        "Eine erlaubnispflichtige Schusswaffe darf erst erworben werden, wenn die Erlaubnis dafür in der Waffenbesitzkarte eingetragen ist.",
+        "Der Beschuldigte muss seine Unschuld beweisen.",
+        "Waffen dürfen ohne Erlaubnis im öffentlichen Raum geführt werden.",
+        "Ein Waffenschein ist identisch mit dem kleinen Waffenschein."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Eine erlaubnispflichtige Schusswaffe darf erst erworben werden, wenn die Erlaubnis dafür in der Waffenbesitzkarte eingetragen ist. Rechtsgrundlage: § 10 Abs. 1 WaffG.",
+      "ref": "§ 10 Abs. 1 WaffG"
+    },
+    "ar": {
+      "q": "طلب رامٍ رياضي سلاحاً قبل تسجيله في بطاقة حيازته. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "لا يجوز اقتناء سلاح ناري يحتاج ترخيصاً إلا بعد تسجيل الترخيص في بطاقة حيازة السلاح.",
+        "المتهم ملزم بإثبات براءته.",
+        "يجوز حمل الأسلحة في الأماكن العامة دون ترخيص.",
+        "رخصة السلاح هي نفسها الرخصة الصغيرة."
+      ],
+      "explanation": "الصحيح: لا يجوز اقتناء سلاح ناري يحتاج ترخيصاً إلا بعد تسجيل الترخيص في بطاقة حيازة السلاح. الأساس القانوني: § 10 Abs. 1 WaffG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R05-0158",
+    "section": "r05",
+    "topic": "Waffenrecht Erwerb",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Antragsteller legt keinen Versicherungsnachweis zu seinem Waffenantrag vor. Welche Aussage trifft zu?",
+      "options": [
+        "Schusswaffen dürfen immer im Dienstwagen geladen bleiben.",
+        "Die Belehrung über das Schweigerecht ist entbehrlich.",
+        "Beweismittel dürfen ohne richterliche Anordnung immer verwertet werden.",
+        "Für die Erteilung einer Waffenbesitzkarte oder eines Waffenscheins ist eine Haftpflichtversicherung nachzuweisen."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Für die Erteilung einer Waffenbesitzkarte oder eines Waffenscheins ist eine Haftpflichtversicherung nachzuweisen. Rechtsgrundlage: § 4 Abs. 2 WaffG.",
+      "ref": "§ 4 Abs. 2 WaffG"
+    },
+    "ar": {
+      "q": "لا يقدم مقدم الطلب إثبات تأمين مع طلب السلاح. ما الحكم الصحيح؟",
+      "options": [
+        "يجوز دائماً ترك الأسلحة النارية محملة في سيارة الخدمة.",
+        "إرشاد المتهم بحق الصمت غير لازم.",
+        "يجوز دائماً استخدام الأدلة دون أمر قضائي.",
+        "للحصول على بطاقة حيازة سلاح أو رخصة حمل يجب إثبات تأمين مسؤولية مدنية."
+      ],
+      "explanation": "الصحيح: للحصول على بطاقة حيازة سلاح أو رخصة حمل يجب إثبات تأمين مسؤولية مدنية. الأساس القانوني: § 4 Abs. 2 WaffG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R05-0159",
+    "section": "r05",
+    "topic": "Waffenrecht Erwerb",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Sportschütze hat eine Waffe bestellt, bevor sie in seiner Waffenbesitzkarte eingetragen war. Fall 2: Ein Antragsteller legt keinen Versicherungsnachweis zu seinem Waffenantrag vor. Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Für die Erteilung einer Waffenbesitzkarte oder eines Waffenscheins ist eine Haftpflichtversicherung nachzuweisen.",
+        "Eine Durchsuchung ist nur bei Straftaten gegen das Leben zulässig.",
+        "Eine erlaubnispflichtige Schusswaffe darf erst erworben werden, wenn die Erlaubnis dafür in der Waffenbesitzkarte eingetragen ist.",
+        "Der Verteidiger hat kein Recht auf Akteneinsicht."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Eine erlaubnispflichtige Schusswaffe darf erst erworben werden, wenn die Erlaubnis dafür in der Waffenbesitzkarte eingetragen ist. Und: Für die Erteilung einer Waffenbesitzkarte oder eines Waffenscheins ist eine Haftpflichtversicherung nachzuweisen. Rechtsgrundlage: § 10 Abs. 1 WaffG.",
+      "ref": "§ 10 Abs. 1 WaffG"
+    },
+    "ar": {
+      "q": "الحالة 1: طلب رامٍ رياضي سلاحاً قبل تسجيله في بطاقة حيازته. الحالة 2: لا يقدم مقدم الطلب إثبات تأمين مع طلب السلاح. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "للحصول على بطاقة حيازة سلاح أو رخصة حمل يجب إثبات تأمين مسؤولية مدنية.",
+        "التفتيش جائز فقط في الجرائم ضد الحياة.",
+        "لا يجوز اقتناء سلاح ناري يحتاج ترخيصاً إلا بعد تسجيل الترخيص في بطاقة حيازة السلاح.",
+        "المحامي لا حق له في الاطلاع على الملف."
+      ],
+      "explanation": "الصحيح عبارتان: لا يجوز اقتناء سلاح ناري يحتاج ترخيصاً إلا بعد تسجيل الترخيص في بطاقة حيازة السلاح. وأيضاً: للحصول على بطاقة حيازة سلاح أو رخصة حمل يجب إثبات تأمين مسؤولية مدنية. الأساس القانوني: § 10 Abs. 1 WaffG.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R05-0160",
+    "section": "r05",
+    "topic": "Waffenrecht Erwerb",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Vereinsmitglied möchte nach zwei Monaten schon eine eigene Waffe erwerben. Was gilt in dieser Situation?",
+      "options": [
+        "Zwangsmittel sind im Strafverfahren grundsätzlich verboten.",
+        "Sportschützen benötigen eine Bescheinigung des Vereins und in der Regel zwölf Monate aktiver Schießsporttätigkeit.",
+        "Der Haftbefehl wird von der Polizei erlassen.",
+        "Bei Gefahr im Verzug ist jede Maßnahme unbegrenzt erlaubt."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Sportschützen benötigen eine Bescheinigung des Vereins und in der Regel zwölf Monate aktiver Schießsporttätigkeit. Rechtsgrundlage: § 14 WaffG.",
+      "ref": "§ 14 WaffG"
+    },
+    "ar": {
+      "q": "يريد عضو نادٍ اقتناء سلاح خاص بعد شهرين فقط. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الوسائل القسرية ممنوعة مبدئياً في الإجراءات الجنائية.",
+        "يحتاج الرماة الرياضيون إلى شهادة من النادي وعادة اثني عشر شهراً من النشاط الرياضي الفعلي في الرماية.",
+        "أمر الاعتقال تصدره الشرطة.",
+        "عند خطر التأخير يُسمح بكل إجراء دون حدود."
+      ],
+      "explanation": "الصحيح: يحتاج الرماة الرياضيون إلى شهادة من النادي وعادة اثني عشر شهراً من النشاط الرياضي الفعلي في الرماية. الأساس القانوني: § 14 WaffG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R05-0161",
+    "section": "r05",
+    "topic": "Waffenrecht Erwerb",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Jäger legt bei der Waffenbehörde seinen Jagdschein vor. Welche Antwort ist zutreffend?",
+      "options": [
+        "Ein gültiger Jagdschein berechtigt zum Erwerb und Besitz von Jagdwaffen.",
+        "Der kleine Waffenschein berechtigt zum Führen jeder Schusswaffe.",
+        "Die Polizei darf ohne jede Rechtsgrundlage Wohnungen durchsuchen.",
+        "Ein Verteidiger darf bei jeder Vernehmung anwesend sein."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Ein gültiger Jagdschein berechtigt zum Erwerb und Besitz von Jagdwaffen. Rechtsgrundlage: § 15 WaffG.",
+      "ref": "§ 15 WaffG"
+    },
+    "ar": {
+      "q": "يقدم صياد رخصة صيده إلى جهة الأسلحة. أي إجابة هي الصحيحة؟",
+      "options": [
+        "رخصة الصيد السارية تخول اقتناء أسلحة الصيد وحيازتها.",
+        "الرخصة الصغيرة تسمح بحمل أي سلاح ناري.",
+        "يجوز للشرطة تفتيش المساكن دون أي أساس قانوني.",
+        "يجوز للمحامي الحضور في كل استجواب."
+      ],
+      "explanation": "الصحيح: رخصة الصيد السارية تخول اقتناء أسلحة الصيد وحيازتها. الأساس القانوني: § 15 WaffG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R05-0162",
+    "section": "r05",
+    "topic": "Waffenrecht Erwerb",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Vereinsmitglied möchte nach zwei Monaten schon eine eigene Waffe erwerben. Fall 2: Ein Jäger legt bei der Waffenbehörde seinen Jagdschein vor. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Die Aussage des Beschuldigten muss wahrheitsgemäß sein.",
+        "Ein gültiger Jagdschein berechtigt zum Erwerb und Besitz von Jagdwaffen.",
+        "Festnahmen sind ohne richterliche Prüfung unbegrenzt zulässig.",
+        "Sportschützen benötigen eine Bescheinigung des Vereins und in der Regel zwölf Monate aktiver Schießsporttätigkeit."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Sportschützen benötigen eine Bescheinigung des Vereins und in der Regel zwölf Monate aktiver Schießsporttätigkeit. Und: Ein gültiger Jagdschein berechtigt zum Erwerb und Besitz von Jagdwaffen. Rechtsgrundlage: § 14 WaffG.",
+      "ref": "§ 14 WaffG"
+    },
+    "ar": {
+      "q": "الحالة 1: يريد عضو نادٍ اقتناء سلاح خاص بعد شهرين فقط. الحالة 2: يقدم صياد رخصة صيده إلى جهة الأسلحة. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "أقوال المتهم يجب أن تكون مطابقة للحقيقة.",
+        "رخصة الصيد السارية تخول اقتناء أسلحة الصيد وحيازتها.",
+        "الاعتقالات جائزة دون مراجعة قضائية وبلا حد.",
+        "يحتاج الرماة الرياضيون إلى شهادة من النادي وعادة اثني عشر شهراً من النشاط الرياضي الفعلي في الرماية."
+      ],
+      "explanation": "الصحيح عبارتان: يحتاج الرماة الرياضيون إلى شهادة من النادي وعادة اثني عشر شهراً من النشاط الرياضي الفعلي في الرماية. وأيضاً: رخصة الصيد السارية تخول اقتناء أسلحة الصيد وحيازتها. الأساس القانوني: § 14 WaffG.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R05-0163",
+    "section": "r05",
+    "topic": "Waffenrecht Erwerb",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Jäger beantragt eine zweite Kurzwaffe für die Jagd. Welche Feststellung ist korrekt?",
+      "options": [
+        "Der Beschuldigte muss seine Unschuld beweisen.",
+        "Waffen dürfen ohne Erlaubnis im öffentlichen Raum geführt werden.",
+        "Für Jäger ist das Bedürfnis für Langwaffen sowie für bis zu zwei Kurzwaffen anerkannt.",
+        "Ein Waffenschein ist identisch mit dem kleinen Waffenschein."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Für Jäger ist das Bedürfnis für Langwaffen sowie für bis zu zwei Kurzwaffen anerkannt. Rechtsgrundlage: § 16 WaffG.",
+      "ref": "§ 16 WaffG"
+    },
+    "ar": {
+      "q": "يطلب صياد سلاحاً نارياً قصيراً ثانياً لأغراض الصيد. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "المتهم ملزم بإثبات براءته.",
+        "يجوز حمل الأسلحة في الأماكن العامة دون ترخيص.",
+        "تُعد الحاجة معترفاً بها للصيادين بالنسبة للأسلحة الطويلة وما يصل إلى سلاحين قصيرين.",
+        "رخصة السلاح هي نفسها الرخصة الصغيرة."
+      ],
+      "explanation": "الصحيح: تُعد الحاجة معترفاً بها للصيادين بالنسبة للأسلحة الطويلة وما يصل إلى سلاحين قصيرين. الأساس القانوني: § 16 WaffG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R05-0164",
+    "section": "r05",
+    "topic": "Waffenrecht Erwerb",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Schützenverein will bei einem Volksfest mit historischen Waffen schießen. Welche Aussage trifft zu?",
+      "options": [
+        "Schusswaffen dürfen immer im Dienstwagen geladen bleiben.",
+        "Für das Schießen bei Brauchtumsveranstaltungen kann die Behörde Ausnahmen von den Erlaubnisvorschriften zulassen.",
+        "Die Belehrung über das Schweigerecht ist entbehrlich.",
+        "Beweismittel dürfen ohne richterliche Anordnung immer verwertet werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Für das Schießen bei Brauchtumsveranstaltungen kann die Behörde Ausnahmen von den Erlaubnisvorschriften zulassen. Rechtsgrundlage: § 17 WaffG.",
+      "ref": "§ 17 WaffG"
+    },
+    "ar": {
+      "q": "يريد نادٍ للرماية إطلاق النار بأسلحة تاريخية في مهرجان شعبي. ما الحكم الصحيح؟",
+      "options": [
+        "يجوز دائماً ترك الأسلحة النارية محملة في سيارة الخدمة.",
+        "يمكن للجهة السماح باستثناءات من أحكام الترخيص عند الرماية في مناسبات التقاليد الشعبية.",
+        "إرشاد المتهم بحق الصمت غير لازم.",
+        "يجوز دائماً استخدام الأدلة دون أمر قضائي."
+      ],
+      "explanation": "الصحيح: يمكن للجهة السماح باستثناءات من أحكام الترخيص عند الرماية في مناسبات التقاليد الشعبية. الأساس القانوني: § 17 WaffG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R05-0165",
+    "section": "r05",
+    "topic": "Waffenrecht Erwerb",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Jäger beantragt eine zweite Kurzwaffe für die Jagd. Fall 2: Ein Schützenverein will bei einem Volksfest mit historischen Waffen schießen. Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Für Jäger ist das Bedürfnis für Langwaffen sowie für bis zu zwei Kurzwaffen anerkannt.",
+        "Eine Durchsuchung ist nur bei Straftaten gegen das Leben zulässig.",
+        "Für das Schießen bei Brauchtumsveranstaltungen kann die Behörde Ausnahmen von den Erlaubnisvorschriften zulassen.",
+        "Der Verteidiger hat kein Recht auf Akteneinsicht."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Für Jäger ist das Bedürfnis für Langwaffen sowie für bis zu zwei Kurzwaffen anerkannt. Und: Für das Schießen bei Brauchtumsveranstaltungen kann die Behörde Ausnahmen von den Erlaubnisvorschriften zulassen. Rechtsgrundlage: § 16 WaffG.",
+      "ref": "§ 16 WaffG"
+    },
+    "ar": {
+      "q": "الحالة 1: يطلب صياد سلاحاً نارياً قصيراً ثانياً لأغراض الصيد. الحالة 2: يريد نادٍ للرماية إطلاق النار بأسلحة تاريخية في مهرجان شعبي. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "تُعد الحاجة معترفاً بها للصيادين بالنسبة للأسلحة الطويلة وما يصل إلى سلاحين قصيرين.",
+        "التفتيش جائز فقط في الجرائم ضد الحياة.",
+        "يمكن للجهة السماح باستثناءات من أحكام الترخيص عند الرماية في مناسبات التقاليد الشعبية.",
+        "المحامي لا حق له في الاطلاع على الملف."
+      ],
+      "explanation": "الصحيح عبارتان: تُعد الحاجة معترفاً بها للصيادين بالنسبة للأسلحة الطويلة وما يصل إلى سلاحين قصيرين. وأيضاً: يمكن للجهة السماح باستثناءات من أحكام الترخيص عند الرماية في مناسبات التقاليد الشعبية. الأساس القانوني: § 16 WaffG.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R05-0166",
+    "section": "r05",
+    "topic": "Waffenrecht Erwerb",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Interessent möchte ohne Erlaubnis auf einem Vereinsgelände schießen. Was gilt in dieser Situation?",
+      "options": [
+        "Zwangsmittel sind im Strafverfahren grundsätzlich verboten.",
+        "Der Haftbefehl wird von der Polizei erlassen.",
+        "Bei Gefahr im Verzug ist jede Maßnahme unbegrenzt erlaubt.",
+        "Das Schießen mit Schusswaffen ist grundsätzlich nur auf einer behördlich zugelassenen Schießstätte erlaubt."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Das Schießen mit Schusswaffen ist grundsätzlich nur auf einer behördlich zugelassenen Schießstätte erlaubt. Rechtsgrundlage: WaffG.",
+      "ref": "WaffG"
+    },
+    "ar": {
+      "q": "يرغب شخص في الرماية دون ترخيص في ملعب نادٍ. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الوسائل القسرية ممنوعة مبدئياً في الإجراءات الجنائية.",
+        "أمر الاعتقال تصدره الشرطة.",
+        "عند خطر التأخير يُسمح بكل إجراء دون حدود.",
+        "الرماية بالأسلحة النارية مسموحة مبدئياً فقط في ميدان رماية مرخص من الجهة المختصة."
+      ],
+      "explanation": "الصحيح: الرماية بالأسلحة النارية مسموحة مبدئياً فقط في ميدان رماية مرخص من الجهة المختصة. الأساس القانوني: WaffG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R05-0167",
+    "section": "r05",
+    "topic": "Waffenrecht Erwerb",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Jugendlicher möchte im Laden Patronen für ein Luftgewehr kaufen. Welche Antwort ist zutreffend?",
+      "options": [
+        "Der kleine Waffenschein berechtigt zum Führen jeder Schusswaffe.",
+        "Die Polizei darf ohne jede Rechtsgrundlage Wohnungen durchsuchen.",
+        "Der Erwerb von Munition setzt grundsätzlich die Volljährigkeit und eine waffenrechtliche Berechtigung voraus.",
+        "Ein Verteidiger darf bei jeder Vernehmung anwesend sein."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Der Erwerb von Munition setzt grundsätzlich die Volljährigkeit und eine waffenrechtliche Berechtigung voraus. Rechtsgrundlage: § 38 WaffG.",
+      "ref": "§ 38 WaffG"
+    },
+    "ar": {
+      "q": "يرغب قاصر في شراء خراطيش لبندقية هوائية من المتجر. أي إجابة هي الصحيحة؟",
+      "options": [
+        "الرخصة الصغيرة تسمح بحمل أي سلاح ناري.",
+        "يجوز للشرطة تفتيش المساكن دون أي أساس قانوني.",
+        "اقتناء الذخيرة يفترض مبدئياً بلوغ سن الرشد ووجود ترخيص في قانون الأسلحة.",
+        "يجوز للمحامي الحضور في كل استجواب."
+      ],
+      "explanation": "الصحيح: اقتناء الذخيرة يفترض مبدئياً بلوغ سن الرشد ووجود ترخيص في قانون الأسلحة. الأساس القانوني: § 38 WaffG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R05-0168",
+    "section": "r05",
+    "topic": "Waffenrecht Erwerb",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Interessent möchte ohne Erlaubnis auf einem Vereinsgelände schießen. Fall 2: Ein Jugendlicher möchte im Laden Patronen für ein Luftgewehr kaufen. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Die Aussage des Beschuldigten muss wahrheitsgemäß sein.",
+        "Das Schießen mit Schusswaffen ist grundsätzlich nur auf einer behördlich zugelassenen Schießstätte erlaubt.",
+        "Festnahmen sind ohne richterliche Prüfung unbegrenzt zulässig.",
+        "Der Erwerb von Munition setzt grundsätzlich die Volljährigkeit und eine waffenrechtliche Berechtigung voraus."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Das Schießen mit Schusswaffen ist grundsätzlich nur auf einer behördlich zugelassenen Schießstätte erlaubt. Und: Der Erwerb von Munition setzt grundsätzlich die Volljährigkeit und eine waffenrechtliche Berechtigung voraus. Rechtsgrundlage: WaffG.",
+      "ref": "WaffG"
+    },
+    "ar": {
+      "q": "الحالة 1: يرغب شخص في الرماية دون ترخيص في ملعب نادٍ. الحالة 2: يرغب قاصر في شراء خراطيش لبندقية هوائية من المتجر. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "أقوال المتهم يجب أن تكون مطابقة للحقيقة.",
+        "الرماية بالأسلحة النارية مسموحة مبدئياً فقط في ميدان رماية مرخص من الجهة المختصة.",
+        "الاعتقالات جائزة دون مراجعة قضائية وبلا حد.",
+        "اقتناء الذخيرة يفترض مبدئياً بلوغ سن الرشد ووجود ترخيص في قانون الأسلحة."
+      ],
+      "explanation": "الصحيح عبارتان: الرماية بالأسلحة النارية مسموحة مبدئياً فقط في ميدان رماية مرخص من الجهة المختصة. وأيضاً: اقتناء الذخيرة يفترض مبدئياً بلوغ سن الرشد ووجود ترخيص في قانون الأسلحة. الأساس القانوني: WaffG.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R05-0169",
+    "section": "r05",
+    "topic": "Waffenrecht Erwerb",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Schütze besitzt keine eigene Waffe, will aber Munition für den Stand erwerben. Welche Feststellung ist korrekt?",
+      "options": [
+        "Wer Munition ohne die zugehörige Waffe erwerben will, benötigt einen Munitionserwerbsschein.",
+        "Der Beschuldigte muss seine Unschuld beweisen.",
+        "Waffen dürfen ohne Erlaubnis im öffentlichen Raum geführt werden.",
+        "Ein Waffenschein ist identisch mit dem kleinen Waffenschein."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Wer Munition ohne die zugehörige Waffe erwerben will, benötigt einen Munitionserwerbsschein. Rechtsgrundlage: § 39 WaffG.",
+      "ref": "§ 39 WaffG"
+    },
+    "ar": {
+      "q": "لا يملك رامٍ سلاحاً خاصاً لكنه يريد شراء ذخيرة للميدان. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "من يريد شراء ذخيرة دون السلاح المرتبط بها يحتاج إلى شهادة اقتناء ذخيرة.",
+        "المتهم ملزم بإثبات براءته.",
+        "يجوز حمل الأسلحة في الأماكن العامة دون ترخيص.",
+        "رخصة السلاح هي نفسها الرخصة الصغيرة."
+      ],
+      "explanation": "الصحيح: من يريد شراء ذخيرة دون السلاح المرتبط بها يحتاج إلى شهادة اقتناء ذخيرة. الأساس القانوني: § 39 WaffG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R05-0170",
+    "section": "r05",
+    "topic": "Waffenrecht Erwerb",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Waffenbesitzer bewahrt seine Pistole in einem einfachen Holzschrank auf. Welche Aussage trifft zu?",
+      "options": [
+        "Schusswaffen dürfen immer im Dienstwagen geladen bleiben.",
+        "Die Belehrung über das Schweigerecht ist entbehrlich.",
+        "Beweismittel dürfen ohne richterliche Anordnung immer verwertet werden.",
+        "Schusswaffen sind grundsätzlich in einem Sicherheitsbehältnis nach DIN/EN 1143-1 mit mindestens Widerstandsgrad 0 aufzubewahren."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Schusswaffen sind grundsätzlich in einem Sicherheitsbehältnis nach DIN/EN 1143-1 mit mindestens Widerstandsgrad 0 aufzubewahren. Rechtsgrundlage: § 36 Abs. 3 WaffG.",
+      "ref": "§ 36 Abs. 3 WaffG"
+    },
+    "ar": {
+      "q": "يحفظ مالك سلاح مسدسه في خزانة خشبية بسيطة. ما الحكم الصحيح؟",
+      "options": [
+        "يجوز دائماً ترك الأسلحة النارية محملة في سيارة الخدمة.",
+        "إرشاد المتهم بحق الصمت غير لازم.",
+        "يجوز دائماً استخدام الأدلة دون أمر قضائي.",
+        "يجب مبدئياً حفظ الأسلحة النارية في خزانة أمان وفق المعيار الأوروبي بدرجة مقاومة صفر على الأقل."
+      ],
+      "explanation": "الصحيح: يجب مبدئياً حفظ الأسلحة النارية في خزانة أمان وفق المعيار الأوروبي بدرجة مقاومة صفر على الأقل. الأساس القانوني: § 36 Abs. 3 WaffG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R05-0171",
+    "section": "r05",
+    "topic": "Waffenrecht Erwerb",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Schütze besitzt keine eigene Waffe, will aber Munition für den Stand erwerben. Fall 2: Ein Waffenbesitzer bewahrt seine Pistole in einem einfachen Holzschrank auf. Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Schusswaffen sind grundsätzlich in einem Sicherheitsbehältnis nach DIN/EN 1143-1 mit mindestens Widerstandsgrad 0 aufzubewahren.",
+        "Eine Durchsuchung ist nur bei Straftaten gegen das Leben zulässig.",
+        "Wer Munition ohne die zugehörige Waffe erwerben will, benötigt einen Munitionserwerbsschein.",
+        "Der Verteidiger hat kein Recht auf Akteneinsicht."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Wer Munition ohne die zugehörige Waffe erwerben will, benötigt einen Munitionserwerbsschein. Und: Schusswaffen sind grundsätzlich in einem Sicherheitsbehältnis nach DIN/EN 1143-1 mit mindestens Widerstandsgrad 0 aufzubewahren. Rechtsgrundlage: § 39 WaffG.",
+      "ref": "§ 39 WaffG"
+    },
+    "ar": {
+      "q": "الحالة 1: لا يملك رامٍ سلاحاً خاصاً لكنه يريد شراء ذخيرة للميدان. الحالة 2: يحفظ مالك سلاح مسدسه في خزانة خشبية بسيطة. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "يجب مبدئياً حفظ الأسلحة النارية في خزانة أمان وفق المعيار الأوروبي بدرجة مقاومة صفر على الأقل.",
+        "التفتيش جائز فقط في الجرائم ضد الحياة.",
+        "من يريد شراء ذخيرة دون السلاح المرتبط بها يحتاج إلى شهادة اقتناء ذخيرة.",
+        "المحامي لا حق له في الاطلاع على الملف."
+      ],
+      "explanation": "الصحيح عبارتان: من يريد شراء ذخيرة دون السلاح المرتبط بها يحتاج إلى شهادة اقتناء ذخيرة. وأيضاً: يجب مبدئياً حفظ الأسلحة النارية في خزانة أمان وفق المعيار الأوروبي بدرجة مقاومة صفر على الأقل. الأساس القانوني: § 39 WaffG.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R05-0172",
+    "section": "r05",
+    "topic": "Waffenrecht Führen und Aufbewahren",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Besucher will mit einer Schreckschusswaffe zu einem Stadtfest gehen. Was gilt in dieser Situation?",
+      "options": [
+        "Zwangsmittel sind im Strafverfahren grundsätzlich verboten.",
+        "Bei öffentlichen Veranstaltungen ist das Führen von Schusswaffen grundsätzlich verboten.",
+        "Der Haftbefehl wird von der Polizei erlassen.",
+        "Bei Gefahr im Verzug ist jede Maßnahme unbegrenzt erlaubt."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Bei öffentlichen Veranstaltungen ist das Führen von Schusswaffen grundsätzlich verboten. Rechtsgrundlage: § 42 Abs. 1 WaffG.",
+      "ref": "§ 42 Abs. 1 WaffG"
+    },
+    "ar": {
+      "q": "يريد زائر حمل سلاح صوتي في مهرجان مديني. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الوسائل القسرية ممنوعة مبدئياً في الإجراءات الجنائية.",
+        "حمل الأسلحة النارية في الفعاليات العامة ممنوع مبدئياً.",
+        "أمر الاعتقال تصدره الشرطة.",
+        "عند خطر التأخير يُسمح بكل إجراء دون حدود."
+      ],
+      "explanation": "الصحيح: حمل الأسلحة النارية في الفعاليات العامة ممنوع مبدئياً. الأساس القانوني: § 42 Abs. 1 WaffG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R05-0173",
+    "section": "r05",
+    "topic": "Waffenrecht Führen und Aufbewahren",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Die Polizei erhält Hinweise, dass ein Mann bei einem Streit eine Waffe ziehen will. Welche Antwort ist zutreffend?",
+      "options": [
+        "Die Behörde kann das Führen von Waffen verbieten, wenn Tatsachen einen missbräuchlichen Gebrauch befürchten lassen.",
+        "Der kleine Waffenschein berechtigt zum Führen jeder Schusswaffe.",
+        "Die Polizei darf ohne jede Rechtsgrundlage Wohnungen durchsuchen.",
+        "Ein Verteidiger darf bei jeder Vernehmung anwesend sein."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Die Behörde kann das Führen von Waffen verbieten, wenn Tatsachen einen missbräuchlichen Gebrauch befürchten lassen. Rechtsgrundlage: § 42 Abs. 2 WaffG.",
+      "ref": "§ 42 Abs. 2 WaffG"
+    },
+    "ar": {
+      "q": "تتلقى الشرطة معلومات بأن رجلاً ينوي سحب سلاح في نزاع. أي إجابة هي الصحيحة؟",
+      "options": [
+        "يمكن للجهة منع حمل الأسلحة إذا كانت الوقائع تثير خشية استخدامها بشكل مسيء.",
+        "الرخصة الصغيرة تسمح بحمل أي سلاح ناري.",
+        "يجوز للشرطة تفتيش المساكن دون أي أساس قانوني.",
+        "يجوز للمحامي الحضور في كل استجواب."
+      ],
+      "explanation": "الصحيح: يمكن للجهة منع حمل الأسلحة إذا كانت الوقائع تثير خشية استخدامها بشكل مسيء. الأساس القانوني: § 42 Abs. 2 WaffG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R05-0174",
+    "section": "r05",
+    "topic": "Waffenrecht Führen und Aufbewahren",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Besucher will mit einer Schreckschusswaffe zu einem Stadtfest gehen. Fall 2: Die Polizei erhält Hinweise, dass ein Mann bei einem Streit eine Waffe ziehen will. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Die Aussage des Beschuldigten muss wahrheitsgemäß sein.",
+        "Die Behörde kann das Führen von Waffen verbieten, wenn Tatsachen einen missbräuchlichen Gebrauch befürchten lassen.",
+        "Festnahmen sind ohne richterliche Prüfung unbegrenzt zulässig.",
+        "Bei öffentlichen Veranstaltungen ist das Führen von Schusswaffen grundsätzlich verboten."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Bei öffentlichen Veranstaltungen ist das Führen von Schusswaffen grundsätzlich verboten. Und: Die Behörde kann das Führen von Waffen verbieten, wenn Tatsachen einen missbräuchlichen Gebrauch befürchten lassen. Rechtsgrundlage: § 42 Abs. 1 WaffG.",
+      "ref": "§ 42 Abs. 1 WaffG"
+    },
+    "ar": {
+      "q": "الحالة 1: يريد زائر حمل سلاح صوتي في مهرجان مديني. الحالة 2: تتلقى الشرطة معلومات بأن رجلاً ينوي سحب سلاح في نزاع. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "أقوال المتهم يجب أن تكون مطابقة للحقيقة.",
+        "يمكن للجهة منع حمل الأسلحة إذا كانت الوقائع تثير خشية استخدامها بشكل مسيء.",
+        "الاعتقالات جائزة دون مراجعة قضائية وبلا حد.",
+        "حمل الأسلحة النارية في الفعاليات العامة ممنوع مبدئياً."
+      ],
+      "explanation": "الصحيح عبارتان: حمل الأسلحة النارية في الفعاليات العامة ممنوع مبدئياً. وأيضاً: يمكن للجهة منع حمل الأسلحة إذا كانت الوقائع تثير خشية استخدامها بشكل مسيء. الأساس القانوني: § 42 Abs. 1 WaffG.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R05-0175",
+    "section": "r05",
+    "topic": "Waffenrecht Führen und Aufbewahren",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Handwerker trägt ein Einhandmesser bei sich, weil er es für die Arbeit braucht. Welche Feststellung ist korrekt?",
+      "options": [
+        "Der Beschuldigte muss seine Unschuld beweisen.",
+        "Waffen dürfen ohne Erlaubnis im öffentlichen Raum geführt werden.",
+        "Ein berechtigtes Interesse kann sich aus der Berufsausübung, dem Sport, der Brauchtumspflege oder dem Transport ergeben.",
+        "Ein Waffenschein ist identisch mit dem kleinen Waffenschein."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Ein berechtigtes Interesse kann sich aus der Berufsausübung, dem Sport, der Brauchtumspflege oder dem Transport ergeben. Rechtsgrundlage: § 42a Abs. 2 WaffG.",
+      "ref": "§ 42a Abs. 2 WaffG"
+    },
+    "ar": {
+      "q": "يحمل حرفي سكيناً بيد واحدة لأنه يحتاجها للعمل. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "المتهم ملزم بإثبات براءته.",
+        "يجوز حمل الأسلحة في الأماكن العامة دون ترخيص.",
+        "يمكن أن تنشأ المصلحة المشروعة من ممارسة المهنة أو الرياضة أو التقاليد أو النقل.",
+        "رخصة السلاح هي نفسها الرخصة الصغيرة."
+      ],
+      "explanation": "الصحيح: يمكن أن تنشأ المصلحة المشروعة من ممارسة المهنة أو الرياضة أو التقاليد أو النقل. الأساس القانوني: § 42a Abs. 2 WaffG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R05-0176",
+    "section": "r05",
+    "topic": "Waffenrecht Führen und Aufbewahren",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Jäger transportiert sein Jagdmesser im verschlossenen Futteral zum Revier. Welche Aussage trifft zu?",
+      "options": [
+        "Schusswaffen dürfen immer im Dienstwagen geladen bleiben.",
+        "Das Verbot des Führens greift nicht, wenn die Waffe nicht zugriffsbereit in einem verschlossenen Behältnis transportiert wird.",
+        "Die Belehrung über das Schweigerecht ist entbehrlich.",
+        "Beweismittel dürfen ohne richterliche Anordnung immer verwertet werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Das Verbot des Führens greift nicht, wenn die Waffe nicht zugriffsbereit in einem verschlossenen Behältnis transportiert wird. Rechtsgrundlage: § 42a Abs. 3 WaffG.",
+      "ref": "§ 42a Abs. 3 WaffG"
+    },
+    "ar": {
+      "q": "ينقل صياد سكين صيده في غلاف مغلق إلى منطقة الصيد. ما الحكم الصحيح؟",
+      "options": [
+        "يجوز دائماً ترك الأسلحة النارية محملة في سيارة الخدمة.",
+        "لا يسري حظر الحمل إذا كان السلاح يُنقل في حاوية مغلقة وغير جاهزة للاستخدام الفوري.",
+        "إرشاد المتهم بحق الصمت غير لازم.",
+        "يجوز دائماً استخدام الأدلة دون أمر قضائي."
+      ],
+      "explanation": "الصحيح: لا يسري حظر الحمل إذا كان السلاح يُنقل في حاوية مغلقة وغير جاهزة للاستخدام الفوري. الأساس القانوني: § 42a Abs. 3 WaffG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R05-0177",
+    "section": "r05",
+    "topic": "Waffenrecht Führen und Aufbewahren",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Handwerker trägt ein Einhandmesser bei sich, weil er es für die Arbeit braucht. Fall 2: Ein Jäger transportiert sein Jagdmesser im verschlossenen Futteral zum Revier. Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Ein berechtigtes Interesse kann sich aus der Berufsausübung, dem Sport, der Brauchtumspflege oder dem Transport ergeben.",
+        "Eine Durchsuchung ist nur bei Straftaten gegen das Leben zulässig.",
+        "Das Verbot des Führens greift nicht, wenn die Waffe nicht zugriffsbereit in einem verschlossenen Behältnis transportiert wird.",
+        "Der Verteidiger hat kein Recht auf Akteneinsicht."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Ein berechtigtes Interesse kann sich aus der Berufsausübung, dem Sport, der Brauchtumspflege oder dem Transport ergeben. Und: Das Verbot des Führens greift nicht, wenn die Waffe nicht zugriffsbereit in einem verschlossenen Behältnis transportiert wird. Rechtsgrundlage: § 42a Abs. 2 WaffG.",
+      "ref": "§ 42a Abs. 2 WaffG"
+    },
+    "ar": {
+      "q": "الحالة 1: يحمل حرفي سكيناً بيد واحدة لأنه يحتاجها للعمل. الحالة 2: ينقل صياد سكين صيده في غلاف مغلق إلى منطقة الصيد. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "يمكن أن تنشأ المصلحة المشروعة من ممارسة المهنة أو الرياضة أو التقاليد أو النقل.",
+        "التفتيش جائز فقط في الجرائم ضد الحياة.",
+        "لا يسري حظر الحمل إذا كان السلاح يُنقل في حاوية مغلقة وغير جاهزة للاستخدام الفوري.",
+        "المحامي لا حق له في الاطلاع على الملف."
+      ],
+      "explanation": "الصحيح عبارتان: يمكن أن تنشأ المصلحة المشروعة من ممارسة المهنة أو الرياضة أو التقاليد أو النقل. وأيضاً: لا يسري حظر الحمل إذا كان السلاح يُنقل في حاوية مغلقة وغير جاهزة للاستخدام الفوري. الأساس القانوني: § 42a Abs. 2 WaffG.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R05-0178",
+    "section": "r05",
+    "topic": "Waffenrecht Führen und Aufbewahren",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Jugendlicher führt im Park eine täuschend echt aussehende Spielzeugpistole. Was gilt in dieser Situation?",
+      "options": [
+        "Zwangsmittel sind im Strafverfahren grundsätzlich verboten.",
+        "Der Haftbefehl wird von der Polizei erlassen.",
+        "Bei Gefahr im Verzug ist jede Maßnahme unbegrenzt erlaubt.",
+        "Das Führen von Anscheinswaffen ist verboten, soweit kein berechtigtes Interesse vorliegt."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Das Führen von Anscheinswaffen ist verboten, soweit kein berechtigtes Interesse vorliegt. Rechtsgrundlage: § 42a Abs. 1 WaffG.",
+      "ref": "§ 42a Abs. 1 WaffG"
+    },
+    "ar": {
+      "q": "يحمل قاصر في الحديقة مسدساً لعبة يبدو حقيقياً. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الوسائل القسرية ممنوعة مبدئياً في الإجراءات الجنائية.",
+        "أمر الاعتقال تصدره الشرطة.",
+        "عند خطر التأخير يُسمح بكل إجراء دون حدود.",
+        "حمل الأسلحة المشابهة للأسلحة الحقيقية ممنوع ما لم توجد مصلحة مشروعة."
+      ],
+      "explanation": "الصحيح: حمل الأسلحة المشابهة للأسلحة الحقيقية ممنوع ما لم توجد مصلحة مشروعة. الأساس القانوني: § 42a Abs. 1 WaffG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R05-0179",
+    "section": "r05",
+    "topic": "Waffenrecht Führen und Aufbewahren",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Waffenbesitzer will seinen Waffenraum zusätzlich per Video überwachen. Welche Antwort ist zutreffend?",
+      "options": [
+        "Der kleine Waffenschein berechtigt zum Führen jeder Schusswaffe.",
+        "Die Polizei darf ohne jede Rechtsgrundlage Wohnungen durchsuchen.",
+        "Zur Sicherung von Waffen und Munition können elektronische Einrichtungen wie Alarmanlagen oder Videotechnik eingesetzt werden.",
+        "Ein Verteidiger darf bei jeder Vernehmung anwesend sein."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Zur Sicherung von Waffen und Munition können elektronische Einrichtungen wie Alarmanlagen oder Videotechnik eingesetzt werden. Rechtsgrundlage: § 36a WaffG.",
+      "ref": "§ 36a WaffG"
+    },
+    "ar": {
+      "q": "يريد مالك سلاح مراقبة غرفة أسلحته إضافياً بالفيديو. أي إجابة هي الصحيحة؟",
+      "options": [
+        "الرخصة الصغيرة تسمح بحمل أي سلاح ناري.",
+        "يجوز للشرطة تفتيش المساكن دون أي أساس قانوني.",
+        "يمكن استخدام تجهيزات إلكترونية كأنظمة الإنذار أو تقنية الفيديو لتأمين الأسلحة والذخيرة.",
+        "يجوز للمحامي الحضور في كل استجواب."
+      ],
+      "explanation": "الصحيح: يمكن استخدام تجهيزات إلكترونية كأنظمة الإنذار أو تقنية الفيديو لتأمين الأسلحة والذخيرة. الأساس القانوني: § 36a WaffG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R05-0180",
+    "section": "r05",
+    "topic": "Waffenrecht Führen und Aufbewahren",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Jugendlicher führt im Park eine täuschend echt aussehende Spielzeugpistole. Fall 2: Ein Waffenbesitzer will seinen Waffenraum zusätzlich per Video überwachen. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Die Aussage des Beschuldigten muss wahrheitsgemäß sein.",
+        "Das Führen von Anscheinswaffen ist verboten, soweit kein berechtigtes Interesse vorliegt.",
+        "Festnahmen sind ohne richterliche Prüfung unbegrenzt zulässig.",
+        "Zur Sicherung von Waffen und Munition können elektronische Einrichtungen wie Alarmanlagen oder Videotechnik eingesetzt werden."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Das Führen von Anscheinswaffen ist verboten, soweit kein berechtigtes Interesse vorliegt. Und: Zur Sicherung von Waffen und Munition können elektronische Einrichtungen wie Alarmanlagen oder Videotechnik eingesetzt werden. Rechtsgrundlage: § 42a Abs. 1 WaffG.",
+      "ref": "§ 42a Abs. 1 WaffG"
+    },
+    "ar": {
+      "q": "الحالة 1: يحمل قاصر في الحديقة مسدساً لعبة يبدو حقيقياً. الحالة 2: يريد مالك سلاح مراقبة غرفة أسلحته إضافياً بالفيديو. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "أقوال المتهم يجب أن تكون مطابقة للحقيقة.",
+        "حمل الأسلحة المشابهة للأسلحة الحقيقية ممنوع ما لم توجد مصلحة مشروعة.",
+        "الاعتقالات جائزة دون مراجعة قضائية وبلا حد.",
+        "يمكن استخدام تجهيزات إلكترونية كأنظمة الإنذار أو تقنية الفيديو لتأمين الأسلحة والذخيرة."
+      ],
+      "explanation": "الصحيح عبارتان: حمل الأسلحة المشابهة للأسلحة الحقيقية ممنوع ما لم توجد مصلحة مشروعة. وأيضاً: يمكن استخدام تجهيزات إلكترونية كأنظمة الإنذار أو تقنية الفيديو لتأمين الأسلحة والذخيرة. الأساس القانوني: § 42a Abs. 1 WaffG.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R05-0181",
+    "section": "r05",
+    "topic": "Waffenrecht Führen und Aufbewahren",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Waffenbesitzer erhält den Besuch der Waffenbehörde zur Kontrolle seines Schrankes. Welche Feststellung ist korrekt?",
+      "options": [
+        "Die Behörde überprüft die ordnungsgemäße Aufbewahrung vor Ort, in der Regel alle drei Jahre.",
+        "Der Beschuldigte muss seine Unschuld beweisen.",
+        "Waffen dürfen ohne Erlaubnis im öffentlichen Raum geführt werden.",
+        "Ein Waffenschein ist identisch mit dem kleinen Waffenschein."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Die Behörde überprüft die ordnungsgemäße Aufbewahrung vor Ort, in der Regel alle drei Jahre. Rechtsgrundlage: § 36 Abs. 3 WaffG.",
+      "ref": "§ 36 Abs. 3 WaffG"
+    },
+    "ar": {
+      "q": "يتلقى مالك سلاح زيارة من جهة الأسلحة لفحص خزانته. أي من العبارات التالية ينطبق؟",
+      "options": [
+        "تفحص الجهة التخزين السليم في الموقع وعادة كل ثلاث سنوات.",
+        "المتهم ملزم بإثبات براءته.",
+        "يجوز حمل الأسلحة في الأماكن العامة دون ترخيص.",
+        "رخصة السلاح هي نفسها الرخصة الصغيرة."
+      ],
+      "explanation": "الصحيح: تفحص الجهة التخزين السليم في الموقع وعادة كل ثلاث سنوات. الأساس القانوني: § 36 Abs. 3 WaffG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R05-0182",
+    "section": "r05",
+    "topic": "Waffenrecht Führen und Aufbewahren",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Neunzehnjähriger möchte eine großkalibrige Pistole erwerben. Welche Aussage trifft zu?",
+      "options": [
+        "Schusswaffen dürfen immer im Dienstwagen geladen bleiben.",
+        "Die Belehrung über das Schweigerecht ist entbehrlich.",
+        "Beweismittel dürfen ohne richterliche Anordnung immer verwertet werden.",
+        "Für den Erwerb von Schusswaffen gilt grundsätzlich ein Mindestalter von achtzehn Jahren, für Großkaliber regelmäßig fünfundzwanzig Jahre."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Für den Erwerb von Schusswaffen gilt grundsätzlich ein Mindestalter von achtzehn Jahren, für Großkaliber regelmäßig fünfundzwanzig Jahre. Rechtsgrundlage: WaffG.",
+      "ref": "WaffG"
+    },
+    "ar": {
+      "q": "يريد شاب في التاسعة عشرة اقتناء مسدس عيار كبير. ما الحكم الصحيح؟",
+      "options": [
+        "يجوز دائماً ترك الأسلحة النارية محملة في سيارة الخدمة.",
+        "إرشاد المتهم بحق الصمت غير لازم.",
+        "يجوز دائماً استخدام الأدلة دون أمر قضائي.",
+        "لاقتناء الأسلحة النارية يُشترط مبدئياً سن ثمانية عشر عاماً وللعيارات الكبيرة عادة خمسة وعشرون عاماً."
+      ],
+      "explanation": "الصحيح: لاقتناء الأسلحة النارية يُشترط مبدئياً سن ثمانية عشر عاماً وللعيارات الكبيرة عادة خمسة وعشرون عاماً. الأساس القانوني: WaffG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R05-0183",
+    "section": "r05",
+    "topic": "Waffenrecht Führen und Aufbewahren",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Waffenbesitzer erhält den Besuch der Waffenbehörde zur Kontrolle seines Schrankes. Fall 2: Ein Neunzehnjähriger möchte eine großkalibrige Pistole erwerben. Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Für den Erwerb von Schusswaffen gilt grundsätzlich ein Mindestalter von achtzehn Jahren, für Großkaliber regelmäßig fünfundzwanzig Jahre.",
+        "Eine Durchsuchung ist nur bei Straftaten gegen das Leben zulässig.",
+        "Die Behörde überprüft die ordnungsgemäße Aufbewahrung vor Ort, in der Regel alle drei Jahre.",
+        "Der Verteidiger hat kein Recht auf Akteneinsicht."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Die Behörde überprüft die ordnungsgemäße Aufbewahrung vor Ort, in der Regel alle drei Jahre. Und: Für den Erwerb von Schusswaffen gilt grundsätzlich ein Mindestalter von achtzehn Jahren, für Großkaliber regelmäßig fünfundzwanzig Jahre. Rechtsgrundlage: § 36 Abs. 3 WaffG.",
+      "ref": "§ 36 Abs. 3 WaffG"
+    },
+    "ar": {
+      "q": "الحالة 1: يتلقى مالك سلاح زيارة من جهة الأسلحة لفحص خزانته. الحالة 2: يريد شاب في التاسعة عشرة اقتناء مسدس عيار كبير. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "لاقتناء الأسلحة النارية يُشترط مبدئياً سن ثمانية عشر عاماً وللعيارات الكبيرة عادة خمسة وعشرون عاماً.",
+        "التفتيش جائز فقط في الجرائم ضد الحياة.",
+        "تفحص الجهة التخزين السليم في الموقع وعادة كل ثلاث سنوات.",
+        "المحامي لا حق له في الاطلاع على الملف."
+      ],
+      "explanation": "الصحيح عبارتان: تفحص الجهة التخزين السليم في الموقع وعادة كل ثلاث سنوات. وأيضاً: لاقتناء الأسلحة النارية يُشترط مبدئياً سن ثمانية عشر عاماً وللعيارات الكبيرة عادة خمسة وعشرون عاماً. الأساس القانوني: § 36 Abs. 3 WaffG.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R05-0184",
+    "section": "r05",
+    "topic": "Waffenrecht Führen und Aufbewahren",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Händler verkauft ohne behördliche Erlaubnis Schusswaffen an Privatpersonen. Was gilt in dieser Situation?",
+      "options": [
+        "Zwangsmittel sind im Strafverfahren grundsätzlich verboten.",
+        "Der gewerbsmäßige Handel mit Schusswaffen und Munition bedarf einer behördlichen Erlaubnis.",
+        "Der Haftbefehl wird von der Polizei erlassen.",
+        "Bei Gefahr im Verzug ist jede Maßnahme unbegrenzt erlaubt."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Der gewerbsmäßige Handel mit Schusswaffen und Munition bedarf einer behördlichen Erlaubnis. Rechtsgrundlage: WaffG.",
+      "ref": "WaffG"
+    },
+    "ar": {
+      "q": "يبيع تاجر أسلحة نارية لأشخاص خاصين دون ترخيص رسمي. ما هو الصحيح في هذه الحالة؟",
+      "options": [
+        "الوسائل القسرية ممنوعة مبدئياً في الإجراءات الجنائية.",
+        "تجارة الأسلحة النارية والذخيرة بشكل مهني تحتاج إلى ترخيص من الجهة المختصة.",
+        "أمر الاعتقال تصدره الشرطة.",
+        "عند خطر التأخير يُسمح بكل إجراء دون حدود."
+      ],
+      "explanation": "الصحيح: تجارة الأسلحة النارية والذخيرة بشكل مهني تحتاج إلى ترخيص من الجهة المختصة. الأساس القانوني: WaffG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R05-0185",
+    "section": "r05",
+    "topic": "Waffenrecht Führen und Aufbewahren",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Bewacher soll bei einem Geldtransport eine Pistole tragen. Welche Antwort ist zutreffend?",
+      "options": [
+        "Im Bewachungsdienst darf eine Waffe nur mit Waffenschein und auf Grundlage der Dienstanweisung geführt werden.",
+        "Der kleine Waffenschein berechtigt zum Führen jeder Schusswaffe.",
+        "Die Polizei darf ohne jede Rechtsgrundlage Wohnungen durchsuchen.",
+        "Ein Verteidiger darf bei jeder Vernehmung anwesend sein."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Im Bewachungsdienst darf eine Waffe nur mit Waffenschein und auf Grundlage der Dienstanweisung geführt werden. Rechtsgrundlage: WaffG.",
+      "ref": "WaffG"
+    },
+    "ar": {
+      "q": "يجب على حارس حمل مسدس في نقل أموال. أي إجابة هي الصحيحة؟",
+      "options": [
+        "في خدمة الحراسة لا يجوز حمل سلاح إلا برخصة حمل وعلى أساس تعليمات الخدمة.",
+        "الرخصة الصغيرة تسمح بحمل أي سلاح ناري.",
+        "يجوز للشرطة تفتيش المساكن دون أي أساس قانوني.",
+        "يجوز للمحامي الحضور في كل استجواب."
+      ],
+      "explanation": "الصحيح: في خدمة الحراسة لا يجوز حمل سلاح إلا برخصة حمل وعلى أساس تعليمات الخدمة. الأساس القانوني: WaffG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R05-0186",
+    "section": "r05",
+    "topic": "Waffenrecht Führen und Aufbewahren",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Händler verkauft ohne behördliche Erlaubnis Schusswaffen an Privatpersonen. Fall 2: Ein Bewacher soll bei einem Geldtransport eine Pistole tragen. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Die Aussage des Beschuldigten muss wahrheitsgemäß sein.",
+        "Im Bewachungsdienst darf eine Waffe nur mit Waffenschein und auf Grundlage der Dienstanweisung geführt werden.",
+        "Festnahmen sind ohne richterliche Prüfung unbegrenzt zulässig.",
+        "Der gewerbsmäßige Handel mit Schusswaffen und Munition bedarf einer behördlichen Erlaubnis."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Der gewerbsmäßige Handel mit Schusswaffen und Munition bedarf einer behördlichen Erlaubnis. Und: Im Bewachungsdienst darf eine Waffe nur mit Waffenschein und auf Grundlage der Dienstanweisung geführt werden. Rechtsgrundlage: WaffG.",
+      "ref": "WaffG"
+    },
+    "ar": {
+      "q": "الحالة 1: يبيع تاجر أسلحة نارية لأشخاص خاصين دون ترخيص رسمي. الحالة 2: يجب على حارس حمل مسدس في نقل أموال. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "أقوال المتهم يجب أن تكون مطابقة للحقيقة.",
+        "في خدمة الحراسة لا يجوز حمل سلاح إلا برخصة حمل وعلى أساس تعليمات الخدمة.",
+        "الاعتقالات جائزة دون مراجعة قضائية وبلا حد.",
+        "تجارة الأسلحة النارية والذخيرة بشكل مهني تحتاج إلى ترخيص من الجهة المختصة."
+      ],
+      "explanation": "الصحيح عبارتان: تجارة الأسلحة النارية والذخيرة بشكل مهني تحتاج إلى ترخيص من الجهة المختصة. وأيضاً: في خدمة الحراسة لا يجوز حمل سلاح إلا برخصة حمل وعلى أساس تعليمات الخدمة. الأساس القانوني: WaffG.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
   }
 ]

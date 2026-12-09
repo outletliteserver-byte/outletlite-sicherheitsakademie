@@ -171,7 +171,7 @@
       "ref": "DGUV Vorschrift 23"
     },
     "ar": {
-      "q": "نزاع يرقد أسابيع. أي من العبارات التالية صحيحة؟",
+      "q": "يوجد نزاع مستمر منذ أسابيع بين زملاء في الموقع. أي من العبارات التالية صحيحة؟",
       "options": [
         "النزاعات غير المعالجة يمكن أن تتفاقم وتضر بالأمن.",
         "لا يجوز مبدئياً قبول أي شكوى.",
@@ -209,7 +209,7 @@
       "ref": "DGUV Vorschrift 23"
     },
     "ar": {
-      "q": "الحالة 1: يشعر عميل أنه عومل بظلم. الحالة 2: نزاع يرقد أسابيع. أي عبارتين تطابقان الوضع القانوني؟",
+      "q": "الحالة 1: يشعر عميل أنه عومل بظلم. الحالة 2: يوجد نزاع مستمر منذ أسابيع بين زملاء في الموقع. أي عبارتين تطابقان الوضع القانوني؟",
       "options": [
         "يجب رفع الصوت دائماً عند النزاعات.",
         "النزاعات غير المعالجة يمكن أن تتفاقم وتضر بالأمن.",
@@ -362,7 +362,7 @@
       "ref": "DGUV Vorschrift 23"
     },
     "ar": {
-      "q": "زائر منفعل. ما الحكم الصحيح؟",
+      "q": "زائر منفعل يتحدث بصوت مرتفع عند نقطة الدخول. ما الحكم الصحيح؟",
       "options": [
         "عند النزاع يجب استخدام القوة الجسدية فوراً.",
         "خفض التصعيد يعني تجاهل النزاع.",
@@ -437,7 +437,7 @@
       "ref": "DGUV Vorschrift 23"
     },
     "ar": {
-      "q": "الحالة 1: زائر منفعل. الحالة 2: يريد حارس تسجيل شكوى. أي عبارتين تطابقان الوضع القانوني؟",
+      "q": "الحالة 1: زائر منفعل يتحدث بصوت مرتفع عند نقطة الدخول. الحالة 2: يريد حارس تسجيل شكوى. أي عبارتين تطابقان الوضع القانوني؟",
       "options": [
         "يجب رفع الصوت دائماً عند النزاعات.",
         "الاستماع الفعّال يعبر عن الاهتمام ويهدئ الطرف الآخر.",
@@ -1274,7 +1274,7 @@
       "ref": "DGUV Vorschrift 23"
     },
     "ar": {
-      "q": "يُهان حارس. ما الحكم الصحيح؟",
+      "q": "يتعرض حارس أمن لإهانة لفظية أثناء الخدمة. ما الحكم الصحيح؟",
       "options": [
         "عند النزاع يجب استخدام القوة الجسدية فوراً.",
         "خفض التصعيد يعني تجاهل النزاع.",
@@ -1349,7 +1349,7 @@
       "ref": "DGUV Vorschrift 23"
     },
     "ar": {
-      "q": "الحالة 1: يُهان حارس. الحالة 2: يهدأ زائر تدريجياً. أي عبارتين تطابقان الوضع القانوني؟",
+      "q": "الحالة 1: يتعرض حارس أمن لإهانة لفظية أثناء الخدمة. الحالة 2: يهدأ زائر تدريجياً. أي عبارتين تطابقان الوضع القانوني؟",
       "options": [
         "يجب رفع الصوت دائماً عند النزاعات.",
         "لا يجوز الرد على الإهانات ويمكن تقديم بلاغ بشأنها.",
@@ -1730,7 +1730,7 @@
       "ref": "DGUV Vorschrift 23"
     },
     "ar": {
-      "q": "يصبح نزاع عنيفاً. ما الحكم الصحيح؟",
+      "q": "يتحول نزاع بين شخصين إلى عنف جسدي مفاجئ. ما الحكم الصحيح؟",
       "options": [
         "عند النزاع يجب استخدام القوة الجسدية فوراً.",
         "خفض التصعيد يعني تجاهل النزاع.",
@@ -1805,7 +1805,7 @@
       "ref": "DGUV Vorschrift 23"
     },
     "ar": {
-      "q": "الحالة 1: يصبح نزاع عنيفاً. الحالة 2: يُحاصر عدة أشخاص موظف أمن. أي عبارتين تطابقان الوضع القانوني؟",
+      "q": "الحالة 1: يتحول نزاع بين شخصين إلى عنف جسدي مفاجئ. الحالة 2: يُحاصر عدة أشخاص موظف أمن. أي عبارتين تطابقان الوضع القانوني؟",
       "options": [
         "يجب رفع الصوت دائماً عند النزاعات.",
         "تأمين النفس له أولوية على تنفيذ المطالبات.",
@@ -2072,7 +2072,7 @@
       "ref": "DGUV Vorschrift 23"
     },
     "ar": {
-      "q": "يتعرض زميل لاعتداء. أي إجابة هي الصحيحة؟",
+      "q": "يتعرض زميل لاعتداء جسدي مباشر أثناء المناوبة. أي إجابة هي الصحيحة؟",
       "options": [
         "يجوز سد طريق الهروب عند النزاع.",
         "يجوز لخدمة الأمن فرض البيانات الشخصية بالقوة.",
@@ -2147,7 +2147,7 @@
       "ref": "DGUV Vorschrift 23"
     },
     "ar": {
-      "q": "الحالة 1: يتعرض زميل لاعتداء. الحالة 2: يطارد حارس فاعلاً في زقاق مظلم. أي استنتاجين من التالي ينطبقان؟",
+      "q": "الحالة 1: يتعرض زميل لاعتداء جسدي مباشر أثناء المناوبة. الحالة 2: يطارد حارس فاعلاً في زقاق مظلم. أي استنتاجين من التالي ينطبقان؟",
       "options": [
         "الدفاع عن الزميل جائز إذا كان الاعتداء غير مشروع.",
         "الإبعاد من المكان ممكن دائماً دون أساس قانوني.",
@@ -2756,7 +2756,7 @@
       "ref": "BGB"
     },
     "ar": {
-      "q": "يقدم حارس بلاغاً. أي إجابة هي الصحيحة؟",
+      "q": "يقدم حارس أمن بلاغاً عن واقعة اعتداء بعد المناوبة. أي إجابة هي الصحيحة؟",
       "options": [
         "يمكن تقديم البلاغ كتابياً أو عبر الإنترنت.",
         "يجوز سد طريق الهروب عند النزاع.",
@@ -2831,7 +2831,7 @@
       "ref": "BGB"
     },
     "ar": {
-      "q": "الحالة 1: يقدم حارس بلاغاً. الحالة 2: يتكرر نزاع عدة مرات. أي استنتاجين من التالي ينطبقان؟",
+      "q": "الحالة 1: يقدم حارس أمن بلاغاً عن واقعة اعتداء بعد المناوبة. الحالة 2: يتكرر نزاع عدة مرات. أي استنتاجين من التالي ينطبقان؟",
       "options": [
         "يجب تحليل الأسباب وتعديل الإجراءات.",
         "الإبعاد من المكان ممكن دائماً دون أساس قانوني.",
@@ -3682,6 +3682,2363 @@
     },
     "correct": [
       0
+    ]
+  },
+  {
+    "id": "SK-R09-0098",
+    "section": "r09",
+    "topic": "Aktives Zuhören",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Besucher beschwert sich an der Rezeption eines Bürogebäudes über lange Wartezeiten. Wie ist die Rechtslage?",
+      "options": [
+        "Die Polizei sollte ohne Anlass gerufen werden.",
+        "Eigensicherung ist im Konfliktfall entbehrlich.",
+        "Der Sicherheitsdienst darf Rache für Angriffe üben.",
+        "Aktives Zuhören bedeutet, den Sprecher ausreden zu lassen und die Kernaussage in eigenen Worten wiederzugeben."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Aktives Zuhören bedeutet, den Sprecher ausreden zu lassen und die Kernaussage in eigenen Worten wiederzugeben. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "يشتكي زائر في استقبال مبنى مكاتب من طول أوقات الانتظار. كيف هي الوضعية القانونية؟",
+      "options": [
+        "يجب استدعاء الشرطة دون سبب.",
+        "تأمين النفس غير لازم عند النزاع.",
+        "يجوز لخدمة الأمن الانتقام من الاعتداءات.",
+        "الاستماع الفعال يعني ترك المتحدث يكمل كلامه وإعادة صياغة فحوى الرسالة بكلمات خاصة."
+      ],
+      "explanation": "الصحيح: الاستماع الفعال يعني ترك المتحدث يكمل كلامه وإعادة صياغة فحوى الرسالة بكلمات خاصة. الأساس القانوني: DGUV Vorschrift 23. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R09-0099",
+    "section": "r09",
+    "topic": "Beschwerdemanagement",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Beschwerdegespräch wird nicht dokumentiert. Fall 2: Ein Besucher beschwert sich an der Rezeption eines Bürogebäudes über lange Wartezeiten. Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Aktives Zuhören bedeutet, den Sprecher ausreden zu lassen und die Kernaussage in eigenen Worten wiederzugeben.",
+        "Ein Platzverweis ist ohne Rechtsgrundlage immer möglich.",
+        "Beschwerden sind nachvollziehbar zu dokumentieren.",
+        "Die Deeskalation beginnt mit einem lauten Befehl."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Beschwerden sind nachvollziehbar zu dokumentieren. Und: Aktives Zuhören bedeutet, den Sprecher ausreden zu lassen und die Kernaussage in eigenen Worten wiederzugeben. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "الحالة 1: لا يُوثق حوار شكوى. الحالة 2: يشتكي زائر في استقبال مبنى مكاتب من طول أوقات الانتظار. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "الاستماع الفعال يعني ترك المتحدث يكمل كلامه وإعادة صياغة فحوى الرسالة بكلمات خاصة.",
+        "الإبعاد من المكان ممكن دائماً دون أساس قانوني.",
+        "يجب توثيق الشكاوى بشكل قابل للتتبع.",
+        "خفض التصعيد يبدأ بأمر بصوت عالٍ."
+      ],
+      "explanation": "الصحيح عبارتان: يجب توثيق الشكاوى بشكل قابل للتتبع. وأيضاً: الاستماع الفعال يعني ترك المتحدث يكمل كلامه وإعادة صياغة فحوى الرسالة بكلمات خاصة. الأساس القانوني: DGUV Vorschrift 23.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R09-0100",
+    "section": "r09",
+    "topic": "Aktives Zuhören",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein aufgebrachter Gast im Einkaufszentrum spricht schnell und wiederholt seine Forderung mehrfach. Welche Aussage trifft zu?",
+      "options": [
+        "Bei einem Streit ist sofort körperliche Gewalt einzusetzen.",
+        "Durch kurzes Paraphrasieren und Nachfragen zeigt der Wachmann Verständnis und senkt die emotionale Spannung.",
+        "Deeskalation bedeutet, den Konflikt zu ignorieren.",
+        "Der Sicherheitsdienst darf Personen zur Strafe festhalten."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Durch kurzes Paraphrasieren und Nachfragen zeigt der Wachmann Verständnis und senkt die emotionale Spannung. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "يتحدث ضيف منفعِل في مركز تسوق بسرعة ويكرر طلبه عدة مرات. ما الحكم الصحيح؟",
+      "options": [
+        "عند النزاع يجب استخدام القوة الجسدية فوراً.",
+        "من خلال إعادة الصياغة القصيرة وطرح الأسئلة يظهر الحارس تفهمه ويخفف التوتر العاطفي.",
+        "خفض التصعيد يعني تجاهل النزاع.",
+        "يجوز لخدمة الأمن احتجاز الأشخاص كعقاب."
+      ],
+      "explanation": "الصحيح: من خلال إعادة الصياغة القصيرة وطرح الأسئلة يظهر الحارس تفهمه ويخفف التوتر العاطفي. الأساس القانوني: DGUV Vorschrift 23. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R09-0101",
+    "section": "r09",
+    "topic": "Ich-Botschaften",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Mitarbeiter wird bei der Einlasskontrolle eines Stadions von einem Fan laut beschimpft. Welche Aussage ist richtig?",
+      "options": [
+        "Eine Ich-Botschaft beschreibt die eigene Wahrnehmung ohne Vorwurf, zum Beispiel ich fühle mich durch den Ton angegriffen.",
+        "Eine Beschwerde darf grundsätzlich nicht angenommen werden.",
+        "Der Wachmann entscheidet allein über Schuld und Unschuld.",
+        "Drohungen sind ein zulässiges Mittel der Konfliktlösung."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Eine Ich-Botschaft beschreibt die eigene Wahrnehmung ohne Vorwurf, zum Beispiel ich fühle mich durch den Ton angegriffen. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "يتعرض موظف عند بوابة دخول ملعب لإهانة بصوت عالٍ من أحد المشجعين. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "رسالة الأنا تصف الإدراك الشخصي دون لوم, مثل أنا أشعر بأن هذه النبرة موجهة ضدي.",
+        "لا يجوز مبدئياً قبول أي شكوى.",
+        "الحارس يقرر وحده الذنب والبراءة.",
+        "التهديد وسيلة مسموحة لحل النزاع."
+      ],
+      "explanation": "الصحيح: رسالة الأنا تصف الإدراك الشخصي دون لوم, مثل أنا أشعر بأن هذه النبرة موجهة ضدي. الأساس القانوني: DGUV Vorschrift 23. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R09-0102",
+    "section": "r09",
+    "topic": "Aktives Zuhören",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein aufgebrachter Gast im Einkaufszentrum spricht schnell und wiederholt seine Forderung mehrfach. Fall 2: Ein Mitarbeiter wird bei der Einlasskontrolle eines Stadions von einem Fan laut beschimpft. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Die Stimme sollte bei Konflikten immer erhoben werden.",
+        "Eine Ich-Botschaft beschreibt die eigene Wahrnehmung ohne Vorwurf, zum Beispiel ich fühle mich durch den Ton angegriffen.",
+        "Körpersprache spielt bei der Deeskalation keine Rolle.",
+        "Durch kurzes Paraphrasieren und Nachfragen zeigt der Wachmann Verständnis und senkt die emotionale Spannung."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Durch kurzes Paraphrasieren und Nachfragen zeigt der Wachmann Verständnis und senkt die emotionale Spannung. Und: Eine Ich-Botschaft beschreibt die eigene Wahrnehmung ohne Vorwurf, zum Beispiel ich fühle mich durch den Ton angegriffen. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "الحالة 1: يتحدث ضيف منفعِل في مركز تسوق بسرعة ويكرر طلبه عدة مرات. الحالة 2: يتعرض موظف عند بوابة دخول ملعب لإهانة بصوت عالٍ من أحد المشجعين. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "يجب رفع الصوت دائماً عند النزاعات.",
+        "رسالة الأنا تصف الإدراك الشخصي دون لوم, مثل أنا أشعر بأن هذه النبرة موجهة ضدي.",
+        "لغة الجسد لا دور لها في خفض التصعيد.",
+        "من خلال إعادة الصياغة القصيرة وطرح الأسئلة يظهر الحارس تفهمه ويخفف التوتر العاطفي."
+      ],
+      "explanation": "الصحيح عبارتان: من خلال إعادة الصياغة القصيرة وطرح الأسئلة يظهر الحارس تفهمه ويخفف التوتر العاطفي. وأيضاً: رسالة الأنا تصف الإدراك الشخصي دون لوم, مثل أنا أشعر بأن هذه النبرة موجهة ضدي. الأساس القانوني: DGUV Vorschrift 23.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R09-0103",
+    "section": "r09",
+    "topic": "Ich-Botschaften",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Bei einer nächtlichen Streife im Krankenhaus kritisiert ein Besucher den Wachmann persönlich. Welche Antwort ist zutreffend?",
+      "options": [
+        "Der Fluchtweg darf im Konfliktfall versperrt werden.",
+        "Der Sicherheitsdienst darf Personalien mit Gewalt erzwingen.",
+        "Ich-Botschaften benennen das Verhalten und die Wirkung sachlich und vermeiden den eskalierenden Du-Angriff.",
+        "Ein Konflikt darf vor Publikum ausgetragen werden."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Ich-Botschaften benennen das Verhalten und die Wirkung sachlich und vermeiden den eskalierenden Du-Angriff. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "أثناء جولة ليلية في مستشفى ينتقد زائر الحارس بشكل شخصي. أي إجابة هي الصحيحة؟",
+      "options": [
+        "يجوز سد طريق الهروب عند النزاع.",
+        "يجوز لخدمة الأمن فرض البيانات الشخصية بالقوة.",
+        "رسائل الأنا تذكر السلوك وأثره بشكل موضوعي وتتجنب هجوم أنت الذي يزيد التصعيد.",
+        "يجوز إدارة النزاع أمام الجمهور."
+      ],
+      "explanation": "الصحيح: رسائل الأنا تذكر السلوك وأثره بشكل موضوعي وتتجنب هجوم أنت الذي يزيد التصعيد. الأساس القانوني: DGUV Vorschrift 23. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R09-0104",
+    "section": "r09",
+    "topic": "Körpersprache und Distanz",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Wachmann steht am Werkstor einem Lieferanten frontal gegenüber und verschränkt die Arme. Wie ist die Rechtslage?",
+      "options": [
+        "Die Polizei sollte ohne Anlass gerufen werden.",
+        "Eine offene, seitlich versetzte Körperhaltung mit sichtbaren Händen wirkt weniger bedrohlich als eine frontale Blockade.",
+        "Eigensicherung ist im Konfliktfall entbehrlich.",
+        "Der Sicherheitsdienst darf Rache für Angriffe üben."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Eine offene, seitlich versetzte Körperhaltung mit sichtbaren Händen wirkt weniger bedrohlich als eine frontale Blockade. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "يقف حارس عند بوابة المصنع مقابل سائق توصيل بشكل مواجه وذراعاه متشابكتان. كيف هي الوضعية القانونية؟",
+      "options": [
+        "يجب استدعاء الشرطة دون سبب.",
+        "وضعية الجسد المنفتحة والمائلة جانبياً مع ظهور اليدين تبدو أقل تهديداً من المواجهة الأمامية المغلقة.",
+        "تأمين النفس غير لازم عند النزاع.",
+        "يجوز لخدمة الأمن الانتقام من الاعتداءات."
+      ],
+      "explanation": "الصحيح: وضعية الجسد المنفتحة والمائلة جانبياً مع ظهور اليدين تبدو أقل تهديداً من المواجهة الأمامية المغلقة. الأساس القانوني: DGUV Vorschrift 23. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R09-0105",
+    "section": "r09",
+    "topic": "Ich-Botschaften",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Bei einer nächtlichen Streife im Krankenhaus kritisiert ein Besucher den Wachmann persönlich. Fall 2: Ein Wachmann steht am Werkstor einem Lieferanten frontal gegenüber und verschränkt die Arme. Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Ich-Botschaften benennen das Verhalten und die Wirkung sachlich und vermeiden den eskalierenden Du-Angriff.",
+        "Ein Platzverweis ist ohne Rechtsgrundlage immer möglich.",
+        "Eine offene, seitlich versetzte Körperhaltung mit sichtbaren Händen wirkt weniger bedrohlich als eine frontale Blockade.",
+        "Die Deeskalation beginnt mit einem lauten Befehl."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Ich-Botschaften benennen das Verhalten und die Wirkung sachlich und vermeiden den eskalierenden Du-Angriff. Und: Eine offene, seitlich versetzte Körperhaltung mit sichtbaren Händen wirkt weniger bedrohlich als eine frontale Blockade. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "الحالة 1: أثناء جولة ليلية في مستشفى ينتقد زائر الحارس بشكل شخصي. الحالة 2: يقف حارس عند بوابة المصنع مقابل سائق توصيل بشكل مواجه وذراعاه متشابكتان. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "رسائل الأنا تذكر السلوك وأثره بشكل موضوعي وتتجنب هجوم أنت الذي يزيد التصعيد.",
+        "الإبعاد من المكان ممكن دائماً دون أساس قانوني.",
+        "وضعية الجسد المنفتحة والمائلة جانبياً مع ظهور اليدين تبدو أقل تهديداً من المواجهة الأمامية المغلقة.",
+        "خفض التصعيد يبدأ بأمر بصوت عالٍ."
+      ],
+      "explanation": "الصحيح عبارتان: رسائل الأنا تذكر السلوك وأثره بشكل موضوعي وتتجنب هجوم أنت الذي يزيد التصعيد. وأيضاً: وضعية الجسد المنفتحة والمائلة جانبياً مع ظهور اليدين تبدو أقل تهديداً من المواجهة الأمامية المغلقة. الأساس القانوني: DGUV Vorschrift 23.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R09-0106",
+    "section": "r09",
+    "topic": "Körpersprache und Distanz",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Im Eingangsbereich eines Museums tritt ein aufgebrachter Besucher bis auf wenige Zentimeter heran. Welche Aussage trifft zu?",
+      "options": [
+        "Bei einem Streit ist sofort körperliche Gewalt einzusetzen.",
+        "Deeskalation bedeutet, den Konflikt zu ignorieren.",
+        "Der Sicherheitsdienst darf Personen zur Strafe festhalten.",
+        "Die persönliche Distanzzone von etwa einer Armlänge sollte gewahrt werden, um Bedrohungsgefühle zu vermeiden."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Die persönliche Distanzzone von etwa einer Armlänge sollte gewahrt werden, um Bedrohungsgefühle zu vermeiden. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "في مدخل متحف يقترب زائر غاضب إلى مسافة سنتيمترات قليلة. ما الحكم الصحيح؟",
+      "options": [
+        "عند النزاع يجب استخدام القوة الجسدية فوراً.",
+        "خفض التصعيد يعني تجاهل النزاع.",
+        "يجوز لخدمة الأمن احتجاز الأشخاص كعقاب.",
+        "يجب الحفاظ على منطقة المسافة الشخصية بنحو طول الذراع لتجنب الشعور بالتهديد."
+      ],
+      "explanation": "الصحيح: يجب الحفاظ على منطقة المسافة الشخصية بنحو طول الذراع لتجنب الشعور بالتهديد. الأساس القانوني: DGUV Vorschrift 23. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R09-0107",
+    "section": "r09",
+    "topic": "Körpersprache und Distanz",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Bei einer Kontrolle im Parkhaus ballt ein Gast die Fäuste und fixiert den Wachmann mit starrem Blick. Welche Aussage ist richtig?",
+      "options": [
+        "Eine Beschwerde darf grundsätzlich nicht angenommen werden.",
+        "Der Wachmann entscheidet allein über Schuld und Unschuld.",
+        "Geballte Fäuste, starre Fixierung und ein vorgestrecktes Kinn sind Warnsignale für eine mögliche körperliche Eskalation.",
+        "Drohungen sind ein zulässiges Mittel der Konfliktlösung."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Geballte Fäuste, starre Fixierung und ein vorgestrecktes Kinn sind Warnsignale für eine mögliche körperliche Eskalation. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "أثناء فحص في موقف سيارات متعدد الطوابق يشد ضيف قبضتيه ويحدق بالحارس بنظرة جامدة. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "لا يجوز مبدئياً قبول أي شكوى.",
+        "الحارس يقرر وحده الذنب والبراءة.",
+        "القبضات المشدودة والتحديق الجامد وذقن مدفوع للأمام علامات تحذير لاحتمال تصعيد جسدي.",
+        "التهديد وسيلة مسموحة لحل النزاع."
+      ],
+      "explanation": "الصحيح: القبضات المشدودة والتحديق الجامد وذقن مدفوع للأمام علامات تحذير لاحتمال تصعيد جسدي. الأساس القانوني: DGUV Vorschrift 23. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R09-0108",
+    "section": "r09",
+    "topic": "Körpersprache und Distanz",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Im Eingangsbereich eines Museums tritt ein aufgebrachter Besucher bis auf wenige Zentimeter heran. Fall 2: Bei einer Kontrolle im Parkhaus ballt ein Gast die Fäuste und fixiert den Wachmann mit starrem … Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Die Stimme sollte bei Konflikten immer erhoben werden.",
+        "Die persönliche Distanzzone von etwa einer Armlänge sollte gewahrt werden, um Bedrohungsgefühle zu vermeiden.",
+        "Körpersprache spielt bei der Deeskalation keine Rolle.",
+        "Geballte Fäuste, starre Fixierung und ein vorgestrecktes Kinn sind Warnsignale für eine mögliche körperliche Eskalation."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Die persönliche Distanzzone von etwa einer Armlänge sollte gewahrt werden, um Bedrohungsgefühle zu vermeiden. Und: Geballte Fäuste, starre Fixierung und ein vorgestrecktes Kinn sind Warnsignale für eine mögliche körperliche Eskalation. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "الحالة 1: في مدخل متحف يقترب زائر غاضب إلى مسافة سنتيمترات قليلة. الحالة 2: أثناء فحص في موقف سيارات متعدد الطوابق يشد ضيف قبضتيه ويحدق بالحارس بنظرة جامدة. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "يجب رفع الصوت دائماً عند النزاعات.",
+        "يجب الحفاظ على منطقة المسافة الشخصية بنحو طول الذراع لتجنب الشعور بالتهديد.",
+        "لغة الجسد لا دور لها في خفض التصعيد.",
+        "القبضات المشدودة والتحديق الجامد وذقن مدفوع للأمام علامات تحذير لاحتمال تصعيد جسدي."
+      ],
+      "explanation": "الصحيح عبارتان: يجب الحفاظ على منطقة المسافة الشخصية بنحو طول الذراع لتجنب الشعور بالتهديد. وأيضاً: القبضات المشدودة والتحديق الجامد وذقن مدفوع للأمام علامات تحذير لاحتمال تصعيد جسدي. الأساس القانوني: DGUV Vorschrift 23.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R09-0109",
+    "section": "r09",
+    "topic": "Körpersprache und Distanz",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "In einem engen Flur einer Flüchtlingsunterkunft will der Wachmann einen Streit zwischen Bewohnern klären. Welche Antwort ist zutreffend?",
+      "options": [
+        "Der Wachmann achtet auf einen freien Fluchtweg, bleibt seitlich und hält Abstand, um nicht in die Ecke gedrängt zu werden.",
+        "Der Fluchtweg darf im Konfliktfall versperrt werden.",
+        "Der Sicherheitsdienst darf Personalien mit Gewalt erzwingen.",
+        "Ein Konflikt darf vor Publikum ausgetragen werden."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Der Wachmann achtet auf einen freien Fluchtweg, bleibt seitlich und hält Abstand, um nicht in die Ecke gedrängt zu werden. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "في ممر ضيق في مرفق لإيواء اللاجئين يريد الحارس حل نزاع بين سكان. أي إجابة هي الصحيحة؟",
+      "options": [
+        "يحرص الحارس على إبقاء طريق الهروب مفتوحاً ويقف جانبياً ويحافظ على مسافة حتى لا يُدفع إلى الزاوية.",
+        "يجوز سد طريق الهروب عند النزاع.",
+        "يجوز لخدمة الأمن فرض البيانات الشخصية بالقوة.",
+        "يجوز إدارة النزاع أمام الجمهور."
+      ],
+      "explanation": "الصحيح: يحرص الحارس على إبقاء طريق الهروب مفتوحاً ويقف جانبياً ويحافظ على مسافة حتى لا يُدفع إلى الزاوية. الأساس القانوني: DGUV Vorschrift 23. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R09-0110",
+    "section": "r09",
+    "topic": "Deeskalation bei aggressiven Personen",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein wütender Kunde im Baumarkt schlägt mit der flachen Hand auf den Tresen und schreit. Wie ist die Rechtslage?",
+      "options": [
+        "Die Polizei sollte ohne Anlass gerufen werden.",
+        "Eigensicherung ist im Konfliktfall entbehrlich.",
+        "Der Sicherheitsdienst darf Rache für Angriffe üben.",
+        "Ruhige, kurze und klare Sätze sowie ein gesenkter Stimmlautstärkepegel helfen, die aggressive Erregung zu dämpfen."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Ruhige, kurze und klare Sätze sowie ein gesenkter Stimmlautstärkepegel helfen, die aggressive Erregung zu dämpfen. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "عميل غاضب في متجر مواد بناء يضرب المنضدة بيده المفتوحة ويصرخ. كيف هي الوضعية القانونية؟",
+      "options": [
+        "يجب استدعاء الشرطة دون سبب.",
+        "تأمين النفس غير لازم عند النزاع.",
+        "يجوز لخدمة الأمن الانتقام من الاعتداءات.",
+        "الجمل الهادئة والقصيرة والواضحة وخفض مستوى الصوت تساعد على تهدئة الانفعال العدواني."
+      ],
+      "explanation": "الصحيح: الجمل الهادئة والقصيرة والواضحة وخفض مستوى الصوت تساعد على تهدئة الانفعال العدواني. الأساس القانوني: DGUV Vorschrift 23. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R09-0111",
+    "section": "r09",
+    "topic": "Körpersprache und Distanz",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: In einem engen Flur einer Flüchtlingsunterkunft will der Wachmann einen Streit zwischen Bewohnern … Fall 2: Ein wütender Kunde im Baumarkt schlägt mit der flachen Hand auf den Tresen und schreit. Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Ruhige, kurze und klare Sätze sowie ein gesenkter Stimmlautstärkepegel helfen, die aggressive Erregung zu dämpfen.",
+        "Ein Platzverweis ist ohne Rechtsgrundlage immer möglich.",
+        "Der Wachmann achtet auf einen freien Fluchtweg, bleibt seitlich und hält Abstand, um nicht in die Ecke gedrängt zu werden.",
+        "Die Deeskalation beginnt mit einem lauten Befehl."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Der Wachmann achtet auf einen freien Fluchtweg, bleibt seitlich und hält Abstand, um nicht in die Ecke gedrängt zu werden. Und: Ruhige, kurze und klare Sätze sowie ein gesenkter Stimmlautstärkepegel helfen, die aggressive Erregung zu dämpfen. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "الحالة 1: في ممر ضيق في مرفق لإيواء اللاجئين يريد الحارس حل نزاع بين سكان. الحالة 2: عميل غاضب في متجر مواد بناء يضرب المنضدة بيده المفتوحة ويصرخ. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "الجمل الهادئة والقصيرة والواضحة وخفض مستوى الصوت تساعد على تهدئة الانفعال العدواني.",
+        "الإبعاد من المكان ممكن دائماً دون أساس قانوني.",
+        "يحرص الحارس على إبقاء طريق الهروب مفتوحاً ويقف جانبياً ويحافظ على مسافة حتى لا يُدفع إلى الزاوية.",
+        "خفض التصعيد يبدأ بأمر بصوت عالٍ."
+      ],
+      "explanation": "الصحيح عبارتان: يحرص الحارس على إبقاء طريق الهروب مفتوحاً ويقف جانبياً ويحافظ على مسافة حتى لا يُدفع إلى الزاوية. وأيضاً: الجمل الهادئة والقصيرة والواضحة وخفض مستوى الصوت تساعد على تهدئة الانفعال العدواني. الأساس القانوني: DGUV Vorschrift 23.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R09-0112",
+    "section": "r09",
+    "topic": "Deeskalation bei aggressiven Personen",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Auf einem Stadtfest droht ein stark erregter Besucher mit der Faust, bleibt aber noch auf Abstand. Welche Aussage trifft zu?",
+      "options": [
+        "Bei einem Streit ist sofort körperliche Gewalt einzusetzen.",
+        "Der Wachmann bietet Optionen an, stellt klare Grenzen und vermeidet drohende oder höhnische Gegenreaktionen.",
+        "Deeskalation bedeutet, den Konflikt zu ignorieren.",
+        "Der Sicherheitsdienst darf Personen zur Strafe festhalten."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Der Wachmann bietet Optionen an, stellt klare Grenzen und vermeidet drohende oder höhnische Gegenreaktionen. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "في مهرجان مديني يهدد زائر شديد الانفعال بقبضته لكنه ما زال على مسافة. ما الحكم الصحيح؟",
+      "options": [
+        "عند النزاع يجب استخدام القوة الجسدية فوراً.",
+        "يقدم الحارس خيارات ويضع حدوداً واضحة ويتجنب ردود الفعل التهديدية أو الساخرة.",
+        "خفض التصعيد يعني تجاهل النزاع.",
+        "يجوز لخدمة الأمن احتجاز الأشخاص كعقاب."
+      ],
+      "explanation": "الصحيح: يقدم الحارس خيارات ويضع حدوداً واضحة ويتجنب ردود الفعل التهديدية أو الساخرة. الأساس القانوني: DGUV Vorschrift 23. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R09-0113",
+    "section": "r09",
+    "topic": "Deeskalation bei aggressiven Personen",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein aggressiver Gast im Club greift plötzlich nach dem Hemd des Wachmanns. Welche Aussage ist richtig?",
+      "options": [
+        "Notwehr ist nur gegen einen gegenwärtigen rechtswidrigen Angriff erlaubt und muss sich auf die erforderliche Abwehr beschränken.",
+        "Eine Beschwerde darf grundsätzlich nicht angenommen werden.",
+        "Der Wachmann entscheidet allein über Schuld und Unschuld.",
+        "Drohungen sind ein zulässiges Mittel der Konfliktlösung."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Notwehr ist nur gegen einen gegenwärtigen rechtswidrigen Angriff erlaubt und muss sich auf die erforderliche Abwehr beschränken. Rechtsgrundlage: § 32 StGB.",
+      "ref": "§ 32 StGB"
+    },
+    "ar": {
+      "q": "يمسك ضيف عدواني في نادٍ فجأة بقميص الحارس. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "الدفاع الشرعي مسموح فقط ضد اعتداء غير مشروع قائم ويجب أن يقتصر على الرد الضروري.",
+        "لا يجوز مبدئياً قبول أي شكوى.",
+        "الحارس يقرر وحده الذنب والبراءة.",
+        "التهديد وسيلة مسموحة لحل النزاع."
+      ],
+      "explanation": "الصحيح: الدفاع الشرعي مسموح فقط ضد اعتداء غير مشروع قائم ويجب أن يقتصر على الرد الضروري. الأساس القانوني: § 32 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R09-0114",
+    "section": "r09",
+    "topic": "Deeskalation bei aggressiven Personen",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Auf einem Stadtfest droht ein stark erregter Besucher mit der Faust, bleibt aber noch auf Abstand. Fall 2: Ein aggressiver Gast im Club greift plötzlich nach dem Hemd des Wachmanns. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Die Stimme sollte bei Konflikten immer erhoben werden.",
+        "Notwehr ist nur gegen einen gegenwärtigen rechtswidrigen Angriff erlaubt und muss sich auf die erforderliche Abwehr beschränken.",
+        "Körpersprache spielt bei der Deeskalation keine Rolle.",
+        "Der Wachmann bietet Optionen an, stellt klare Grenzen und vermeidet drohende oder höhnische Gegenreaktionen."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Der Wachmann bietet Optionen an, stellt klare Grenzen und vermeidet drohende oder höhnische Gegenreaktionen. Und: Notwehr ist nur gegen einen gegenwärtigen rechtswidrigen Angriff erlaubt und muss sich auf die erforderliche Abwehr beschränken. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "الحالة 1: في مهرجان مديني يهدد زائر شديد الانفعال بقبضته لكنه ما زال على مسافة. الحالة 2: يمسك ضيف عدواني في نادٍ فجأة بقميص الحارس. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "يجب رفع الصوت دائماً عند النزاعات.",
+        "الدفاع الشرعي مسموح فقط ضد اعتداء غير مشروع قائم ويجب أن يقتصر على الرد الضروري.",
+        "لغة الجسد لا دور لها في خفض التصعيد.",
+        "يقدم الحارس خيارات ويضع حدوداً واضحة ويتجنب ردود الفعل التهديدية أو الساخرة."
+      ],
+      "explanation": "الصحيح عبارتان: يقدم الحارس خيارات ويضع حدوداً واضحة ويتجنب ردود الفعل التهديدية أو الساخرة. وأيضاً: الدفاع الشرعي مسموح فقط ضد اعتداء غير مشروع قائم ويجب أن يقتصر على الرد الضروري. الأساس القانوني: DGUV Vorschrift 23.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R09-0115",
+    "section": "r09",
+    "topic": "Deeskalation bei aggressiven Personen",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Täter wird nach einem Angriff auf dem Veranstaltungsgelände sofort von Kollegen kontrolliert. Welche Antwort ist zutreffend?",
+      "options": [
+        "Der Fluchtweg darf im Konfliktfall versperrt werden.",
+        "Der Sicherheitsdienst darf Personalien mit Gewalt erzwingen.",
+        "Nach dem Ende des Angriffs ist weitere Gewalt unzulässig, zulässig bleibt nur eine verhältnismäßige Sicherung bis zur Polizei.",
+        "Ein Konflikt darf vor Publikum ausgetragen werden."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Nach dem Ende des Angriffs ist weitere Gewalt unzulässig, zulässig bleibt nur eine verhältnismäßige Sicherung bis zur Polizei. Rechtsgrundlage: § 227 BGB.",
+      "ref": "§ 227 BGB"
+    },
+    "ar": {
+      "q": "بعد اعتداء في موقع فعالية يسيطر الزملاء على المعتدي فوراً. أي إجابة هي الصحيحة؟",
+      "options": [
+        "يجوز سد طريق الهروب عند النزاع.",
+        "يجوز لخدمة الأمن فرض البيانات الشخصية بالقوة.",
+        "بعد انتهاء الاعتداء يصبح أي عنف إضافي غير جائز, ولا يجوز سوى تأمين متناسب حتى وصول الشرطة.",
+        "يجوز إدارة النزاع أمام الجمهور."
+      ],
+      "explanation": "الصحيح: بعد انتهاء الاعتداء يصبح أي عنف إضافي غير جائز, ولا يجوز سوى تأمين متناسب حتى وصول الشرطة. الأساس القانوني: § 227 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R09-0116",
+    "section": "r09",
+    "topic": "Umgang mit alkoholisierten Personen",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein stark alkoholisierter Besucher schwankt am Eingang einer Diskothek und pöbelt laut. Wie ist die Rechtslage?",
+      "options": [
+        "Die Polizei sollte ohne Anlass gerufen werden.",
+        "Alkohol senkt Hemmschwellen, deshalb sind einfache klare Anweisungen und eine ruhige Ansprache besonders wichtig.",
+        "Eigensicherung ist im Konfliktfall entbehrlich.",
+        "Der Sicherheitsdienst darf Rache für Angriffe üben."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Alkohol senkt Hemmschwellen, deshalb sind einfache klare Anweisungen und eine ruhige Ansprache besonders wichtig. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "زائر شديد السُكر يتمايل عند مدخل ملهى ليلي ويشتم بصوت عالٍ. كيف هي الوضعية القانونية؟",
+      "options": [
+        "يجب استدعاء الشرطة دون سبب.",
+        "الكحول يخفض الحواجز لذلك تكون التعليمات البسيطة الواضحة والمخاطبة الهادئة مهمة بشكل خاص.",
+        "تأمين النفس غير لازم عند النزاع.",
+        "يجوز لخدمة الأمن الانتقام من الاعتداءات."
+      ],
+      "explanation": "الصحيح: الكحول يخفض الحواجز لذلك تكون التعليمات البسيطة الواضحة والمخاطبة الهادئة مهمة بشكل خاص. الأساس القانوني: DGUV Vorschrift 23. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R09-0117",
+    "section": "r09",
+    "topic": "Deeskalation bei aggressiven Personen",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Täter wird nach einem Angriff auf dem Veranstaltungsgelände sofort von Kollegen kontrolliert. Fall 2: Ein stark alkoholisierter Besucher schwankt am Eingang einer Diskothek und pöbelt laut. Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Nach dem Ende des Angriffs ist weitere Gewalt unzulässig, zulässig bleibt nur eine verhältnismäßige Sicherung bis zur Polizei.",
+        "Ein Platzverweis ist ohne Rechtsgrundlage immer möglich.",
+        "Alkohol senkt Hemmschwellen, deshalb sind einfache klare Anweisungen und eine ruhige Ansprache besonders wichtig.",
+        "Die Deeskalation beginnt mit einem lauten Befehl."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Nach dem Ende des Angriffs ist weitere Gewalt unzulässig, zulässig bleibt nur eine verhältnismäßige Sicherung bis zur Polizei. Und: Alkohol senkt Hemmschwellen, deshalb sind einfache klare Anweisungen und eine ruhige Ansprache besonders wichtig. Rechtsgrundlage: § 227 BGB.",
+      "ref": "§ 227 BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: بعد اعتداء في موقع فعالية يسيطر الزملاء على المعتدي فوراً. الحالة 2: زائر شديد السُكر يتمايل عند مدخل ملهى ليلي ويشتم بصوت عالٍ. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "بعد انتهاء الاعتداء يصبح أي عنف إضافي غير جائز, ولا يجوز سوى تأمين متناسب حتى وصول الشرطة.",
+        "الإبعاد من المكان ممكن دائماً دون أساس قانوني.",
+        "الكحول يخفض الحواجز لذلك تكون التعليمات البسيطة الواضحة والمخاطبة الهادئة مهمة بشكل خاص.",
+        "خفض التصعيد يبدأ بأمر بصوت عالٍ."
+      ],
+      "explanation": "الصحيح عبارتان: بعد انتهاء الاعتداء يصبح أي عنف إضافي غير جائز, ولا يجوز سوى تأمين متناسب حتى وصول الشرطة. وأيضاً: الكحول يخفض الحواجز لذلك تكون التعليمات البسيطة الواضحة والمخاطبة الهادئة مهمة بشكل خاص. الأساس القانوني: § 227 BGB.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R09-0118",
+    "section": "r09",
+    "topic": "Umgang mit alkoholisierten Personen",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein betrunkener Gast weigert sich trotz mehrfacher Aufforderung, die Hotelbar zu verlassen. Welche Aussage trifft zu?",
+      "options": [
+        "Bei einem Streit ist sofort körperliche Gewalt einzusetzen.",
+        "Deeskalation bedeutet, den Konflikt zu ignorieren.",
+        "Der Sicherheitsdienst darf Personen zur Strafe festhalten.",
+        "Der Hausrechtsinhaber oder sein Beauftragter kann den Aufenthalt beenden und bei Weigerung die Polizei hinzuziehen."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Der Hausrechtsinhaber oder sein Beauftragter kann den Aufenthalt beenden und bei Weigerung die Polizei hinzuziehen. Rechtsgrundlage: § 1004 BGB.",
+      "ref": "§ 1004 BGB"
+    },
+    "ar": {
+      "q": "يرفض ضيف سكران مغادرة بار الفندق رغم الطلب المتكرر. ما الحكم الصحيح؟",
+      "options": [
+        "عند النزاع يجب استخدام القوة الجسدية فوراً.",
+        "خفض التصعيد يعني تجاهل النزاع.",
+        "يجوز لخدمة الأمن احتجاز الأشخاص كعقاب.",
+        "يحق لصاحب حق المنزل أو من ينوبه إنهاء التواجد وعند الرفض الاستعانة بالشرطة."
+      ],
+      "explanation": "الصحيح: يحق لصاحب حق المنزل أو من ينوبه إنهاء التواجد وعند الرفض الاستعانة بالشرطة. الأساس القانوني: § 1004 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R09-0119",
+    "section": "r09",
+    "topic": "Umgang mit psychisch auffälligen Personen",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "In einer Bahnhofshalle spricht eine psychisch auffällig wirkende Person laut mit sich selbst und wirkt verängstigt. Welche Aussage ist richtig?",
+      "options": [
+        "Eine Beschwerde darf grundsätzlich nicht angenommen werden.",
+        "Der Wachmann entscheidet allein über Schuld und Unschuld.",
+        "Ruhige Stimme, einfache Sätze, keine plötzlichen Bewegungen und ein sicherer Abstand helfen, die Situation nicht zu verschärfen.",
+        "Drohungen sind ein zulässiges Mittel der Konfliktlösung."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Ruhige Stimme, einfache Sätze, keine plötzlichen Bewegungen und ein sicherer Abstand helfen, die Situation nicht zu verschärfen. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "في صالة محطة قطار يتحدث شخص يبدو مضطرباً نفسياً بصوت عالٍ مع نفسه ويبدو خائفاً. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "لا يجوز مبدئياً قبول أي شكوى.",
+        "الحارس يقرر وحده الذنب والبراءة.",
+        "الصوت الهادئ والجمل البسيطة وعدم القيام بحركات مفاجئة والمسافة الآمنة تساعد على عدم تفاقم الموقف.",
+        "التهديد وسيلة مسموحة لحل النزاع."
+      ],
+      "explanation": "الصحيح: الصوت الهادئ والجمل البسيطة وعدم القيام بحركات مفاجئة والمسافة الآمنة تساعد على عدم تفاقم الموقف. الأساس القانوني: DGUV Vorschrift 23. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R09-0120",
+    "section": "r09",
+    "topic": "Umgang mit alkoholisierten Personen",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein betrunkener Gast weigert sich trotz mehrfacher Aufforderung, die Hotelbar zu verlassen. Fall 2: In einer Bahnhofshalle spricht eine psychisch auffällig wirkende Person laut mit sich selbst und … Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Die Stimme sollte bei Konflikten immer erhoben werden.",
+        "Der Hausrechtsinhaber oder sein Beauftragter kann den Aufenthalt beenden und bei Weigerung die Polizei hinzuziehen.",
+        "Körpersprache spielt bei der Deeskalation keine Rolle.",
+        "Ruhige Stimme, einfache Sätze, keine plötzlichen Bewegungen und ein sicherer Abstand helfen, die Situation nicht zu verschärfen."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Der Hausrechtsinhaber oder sein Beauftragter kann den Aufenthalt beenden und bei Weigerung die Polizei hinzuziehen. Und: Ruhige Stimme, einfache Sätze, keine plötzlichen Bewegungen und ein sicherer Abstand helfen, die Situation nicht zu verschärfen. Rechtsgrundlage: § 1004 BGB.",
+      "ref": "§ 1004 BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يرفض ضيف سكران مغادرة بار الفندق رغم الطلب المتكرر. الحالة 2: في صالة محطة قطار يتحدث شخص يبدو مضطرباً نفسياً بصوت عالٍ مع نفسه ويبدو خائفاً. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "يجب رفع الصوت دائماً عند النزاعات.",
+        "يحق لصاحب حق المنزل أو من ينوبه إنهاء التواجد وعند الرفض الاستعانة بالشرطة.",
+        "لغة الجسد لا دور لها في خفض التصعيد.",
+        "الصوت الهادئ والجمل البسيطة وعدم القيام بحركات مفاجئة والمسافة الآمنة تساعد على عدم تفاقم الموقف."
+      ],
+      "explanation": "الصحيح عبارتان: يحق لصاحب حق المنزل أو من ينوبه إنهاء التواجد وعند الرفض الاستعانة بالشرطة. وأيضاً: الصوت الهادئ والجمل البسيطة وعدم القيام بحركات مفاجئة والمسافة الآمنة تساعد على عدم تفاقم الموقف. الأساس القانوني: § 1004 BGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R09-0121",
+    "section": "r09",
+    "topic": "Umgang mit psychisch auffälligen Personen",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Bewohner einer Einrichtung zeigt akute Verwirrung und droht, sich selbst zu verletzen. Welche Antwort ist zutreffend?",
+      "options": [
+        "Bei Eigengefährdung hat die Eigensicherung Vorrang und es sind sofort Polizei und Rettungsdienst zu alarmieren.",
+        "Der Fluchtweg darf im Konfliktfall versperrt werden.",
+        "Der Sicherheitsdienst darf Personalien mit Gewalt erzwingen.",
+        "Ein Konflikt darf vor Publikum ausgetragen werden."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Bei Eigengefährdung hat die Eigensicherung Vorrang und es sind sofort Polizei und Rettungsdienst zu alarmieren. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "يُظهر أحد نزلاء منشأة ارتباكاً حاداً ويهدد بإيذاء نفسه. أي إجابة هي الصحيحة؟",
+      "options": [
+        "عند خطر إيذاء النفس تكون سلامة الحارس أولوية ويجب فوراً إبلاغ الشرطة وخدمة الإنقاذ.",
+        "يجوز سد طريق الهروب عند النزاع.",
+        "يجوز لخدمة الأمن فرض البيانات الشخصية بالقوة.",
+        "يجوز إدارة النزاع أمام الجمهور."
+      ],
+      "explanation": "الصحيح: عند خطر إيذاء النفس تكون سلامة الحارس أولوية ويجب فوراً إبلاغ الشرطة وخدمة الإنقاذ. الأساس القانوني: DGUV Vorschrift 23. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R09-0122",
+    "section": "r09",
+    "topic": "Eigensicherung und Alarmierung",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Wachmann entdeckt bei einer Nachtrunde im Industriepark eine aufgebrochene Tür und hört Geräusche. Wie ist die Rechtslage?",
+      "options": [
+        "Die Polizei sollte ohne Anlass gerufen werden.",
+        "Eigensicherung ist im Konfliktfall entbehrlich.",
+        "Der Sicherheitsdienst darf Rache für Angriffe üben.",
+        "Bei unklarem Gefahrenlage betritt der Wachmann den Bereich nicht allein, sondern alarmiert die Leitstelle und die Polizei."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Bei unklarem Gefahrenlage betritt der Wachmann den Bereich nicht allein, sondern alarmiert die Leitstelle und die Polizei. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "يكتشف حارس أثناء جولة ليلية في مجمع صناعي باباً مكسوراً ويسمع أصواتاً. كيف هي الوضعية القانونية؟",
+      "options": [
+        "يجب استدعاء الشرطة دون سبب.",
+        "تأمين النفس غير لازم عند النزاع.",
+        "يجوز لخدمة الأمن الانتقام من الاعتداءات.",
+        "عند وجود موقف خطر غير واضح لا يدخل الحارس المنطقة وحده بل يُبلغ غرفة العمليات والشرطة."
+      ],
+      "explanation": "الصحيح: عند وجود موقف خطر غير واضح لا يدخل الحارس المنطقة وحده بل يُبلغ غرفة العمليات والشرطة. الأساس القانوني: DGUV Vorschrift 23. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R09-0123",
+    "section": "r09",
+    "topic": "Umgang mit psychisch auffälligen Personen",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Bewohner einer Einrichtung zeigt akute Verwirrung und droht, sich selbst zu verletzen. Fall 2: Ein Wachmann entdeckt bei einer Nachtrunde im Industriepark eine aufgebrochene Tür und hört … Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Bei unklarem Gefahrenlage betritt der Wachmann den Bereich nicht allein, sondern alarmiert die Leitstelle und die Polizei.",
+        "Ein Platzverweis ist ohne Rechtsgrundlage immer möglich.",
+        "Bei Eigengefährdung hat die Eigensicherung Vorrang und es sind sofort Polizei und Rettungsdienst zu alarmieren.",
+        "Die Deeskalation beginnt mit einem lauten Befehl."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Bei Eigengefährdung hat die Eigensicherung Vorrang und es sind sofort Polizei und Rettungsdienst zu alarmieren. Und: Bei unklarem Gefahrenlage betritt der Wachmann den Bereich nicht allein, sondern alarmiert die Leitstelle und die Polizei. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "الحالة 1: يُظهر أحد نزلاء منشأة ارتباكاً حاداً ويهدد بإيذاء نفسه. الحالة 2: يكتشف حارس أثناء جولة ليلية في مجمع صناعي باباً مكسوراً ويسمع أصواتاً. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "عند وجود موقف خطر غير واضح لا يدخل الحارس المنطقة وحده بل يُبلغ غرفة العمليات والشرطة.",
+        "الإبعاد من المكان ممكن دائماً دون أساس قانوني.",
+        "عند خطر إيذاء النفس تكون سلامة الحارس أولوية ويجب فوراً إبلاغ الشرطة وخدمة الإنقاذ.",
+        "خفض التصعيد يبدأ بأمر بصوت عالٍ."
+      ],
+      "explanation": "الصحيح عبارتان: عند خطر إيذاء النفس تكون سلامة الحارس أولوية ويجب فوراً إبلاغ الشرطة وخدمة الإنقاذ. وأيضاً: عند وجود موقف خطر غير واضح لا يدخل الحارس المنطقة وحده بل يُبلغ غرفة العمليات والشرطة. الأساس القانوني: DGUV Vorschrift 23.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R09-0124",
+    "section": "r09",
+    "topic": "Eigensicherung und Alarmierung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Auf einer Großbaustelle wird ein Sicherheitsmitarbeiter von mehreren Personen eingekreist. Welche Aussage trifft zu?",
+      "options": [
+        "Bei einem Streit ist sofort körperliche Gewalt einzusetzen.",
+        "Eigensicherung hat Vorrang, deshalb sind Rückzug, sichere Position und das Anfordern von Verstärkung die richtigen Maßnahmen.",
+        "Deeskalation bedeutet, den Konflikt zu ignorieren.",
+        "Der Sicherheitsdienst darf Personen zur Strafe festhalten."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Eigensicherung hat Vorrang, deshalb sind Rückzug, sichere Position und das Anfordern von Verstärkung die richtigen Maßnahmen. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "في موقع بناء كبير يُحاصر عدة أشخاص موظف أمن. ما الحكم الصحيح؟",
+      "options": [
+        "عند النزاع يجب استخدام القوة الجسدية فوراً.",
+        "سلامة الحارس لها الأولوية, لذلك يكون الانسحاب إلى موضع آمن وطلب التعزيز هو الإجراء الصحيح.",
+        "خفض التصعيد يعني تجاهل النزاع.",
+        "يجوز لخدمة الأمن احتجاز الأشخاص كعقاب."
+      ],
+      "explanation": "الصحيح: سلامة الحارس لها الأولوية, لذلك يكون الانسحاب إلى موضع آمن وطلب التعزيز هو الإجراء الصحيح. الأساس القانوني: DGUV Vorschrift 23. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R09-0125",
+    "section": "r09",
+    "topic": "Eigensicherung und Alarmierung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Wachmann wird bei einem Einsatz im Einkaufszentrum leicht verletzt und steht unter Schock. Welche Aussage ist richtig?",
+      "options": [
+        "Nach einer Verletzung sind Erste Hilfe, Meldung an die Einsatzleitung und eine ärztliche Abklärung sicherzustellen.",
+        "Eine Beschwerde darf grundsätzlich nicht angenommen werden.",
+        "Der Wachmann entscheidet allein über Schuld und Unschuld.",
+        "Drohungen sind ein zulässiges Mittel der Konfliktlösung."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Nach einer Verletzung sind Erste Hilfe, Meldung an die Einsatzleitung und eine ärztliche Abklärung sicherzustellen. Rechtsgrundlage: DGUV Vorschrift 1.",
+      "ref": "DGUV Vorschrift 1"
+    },
+    "ar": {
+      "q": "يتعرض حارس لإصابة خفيفة أثناء مهمة في مركز تسوق ويكون في حالة صدمة. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "بعد الإصابة يجب ضمان الإسعافات الأولية وإبلاغ قيادة المهمة والفحص الطبي.",
+        "لا يجوز مبدئياً قبول أي شكوى.",
+        "الحارس يقرر وحده الذنب والبراءة.",
+        "التهديد وسيلة مسموحة لحل النزاع."
+      ],
+      "explanation": "الصحيح: بعد الإصابة يجب ضمان الإسعافات الأولية وإبلاغ قيادة المهمة والفحص الطبي. الأساس القانوني: DGUV Vorschrift 1. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R09-0126",
+    "section": "r09",
+    "topic": "Eigensicherung und Alarmierung",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Auf einer Großbaustelle wird ein Sicherheitsmitarbeiter von mehreren Personen eingekreist. Fall 2: Ein Wachmann wird bei einem Einsatz im Einkaufszentrum leicht verletzt und steht unter Schock. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Die Stimme sollte bei Konflikten immer erhoben werden.",
+        "Nach einer Verletzung sind Erste Hilfe, Meldung an die Einsatzleitung und eine ärztliche Abklärung sicherzustellen.",
+        "Körpersprache spielt bei der Deeskalation keine Rolle.",
+        "Eigensicherung hat Vorrang, deshalb sind Rückzug, sichere Position und das Anfordern von Verstärkung die richtigen Maßnahmen."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Eigensicherung hat Vorrang, deshalb sind Rückzug, sichere Position und das Anfordern von Verstärkung die richtigen Maßnahmen. Und: Nach einer Verletzung sind Erste Hilfe, Meldung an die Einsatzleitung und eine ärztliche Abklärung sicherzustellen. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "الحالة 1: في موقع بناء كبير يُحاصر عدة أشخاص موظف أمن. الحالة 2: يتعرض حارس لإصابة خفيفة أثناء مهمة في مركز تسوق ويكون في حالة صدمة. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "يجب رفع الصوت دائماً عند النزاعات.",
+        "بعد الإصابة يجب ضمان الإسعافات الأولية وإبلاغ قيادة المهمة والفحص الطبي.",
+        "لغة الجسد لا دور لها في خفض التصعيد.",
+        "سلامة الحارس لها الأولوية, لذلك يكون الانسحاب إلى موضع آمن وطلب التعزيز هو الإجراء الصحيح."
+      ],
+      "explanation": "الصحيح عبارتان: سلامة الحارس لها الأولوية, لذلك يكون الانسحاب إلى موضع آمن وطلب التعزيز هو الإجراء الصحيح. وأيضاً: بعد الإصابة يجب ضمان الإسعافات الأولية وإبلاغ قيادة المهمة والفحص الطبي. الأساس القانوني: DGUV Vorschrift 23.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R09-0127",
+    "section": "r09",
+    "topic": "Eigensicherung und Alarmierung",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Sicherheitsmitarbeiter im Objektschutz erkennt eine akute Bedrohung durch einen bewaffneten Eindringling. Welche Antwort ist zutreffend?",
+      "options": [
+        "Der Fluchtweg darf im Konfliktfall versperrt werden.",
+        "Der Sicherheitsdienst darf Personalien mit Gewalt erzwingen.",
+        "Der Wachmann wahrt Distanz, bringt sich in Sicherheit, alarmiert unverzüglich die Polizei und beobachtet nur aus sicherer Deckung.",
+        "Ein Konflikt darf vor Publikum ausgetragen werden."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Der Wachmann wahrt Distanz, bringt sich in Sicherheit, alarmiert unverzüglich die Polizei und beobachtet nur aus sicherer Deckung. Rechtsgrundlage: § 34a GewO.",
+      "ref": "§ 34a GewO"
+    },
+    "ar": {
+      "q": "يلاحظ موظف أمن في حماية منشأة تهديداً مباشراً من متسلل مسلح. أي إجابة هي الصحيحة؟",
+      "options": [
+        "يجوز سد طريق الهروب عند النزاع.",
+        "يجوز لخدمة الأمن فرض البيانات الشخصية بالقوة.",
+        "يحافظ الحارس على المسافة ويؤمن نفسه ويُبلغ الشرطة فوراً ويراقب فقط من غطاء آمن.",
+        "يجوز إدارة النزاع أمام الجمهور."
+      ],
+      "explanation": "الصحيح: يحافظ الحارس على المسافة ويؤمن نفسه ويُبلغ الشرطة فوراً ويراقب فقط من غطاء آمن. الأساس القانوني: § 34a GewO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R09-0128",
+    "section": "r09",
+    "topic": "Stressbewältigung nach Einsätzen",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Wachmann hat nach einer Bedrohungslage im Krankenhaus starkes Zittern und Herzrasen. Wie ist die Rechtslage?",
+      "options": [
+        "Die Polizei sollte ohne Anlass gerufen werden.",
+        "Akute Stressreaktionen sind normale Körperreaktionen und sollten durch Ruhe, Atmung und eine kurze Pause stabilisiert werden.",
+        "Eigensicherung ist im Konfliktfall entbehrlich.",
+        "Der Sicherheitsdienst darf Rache für Angriffe üben."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Akute Stressreaktionen sind normale Körperreaktionen und sollten durch Ruhe, Atmung und eine kurze Pause stabilisiert werden. Rechtsgrundlage: DGUV Vorschrift 1.",
+      "ref": "DGUV Vorschrift 1"
+    },
+    "ar": {
+      "q": "يعاني حارس بعد موقف تهديد في مستشفى من ارتعاش شديد وتسارع ضربات القلب. كيف هي الوضعية القانونية؟",
+      "options": [
+        "يجب استدعاء الشرطة دون سبب.",
+        "ردود فعل التوتر الحادة استجابات جسدية طبيعية ويجب تهدئتها بالهدوء والتنفس وأخذ استراحة قصيرة.",
+        "تأمين النفس غير لازم عند النزاع.",
+        "يجوز لخدمة الأمن الانتقام من الاعتداءات."
+      ],
+      "explanation": "الصحيح: ردود فعل التوتر الحادة استجابات جسدية طبيعية ويجب تهدئتها بالهدوء والتنفس وأخذ استراحة قصيرة. الأساس القانوني: DGUV Vorschrift 1. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R09-0129",
+    "section": "r09",
+    "topic": "Eigensicherung und Alarmierung",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Sicherheitsmitarbeiter im Objektschutz erkennt eine akute Bedrohung durch einen bewaffneten … Fall 2: Ein Wachmann hat nach einer Bedrohungslage im Krankenhaus starkes Zittern und Herzrasen. Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Der Wachmann wahrt Distanz, bringt sich in Sicherheit, alarmiert unverzüglich die Polizei und beobachtet nur aus sicherer Deckung.",
+        "Ein Platzverweis ist ohne Rechtsgrundlage immer möglich.",
+        "Akute Stressreaktionen sind normale Körperreaktionen und sollten durch Ruhe, Atmung und eine kurze Pause stabilisiert werden.",
+        "Die Deeskalation beginnt mit einem lauten Befehl."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Der Wachmann wahrt Distanz, bringt sich in Sicherheit, alarmiert unverzüglich die Polizei und beobachtet nur aus sicherer Deckung. Und: Akute Stressreaktionen sind normale Körperreaktionen und sollten durch Ruhe, Atmung und eine kurze Pause stabilisiert werden. Rechtsgrundlage: § 34a GewO.",
+      "ref": "§ 34a GewO"
+    },
+    "ar": {
+      "q": "الحالة 1: يلاحظ موظف أمن في حماية منشأة تهديداً مباشراً من متسلل مسلح. الحالة 2: يعاني حارس بعد موقف تهديد في مستشفى من ارتعاش شديد وتسارع ضربات القلب. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "يحافظ الحارس على المسافة ويؤمن نفسه ويُبلغ الشرطة فوراً ويراقب فقط من غطاء آمن.",
+        "الإبعاد من المكان ممكن دائماً دون أساس قانوني.",
+        "ردود فعل التوتر الحادة استجابات جسدية طبيعية ويجب تهدئتها بالهدوء والتنفس وأخذ استراحة قصيرة.",
+        "خفض التصعيد يبدأ بأمر بصوت عالٍ."
+      ],
+      "explanation": "الصحيح عبارتان: يحافظ الحارس على المسافة ويؤمن نفسه ويُبلغ الشرطة فوراً ويراقب فقط من غطاء آمن. وأيضاً: ردود فعل التوتر الحادة استجابات جسدية طبيعية ويجب تهدئتها بالهدوء والتنفس وأخذ استراحة قصيرة. الأساس القانوني: § 34a GewO.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R09-0130",
+    "section": "r09",
+    "topic": "Stressbewältigung nach Einsätzen",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Nach einem gewaltsamen Übergriff auf einer Veranstaltung kann ein Mitarbeiter in der Nacht nicht schlafen. Welche Aussage trifft zu?",
+      "options": [
+        "Bei einem Streit ist sofort körperliche Gewalt einzusetzen.",
+        "Deeskalation bedeutet, den Konflikt zu ignorieren.",
+        "Der Sicherheitsdienst darf Personen zur Strafe festhalten.",
+        "Anhaltende Belastungssymptome sollen zeitnah mit Vorgesetzten besprochen und durch eine psychosoziale Nachsorge begleitet werden."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Anhaltende Belastungssymptome sollen zeitnah mit Vorgesetzten besprochen und durch eine psychosoziale Nachsorge begleitet werden. Rechtsgrundlage: DGUV Vorschrift 1.",
+      "ref": "DGUV Vorschrift 1"
+    },
+    "ar": {
+      "q": "بعد اعتداء عنيف في فعالية لا يستطيع موظف النوم ليلاً. ما الحكم الصحيح؟",
+      "options": [
+        "عند النزاع يجب استخدام القوة الجسدية فوراً.",
+        "خفض التصعيد يعني تجاهل النزاع.",
+        "يجوز لخدمة الأمن احتجاز الأشخاص كعقاب.",
+        "يجب مناقشة أعراض الضغط المستمرة بسرعة مع المشرفين ومرافقتها برعاية نفسية اجتماعية لاحقة."
+      ],
+      "explanation": "الصحيح: يجب مناقشة أعراض الضغط المستمرة بسرعة مع المشرفين ومرافقتها برعاية نفسية اجتماعية لاحقة. الأساس القانوني: DGUV Vorschrift 1. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R09-0131",
+    "section": "r09",
+    "topic": "Stressbewältigung nach Einsätzen",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Team erlebt im Revierdienst wiederholt aggressive Übergriffe innerhalb kurzer Zeit. Welche Aussage ist richtig?",
+      "options": [
+        "Eine Beschwerde darf grundsätzlich nicht angenommen werden.",
+        "Der Wachmann entscheidet allein über Schuld und Unschuld.",
+        "Regelmäßige Nachbesprechungen und die Nutzung interner Unterstützungsangebote helfen, Einsatzbelastung zu verarbeiten.",
+        "Drohungen sind ein zulässiges Mittel der Konfliktlösung."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Regelmäßige Nachbesprechungen und die Nutzung interner Unterstützungsangebote helfen, Einsatzbelastung zu verarbeiten. Rechtsgrundlage: DGUV Vorschrift 1.",
+      "ref": "DGUV Vorschrift 1"
+    },
+    "ar": {
+      "q": "يتعرض فريق في دورية منطقة لاعتداءات عدوانية متكررة خلال فترة قصيرة. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "لا يجوز مبدئياً قبول أي شكوى.",
+        "الحارس يقرر وحده الذنب والبراءة.",
+        "الاجتماعات الدورية بعد الحوادث واستخدام عروض الدعم الداخلية تساعد على معالجة ضغط المهام.",
+        "التهديد وسيلة مسموحة لحل النزاع."
+      ],
+      "explanation": "الصحيح: الاجتماعات الدورية بعد الحوادث واستخدام عروض الدعم الداخلية تساعد على معالجة ضغط المهام. الأساس القانوني: DGUV Vorschrift 1. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R09-0132",
+    "section": "r09",
+    "topic": "Stressbewältigung nach Einsätzen",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Nach einem gewaltsamen Übergriff auf einer Veranstaltung kann ein Mitarbeiter in der Nacht nicht … Fall 2: Ein Team erlebt im Revierdienst wiederholt aggressive Übergriffe innerhalb kurzer Zeit. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Die Stimme sollte bei Konflikten immer erhoben werden.",
+        "Anhaltende Belastungssymptome sollen zeitnah mit Vorgesetzten besprochen und durch eine psychosoziale Nachsorge begleitet werden.",
+        "Körpersprache spielt bei der Deeskalation keine Rolle.",
+        "Regelmäßige Nachbesprechungen und die Nutzung interner Unterstützungsangebote helfen, Einsatzbelastung zu verarbeiten."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Anhaltende Belastungssymptome sollen zeitnah mit Vorgesetzten besprochen und durch eine psychosoziale Nachsorge begleitet werden. Und: Regelmäßige Nachbesprechungen und die Nutzung interner Unterstützungsangebote helfen, Einsatzbelastung zu verarbeiten. Rechtsgrundlage: DGUV Vorschrift 1.",
+      "ref": "DGUV Vorschrift 1"
+    },
+    "ar": {
+      "q": "الحالة 1: بعد اعتداء عنيف في فعالية لا يستطيع موظف النوم ليلاً. الحالة 2: يتعرض فريق في دورية منطقة لاعتداءات عدوانية متكررة خلال فترة قصيرة. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "يجب رفع الصوت دائماً عند النزاعات.",
+        "يجب مناقشة أعراض الضغط المستمرة بسرعة مع المشرفين ومرافقتها برعاية نفسية اجتماعية لاحقة.",
+        "لغة الجسد لا دور لها في خفض التصعيد.",
+        "الاجتماعات الدورية بعد الحوادث واستخدام عروض الدعم الداخلية تساعد على معالجة ضغط المهام."
+      ],
+      "explanation": "الصحيح عبارتان: يجب مناقشة أعراض الضغط المستمرة بسرعة مع المشرفين ومرافقتها برعاية نفسية اجتماعية لاحقة. وأيضاً: الاجتماعات الدورية بعد الحوادث واستخدام عروض الدعم الداخلية تساعد على معالجة ضغط المهام. الأساس القانوني: DGUV Vorschrift 1.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R09-0133",
+    "section": "r09",
+    "topic": "Hausverbot professionell durchsetzen",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Hausverbot wurde am Museumseingang ausgesprochen, doch der Besucher drängt erneut hinein. Welche Antwort ist zutreffend?",
+      "options": [
+        "Der berechtigte Besitzer darf verbotene Eigenmacht durch angemessene Selbsthilfe abwehren.",
+        "Der Fluchtweg darf im Konfliktfall versperrt werden.",
+        "Der Sicherheitsdienst darf Personalien mit Gewalt erzwingen.",
+        "Ein Konflikt darf vor Publikum ausgetragen werden."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Der berechtigte Besitzer darf verbotene Eigenmacht durch angemessene Selbsthilfe abwehren. Rechtsgrundlage: § 859 BGB.",
+      "ref": "§ 859 BGB"
+    },
+    "ar": {
+      "q": "صدر منع دخول عند مدخل متحف لكن الزائر يحاول الدخول مجدداً. أي إجابة هي الصحيحة؟",
+      "options": [
+        "يحق للمالك المخول صد الاعتداء على الحيازة غير المشروع بوسائل مساعدة ذاتية مناسبة.",
+        "يجوز سد طريق الهروب عند النزاع.",
+        "يجوز لخدمة الأمن فرض البيانات الشخصية بالقوة.",
+        "يجوز إدارة النزاع أمام الجمهور."
+      ],
+      "explanation": "الصحيح: يحق للمالك المخول صد الاعتداء على الحيازة غير المشروع بوسائل مساعدة ذاتية مناسبة. الأساس القانوني: § 859 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R09-0134",
+    "section": "r09",
+    "topic": "Hausverbot professionell durchsetzen",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein abgewiesener Gast versucht im Hotel immer wieder den Empfangsbereich zu betreten. Wie ist die Rechtslage?",
+      "options": [
+        "Die Polizei sollte ohne Anlass gerufen werden.",
+        "Eigensicherung ist im Konfliktfall entbehrlich.",
+        "Der Sicherheitsdienst darf Rache für Angriffe üben.",
+        "Das Hausrecht begründet einen Beseitigungs- und Unterlassungsanspruch gegen den unbefugten Aufenthalt."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Das Hausrecht begründet einen Beseitigungs- und Unterlassungsanspruch gegen den unbefugten Aufenthalt. Rechtsgrundlage: § 1004 BGB.",
+      "ref": "§ 1004 BGB"
+    },
+    "ar": {
+      "q": "يحاول ضيف مرفوض الدخول مراراً إلى منطقة الاستقبال في فندق. كيف هي الوضعية القانونية؟",
+      "options": [
+        "يجب استدعاء الشرطة دون سبب.",
+        "تأمين النفس غير لازم عند النزاع.",
+        "يجوز لخدمة الأمن الانتقام من الاعتداءات.",
+        "يمنح حق المنزل حق المطالبة بإزالة التواجد غير المصرح به ومنعه مستقبلاً."
+      ],
+      "explanation": "الصحيح: يمنح حق المنزل حق المطالبة بإزالة التواجد غير المصرح به ومنعه مستقبلاً. الأساس القانوني: § 1004 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R09-0135",
+    "section": "r09",
+    "topic": "Hausverbot professionell durchsetzen",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Hausverbot wurde am Museumseingang ausgesprochen, doch der Besucher drängt erneut hinein. Fall 2: Ein abgewiesener Gast versucht im Hotel immer wieder den Empfangsbereich zu betreten. Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Das Hausrecht begründet einen Beseitigungs- und Unterlassungsanspruch gegen den unbefugten Aufenthalt.",
+        "Ein Platzverweis ist ohne Rechtsgrundlage immer möglich.",
+        "Der berechtigte Besitzer darf verbotene Eigenmacht durch angemessene Selbsthilfe abwehren.",
+        "Die Deeskalation beginnt mit einem lauten Befehl."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Der berechtigte Besitzer darf verbotene Eigenmacht durch angemessene Selbsthilfe abwehren. Und: Das Hausrecht begründet einen Beseitigungs- und Unterlassungsanspruch gegen den unbefugten Aufenthalt. Rechtsgrundlage: § 859 BGB.",
+      "ref": "§ 859 BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: صدر منع دخول عند مدخل متحف لكن الزائر يحاول الدخول مجدداً. الحالة 2: يحاول ضيف مرفوض الدخول مراراً إلى منطقة الاستقبال في فندق. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "يمنح حق المنزل حق المطالبة بإزالة التواجد غير المصرح به ومنعه مستقبلاً.",
+        "الإبعاد من المكان ممكن دائماً دون أساس قانوني.",
+        "يحق للمالك المخول صد الاعتداء على الحيازة غير المشروع بوسائل مساعدة ذاتية مناسبة.",
+        "خفض التصعيد يبدأ بأمر بصوت عالٍ."
+      ],
+      "explanation": "الصحيح عبارتان: يحق للمالك المخول صد الاعتداء على الحيازة غير المشروع بوسائل مساعدة ذاتية مناسبة. وأيضاً: يمنح حق المنزل حق المطالبة بإزالة التواجد غير المصرح به ومنعه مستقبلاً. الأساس القانوني: § 859 BGB.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R09-0136",
+    "section": "r09",
+    "topic": "Hausverbot professionell durchsetzen",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Unbefugter betritt trotz klarer mündlicher Weisung einen abgesperrten Lagerbereich. Welche Aussage trifft zu?",
+      "options": [
+        "Bei einem Streit ist sofort körperliche Gewalt einzusetzen.",
+        "Wer trotz Aufforderung nicht geht oder unbefugt eindringt, kann sich wegen Hausfriedensbruchs strafbar machen.",
+        "Deeskalation bedeutet, den Konflikt zu ignorieren.",
+        "Der Sicherheitsdienst darf Personen zur Strafe festhalten."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Wer trotz Aufforderung nicht geht oder unbefugt eindringt, kann sich wegen Hausfriedensbruchs strafbar machen. Rechtsgrundlage: § 123 StGB.",
+      "ref": "§ 123 StGB"
+    },
+    "ar": {
+      "q": "يدخل شخص غير مخول منطقة تخزين مغلقة رغم أمر شفهي واضح. ما الحكم الصحيح؟",
+      "options": [
+        "عند النزاع يجب استخدام القوة الجسدية فوراً.",
+        "من لا يغادر رغم الطلب أو يتسلل دون إذن قد يرتكب جريمة انتهاك حرمة المكان.",
+        "خفض التصعيد يعني تجاهل النزاع.",
+        "يجوز لخدمة الأمن احتجاز الأشخاص كعقاب."
+      ],
+      "explanation": "الصحيح: من لا يغادر رغم الطلب أو يتسلل دون إذن قد يرتكب جريمة انتهاك حرمة المكان. الأساس القانوني: § 123 StGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R09-0137",
+    "section": "r09",
+    "topic": "Hausverbot professionell durchsetzen",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Besucher reagiert auf ein Hausverbot laut und beleidigend, bleibt aber körperlich auf Abstand. Welche Aussage ist richtig?",
+      "options": [
+        "Das Hausverbot wird sachlich, kurz und bestimmt erklärt, die Situation wird dokumentiert und bei Weigerung die Polizei gerufen.",
+        "Eine Beschwerde darf grundsätzlich nicht angenommen werden.",
+        "Der Wachmann entscheidet allein über Schuld und Unschuld.",
+        "Drohungen sind ein zulässiges Mittel der Konfliktlösung."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Das Hausverbot wird sachlich, kurz und bestimmt erklärt, die Situation wird dokumentiert und bei Weigerung die Polizei gerufen. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "يتفاعل زائر مع منع الدخول بصوت عالٍ وإهانات لكنه يبقى على مسافة جسدية. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "يتم شرح منع الدخول بشكل موضوعي وقصير وحازم ويُوثق الموقف وعند الرفض تُستدعى الشرطة.",
+        "لا يجوز مبدئياً قبول أي شكوى.",
+        "الحارس يقرر وحده الذنب والبراءة.",
+        "التهديد وسيلة مسموحة لحل النزاع."
+      ],
+      "explanation": "الصحيح: يتم شرح منع الدخول بشكل موضوعي وقصير وحازم ويُوثق الموقف وعند الرفض تُستدعى الشرطة. الأساس القانوني: DGUV Vorschrift 23. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R09-0138",
+    "section": "r09",
+    "topic": "Hausverbot professionell durchsetzen",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Unbefugter betritt trotz klarer mündlicher Weisung einen abgesperrten Lagerbereich. Fall 2: Ein Besucher reagiert auf ein Hausverbot laut und beleidigend, bleibt aber körperlich auf Abstand. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Die Stimme sollte bei Konflikten immer erhoben werden.",
+        "Das Hausverbot wird sachlich, kurz und bestimmt erklärt, die Situation wird dokumentiert und bei Weigerung die Polizei gerufen.",
+        "Körpersprache spielt bei der Deeskalation keine Rolle.",
+        "Wer trotz Aufforderung nicht geht oder unbefugt eindringt, kann sich wegen Hausfriedensbruchs strafbar machen."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Wer trotz Aufforderung nicht geht oder unbefugt eindringt, kann sich wegen Hausfriedensbruchs strafbar machen. Und: Das Hausverbot wird sachlich, kurz und bestimmt erklärt, die Situation wird dokumentiert und bei Weigerung die Polizei gerufen. Rechtsgrundlage: § 123 StGB.",
+      "ref": "§ 123 StGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يدخل شخص غير مخول منطقة تخزين مغلقة رغم أمر شفهي واضح. الحالة 2: يتفاعل زائر مع منع الدخول بصوت عالٍ وإهانات لكنه يبقى على مسافة جسدية. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "يجب رفع الصوت دائماً عند النزاعات.",
+        "يتم شرح منع الدخول بشكل موضوعي وقصير وحازم ويُوثق الموقف وعند الرفض تُستدعى الشرطة.",
+        "لغة الجسد لا دور لها في خفض التصعيد.",
+        "من لا يغادر رغم الطلب أو يتسلل دون إذن قد يرتكب جريمة انتهاك حرمة المكان."
+      ],
+      "explanation": "الصحيح عبارتان: من لا يغادر رغم الطلب أو يتسلل دون إذن قد يرتكب جريمة انتهاك حرمة المكان. وأيضاً: يتم شرح منع الدخول بشكل موضوعي وقصير وحازم ويُوثق الموقف وعند الرفض تُستدعى الشرطة. الأساس القانوني: § 123 StGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R09-0139",
+    "section": "r09",
+    "topic": "Beschwerdemanagement",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Eine Kundin beschwert sich am Empfang eines Fitnessstudios über das Verhalten eines Kollegen. Welche Antwort ist zutreffend?",
+      "options": [
+        "Der Fluchtweg darf im Konfliktfall versperrt werden.",
+        "Der Sicherheitsdienst darf Personalien mit Gewalt erzwingen.",
+        "Beschwerden werden ruhig aufgenommen, ohne Rechtfertigung im ersten Moment und mit vollständiger Notiz der Fakten.",
+        "Ein Konflikt darf vor Publikum ausgetragen werden."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Beschwerden werden ruhig aufgenommen, ohne Rechtfertigung im ersten Moment und mit vollständiger Notiz der Fakten. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "تشتكي زبونة في استقبال نادٍ رياضي من سلوك أحد الزملاء. أي إجابة هي الصحيحة؟",
+      "options": [
+        "يجوز سد طريق الهروب عند النزاع.",
+        "يجوز لخدمة الأمن فرض البيانات الشخصية بالقوة.",
+        "تُستقبل الشكاوى بهدوء دون تبرير في اللحظة الأولى ومع تدوين كامل للوقائع.",
+        "يجوز إدارة النزاع أمام الجمهور."
+      ],
+      "explanation": "الصحيح: تُستقبل الشكاوى بهدوء دون تبرير في اللحظة الأولى ومع تدوين كامل للوقائع. الأساس القانوني: DGUV Vorschrift 23. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R09-0140",
+    "section": "r09",
+    "topic": "Beschwerdemanagement",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Mieter beschwert sich schriftlich beim Objektleiter über wiederholte Kontrollen im Wohnhaus. Wie ist die Rechtslage?",
+      "options": [
+        "Die Polizei sollte ohne Anlass gerufen werden.",
+        "Eine nachvollziehbare Bearbeitung mit Zeitangabe, Ansprechpartner und Rückmeldung schafft Vertrauen und beugt Wiederholungen vor.",
+        "Eigensicherung ist im Konfliktfall entbehrlich.",
+        "Der Sicherheitsdienst darf Rache für Angriffe üben."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Eine nachvollziehbare Bearbeitung mit Zeitangabe, Ansprechpartner und Rückmeldung schafft Vertrauen und beugt Wiederholungen vor. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "يشتكي مستأجر كتابياً لمدير الموقع من عمليات تفتيش متكررة في مبنى السكن. كيف هي الوضعية القانونية؟",
+      "options": [
+        "يجب استدعاء الشرطة دون سبب.",
+        "المعالجة الواضحة مع ذكر الوقت وجهة الاتصال والتغذية الراجعة تبني الثقة وتمنع التكرار.",
+        "تأمين النفس غير لازم عند النزاع.",
+        "يجوز لخدمة الأمن الانتقام من الاعتداءات."
+      ],
+      "explanation": "الصحيح: المعالجة الواضحة مع ذكر الوقت وجهة الاتصال والتغذية الراجعة تبني الثقة وتمنع التكرار. الأساس القانوني: DGUV Vorschrift 23. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R09-0141",
+    "section": "r09",
+    "topic": "Beschwerdemanagement",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Eine Kundin beschwert sich am Empfang eines Fitnessstudios über das Verhalten eines Kollegen. Fall 2: Ein Mieter beschwert sich schriftlich beim Objektleiter über wiederholte Kontrollen im Wohnhaus. Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Beschwerden werden ruhig aufgenommen, ohne Rechtfertigung im ersten Moment und mit vollständiger Notiz der Fakten.",
+        "Ein Platzverweis ist ohne Rechtsgrundlage immer möglich.",
+        "Eine nachvollziehbare Bearbeitung mit Zeitangabe, Ansprechpartner und Rückmeldung schafft Vertrauen und beugt Wiederholungen vor.",
+        "Die Deeskalation beginnt mit einem lauten Befehl."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Beschwerden werden ruhig aufgenommen, ohne Rechtfertigung im ersten Moment und mit vollständiger Notiz der Fakten. Und: Eine nachvollziehbare Bearbeitung mit Zeitangabe, Ansprechpartner und Rückmeldung schafft Vertrauen und beugt Wiederholungen vor. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "الحالة 1: تشتكي زبونة في استقبال نادٍ رياضي من سلوك أحد الزملاء. الحالة 2: يشتكي مستأجر كتابياً لمدير الموقع من عمليات تفتيش متكررة في مبنى السكن. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "تُستقبل الشكاوى بهدوء دون تبرير في اللحظة الأولى ومع تدوين كامل للوقائع.",
+        "الإبعاد من المكان ممكن دائماً دون أساس قانوني.",
+        "المعالجة الواضحة مع ذكر الوقت وجهة الاتصال والتغذية الراجعة تبني الثقة وتمنع التكرار.",
+        "خفض التصعيد يبدأ بأمر بصوت عالٍ."
+      ],
+      "explanation": "الصحيح عبارتان: تُستقبل الشكاوى بهدوء دون تبرير في اللحظة الأولى ومع تدوين كامل للوقائع. وأيضاً: المعالجة الواضحة مع ذكر الوقت وجهة الاتصال والتغذية الراجعة تبني الثقة وتمنع التكرار. الأساس القانوني: DGUV Vorschrift 23.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R09-0142",
+    "section": "r09",
+    "topic": "Beschwerdemanagement",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Nach einem Streit am Veranstaltungszugang behauptet ein Gast, der Wachmann habe ihn zu Unrecht abgewiesen. Welche Aussage trifft zu?",
+      "options": [
+        "Bei einem Streit ist sofort körperliche Gewalt einzusetzen.",
+        "Deeskalation bedeutet, den Konflikt zu ignorieren.",
+        "Der Sicherheitsdienst darf Personen zur Strafe festhalten.",
+        "Der Vorfall wird mit Namen, Uhrzeit, Zeugen und eigener Stellungnahme dokumentiert, damit die Beschwerde objektiv geprüft werden kann."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Der Vorfall wird mit Namen, Uhrzeit, Zeugen und eigener Stellungnahme dokumentiert, damit die Beschwerde objektiv geprüft werden kann. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "بعد خلاف عند مدخل فعالية يدعي ضيف أن الحارس رفضه دون وجه حق. ما الحكم الصحيح؟",
+      "options": [
+        "عند النزاع يجب استخدام القوة الجسدية فوراً.",
+        "خفض التصعيد يعني تجاهل النزاع.",
+        "يجوز لخدمة الأمن احتجاز الأشخاص كعقاب.",
+        "يُوثق الحادث بالأسماء والوقت والشهود والموقف الشخصي حتى يمكن فحص الشكوى بموضوعية."
+      ],
+      "explanation": "الصحيح: يُوثق الحادث بالأسماء والوقت والشهود والموقف الشخصي حتى يمكن فحص الشكوى بموضوعية. الأساس القانوني: DGUV Vorschrift 23. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R09-0143",
+    "section": "r09",
+    "topic": "Interkulturelle Kompetenz",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Wachmann arbeitet im Empfang eines internationalen Kongresszentrums mit Gästen aus vielen Ländern. Welche Aussage ist richtig?",
+      "options": [
+        "Eine Beschwerde darf grundsätzlich nicht angenommen werden.",
+        "Der Wachmann entscheidet allein über Schuld und Unschuld.",
+        "Respektvolle, wertfreie Kommunikation und die Vermeidung von Stereotypen sind Grundlage professionellen Sicherheitshandelns.",
+        "Drohungen sind ein zulässiges Mittel der Konfliktlösung."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Respektvolle, wertfreie Kommunikation und die Vermeidung von Stereotypen sind Grundlage professionellen Sicherheitshandelns. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "يعمل حارس في استقبال مركز مؤتمرات دولي يستقبل ضيوفاً من دول كثيرة. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "لا يجوز مبدئياً قبول أي شكوى.",
+        "الحارس يقرر وحده الذنب والبراءة.",
+        "التواصل المحترم والخالي من الأحكام المسبقة وتجنب الصور النمطية أساس العمل الأمني المهني.",
+        "التهديد وسيلة مسموحة لحل النزاع."
+      ],
+      "explanation": "الصحيح: التواصل المحترم والخالي من الأحكام المسبقة وتجنب الصور النمطية أساس العمل الأمني المهني. الأساس القانوني: DGUV Vorschrift 23. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R09-0144",
+    "section": "r09",
+    "topic": "Beschwerdemanagement",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Nach einem Streit am Veranstaltungszugang behauptet ein Gast, der Wachmann habe ihn zu Unrecht … Fall 2: Ein Wachmann arbeitet im Empfang eines internationalen Kongresszentrums mit Gästen aus vielen … Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Die Stimme sollte bei Konflikten immer erhoben werden.",
+        "Der Vorfall wird mit Namen, Uhrzeit, Zeugen und eigener Stellungnahme dokumentiert, damit die Beschwerde objektiv geprüft werden kann.",
+        "Körpersprache spielt bei der Deeskalation keine Rolle.",
+        "Respektvolle, wertfreie Kommunikation und die Vermeidung von Stereotypen sind Grundlage professionellen Sicherheitshandelns."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Der Vorfall wird mit Namen, Uhrzeit, Zeugen und eigener Stellungnahme dokumentiert, damit die Beschwerde objektiv geprüft werden kann. Und: Respektvolle, wertfreie Kommunikation und die Vermeidung von Stereotypen sind Grundlage professionellen Sicherheitshandelns. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "الحالة 1: بعد خلاف عند مدخل فعالية يدعي ضيف أن الحارس رفضه دون وجه حق. الحالة 2: يعمل حارس في استقبال مركز مؤتمرات دولي يستقبل ضيوفاً من دول كثيرة. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "يجب رفع الصوت دائماً عند النزاعات.",
+        "يُوثق الحادث بالأسماء والوقت والشهود والموقف الشخصي حتى يمكن فحص الشكوى بموضوعية.",
+        "لغة الجسد لا دور لها في خفض التصعيد.",
+        "التواصل المحترم والخالي من الأحكام المسبقة وتجنب الصور النمطية أساس العمل الأمني المهني."
+      ],
+      "explanation": "الصحيح عبارتان: يُوثق الحادث بالأسماء والوقت والشهود والموقف الشخصي حتى يمكن فحص الشكوى بموضوعية. وأيضاً: التواصل المحترم والخالي من الأحكام المسبقة وتجنب الصور النمطية أساس العمل الأمني المهني. الأساس القانوني: DGUV Vorschrift 23.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R09-0145",
+    "section": "r09",
+    "topic": "Interkulturelle Kompetenz",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Besucher versteht Anweisungen an der Sicherheitskontrolle sprachlich nicht und reagiert unsicher. Welche Antwort ist zutreffend?",
+      "options": [
+        "Einfache Sprache, langsames Sprechen, klare Gesten und bei Bedarf ein Dolmetscher erleichtern die Verständigung.",
+        "Der Fluchtweg darf im Konfliktfall versperrt werden.",
+        "Der Sicherheitsdienst darf Personalien mit Gewalt erzwingen.",
+        "Ein Konflikt darf vor Publikum ausgetragen werden."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Einfache Sprache, langsames Sprechen, klare Gesten und bei Bedarf ein Dolmetscher erleichtern die Verständigung. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "زائر لا يفهم التعليمات عند نقطة التفتيش الأمني لغوياً ويتصرف بتوتر. أي إجابة هي الصحيحة؟",
+      "options": [
+        "اللغة البسيطة والكلام البطيء والإشارات الواضحة وعند الحاجة مترجم تسهل التفاهم.",
+        "يجوز سد طريق الهروب عند النزاع.",
+        "يجوز لخدمة الأمن فرض البيانات الشخصية بالقوة.",
+        "يجوز إدارة النزاع أمام الجمهور."
+      ],
+      "explanation": "الصحيح: اللغة البسيطة والكلام البطيء والإشارات الواضحة وعند الحاجة مترجم تسهل التفاهم. الأساس القانوني: DGUV Vorschrift 23. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R09-0146",
+    "section": "r09",
+    "topic": "Interkulturelle Kompetenz",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Wachmann lehnt einen Gast am Club-Eingang wegen dessen Herkunft ab, obwohl kein sachlicher Grund vorliegt. Wie ist die Rechtslage?",
+      "options": [
+        "Die Polizei sollte ohne Anlass gerufen werden.",
+        "Eigensicherung ist im Konfliktfall entbehrlich.",
+        "Der Sicherheitsdienst darf Rache für Angriffe üben.",
+        "Benachteiligungen wegen Herkunft oder ethnischer Zugehörigkeit sind unzulässig und verstoßen gegen das Gleichbehandlungsgesetz."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Benachteiligungen wegen Herkunft oder ethnischer Zugehörigkeit sind unzulässig und verstoßen gegen das Gleichbehandlungsgesetz. Rechtsgrundlage: AGG.",
+      "ref": "AGG"
+    },
+    "ar": {
+      "q": "يرفض حارس ضيفاً عند مدخل نادٍ بسبب أصله رغم عدم وجود سبب موضوعي. كيف هي الوضعية القانونية؟",
+      "options": [
+        "يجب استدعاء الشرطة دون سبب.",
+        "تأمين النفس غير لازم عند النزاع.",
+        "يجوز لخدمة الأمن الانتقام من الاعتداءات.",
+        "التمييز بسبب الأصل أو الانتماء العرقي غير جائز ويخالف قانون المساواة في المعاملة."
+      ],
+      "explanation": "الصحيح: التمييز بسبب الأصل أو الانتماء العرقي غير جائز ويخالف قانون المساواة في المعاملة. الأساس القانوني: AGG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R09-0147",
+    "section": "r09",
+    "topic": "Interkulturelle Kompetenz",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Besucher versteht Anweisungen an der Sicherheitskontrolle sprachlich nicht und reagiert … Fall 2: Ein Wachmann lehnt einen Gast am Club-Eingang wegen dessen Herkunft ab, obwohl kein sachlicher … Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Benachteiligungen wegen Herkunft oder ethnischer Zugehörigkeit sind unzulässig und verstoßen gegen das Gleichbehandlungsgesetz.",
+        "Ein Platzverweis ist ohne Rechtsgrundlage immer möglich.",
+        "Einfache Sprache, langsames Sprechen, klare Gesten und bei Bedarf ein Dolmetscher erleichtern die Verständigung.",
+        "Die Deeskalation beginnt mit einem lauten Befehl."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Einfache Sprache, langsames Sprechen, klare Gesten und bei Bedarf ein Dolmetscher erleichtern die Verständigung. Und: Benachteiligungen wegen Herkunft oder ethnischer Zugehörigkeit sind unzulässig und verstoßen gegen das Gleichbehandlungsgesetz. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "الحالة 1: زائر لا يفهم التعليمات عند نقطة التفتيش الأمني لغوياً ويتصرف بتوتر. الحالة 2: يرفض حارس ضيفاً عند مدخل نادٍ بسبب أصله رغم عدم وجود سبب موضوعي. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "التمييز بسبب الأصل أو الانتماء العرقي غير جائز ويخالف قانون المساواة في المعاملة.",
+        "الإبعاد من المكان ممكن دائماً دون أساس قانوني.",
+        "اللغة البسيطة والكلام البطيء والإشارات الواضحة وعند الحاجة مترجم تسهل التفاهم.",
+        "خفض التصعيد يبدأ بأمر بصوت عالٍ."
+      ],
+      "explanation": "الصحيح عبارتان: اللغة البسيطة والكلام البطيء والإشارات الواضحة وعند الحاجة مترجم تسهل التفاهم. وأيضاً: التمييز بسبب الأصل أو الانتماء العرقي غير جائز ويخالف قانون المساواة في المعاملة. الأساس القانوني: DGUV Vorschrift 23.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R09-0148",
+    "section": "r09",
+    "topic": "Interkulturelle Kompetenz",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Bei einem Konflikt in einer Unterkunft reagiert ein Bewohner auf direkten Blickkontakt und laute Ansprache gereizt. Welche Aussage trifft zu?",
+      "options": [
+        "Bei einem Streit ist sofort körperliche Gewalt einzusetzen.",
+        "Kulturell unterschiedliche Normen zu Blickkontakt, Lautstärke und Distanz sind zu beachten, ohne Sicherheitsregeln aufzugeben.",
+        "Deeskalation bedeutet, den Konflikt zu ignorieren.",
+        "Der Sicherheitsdienst darf Personen zur Strafe festhalten."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Kulturell unterschiedliche Normen zu Blickkontakt, Lautstärke und Distanz sind zu beachten, ohne Sicherheitsregeln aufzugeben. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "في نزاع داخل مأوى يتفاعل أحد السكان بانزعاج مع التواصل البصري المباشر والخطاب العالي. ما الحكم الصحيح؟",
+      "options": [
+        "عند النزاع يجب استخدام القوة الجسدية فوراً.",
+        "يجب مراعاة اختلاف المعايير الثقافية بشأن التواصل البصري وارتفاع الصوت والمسافة دون التخلي عن قواعد السلامة.",
+        "خفض التصعيد يعني تجاهل النزاع.",
+        "يجوز لخدمة الأمن احتجاز الأشخاص كعقاب."
+      ],
+      "explanation": "الصحيح: يجب مراعاة اختلاف المعايير الثقافية بشأن التواصل البصري وارتفاع الصوت والمسافة دون التخلي عن قواعد السلامة. الأساس القانوني: DGUV Vorschrift 23. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R09-0149",
+    "section": "r09",
+    "topic": "Konfliktarten",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Zwei Sicherheitsmitarbeiter streiten über die richtige Reihenfolge der Kontrollgänge im Objekt. Welche Aussage ist richtig?",
+      "options": [
+        "Ein Sachkonflikt dreht sich um eine fachliche Frage und kann durch klare Regeln und Fakten gelöst werden.",
+        "Eine Beschwerde darf grundsätzlich nicht angenommen werden.",
+        "Der Wachmann entscheidet allein über Schuld und Unschuld.",
+        "Drohungen sind ein zulässiges Mittel der Konfliktlösung."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Ein Sachkonflikt dreht sich um eine fachliche Frage und kann durch klare Regeln und Fakten gelöst werden. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "يتجادل موظفا أمن حول الترتيب الصحيح لجولات التفتيش في الموقع. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "يدور النزاع الموضوعي حول مسألة عملية ويمكن حله بقواعد واضحة وحقائق.",
+        "لا يجوز مبدئياً قبول أي شكوى.",
+        "الحارس يقرر وحده الذنب والبراءة.",
+        "التهديد وسيلة مسموحة لحل النزاع."
+      ],
+      "explanation": "الصحيح: يدور النزاع الموضوعي حول مسألة عملية ويمكن حله بقواعد واضحة وحقائق. الأساس القانوني: DGUV Vorschrift 23. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R09-0150",
+    "section": "r09",
+    "topic": "Interkulturelle Kompetenz",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Bei einem Konflikt in einer Unterkunft reagiert ein Bewohner auf direkten Blickkontakt und laute … Fall 2: Zwei Sicherheitsmitarbeiter streiten über die richtige Reihenfolge der Kontrollgänge im Objekt. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Die Stimme sollte bei Konflikten immer erhoben werden.",
+        "Ein Sachkonflikt dreht sich um eine fachliche Frage und kann durch klare Regeln und Fakten gelöst werden.",
+        "Körpersprache spielt bei der Deeskalation keine Rolle.",
+        "Kulturell unterschiedliche Normen zu Blickkontakt, Lautstärke und Distanz sind zu beachten, ohne Sicherheitsregeln aufzugeben."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Kulturell unterschiedliche Normen zu Blickkontakt, Lautstärke und Distanz sind zu beachten, ohne Sicherheitsregeln aufzugeben. Und: Ein Sachkonflikt dreht sich um eine fachliche Frage und kann durch klare Regeln und Fakten gelöst werden. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "الحالة 1: في نزاع داخل مأوى يتفاعل أحد السكان بانزعاج مع التواصل البصري المباشر والخطاب العالي. الحالة 2: يتجادل موظفا أمن حول الترتيب الصحيح لجولات التفتيش في الموقع. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "يجب رفع الصوت دائماً عند النزاعات.",
+        "يدور النزاع الموضوعي حول مسألة عملية ويمكن حله بقواعد واضحة وحقائق.",
+        "لغة الجسد لا دور لها في خفض التصعيد.",
+        "يجب مراعاة اختلاف المعايير الثقافية بشأن التواصل البصري وارتفاع الصوت والمسافة دون التخلي عن قواعد السلامة."
+      ],
+      "explanation": "الصحيح عبارتان: يجب مراعاة اختلاف المعايير الثقافية بشأن التواصل البصري وارتفاع الصوت والمسافة دون التخلي عن قواعد السلامة. وأيضاً: يدور النزاع الموضوعي حول مسألة عملية ويمكن حله بقواعد واضحة وحقائق. الأساس القانوني: DGUV Vorschrift 23.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R09-0151",
+    "section": "r09",
+    "topic": "Konfliktarten",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Mitarbeiter fühlt sich vom Schichtleiter vor dem Team wiederholt herabgesetzt. Welche Antwort ist zutreffend?",
+      "options": [
+        "Der Fluchtweg darf im Konfliktfall versperrt werden.",
+        "Der Sicherheitsdienst darf Personalien mit Gewalt erzwingen.",
+        "Ein Beziehungskonflikt betrifft persönliche Kränkungen und erfordert ein klärendes Gespräch auf respektvoller Ebene.",
+        "Ein Konflikt darf vor Publikum ausgetragen werden."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Ein Beziehungskonflikt betrifft persönliche Kränkungen und erfordert ein klärendes Gespräch auf respektvoller Ebene. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "يشعر موظف أن قائد الوردية يقلل من شأنه مراراً أمام الفريق. أي إجابة هي الصحيحة؟",
+      "options": [
+        "يجوز سد طريق الهروب عند النزاع.",
+        "يجوز لخدمة الأمن فرض البيانات الشخصية بالقوة.",
+        "يؤثر نزاع العلاقة على الإساءات الشخصية ويتطلب حواراً توضيحياً على أساس الاحترام.",
+        "يجوز إدارة النزاع أمام الجمهور."
+      ],
+      "explanation": "الصحيح: يؤثر نزاع العلاقة على الإساءات الشخصية ويتطلب حواراً توضيحياً على أساس الاحترام. الأساس القانوني: DGUV Vorschrift 23. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R09-0152",
+    "section": "r09",
+    "topic": "Konfliktarten",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein neuer Wachmann erhält widersprüchliche Anweisungen von der Objektleitung und vom Subunternehmer. Wie ist die Rechtslage?",
+      "options": [
+        "Die Polizei sollte ohne Anlass gerufen werden.",
+        "Ein Rollenkonflikt entsteht durch unklare Zuständigkeiten und muss durch eindeutige Dienstanweisungen beseitigt werden.",
+        "Eigensicherung ist im Konfliktfall entbehrlich.",
+        "Der Sicherheitsdienst darf Rache für Angriffe üben."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Ein Rollenkonflikt entsteht durch unklare Zuständigkeiten und muss durch eindeutige Dienstanweisungen beseitigt werden. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "يتلقى حارس جديد تعليمات متناقضة من إدارة الموقع ومن المقاول الفرعي. كيف هي الوضعية القانونية؟",
+      "options": [
+        "يجب استدعاء الشرطة دون سبب.",
+        "ينشأ نزاع الأدوار بسبب عدم وضوح المسؤوليات ويجب إزالته بتعليمات خدمة واضحة.",
+        "تأمين النفس غير لازم عند النزاع.",
+        "يجوز لخدمة الأمن الانتقام من الاعتداءات."
+      ],
+      "explanation": "الصحيح: ينشأ نزاع الأدوار بسبب عدم وضوح المسؤوليات ويجب إزالته بتعليمات خدمة واضحة. الأساس القانوني: DGUV Vorschrift 23. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R09-0153",
+    "section": "r09",
+    "topic": "Konfliktarten",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Mitarbeiter fühlt sich vom Schichtleiter vor dem Team wiederholt herabgesetzt. Fall 2: Ein neuer Wachmann erhält widersprüchliche Anweisungen von der Objektleitung und vom Subunternehmer. Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Ein Beziehungskonflikt betrifft persönliche Kränkungen und erfordert ein klärendes Gespräch auf respektvoller Ebene.",
+        "Ein Platzverweis ist ohne Rechtsgrundlage immer möglich.",
+        "Ein Rollenkonflikt entsteht durch unklare Zuständigkeiten und muss durch eindeutige Dienstanweisungen beseitigt werden.",
+        "Die Deeskalation beginnt mit einem lauten Befehl."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Ein Beziehungskonflikt betrifft persönliche Kränkungen und erfordert ein klärendes Gespräch auf respektvoller Ebene. Und: Ein Rollenkonflikt entsteht durch unklare Zuständigkeiten und muss durch eindeutige Dienstanweisungen beseitigt werden. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "الحالة 1: يشعر موظف أن قائد الوردية يقلل من شأنه مراراً أمام الفريق. الحالة 2: يتلقى حارس جديد تعليمات متناقضة من إدارة الموقع ومن المقاول الفرعي. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "يؤثر نزاع العلاقة على الإساءات الشخصية ويتطلب حواراً توضيحياً على أساس الاحترام.",
+        "الإبعاد من المكان ممكن دائماً دون أساس قانوني.",
+        "ينشأ نزاع الأدوار بسبب عدم وضوح المسؤوليات ويجب إزالته بتعليمات خدمة واضحة.",
+        "خفض التصعيد يبدأ بأمر بصوت عالٍ."
+      ],
+      "explanation": "الصحيح عبارتان: يؤثر نزاع العلاقة على الإساءات الشخصية ويتطلب حواراً توضيحياً على أساس الاحترام. وأيضاً: ينشأ نزاع الأدوار بسبب عدم وضوح المسؤوليات ويجب إزالته بتعليمات خدمة واضحة. الأساس القانوني: DGUV Vorschrift 23.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R09-0154",
+    "section": "r09",
+    "topic": "Umgang mit Jugendlichen",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Eine Gruppe Jugendlicher blockiert abends den Eingang eines Einkaufszentrums und filmt die Wachleute. Welche Aussage trifft zu?",
+      "options": [
+        "Bei einem Streit ist sofort körperliche Gewalt einzusetzen.",
+        "Deeskalation bedeutet, den Konflikt zu ignorieren.",
+        "Der Sicherheitsdienst darf Personen zur Strafe festhalten.",
+        "Ruhiges Auftreten, klare Regeln und respektvolle Ansprache ohne Machtkampf verhindern meist eine weitere Eskalation."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Ruhiges Auftreten, klare Regeln und respektvolle Ansprache ohne Machtkampf verhindern meist eine weitere Eskalation. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "مجموعة من الشباب تسد مساءً مدخل مركز تسوق وتصور الحراس. ما الحكم الصحيح؟",
+      "options": [
+        "عند النزاع يجب استخدام القوة الجسدية فوراً.",
+        "خفض التصعيد يعني تجاهل النزاع.",
+        "يجوز لخدمة الأمن احتجاز الأشخاص كعقاب.",
+        "الحضور الهادئ والقواعد الواضحة والمخاطبة المحترمة دون صراع سلطة تمنع عادة مزيداً من التصعيد."
+      ],
+      "explanation": "الصحيح: الحضور الهادئ والقواعد الواضحة والمخاطبة المحترمة دون صراع سلطة تمنع عادة مزيداً من التصعيد. الأساس القانوني: DGUV Vorschrift 23. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R09-0155",
+    "section": "r09",
+    "topic": "Umgang mit Jugendlichen",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein minderjähriger Besucher will ohne Begleitung eine Veranstaltung mit Altersbeschränkung betreten. Welche Aussage ist richtig?",
+      "options": [
+        "Eine Beschwerde darf grundsätzlich nicht angenommen werden.",
+        "Der Wachmann entscheidet allein über Schuld und Unschuld.",
+        "Das Sicherheitspersonal setzt die Hausordnung und Jugendschutzvorgaben konsequent durch und informiert die Erziehungsberechtigten wenn nötig.",
+        "Drohungen sind ein zulässiges Mittel der Konfliktlösung."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Das Sicherheitspersonal setzt die Hausordnung und Jugendschutzvorgaben konsequent durch und informiert die Erziehungsberechtigten wenn nötig. Rechtsgrundlage: § 34a GewO.",
+      "ref": "§ 34a GewO"
+    },
+    "ar": {
+      "q": "يريد زائر قاصر دخول فعالية مقيدة بالعمر دون مرافق. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "لا يجوز مبدئياً قبول أي شكوى.",
+        "الحارس يقرر وحده الذنب والبراءة.",
+        "تطبق كوادر الأمن قواعد المكان ولوائح حماية الأحداث بحزم وتبلغ أولياء الأمر عند الحاجة.",
+        "التهديد وسيلة مسموحة لحل النزاع."
+      ],
+      "explanation": "الصحيح: تطبق كوادر الأمن قواعد المكان ولوائح حماية الأحداث بحزم وتبلغ أولياء الأمر عند الحاجة. الأساس القانوني: § 34a GewO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R09-0156",
+    "section": "r09",
+    "topic": "Umgang mit Jugendlichen",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Eine Gruppe Jugendlicher blockiert abends den Eingang eines Einkaufszentrums und filmt die … Fall 2: Ein minderjähriger Besucher will ohne Begleitung eine Veranstaltung mit Altersbeschränkung betreten. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "options": [
+        "Die Stimme sollte bei Konflikten immer erhoben werden.",
+        "Ruhiges Auftreten, klare Regeln und respektvolle Ansprache ohne Machtkampf verhindern meist eine weitere Eskalation.",
+        "Körpersprache spielt bei der Deeskalation keine Rolle.",
+        "Das Sicherheitspersonal setzt die Hausordnung und Jugendschutzvorgaben konsequent durch und informiert die Erziehungsberechtigten wenn nötig."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Ruhiges Auftreten, klare Regeln und respektvolle Ansprache ohne Machtkampf verhindern meist eine weitere Eskalation. Und: Das Sicherheitspersonal setzt die Hausordnung und Jugendschutzvorgaben konsequent durch und informiert die Erziehungsberechtigten wenn nötig. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "الحالة 1: مجموعة من الشباب تسد مساءً مدخل مركز تسوق وتصور الحراس. الحالة 2: يريد زائر قاصر دخول فعالية مقيدة بالعمر دون مرافق. أي عبارتين تطابقان الوضع القانوني؟",
+      "options": [
+        "يجب رفع الصوت دائماً عند النزاعات.",
+        "الحضور الهادئ والقواعد الواضحة والمخاطبة المحترمة دون صراع سلطة تمنع عادة مزيداً من التصعيد.",
+        "لغة الجسد لا دور لها في خفض التصعيد.",
+        "تطبق كوادر الأمن قواعد المكان ولوائح حماية الأحداث بحزم وتبلغ أولياء الأمر عند الحاجة."
+      ],
+      "explanation": "الصحيح عبارتان: الحضور الهادئ والقواعد الواضحة والمخاطبة المحترمة دون صراع سلطة تمنع عادة مزيداً من التصعيد. وأيضاً: تطبق كوادر الأمن قواعد المكان ولوائح حماية الأحداث بحزم وتبلغ أولياء الأمر عند الحاجة. الأساس القانوني: DGUV Vorschrift 23.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R09-0157",
+    "section": "r09",
+    "topic": "Umgang mit obdachlosen Personen",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "An einer Tiefgarageneinfahrt sucht eine obdachlose Person bei Kälte Schutz vor dem Wetter. Welche Antwort ist zutreffend?",
+      "options": [
+        "Der Wachmann bleibt respektvoll, erklärt das Hausrecht verständlich und bietet wenn möglich den Kontakt zu Hilfsdiensten an.",
+        "Der Fluchtweg darf im Konfliktfall versperrt werden.",
+        "Der Sicherheitsdienst darf Personalien mit Gewalt erzwingen.",
+        "Ein Konflikt darf vor Publikum ausgetragen werden."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Der Wachmann bleibt respektvoll, erklärt das Hausrecht verständlich und bietet wenn möglich den Kontakt zu Hilfsdiensten an. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "عند مدخل موقف سيارات تحت الأرض يبحث شخص بلا مأوى عن ملجأ من البرد. أي إجابة هي الصحيحة؟",
+      "options": [
+        "يبقى الحارس محترماً ويشرح حق المنزل بشكل مفهوم ويعرض عند الإمكان التواصل مع خدمات المساعدة.",
+        "يجوز سد طريق الهروب عند النزاع.",
+        "يجوز لخدمة الأمن فرض البيانات الشخصية بالقوة.",
+        "يجوز إدارة النزاع أمام الجمهور."
+      ],
+      "explanation": "الصحيح: يبقى الحارس محترماً ويشرح حق المنزل بشكل مفهوم ويعرض عند الإمكان التواصل مع خدمات المساعدة. الأساس القانوني: DGUV Vorschrift 23. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R09-0158",
+    "section": "r09",
+    "topic": "Umgang mit obdachlosen Personen",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Eine obdachlose Person hat in einem unbeheizten Treppenhaus eines Bürohauses Schlafmaterial abgelegt. Wie ist die Rechtslage?",
+      "options": [
+        "Die Polizei sollte ohne Anlass gerufen werden.",
+        "Eigensicherung ist im Konfliktfall entbehrlich.",
+        "Der Sicherheitsdienst darf Rache für Angriffe üben.",
+        "Der Eigentümer kann die Räumung verlangen, doch das Vorgehen muss verhältnismäßig, ruhig und dokumentiert erfolgen."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Der Eigentümer kann die Räumung verlangen, doch das Vorgehen muss verhältnismäßig, ruhig und dokumentiert erfolgen. Rechtsgrundlage: § 1004 BGB.",
+      "ref": "§ 1004 BGB"
+    },
+    "ar": {
+      "q": "وضع شخص بلا مأوى أدوات نوم في سلم غير مُدفأ داخل مبنى مكاتب. كيف هي الوضعية القانونية؟",
+      "options": [
+        "يجب استدعاء الشرطة دون سبب.",
+        "تأمين النفس غير لازم عند النزاع.",
+        "يجوز لخدمة الأمن الانتقام من الاعتداءات.",
+        "يمكن للمالك المطالبة بإخلاء المكان, لكن الإجراء يجب أن يكون متناسباً وهادئاً وموثقاً."
+      ],
+      "explanation": "الصحيح: يمكن للمالك المطالبة بإخلاء المكان, لكن الإجراء يجب أن يكون متناسباً وهادئاً وموثقاً. الأساس القانوني: § 1004 BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R09-0159",
+    "section": "r09",
+    "topic": "Umgang mit obdachlosen Personen",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: An einer Tiefgarageneinfahrt sucht eine obdachlose Person bei Kälte Schutz vor dem Wetter. Fall 2: Eine obdachlose Person hat in einem unbeheizten Treppenhaus eines Bürohauses Schlafmaterial … Welche zwei Feststellungen treffen zu?",
+      "options": [
+        "Der Eigentümer kann die Räumung verlangen, doch das Vorgehen muss verhältnismäßig, ruhig und dokumentiert erfolgen.",
+        "Ein Platzverweis ist ohne Rechtsgrundlage immer möglich.",
+        "Der Wachmann bleibt respektvoll, erklärt das Hausrecht verständlich und bietet wenn möglich den Kontakt zu Hilfsdiensten an.",
+        "Die Deeskalation beginnt mit einem lauten Befehl."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Der Wachmann bleibt respektvoll, erklärt das Hausrecht verständlich und bietet wenn möglich den Kontakt zu Hilfsdiensten an. Und: Der Eigentümer kann die Räumung verlangen, doch das Vorgehen muss verhältnismäßig, ruhig und dokumentiert erfolgen. Rechtsgrundlage: DGUV Vorschrift 23.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "الحالة 1: عند مدخل موقف سيارات تحت الأرض يبحث شخص بلا مأوى عن ملجأ من البرد. الحالة 2: وضع شخص بلا مأوى أدوات نوم في سلم غير مُدفأ داخل مبنى مكاتب. أي استنتاجين من التالي ينطبقان؟",
+      "options": [
+        "يمكن للمالك المطالبة بإخلاء المكان, لكن الإجراء يجب أن يكون متناسباً وهادئاً وموثقاً.",
+        "الإبعاد من المكان ممكن دائماً دون أساس قانوني.",
+        "يبقى الحارس محترماً ويشرح حق المنزل بشكل مفهوم ويعرض عند الإمكان التواصل مع خدمات المساعدة.",
+        "خفض التصعيد يبدأ بأمر بصوت عالٍ."
+      ],
+      "explanation": "الصحيح عبارتان: يبقى الحارس محترماً ويشرح حق المنزل بشكل مفهوم ويعرض عند الإمكان التواصل مع خدمات المساعدة. وأيضاً: يمكن للمالك المطالبة بإخلاء المكان, لكن الإجراء يجب أن يكون متناسباً وهادئاً وموثقاً. الأساس القانوني: DGUV Vorschrift 23.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
     ]
   }
 ]

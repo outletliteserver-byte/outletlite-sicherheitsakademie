@@ -5,6 +5,8 @@ export interface QuestionText {
   options: string[];
   explanation: string;
   ref?: string;
+  /** present on generated payloads so DE/AR alignment can be audited */
+  correct?: number[];
 }
 
 export interface Question {

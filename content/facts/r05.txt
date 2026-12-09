@@ -230,3 +230,24 @@ Ein Jugendlicher möchte im Laden Patronen für ein Luftgewehr kaufen. :: يرغ
 Ein Schütze besitzt keine eigene Waffe, will aber Munition für den Stand erwerben. :: لا يملك رامٍ سلاحاً خاصاً لكنه يريد شراء ذخيرة للميدان. :: Wer Munition ohne die zugehörige Waffe erwerben will, benötigt einen Munitionserwerbsschein. :: من يريد شراء ذخيرة دون السلاح المرتبط بها يحتاج إلى شهادة اقتناء ذخيرة.
 @Waffenrecht Erwerb|2|§ 36 Abs. 3 WaffG
 Ein Waffenbesitzer bewahrt seine Pistole in einem einfachen Holzschrank auf. :: يحفظ مالك سلاح مسدسه في خزانة خشبية بسيطة. :: Schusswaffen sind grundsätzlich in einem Sicherheitsbehältnis nach DIN/EN 1143-1 mit mindestens Widerstandsgrad 0 aufzubewahren. :: يجب مبدئياً حفظ الأسلحة النارية في خزانة أمان وفق المعيار الأوروبي بدرجة مقاومة صفر على الأقل.
+
+@Waffenrecht Führen und Aufbewahren|2|§ 42 Abs. 1 WaffG
+Ein Besucher will mit einer Schreckschusswaffe zu einem Stadtfest gehen. :: يريد زائر حمل سلاح صوتي في مهرجان مديني. :: Bei öffentlichen Veranstaltungen ist das Führen von Schusswaffen grundsätzlich verboten. :: حمل الأسلحة النارية في الفعاليات العامة ممنوع مبدئياً.
+@Waffenrecht Führen und Aufbewahren|3|§ 42 Abs. 2 WaffG
+Die Polizei erhält Hinweise, dass ein Mann bei einem Streit eine Waffe ziehen will. :: تتلقى الشرطة معلومات بأن رجلاً ينوي سحب سلاح في نزاع. :: Die Behörde kann das Führen von Waffen verbieten, wenn Tatsachen einen missbräuchlichen Gebrauch befürchten lassen. :: يمكن للجهة منع حمل الأسلحة إذا كانت الوقائع تثير خشية استخدامها بشكل مسيء.
+@Waffenrecht Führen und Aufbewahren|2|§ 42a Abs. 2 WaffG
+Ein Handwerker trägt ein Einhandmesser bei sich, weil er es für die Arbeit braucht. :: يحمل حرفي سكيناً بيد واحدة لأنه يحتاجها للعمل. :: Ein berechtigtes Interesse kann sich aus der Berufsausübung, dem Sport, der Brauchtumspflege oder dem Transport ergeben. :: يمكن أن تنشأ المصلحة المشروعة من ممارسة المهنة أو الرياضة أو التقاليد أو النقل.
+@Waffenrecht Führen und Aufbewahren|2|§ 42a Abs. 3 WaffG
+Ein Jäger transportiert sein Jagdmesser im verschlossenen Futteral zum Revier. :: ينقل صياد سكين صيده في غلاف مغلق إلى منطقة الصيد. :: Das Verbot des Führens greift nicht, wenn die Waffe nicht zugriffsbereit in einem verschlossenen Behältnis transportiert wird. :: لا يسري حظر الحمل إذا كان السلاح يُنقل في حاوية مغلقة وغير جاهزة للاستخدام الفوري.
+@Waffenrecht Führen und Aufbewahren|1|§ 42a Abs. 1 WaffG
+Ein Jugendlicher führt im Park eine täuschend echt aussehende Spielzeugpistole. :: يحمل قاصر في الحديقة مسدساً لعبة يبدو حقيقياً. :: Das Führen von Anscheinswaffen ist verboten, soweit kein berechtigtes Interesse vorliegt. :: حمل الأسلحة المشابهة للأسلحة الحقيقية ممنوع ما لم توجد مصلحة مشروعة.
+@Waffenrecht Führen und Aufbewahren|3|§ 36a WaffG
+Ein Waffenbesitzer will seinen Waffenraum zusätzlich per Video überwachen. :: يريد مالك سلاح مراقبة غرفة أسلحته إضافياً بالفيديو. :: Zur Sicherung von Waffen und Munition können elektronische Einrichtungen wie Alarmanlagen oder Videotechnik eingesetzt werden. :: يمكن استخدام تجهيزات إلكترونية كأنظمة الإنذار أو تقنية الفيديو لتأمين الأسلحة والذخيرة.
+@Waffenrecht Führen und Aufbewahren|2|§ 36 Abs. 3 WaffG
+Ein Waffenbesitzer erhält den Besuch der Waffenbehörde zur Kontrolle seines Schrankes. :: يتلقى مالك سلاح زيارة من جهة الأسلحة لفحص خزانته. :: Die Behörde überprüft die ordnungsgemäße Aufbewahrung vor Ort, in der Regel alle drei Jahre. :: تفحص الجهة التخزين السليم في الموقع وعادة كل ثلاث سنوات.
+@Waffenrecht Führen und Aufbewahren|2|WaffG
+Ein Neunzehnjähriger möchte eine großkalibrige Pistole erwerben. :: يريد شاب في التاسعة عشرة اقتناء مسدس عيار كبير. :: Für den Erwerb von Schusswaffen gilt grundsätzlich ein Mindestalter von achtzehn Jahren, für Großkaliber regelmäßig fünfundzwanzig Jahre. :: لاقتناء الأسلحة النارية يُشترط مبدئياً سن ثمانية عشر عاماً وللعيارات الكبيرة عادة خمسة وعشرون عاماً.
+@Waffenrecht Führen und Aufbewahren|2|WaffG
+Ein Händler verkauft ohne behördliche Erlaubnis Schusswaffen an Privatpersonen. :: يبيع تاجر أسلحة نارية لأشخاص خاصين دون ترخيص رسمي. :: Der gewerbsmäßige Handel mit Schusswaffen und Munition bedarf einer behördlichen Erlaubnis. :: تجارة الأسلحة النارية والذخيرة بشكل مهني تحتاج إلى ترخيص من الجهة المختصة.
+@Waffenrecht Führen und Aufbewahren|3|WaffG
+Ein Bewacher soll bei einem Geldtransport eine Pistole tragen. :: يجب على حارس حمل مسدس في نقل أموال. :: Im Bewachungsdienst darf eine Waffe nur mit Waffenschein und auf Grundlage der Dienstanweisung geführt werden. :: في خدمة الحراسة لا يجوز حمل سلاح إلا برخصة حمل وعلى أساس تعليمات الخدمة.

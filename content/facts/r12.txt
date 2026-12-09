@@ -83,3 +83,102 @@ Ein Mitarbeiter möchte im Dienst rauchen. :: يريد موظف التدخين �
 Ein Mitarbeiter trinkt Alkohol im Dienst. :: يشرب موظف كحولاً في الخدمة. :: Alkohol im Dienst beeinträchtigt die Sicherheit und ist unzulässig. :: الكحول في الخدمة يضر بالأمن وهو غير جائز.
 @Arbeitsrechtliche Grundlagen|3|BGB
 Ein Mitarbeiter verlässt seinen Arbeitsplatz ohne Erlaubnis. :: يترك موظف مكان عمله دون إذن. :: Unerlaubtes Fernbleiben kann arbeitsrechtliche Konsequenzen haben. :: الغياب غير المصرح يمكن أن تكون له نتائج عمالية.
+
+@Berufsrolle|1|§ 34a GewO
+Ein neuer Mitarbeiter versteht den Unterschied zwischen Polizei und Sicherheitsdienst nicht. :: موظف جديد لا يفهم الفرق بين الشرطة وخدمة الأمن. :: Sicherheitsmitarbeiter handeln als private Personen mit begrenzten Rechten und ohne hoheitliche Polizeibefugnisse. :: يعمل موظفو الأمن كأشخاص عاديين بصلاحيات محدودة وبدون سلطات شرطية رسمية.
+@Verschwiegenheit|1|§ 34a GewO
+Ein Wachmann erzählt Freunden Details über einen Kundenauftrag. :: يحكي حارس لأصدقائه تفاصيل عن مهمة عميل. :: Bewachungspersonal muss über betriebliche und persönliche Informationen Verschwiegenheit wahren. :: يجب على موظفي الحراسة الحفاظ على سرية المعلومات المهنية والشخصية.
+@Dienstanweisung|1|§ 34a GewO
+Im Objekt gibt es klare Regeln für Rundgänge und Meldungen. :: توجد في الموقع قواعد واضحة للجولات والبلاغات. :: Dienstanweisungen sind verbindlich und geben das Vorgehen im Einsatz vor. :: تعليمات الخدمة ملزمة وتحدد طريقة العمل أثناء المهمة.
+@Übergabe|2|§ 34a GewO
+Die Frühschicht übernimmt von der Nachtschicht. :: تستلم مناوبة الصباح من مناوبة الليل. :: Eine ordentliche Übergabe nennt besondere Vorkommnisse, offene Mängel und offene Maßnahmen. :: التسليم المنظم يذكر الوقائع الخاصة والعيوب المفتوحة والإجراءات غير المنتهية.
+@Wachbuch|2|BewachV
+Während der Nacht gab es mehrere technische Alarme. :: حدثت عدة إنذارات تقنية أثناء الليل. :: Alle relevanten Ereignisse werden zeitnah, sachlich und vollständig im Wachbuch dokumentiert. :: تُوثق جميع الأحداث المهمة في سجل الحراسة فوراً وبشكل موضوعي وكامل.
+@Auftreten|1|§ 34a GewO
+Ein Sicherheitsmitarbeiter erscheint ungepflegt und unfreundlich zum Dienst. :: يصل موظف أمن إلى العمل بمظهر غير مهندم وبأسلوب غير ودود. :: Professionelles Auftreten verlangt gepflegte Erscheinung, Höflichkeit und sachliches Verhalten. :: يتطلب الظهور المهني مظهراً مهندماً ولطفاً وسلوكاً موضوعياً.
+@Konflikt mit Kunden|2|§ 34a GewO
+Ein Kunde beschwert sich laut über eine Einlasskontrolle. :: يشتكي عميل بصوت مرتفع من تفتيش الدخول. :: Beschwerden werden ruhig aufgenommen und nach den betrieblichen Regeln bearbeitet. :: تُستقبل الشكاوى بهدوء وتُعالَج وفق القواعد التشغيلية.
+@Zusammenarbeit Polizei|2|StPO
+Die Polizei übernimmt einen Tatverdächtigen am Objekt. :: تتسلم الشرطة مشتبهاً به في الموقع. :: Sicherheitskräfte unterstützen durch Beobachtungen und Übergabe von Informationen, ohne polizeiliche Aufgaben zu ersetzen. :: يدعم موظفو الأمن بالملاحظات وتسليم المعلومات دون استبدال مهام الشرطة.
+@Zeugenaussage|2|StPO
+Ein Wachmann hat einen Vorfall beobachtet und wird als Zeuge befragt. :: شاهد حارس واقعة وسيُستجوب كشاهد. :: Zeugen sind verpflichtet, wahrheitsgemäß auszusagen und dürfen nichts hinzuerfinden. :: الشهود ملزمون بالإدلاء بإفادة صادقة ولا يجوز لهم اختلاق شيء.
+@Neutralität|2|§ 34a GewO
+Ein Mitarbeiter möchte einen Freund ohne Kontrolle einlassen. :: يريد موظف إدخال صديق دون تفتيش. :: Sicherheitsdienstleistungen sind neutral und ohne unzulässige Bevorzugung auszuführen. :: تُنفذ خدمات الأمن بحياد ودون تفضيل غير مسموح به.
+@Pflichtenübertragung|2|BGB
+Eine Firma überträgt zusätzliche Aufgaben per Dienstplan. :: شركة تسند مهام إضافية عبر جدول الخدمة. :: Übertragene Aufgaben dürfen nur übernommen werden, wenn sie erlaubt, zumutbar und eingewiesen sind. :: لا تُتولى المهام المسندة إلا إذا كانت مسموحة ومعقولة وقد تم التدريب عليها.
+@Pünktlichkeit|1|Arbeitsvertrag
+Ein Wachmann kommt regelmäßig zu spät zur Schicht. :: يصل حارس متأخرًا بانتظام إلى المناوبة. :: Pünktlichkeit ist eine arbeitsvertragliche Pflicht, weil sonst Sicherheitslücken entstehen. :: الالتزام بالوقت واجب تعاقدي لأن التأخر يسبب ثغرات أمنية.
+@Alkohol im Dienst|2|ArbSchG
+Ein Kollege riecht vor Schichtbeginn stark nach Alkohol. :: تفوح من زميل رائحة كحول قوية قبل بدء المناوبة. :: Alkohol im Dienst gefährdet Sicherheit und kann arbeitsrechtliche Maßnahmen auslösen. :: الكحول أثناء العمل يهدد السلامة وقد يسبب إجراءات عمل.
+@Nebentätigkeit|2|Arbeitsvertrag
+Ein Wachmann will nachts zusätzlich für einen Wettbewerber arbeiten. :: يريد حارس العمل ليلاً أيضاً لدى منافس. :: Nebentätigkeiten müssen dem Arbeitgeber angezeigt werden, wenn sie betriebliche Interessen berühren. :: يجب إبلاغ صاحب العمل بالعمل الإضافي إذا كان يمس مصالح الشركة.
+@Arbeitszeit|2|ArbZG
+Eine Schicht soll ohne Pause zwölf Stunden dauern. :: من المقرر أن تستمر مناوبة اثنتي عشرة ساعة دون استراحة. :: Die gesetzliche Arbeitszeit und Pausen sind einzuhalten, um Übermüdung und Fehler zu vermeiden. :: يجب الالتزام بوقت العمل والاستراحات القانوني لتجنب الإرهاق والأخطاء.
+@Fortbildung|2|§ 34a GewO
+Neue gesetzliche Regeln gelten für die Bewachung. :: تسري قواعد قانونية جديدة على الحراسة. :: Sicherheitsmitarbeiter müssen sich regelmäßig fortbilden, um rechtskonform zu handeln. :: يجب على موظفي الأمن التدريب بانتظام للعمل وفق القانون.
+@Beschwerdeannahme|2|§ 34a GewO
+Ein Besucher möchte sich über einen Kollegen beschweren. :: يريد زائر تقديم شكوى على زميل. :: Beschwerden werden ernst genommen, dokumentiert und an die zuständige Stelle weitergeleitet. :: تُؤخذ الشكاوى بجدية وتُوثق وتُحال إلى الجهة المختصة.
+@Datensparsamkeit|2|DSGVO
+Ein Wachmann notiert private Daten eines Besuchers ohne Grund. :: يسجل حارس بيانات خاصة لزائر دون سبب. :: Es dürfen nur notwendige Daten für den konkreten Zweck erhoben und gespeichert werden. :: يجوز جمع وحفظ البيانات الضرورية فقط للغرض المحدد.
+@Schlüsselübergabe|2|Dienstanweisung
+Am Ende der Schicht werden Schlüssel weitergegeben. :: تُسلَّم المفاتيح في نهاية المناوبة. :: Schlüsselübergaben werden mit Namen, Uhrzeit und Anzahl dokumentiert. :: يُوثق تسليم المفاتيح بالأسماء والوقت والعدد.
+@Funkdisziplin|1|Dienstanweisung
+Mehrere Mitarbeiter sprechen gleichzeitig über Funk. :: يتحدث عدة موظفين عبر اللاسلكي في الوقت نفسه. :: Funkdisziplin bedeutet kurze, klare und sachliche Meldungen. :: يعني انضباط اللاسلكي رسائل قصيرة وواضحة وموضوعية.
+@Konflikt im Team|2|Arbeitsrecht
+Zwei Kollegen streiten offen vor Besuchern. :: يتشاجر زميلان علناً أمام الزوار. :: Konflikte im Team werden sachlich geklärt, damit Sicherheit und Außenwirkung nicht leiden. :: تُحل الخلافات داخل الفريق بشكل موضوعي حتى لا تتأثر السلامة والانطباع العام.
+@Eigentum des Auftraggebers|1|BGB
+Ein Mitarbeiter nutzt Firmengeräte privat. :: يستخدم موظف معدات الشركة لأغراض خاصة. :: Arbeitsmittel des Auftraggebers dürfen nur für dienstliche Zwecke verwendet werden. :: يجوز استخدام معدات العميل لأغراض العمل فقط.
+@Fehlerkultur|2|§ 34a GewO
+Ein Wachmann bemerkt einen eigenen Meldefehler. :: يلاحظ حارس خطأ إبلاغ منه. :: Fehler müssen sofort gemeldet und korrigiert werden, damit Folgen begrenzt bleiben. :: يجب الإبلاغ عن الأخطاء وتصحيحها فوراً للحد من العواقب.
+@Meldepflicht|2|§ 34a GewO
+Während des Rundgangs entdeckt ein Wachmann eine offene Tür. :: يكتشف حارس باباً مفتوحاً أثناء الجولة. :: Sicherheitsrelevante Abweichungen sind unverzüglich zu melden und zu dokumentieren. :: يجب الإبلاغ عن الانحرافات المهمة للأمن وتوثيقها فوراً.
+@Besucherfreundlichkeit|1|§ 34a GewO
+Ein Besucher fragt nach dem Weg zum Empfang. :: يسأل زائر عن الطريق إلى الاستقبال. :: Serviceorientierung gehört zum Sicherheitsdienst, solange Sicherheit und Regeln gewahrt bleiben. :: التوجه الخدمي جزء من عمل الأمن طالما بقيت السلامة والقواعد محفوظة.
+@Umgang mit Beschwerden über Kollegen|2|Arbeitsrecht
+Ein Kollege wird beschuldigt, unhöflich gewesen zu sein. :: يُتَّهم زميل بأنه كان غير مهذب. :: Vorwürfe werden sachlich geprüft, beide Seiten gehört und der Vorgang dokumentiert. :: تُفحص الادعاءات بموضوعية ويُستمع للطرفين ويُوثق الأمر.
+@Pflege der Ausrüstung|1|Dienstanweisung
+Funkgerät und Taschenlampe sind vor Schichtbeginn leer. :: جهاز اللاسلكي والمصباح فارغا البطارية قبل بدء المناوبة. :: Ausrüstung ist vor Dienstbeginn zu prüfen, damit die Einsatzbereitschaft gesichert ist. :: يجب فحص المعدات قبل بدء العمل لضمان الجاهزية.
+@Betreten von Räumen|2|§ 34a GewO
+Ein Wachmann will private Büros ohne Anlass durchsuchen. :: يريد حارس تفتيش مكاتب خاصة دون سبب. :: Räume dürfen nur im Rahmen des Auftrags und der Befugnisse betreten werden. :: لا يجوز دخول الغرف إلا في إطار المهمة والصلاحيات.
+@Korruption|2|StGB
+Ein Lieferant bietet Geld für bevorzugten Zugang an. :: يعرض مورد مالاً مقابل دخول تفضيلي. :: Vorteile für pflichtwidrige Handlungen sind abzulehnen und zu melden. :: يجب رفض المزايا مقابل أعمال مخالفة للواجب والإبلاغ عنها.
+@Social Media|2|Arbeitsvertrag
+Ein Mitarbeiter postet Fotos aus einem gesicherten Objekt. :: ينشر موظف صوراً من موقع مؤمَّن. :: Fotos und Informationen aus Einsätzen dürfen nicht ohne Freigabe veröffentlicht werden. :: لا يجوز نشر صور أو معلومات من المهام دون موافقة.
+@Anweisungen bei Gefahr|1|ArbSchG
+Bei Rauchentwicklung gibt der Einsatzleiter klare Anweisungen. :: عند تصاعد الدخان يعطي قائد المهمة تعليمات واضحة. :: Weisungen zum Schutz von Leben und Sicherheit sind sofort zu befolgen. :: يجب اتباع تعليمات حماية الحياة والسلامة فوراً.
+@Dienstkleidung Pflege|1|BewachV
+Die Dienstkleidung ist beschädigt und verschmutzt. :: زي الخدمة متضرر ومتسخ. :: Dienstkleidung muss ordentlich sein, damit die Rolle klar erkennbar bleibt. :: يجب أن يكون زي الخدمة مرتباً ليبقى الدور واضحاً.
+@Verbot von Selbstjustiz|2|StGB
+Ein Wachmann will einen Dieb zur Strafe selbst festhalten und demütigen. :: يريد حارس احتجاز سارق ومعاقبته بنفسه. :: Selbstjustiz ist verboten; zulässig sind nur gesetzliche Maßnahmen wie berechtigte Festhaltung. :: الانتقام الشخصي ممنوع ولا يجوز إلا الإجراءات القانونية مثل الاحتجاز المبرر.
+@Datenträgerfund|2|DSGVO
+Ein USB-Stick mit Kundendaten wird im Foyer gefunden. :: يُعثر على ذاكرة USB تحتوي بيانات عملاء في الردهة. :: Gefundene Datenträger werden gesichert, nicht eingesehen und der verantwortlichen Stelle übergeben. :: تُؤمَّن وسائط البيانات المعثور عليها ولا يُطّلع عليها وتُسلَّم للجهة المسؤولة.
+@Schichttausch|1|Arbeitsvertrag
+Ein Mitarbeiter tauscht kurzfristig eine Schicht mit einem Kollegen. :: يبدل موظف مناوبة مع زميل في وقت قصير. :: Schichttausch muss nach betrieblichen Regeln abgestimmt und dokumentiert werden. :: يجب تنسيق تبديل المناوبات وفق القواعد التشغيلية وتوثيقه.
+@Respektvoller Umgang|1|AGG
+Ein Kollege macht abwertende Bemerkungen über Herkunft eines Besuchers. :: يطلق زميل تعليقات مهينة عن أصل زائر. :: Diskriminierende Äußerungen sind unzulässig und widersprechen professionellem Sicherheitsdienst. :: التصريحات التمييزية غير مسموحة وتتنافى مع عمل الأمن المهني.
+@Einsatzprotokoll|2|Dienstanweisung
+Nach einem Einsatz verlangt der Auftraggeber einen Bericht. :: بعد مهمة يطلب العميل تقريراً. :: Einsatzprotokolle müssen sachlich, vollständig und nachvollziehbar sein. :: يجب أن تكون تقارير المهام موضوعية وكاملة وقابلة للتتبع.
+@Telefonetikette|1|§ 34a GewO
+Ein Wachmann nimmt einen Anruf des Auftraggebers entgegen. :: يتلقى حارس مكالمة من العميل. :: Am Telefon nennt man Dienststelle, Namen und Anliegen sachlich und höflich. :: في الهاتف يُذكر اسم الجهة والاسم والموضوع بشكل موضوعي ومهذب.
+@Betretungsrecht prüfen|2|§ 34a GewO
+Ein Sicherheitsdienst soll eine Wohnung kontrollieren. :: يجب على خدمة أمن تفتيش شقة. :: Private Räume dürfen nur mit gesetzlicher Grundlage oder Einwilligung betreten werden. :: لا يجوز دخول الأماكن الخاصة إلا بقاعدة قانونية أو بموافقة.
+@Sicherheitsmeldung|2|BewachV
+Eine Kamera fällt wiederholt aus. :: تتعطل كاميرا بشكل متكرر. :: Technische Sicherheitsmängel sind sofort zu melden, damit Schutzlücken geschlossen werden. :: يجب الإبلاغ فوراً عن الأعطال الأمنية التقنية لسد الثغرات.
+@Umgang mit Presse|2|Dienstanweisung
+Nach einem Vorfall fragt ein Journalist nach Details. :: بعد حادث يسأل صحفي عن التفاصيل. :: Auskünfte an Medien erfolgen nur durch die autorisierte Stelle des Auftraggebers. :: تُقدَّم المعلومات لوسائل الإعلام فقط من الجهة المخولة لدى العميل.
+@Lernbereitschaft|1|§ 34a GewO
+Ein Mitarbeiter lehnt jede Einweisung ab. :: يرفض موظف أي تدريب. :: Lernbereitschaft und Regelkenntnis sind Grundlagen für zuverlässige Sicherheitsarbeit. :: الاستعداد للتعلم ومعرفة القواعد أساسان لعمل أمني موثوق.
+@Kundenauftrag Grenzen|2|BGB
+Der Auftraggeber verlangt, dass der Wachmann Taschen ohne Anlass durchsucht. :: يطلب العميل من الحارس تفتيش الحقائب دون سبب. :: Der Auftrag bindet nur zu erlaubten Handlungen; rechtswidrige Weisungen dürfen nicht ausgeführt werden. :: يلزم العقد بالأعمال المسموحة فقط ولا يجوز تنفيذ التعليمات غير القانونية.
+@Teamübergabe bei Gefahr|2|Dienstanweisung
+Bei Schichtwechsel besteht eine akute Bedrohungslage. :: أثناء تبديل المناوبة يوجد وضع تهديد حاد. :: Bei Gefahr werden Lage, Maßnahmen und Zuständigkeiten klar an das nächste Team übergeben. :: عند الخطر تُسلَّم الحالة والإجراءات والمسؤوليات بوضوح للفريق التالي.
+@Beschlagnahmtes Eigentum|2|§ 34a GewO
+Ein verbotener Gegenstand wurde abgegeben. :: تم تسليم غرض محظور. :: Abgenommene Gegenstände werden dokumentiert, sicher verwahrt und ordnungsgemäß übergeben. :: تُوثق الأشياء المستلمة وتُحفظ بأمان وتُسلَّم بشكل نظامي.
+@Arbeitsmittel Rückgabe|1|Arbeitsvertrag
+Ein Mitarbeiter verlässt das Unternehmen. :: موظف يغادر الشركة. :: Dienstkleidung, Schlüssel und Ausrüstung sind vollständig zurückzugeben. :: يجب إعادة زي الخدمة والمفاتيح والمعدات بالكامل.
+@Stresskommunikation|2|§ 34a GewO
+In einer Notlage sprechen mehrere Personen gleichzeitig. :: في حالة طارئة يتحدث عدة أشخاص في وقت واحد. :: Klare, kurze Sätze und eindeutige Prioritäten verhindern Missverständnisse in Stresslagen. :: الجمل الواضحة القصيرة والأولويات المحددة تمنع سوء الفهم في حالات الضغط.
+@Verantwortungsbewusstsein|1|§ 34a GewO
+Ein Wachmann ignoriert einen Alarm, weil es ruhig aussieht. :: يتجاهل حارس إنذاراً لأن المكان يبدو هادئاً. :: Sicherheitskräfte müssen auch bei Routine aufmerksam bleiben und jeden Alarm prüfen. :: يجب على موظفي الأمن البقاء يقظين حتى في الروتين وفحص كل إنذار.
+@Rechtmäßiges Handeln|2|Grundgesetz
+Ein Besucher beschwert sich über eine Kontrolle. :: يشتكي زائر من عملية تفتيش. :: Jede Maßnahme des Sicherheitsdienstes muss gesetzlich erlaubt und verhältnismäßig sein. :: يجب أن يكون كل إجراء لخدمة الأمن مسموحاً قانونياً ومتناسباً.
