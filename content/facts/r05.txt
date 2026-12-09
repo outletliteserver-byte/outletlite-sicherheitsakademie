@@ -1,0 +1,232 @@
+# r05 - Strafverfahrensrecht und Umgang mit Waffen
+@Verfahrensgrundsätze|1|Art. 6 EMRK
+Ein Beschuldigter wird vor seiner Verurteilung als schuldig bezeichnet. :: يُوصف متهم بأنه مذنب قبل إدانته. :: Für den Beschuldigten gilt bis zur rechtskräftigen Verurteilung die Unschuldsvermutung. :: يسري على المتهم افتراض البراءة حتى الإدانة النهائية.
+@Verfahrensgrundsätze|1|§ 136 StPO
+Ein Beschuldigter wird erstmals vernommen. :: يُستجوب متهم لأول مرة. :: Der Beschuldigte ist zu Beginn der Vernehmung über sein Schweigerecht zu belehren. :: يجب إرشاد المتهم في بداية الاستجواب بحقه في الصمت.
+@Verfahrensgrundsätze|2|§ 136 Abs. 1 StPO
+Ein Beschuldigter möchte zur Sache aussagen. :: يريد متهم الإدلاء بأقواله. :: Der Beschuldigte hat das Recht, sich zu äußern oder nicht zur Sache auszusagen. :: للمتهم الحق في التعبير أو عدم الإدلاء بأقواله في الموضوع.
+@Verfahrensgrundsätze|2|§ 136a StPO
+Ein Vernehmer droht mit Gewalt. :: يستخدم المستجوب التهديد بالعنف. :: Verbotene Vernehmungsmethoden sind Misshandlung, Ermüdung, Täuschung und Drohung. :: أساليب الاستجواب الممنوعة هي سوء المعاملة والإرهاق والتضليل والتهديد.
+@Verfahrensgrundsätze|3|§ 136a StPO
+Eine Aussage wurde unter Zwang erlangt. :: أُخذت أقوال تحت الإكراه. :: Aussagen, die durch verbotene Methoden erlangt wurden, dürfen nicht verwertet werden. :: لا يجوز استخدام الأقوال التي أُخذت بأساليب ممنوعة.
+@Verfahrensgrundsätze|2|§ 137 StPO
+Ein Beschuldigter wünscht einen Verteidiger. :: يطلب متهم محامياً للدفاع. :: Der Beschuldigte hat das Recht auf Beistand eines Verteidigers. :: للمتهم الحق في مساعدة محامٍ للدفاع.
+@Verfahrensgrundsätze|2|§ 147 StPO
+Der Verteidiger verlangt Einsicht in die Akten. :: يطلب المحامي الاطلاع على الملف. :: Der Verteidiger hat grundsätzlich ein Recht auf Akteneinsicht. :: للمحامي مبدئياً حق الاطلاع على الملف.
+@Verfahrensgrundsätze|1|§ 152 StPO
+Ein Zeuge beobachtet eine Straftat. :: يشاهد شاهد جريمة. :: Zeugen sind zur Aussage verpflichtet, soweit keine Ausnahme besteht. :: الشهود ملزمون بالإدلاء بأقوالهم ما لم يوجد استثناء.
+@Verfahrensgrundsätze|2|§ 52 StPO
+Ein Zeuge ist mit dem Beschuldigten verwandt. :: شاهد قريب للمتهم. :: Angehörige des Beschuldigten haben ein Zeugnisverweigerungsrecht. :: لأقارب المتهم حق الامتناع عن الشهادة.
+@Verfahrensgrundsätze|2|§ 55 StPO
+Ein Zeuge müsste sich selbst belasten. :: قد يجرح شاهد نفسه. :: Ein Zeuge kann die Auskunft verweigern, wenn er sich selbst belasten würde. :: يمكن للشاهد رفض الإجابة إذا كان سيجرح نفسه.
+@Verfahrensgrundsätze|1|§ 163b StPO
+Die Polizei will die Identität eines Besuchers feststellen. :: تريد الشرطة تحديد هوية زائر. :: Die Polizei darf die Identität feststellen, wenn dies zur Erforschung einer Straftat erforderlich ist. :: يجوز للشرطة تحديد الهوية إذا لزم ذلك لكشف جريمة.
+@Verfahrensgrundsätze|2|§ 163b StPO
+Ein Sicherheitsmitarbeiter will die Identität erzwingen. :: يريد موظف أمن فرض تحديد الهوية. :: Private Sicherheitskräfte dürfen keine polizeilichen Identitätsfeststellungen erzwingen. :: لا يجوز لحراس الأمن إجبار أحد على تحديد هويته بأسلوب شرطي.
+@Verfahrensgrundsätze|2|§ 112 StPO
+Die Staatsanwaltschaft beantragt Untersuchungshaft. :: تطلب النيابة حبساً احتياطياً. :: Untersuchungshaft setzt dringenden Tatverdacht und einen Haftgrund voraus. :: الحبس الاحتياطي يفترض اشتباهاً جديماً وسبباً للحبس.
+@Verfahrensgrundsätze|2|§ 114 StPO
+Ein Haftbefehl wird erlassen. :: يُصدر أمر حبس. :: Der Haftbefehl muss die Tat, den Haftgrund und die Beweismittel benennen. :: يجب أن يذكر أمر الحبس الفعل وسببه وأدلة الإثبات.
+@Verfahrensgrundsätze|1|§ 127 StPO
+Ein Passant hält einen Dieb bis zum Eintreffen der Polizei fest. :: يحتجز مار جريمة سرقة حتى وصول الشرطة. :: Die vorläufige Festnahme ist zulässig, wenn der Täter auf frischer Tat betroffen oder verfolgt wird. :: الاعتقال المؤقت جائز إذا ضُبط الفاعل في الفعل أو كان مطارداً.
+@Verfahrensgrundsätze|2|§ 127 StPO
+Ein Festgenommener wird stundenlang ohne Polizei festgehalten. :: يُحتجز معتقل ساعات دون شرطة. :: Die festgehaltene Person ist unverzüglich der Polizei zu übergeben. :: يجب تسليم الشخص المحتجز للشرطة دون تأخير.
+@Verfahrensgrundsätze|3|§ 127 StPO
+Ein Sicherheitsmitarbeiter schlägt einen bereits überwältigten Täter. :: يضرب موظف أمن فاعلاً مكبلاً بالفعل. :: Nach der Überwältigung ist Gewalt nicht mehr erforderlich und kann selbst strafbar sein. :: بعد السيطرة على الفاعل لم تعد القوة لازمة ويمكن أن تكون جريمة بذاتها.
+@Verfahrensgrundsätze|2|§ 105 StPO
+Die Polizei will eine Wohnung durchsuchen. :: تريد الشرطة تفتيش مسكن. :: Eine Durchsuchung erfolgt grundsätzlich auf richterlicher Grundlage, bei Gefahr im Verzug auch durch die Staatsanwaltschaft und ihre Hilfsbeamten. :: التفتيش يجري مبدئياً بأساس قضائي وعند خطر التأخير أيضاً من النيابة ومساعديها.
+@Verfahrensgrundsätze|2|§ 102 StPO
+Ein Beschuldigter wird in seiner Wohnung gesucht. :: يُبحث عن متهم في مسكنه. :: Die Durchsuchung beim Beschuldigten dient dem Auffinden von Beweismitteln. :: تفتيش المتهم يهدف للعثور على أدلة.
+@Verfahrensgrundsätze|2|§ 94 StPO
+Ein Beweisgegenstand soll gesichert werden. :: يجب تأمين دليل. :: Gegenstände, die als Beweismittel dienen können, sind zu beschlagnahmen. :: يجب حجز الأشياء التي يمكن أن تخدم كأدلة.
+@Verfahrensgrundsätze|3|§ 108 StPO
+Eine Durchsuchung wird ohne Zeugen durchgeführt. :: يُجرى تفتيش دون شهود. :: Bei einer Durchsuchung ist nach Möglichkeit ein Zeuge hinzuzuziehen. :: يجب إشراك شاهد عند التفتيش إن أمكن.
+@Verfahrensgrundsätze|2|§ 170 StPO
+Die Ermittlungen ergeben keinen hinreichenden Tatverdacht. :: لا تنتج التحقيقات اشتباهاً كافياً. :: Die Staatsanwaltschaft stellt das Verfahren ein, wenn kein hinreichender Tatverdacht besteht. :: تُنهي النيابة الإجراءات إذا لم يوجد اشتباه كافٍ.
+@Verfahrensgrundsätze|2|§ 407 StPO
+Ein einfacher Sachverhalt ist aufgeklärt. :: كُشف ملابسات قضية بسيطة. :: Bei einfachen Sachverhalten kann die Staatsanwaltschaft einen Strafbefehl beantragen. :: في القضايا البسيطة يمكن للنيابة طلب أمر جزائي.
+@Verfahrensgrundsätze|3|§ 153a StPO
+Das Verfahren soll gegen eine Auflage eingestellt werden. :: يجب إنهاء الإجراءات مقابل شرط. :: Die Einstellung gegen Auflage setzt Zustimmung des Gerichts und des Beschuldigten voraus. :: الإنهاء مقابل شرط يفترض موافقة المحكمة والمتهم.
+@Verfahrensgrundsätze|2|§ 200 StPO
+Die Staatsanwaltschaft erhebt Anklage. :: ترفع النيابة لائحة اتهام. :: Die Anklageschrift muss die Tat, die Beweismittel und das wesentliche Ergebnis der Ermittlungen enthalten. :: يجب أن تتضمن لائحة الاتهام الفعل والأدلة ونتيجة التحقيق الجوهرية.
+@Verfahrensgrundsätze|3|§ 203 StPO
+Das Gericht prüft die Anklage. :: تفحص المحكمة لائحة الاتهام. :: Das Gericht eröffnet das Hauptverfahren nur bei hinreichendem Tatverdacht. :: تفتح المحكمة المحاكمة الرئيسية فقط عند اشتباه كافٍ.
+@Verfahrensgrundsätze|1|§ 261 StPO
+Das Gericht würdigt die Beweise. :: تقدّر المحكمة الأدلة. :: Das Gericht entscheidet nach seiner freien, aus dem Inbegriff der Verhandlung geschöpften Überzeugung. :: تقرر المحكمة وفق اقتناعها الحر المستمد من مجموع الجلسة.
+@Verfahrensgrundsätze|2|§ 244 StPO
+Ein Beweisantrag wird gestellt. :: يُقدم طلب إثبات. :: Das Gericht muss über Beweisanträge entscheiden und grundsätzlich die Beweise erheben. :: يجب على المحكمة الفصل في طلبات الإثبات وجمع الأدلة مبدئياً.
+@Verfahrensgrundsätze|2|§ 302 StPO
+Ein Angeklagter will ein Rechtsmittel zurücknehmen. :: يريد متهم سحب طعن. :: Rechtsmittel können grundsätzlich zurückgenommen werden, bevor die Entscheidung ergangen ist. :: يمكن سحب الطعون مبدئياً قبل صدور القرار.
+@Waffenrechtliche Grundlagen|1|§ 1 WaffG
+Ein Bürger fragt, was das Waffengesetz regelt. :: يسأل مواطن عما ينظمه قانون الأسلحة. :: Das Waffengesetz regelt den Umgang mit Waffen und Munition. :: ينظم قانون الأسلحة التعامل مع الأسلحة والذخيرة.
+@Waffenrechtliche Grundlagen|1|§ 2 WaffG
+Ein Bürger will eine Schusswaffe erwerben. :: يريد مواطن اقتناء سلاح ناري. :: Der Umgang mit Waffen und Munition bedarf grundsätzlich der Erlaubnis. :: التعامل مع الأسلحة والذخيرة يحتاج مبدئياً إلى ترخيص.
+@Waffenrechtliche Grundlagen|2|§ 4 WaffG
+Ein Antragsteller fragt nach dem Bedürfnis. :: يسأل مقدم الطلب عن الحاجة. :: Ein Bedürfnis liegt vor, wenn ein anerkannter Zweck die Waffe erfordert und der Antragsteller weniger gefährliche Mittel nicht nutzen kann. :: الحاجة موجودة إذا اقتضى غرض معترف به السلاح ولم يكن بمقدور مقدم الطلب استخدام وسائل أقل خطراً.
+@Waffenrechtliche Grundlagen|1|§ 4 WaffG
+Ein Antragsteller hat eine Vorstrafe. :: لدى مقدم الطلب حكم سابق. :: Die Waffenbehörde prüft Zuverlässigkeit und persönliche Eignung. :: تفحص جهة الأسلحة الموثوقية والأهلية الشخصية.
+@Waffenrechtliche Grundlagen|2|§ 5 WaffG
+Ein Antragsteller ist wegen einer Straftat verurteilt. :: أُدين مقدم طلب بجريمة. :: Die waffenrechtliche Zuverlässigkeit kann bei bestimmten Verurteilungen fehlen. :: الموثوقية في قانون الأسلحة يمكن أن تنعدم عند إدانات معينة.
+@Waffenrechtliche Grundlagen|2|§ 6 WaffG
+Bei einem Antragsteller bestehen gesundheitliche Bedenken. :: توجد مخاوف صحية بشأن مقدم الطلب. :: Die persönliche Eignung fehlt bei bestimmten körperlichen oder geistigen Beeinträchtigungen. :: الأهلية الشخصية تنعدم عند إعاقات جسدية أو ذهنية معينة.
+@Waffenrechtliche Grundlagen|1|§ 7 WaffG
+Ein Antragsteller hat keine Waffenkunde. :: لا يملك مقدم الطلب معرفة بالأسلحة. :: Die erforderliche Sachkunde ist durch eine Prüfung nachzuweisen. :: يجب إثبات المعرفة الفنية المطلوبة عبر اختبار.
+@Waffenrechtliche Grundlagen|1|§ 10 WaffG
+Ein Sportschütze will eine Waffe erwerben. :: يريد رامٍ رياضي اقتناء سلاح. :: Die Waffenbesitzkarte berechtigt zum Erwerb und Besitz von Schusswaffen. :: بطاقة حيازة السلاح تخول اقتناء الأسلحة النارية وحيازتها.
+@Waffenrechtliche Grundlagen|1|§ 10 WaffG
+Ein Bürger will eine Schusswaffe außerhalb der eigenen Wohnung tragen. :: يريد مواطن حمل سلاح ناري خارج مسكنه. :: Das Führen einer Schusswaffe erfordert einen Waffenschein. :: حمل سلاح ناري يتطلب رخصة حمل.
+@Waffenrechtliche Grundlagen|2|§ 10 Abs. 4 WaffG
+Ein Sicherheitsmitarbeiter soll bewaffnet Dienst machen. :: يجب على موظف أمن أداء خدمته مسلحاً. :: Der Waffenschein wird für das Führen einer Schusswaffe erteilt, wenn ein Bedürfnis nachgewiesen ist. :: تُمنح رخصة الحمل لحمل سلاح ناري إذا ثبتت الحاجة.
+@Waffenrechtliche Grundlagen|2|§ 10 Abs. 4 WaffG
+Ein Bürger beantragt einen kleinen Waffenschein. :: يطلب مواطن الرخصة الصغيرة. :: Der kleine Waffenschein berechtigt zum Führen von Schreckschuss-, Reizstoff- und Signalwaffen. :: الرخصة الصغيرة تخول حمل أسلحة الصوت والمواد المهيجة والإشارة.
+@Waffenrechtliche Grundlagen|3|§ 2 WaffG
+Ein Inhaber eines kleinen Waffenscheins will eine Pistole führen. :: يريد حامل الرخصة الصغيرة حمل مسدس. :: Der kleine Waffenschein berechtigt nicht zum Führen scharfer Schusswaffen. :: الرخصة الصغيرة لا تخول حمل أسلحة نارية حقيقية.
+@Waffenrechtliche Grundlagen|2|§ 12 WaffG
+Ein Büchsenmacher transportiert eine Waffe. :: ينقل صانع أسلحة سلاحاً. :: Für bestimmte Tätigkeiten bestehen Ausnahmen von der Erlaubnispflicht. :: توجد استثناءات من واجب الترخيص لأنشطة معينة.
+@Waffenrechtliche Grundlagen|2|§ 36 WaffG
+Ein Waffenbesitzer lagert seine Pistole im Nachttisch. :: يخزن مالك سلاح مسدسه في طاولة السرير. :: Waffen und Munition müssen so aufbewahrt werden, dass Unbefugte keinen Zugriff haben. :: يجب تخزين الأسلحة والذخيرة بحيث لا يصل إليها غير المخولين.
+@Waffenrechtliche Grundlagen|1|§ 36 WaffG
+Ein Kind hat Zugang zum Waffenschrank. :: لطفل وصول إلى خزانة الأسلحة. :: Die Aufbewahrung muss den Anforderungen an die Sicherheit entsprechen und unbefugten Zugriff verhindern. :: يجب أن يلبي التخزين متطلبات الأمان ويمنع الوصول غير المخول.
+@Waffenrechtliche Grundlagen|2|§ 37 WaffG
+Eine Waffe wird gestohlen. :: يُسرق سلاح. :: Der Verlust einer Waffe muss der Behörde unverzüglich angezeigt werden. :: يجب إبلاغ الجهة فوراً بفقد السلاح.
+@Waffenrechtliche Grundlagen|2|§ 42 WaffG
+Ein Waffenbesitzer führt seine Waffe im Zug. :: يحمل صاحب سلاح سلاحه في القطار. :: Waffen dürfen nicht in öffentlichen Verkehrsmitteln geführt werden, soweit keine Ausnahme gilt. :: لا يجوز حمل الأسلحة في وسائل النقل العام ما لم يوجد استثناء.
+@Waffenrechtliche Grundlagen|2|§ 42a WaffG
+Ein Bürger will ein feststehendes Messer mit zwanzig Zentimeter Klinge mitführen. :: يريد مواطن حمل سكين ثابت بنصل عشرين سنتيمتراً. :: Das Führen bestimmter Messer mit feststehender Klinge über zwölf Zentimeter ist verboten. :: حمل سكاكين معينة بنصل ثابت يزيد عن اثني عشر سنتيمتراً ممنوع.
+@Waffenrechtliche Grundlagen|2|§ 42a WaffG
+Ein Bürger trägt ein Butterflymesser bei sich. :: يحمل مواطن سكين فراشة. :: Das Führen von Butterflymessern ist nach dem Waffengesetz verboten. :: حمل سكاكين الفراشة ممنوع وفق قانون الأسلحة.
+@Waffenrechtliche Grundlagen|3|§ 42a WaffG
+Ein Wachmann will ein Einhandmesser im Dienst führen. :: يريد حارس حمل سكين بيد واحدة أثناء الخدمة. :: Für das Führen von Einhandmessern ist ein berechtigtes Interesse erforderlich. :: لحمل السكاكين بيد واحدة يلزم وجود مصلحة مشروعة.
+@Waffenrechtliche Grundlagen|2|§ 42b WaffG
+Eine Stadt richtet eine Waffenverbotszone ein. :: تنشئ مدينة منطقة يحظر فيها السلاح. :: In Waffenverbotszonen kann das Führen bestimmter Waffen verboten sein. :: في مناطق حظر السلاح يمكن منع حمل أسلحة معينة.
+@Waffenrechtliche Grundlagen|3|§ 5 WaffG
+Ein Antragsteller hat wiederholt Alkoholprobleme. :: يعاني مقدم الطلب من مشاكل كحول متكررة. :: Die Waffenbehörde kann die Zuverlässigkeit verneinen, wenn Tatsachen die Annahme fehlender Zuverlässigkeit rechtfertigen. :: يمكن لجهة الأسلحة نفي الموثوقية إذا بررت وقائع افتراض انعدامها.
+@Waffenrechtliche Grundlagen|2|§ 39 WaffG
+Ein Jäger erwirbt Munition. :: يقتني صياد ذخيرة. :: Der Erwerb und Besitz von Munition ist erlaubnispflichtig, soweit keine Ausnahme greift. :: اقتناء الذخيرة وحيازتها يحتاجان إلى ترخيص ما لم يوجد استثناء.
+@Waffenrechtliche Grundlagen|3|§ 10 WaffG
+Ein Antragsteller will seine Waffe an einen Freund übertragen. :: يريد مقدم الطلب نقل سلاحه إلى صديق. :: Die Übertragung einer erlaubnispflichtigen Waffe bedarf einer Erwerbsberechtigung des Empfängers. :: نقل سلاح يحتاج إلى ترخيص يتطلب حق اقتناء لدى المتلقي.
+@Waffenrechtliche Grundlagen|2|§ 4 WaffG
+Ein Bewachungsunternehmen beantragt eine Waffenbesitzkarte. :: تطلب شركة حراسة بطاقة حيازة سلاح. :: Das Bedürfnis von Bewachungsunternehmen richtet sich nach den besonderen gesetzlichen Anforderungen. :: حاجة شركات الحراسة تُحدد وفق المتطلبات القانونية الخاصة.
+@Waffenrechtliche Grundlagen|2|§ 2 WaffG
+Ein Sicherheitsmitarbeiter trägt einen Elektroschocker. :: يحمل موظف أمن صاعقاً كهربائياً. :: Der Umgang mit Elektroschockgeräten ist nur mit der erforderlichen Erlaubnis zulässig. :: التعامل مع الصواعق الكهربائية جائز فقط بالترخيص اللازم.
+@Waffenrechtliche Grundlagen|3|§ 34 StGB
+Ein bewaffneter Angreifer wird durch einen Schuss gestoppt. :: يُوقف معتدٍ مسلح برصاصة. :: Der Schusswaffengebrauch kann durch Notwehr gerechtfertigt sein, wenn er erforderlich ist. :: استخدام السلاح الناري يمكن أن يكون مبرراً بالدفاع الشرعي إذا كان ضرورياً.
+@Waffenrechtliche Grundlagen|2|§ 211 StGB
+Eine Waffe wird gegen einen Menschen gerichtet. :: يُوجه سلاح ضد إنسان. :: Schon das Drohen mit einer Schusswaffe kann strafbar sein. :: مجرد التهديد بسلاح ناري يمكن أن يكون معاقباً عليه.
+@Waffenrechtliche Grundlagen|3|§ 10 WaffG
+Ein Erbe möchte die Waffen eines Verstorbenen behalten. :: يريد وارث الاحتفاظ بأسلحة متوفٍ. :: Erben benötigen eine Erlaubnis zum Erwerb und Besitz der Waffen. :: يحتاج الورثة إلى ترخيص لاقتناء الأسلحة وحيازتها.
+@Waffenrechtliche Grundlagen|2|§ 13 WaffG
+Ein Bewachungsunternehmen will Waffen an Mitarbeiter ausgeben. :: تريد شركة حراسة تسليم أسلحة لموظفيها. :: Die Überlassung erlaubnispflichtiger Waffen an Mitarbeiter setzt deren eigene Erwerbsberechtigung voraus. :: تسليم أسلحة تحتاج ترخيصاً للموظفين يفترض وجود حق اقتناء خاص بهم.
+@Waffenrechtliche Grundlagen|3|§ 1 WaffG
+Ein Taschenmesser wird als Werkzeug mitgeführt. :: يُحمل سكين جيب كأداة. :: Entscheidend ist, ob der Gegenstand nach seiner Beschaffenheit geeignet ist, die Angriffs- oder Abwehrfähigkeit zu erhöhen. :: العبرة بما إذا كان الشيء بحسب تكوينه صالحاً لزيادة القدرة على الهجوم أو الدفاع.
+@Vernehmung und Verteidigung|2|§ 136 Abs. 1 StPO
+Ein Beschuldigter wird erstmals zu einem Vorwurf befragt, ohne dass ihm der Gegenstand des Verfahrens genannt wurde. :: يُستجوب متهم لأول مرة بشأن تهمة دون أن يُذكر له موضوع الإجراء. :: Zu Beginn der Vernehmung ist der Beschuldigte über die ihm zur Last gelegte Tat zu unterrichten. :: في بداية الاستجواب يجب إبلاغ المتهم بالفعل المنسوب إليه.
+@Vernehmung und Verteidigung|2|§ 136 Abs. 2 StPO
+Nach der Belehrung möchte ein Beschuldigter Umstände schildern, die ihn entlasten. :: بعد الإرشاد يرغب متهم في سرد ظروف تخدم تبرئته. :: Dem Beschuldigten ist Gelegenheit zu geben, die zu seiner Entlastung dienenden Tatsachen anzuführen. :: يجب منح المتهم الفرصة لذكر الوقائع التي تخدم تبرئته.
+@Vernehmung und Verteidigung|1|§ 163a StPO
+Ein Polizeibeamter vernimmt einen Beschuldigten, bevor die Ermittlungen abgeschlossen sind. :: يستجوب شرطي متهماً قبل انتهاء التحقيقات. :: Auch bei einer Vernehmung durch die Polizei ist der Beschuldigte nach § 136 StPO zu belehren. :: يجب إرشاد المتهم أيضاً عند الاستجواب من قبل الشرطة وفق المادة 136 من قانون الإجراءات الجنائية.
+@Vernehmung und Verteidigung|3|§ 168c StPO
+Ein Verteidiger möchte an einer richterlichen Vernehmung seines Mandanten teilnehmen. :: يرغب محامٍ في المشاركة في استجواب قضائي لموكله. :: Der Verteidiger hat das Recht, an richterlichen Vernehmungen teilzunehmen und Fragen zu stellen. :: للمحامي الحق في حضور الاستجوابات القضائية وطرح الأسئلة.
+@Vernehmung und Verteidigung|2|§ 168d StPO
+Bei einer Vernehmung des Beschuldigten durch die Polizei erscheint der Verteidiger. :: يحضر المحامي عند استجواب الشرطة للمتهم. :: Die Anwesenheit des Verteidigers bei der Beschuldigtenvernehmung ist zu gestatten. :: يجب السماح بحضور المحامي عند استجواب المتهم.
+@Zeugen und Beweismittel|1|§ 57 StPO
+Ein Zeuge soll erstmals vor Gericht aussagen. :: يجب على شاهد الإدلاء بأقواله أمام المحكمة لأول مرة. :: Zeugen sind vor der Vernehmung zur Wahrheit zu ermahnen und über die Folgen falscher Aussagen zu belehren. :: يجب تذكير الشهود قبل الاستجواب بقول الحق وإرشادهم إلى عواقب الأقوال الكاذبة.
+@Zeugen und Beweismittel|2|§ 68a StPO
+Ein Verteidiger befragt eine Zeugin zu ihren Vorstrafen und zu ihrem Familienleben. :: يسأل محامٍ شاهدة عن سوابقها وحياتها الأسرية. :: Fragen nach Vorstrafen und persönlichen Verhältnissen sind nur zulässig, wenn sie für die Bewertung der Aussage erforderlich sind. :: الأسئلة عن السوابق والظروف الشخصية جائزة فقط إذا كانت لازمة لتقييم الأقوال.
+@Zeugen und Beweismittel|2|§ 53 StPO
+Ein niedergelassener Arzt wird zu Angaben über einen Patienten aufgefordert. :: يُطلب من طبيب ممارس الإدلاء بمعلومات عن أحد مرضاه. :: Berufsgeheimnisträger wie Ärzte dürfen die Aussage verweigern, soweit das Berufsgeheimnis reicht. :: يجوز لأصحاب الأسرار المهنية كالأطباء الامتناع عن الشهادة بقدر ما يمتد السر المهني.
+@Zeugen und Beweismittel|2|§ 51 StPO
+Ein Zeuge bleibt der Hauptverhandlung ohne Entschuldigung fern. :: يتغيب شاهد عن الجلسة الرئيسية دون عذر. :: Ein ordnungsgemäß geladener Zeuge, der ohne Grund ausbleibt, kann mit Ordnungsgeld belegt und vorgeführt werden. :: يجوز معاقبة الشاهد المستدعى نظامياً والذي يتغيب دون عذر بغرامة إدارية وإحضاره.
+@Zeugen und Beweismittel|3|§ 70 StPO
+Ein Zeuge verweigert die Aussage, obwohl ihm kein Verweigerungsrecht zusteht. :: يرفض شاهد الإدلاء بأقواله رغم عدم وجود حق امتناع له. :: Gegen einen unbegründet schweigenden Zeugen können Ordnungsgeld, Zwangshaft oder Haft zur Erzwingung der Aussage verhängt werden. :: يجوز توقيع غرامة إدارية أو حبس قهري أو حبس لإجبار الشاهد الممتنع دون سبب على الإدلاء بأقواله.
+@Zeugen und Beweismittel|3|§ 81c StPO
+Ein Zeuge soll gegen seinen Willen körperlich untersucht werden. :: يُفترض خضوع شاهد لفحص جسدي ضد إرادته. :: Bei Zeugen ist eine körperliche Untersuchung nur zulässig, wenn die Feststellung der Tatsache unerlässlich ist. :: لا يجوز الفحص الجسدي للشاهد إلا إذا كان إثبات الواقعة أمراً لا بد منه.
+@Zeugen und Beweismittel|2|§ 81a StPO
+Bei einem Beschuldigten soll eine Blutprobe entnommen werden. :: يُفترض سحب عينة دم من متهم. :: Die Blutentnahme ist durch einen Arzt vorzunehmen und auch gegen den Willen des Beschuldigten zulässig. :: يجب أن يجري الطبيب سحب الدم وأن يكون جائزاً حتى ضد إرادة المتهم.
+@Zeugen und Beweismittel|2|§ 81b StPO
+Die Polizei fotografiert einen Beschuldigten und nimmt seine Fingerabdrücke. :: تصور الشرطة متهماً وتأخذ بصماته. :: Erkennungsdienstliche Maßnahmen sind bei Beschuldigten zulässig, wenn sie zur Identifizierung erforderlich sind. :: إجراءات التعرف الجنائي جائزة بحق المتهم إذا لزمت لتحديد هويته.
+@Zeugen und Beweismittel|2|§ 94 Abs. 2 StPO
+Ein Zeuge besitzt eine Quittung, die den Tathergang belegen kann. :: يمتلك شاهد إيصالاً يمكن أن يثبت مجرى الجريمة. :: Wer einen Gegenstand im Gewahrsam hat, der als Beweismittel dienen kann, muss ihn auf Verlangen herausgeben. :: من يحوز شيئاً يمكن أن يخدم كدليل يجب عليه تسليمه عند الطلب.
+@Zeugen und Beweismittel|3|§ 95 StPO
+Ein Betroffener weigert sich, einen beweiserheblichen Datenträger auszuhändigen. :: يرفض شخص معني تسليم وسيط بيانات ذي دلالة إثباتية. :: Verweigert der Verpflichtete die Herausgabe, kann sie mit Zwangsmitteln durchgesetzt werden. :: إذا رفض الملزم التسليم يمكن تنفيذه بوسائل قسرية.
+
+@Durchsuchung und Beschlagnahme|3|§ 97 StPO
+Ermittler wollen Unterlagen aus dem Büro eines Verteidigers sicherstellen. :: يريد محققون ضبط مستندات من مكتب محامٍ للدفاع. :: Schriftliche Mitteilungen zwischen Beschuldigtem und Verteidiger unterliegen grundsätzlich einem Beschlagnahmeverbot. :: تخضع المراسلات المكتوبة بين المتهم والمحامي مبدئياً لحظر الحجز.
+@Durchsuchung und Beschlagnahme|2|§ 98 Abs. 1 StPO
+Die Polizei findet bei einer Durchsuchung einen Laptop und will ihn sicherstellen. :: تجد الشرطة حاسوباً محمولاً أثناء تفتيش وتريد حجزه. :: Die Beschlagnahme ordnet grundsätzlich der Richter an, bei Gefahr im Verzug dürfen Staatsanwaltschaft und Polizei vorläufig handeln. :: يأمر القاضي مبدئياً بالحجز وعند خطر التأخير يجوز للنيابة والشرطة التصرف مؤقتاً.
+@Durchsuchung und Beschlagnahme|2|§ 103 StPO
+Ein Nachbar des Beschuldigten soll durchsucht werden, weil dort Beweise vermutet werden. :: يُفترض تفتيش منزل جار المتهم لوجود أدلة محتملة. :: Bei anderen Personen ist eine Durchsuchung nur zulässig, wenn Tatsachen die Annahme rechtfertigen, dass die gesuchte Sache dort liegt. :: تفتيش أشخاص آخرين جائز فقط إذا بررت وقائع افتراض وجود الشيء المطلوب لديهم.
+@Durchsuchung und Beschlagnahme|3|§ 104 StPO
+Eine Wohnung soll um drei Uhr nachts durchsucht werden. :: يُفترض تفتيش مسكن في الثالثة صباحاً. :: Zur Nachtzeit zwischen einundzwanzig und sechs Uhr ist eine Durchsuchung nur in gesetzlich benannten Fällen zulässig. :: في وقت الليل بين الحادية والعشرين والسادسة لا يجوز التفتيش إلا في الحالات المحددة قانوناً.
+@Durchsuchung und Beschlagnahme|2|§ 107 StPO
+Ein Bewohner verlangt nach einer Durchsuchung eine Begründung. :: يطلب ساكن بعد التفتيش بياناً بالأسباب. :: Dem Betroffenen ist nach Beendigung der Durchsuchung auf Verlangen eine schriftliche Mitteilung über den Grund zu geben. :: يجب إعطاء الشخص المعني بعد انتهاء التفتيش وعند طلبه إخطاراً كتابياً بسببه.
+@Durchsuchung und Beschlagnahme|3|§ 106 StPO
+Über eine Wohnungsdurchsuchung existiert kein Protokoll. :: لا يوجد محضر عن تفتيش مسكن. :: Über die Durchsuchung ist eine Niederschrift zu fertigen, welche die beteiligten Amtsträger, die Zeugen und das Ergebnis festhält. :: يجب تنظيم محضر عن التفتيش يثبت الموظفين المشاركين والشهود والنتيجة.
+@Untersuchungshaft|2|§ 112 Abs. 2 StPO
+Ein Beschuldigter hat keinen festen Wohnsitz und kündigt eine Ausreise an. :: لا يملك متهم محل إقامة ثابت ويعلن نيته السفر. :: Untersuchungshaft setzt neben dringendem Tatverdacht Flucht, Fluchtgefahr oder Verdunkelungsgefahr voraus. :: يفترض الحبس الاحتياطي إضافة إلى الاشتباه الجدي وجود هرب أو خطر هرب أو خطر إخفاء الأدلة.
+@Untersuchungshaft|2|§ 116 StPO
+Ein Haftbefehl soll gegen Meldeauflagen außer Vollzug gesetzt werden. :: يُفترض تعليق تنفيذ أمر الحبس مقابل شروط إبلاغ. :: Die Aussetzung des Haftbefehls ist möglich, wenn der Zweck der Haft durch weniger einschneidende Maßnahmen erreicht wird. :: تعليق أمر الحبس ممكن إذا تحقق غرض الحبس بإجراءات أقل قسوة.
+@Untersuchungshaft|2|§ 117 StPO
+Ein Inhaftierter bestreitet die Notwendigkeit seiner Haft. :: يحتج محتجز على ضرورة حبسه. :: Der Beschuldigte kann jederzeit die Haftprüfung beantragen. :: يمكن للمتهم طلب مراجعة الحبس في أي وقت.
+@Untersuchungshaft|3|§ 121 StPO
+Ein Beschuldigter sitzt seit über sechs Monaten in Untersuchungshaft. :: يمكث متهم في الحبس الاحتياطي أكثر من ستة أشهر. :: Nach sechs Monaten darf die Untersuchungshaft nur fortbestehen, wenn ein Gericht die Fortdauer aus besonderen Gründen angeordnet hat. :: بعد ستة أشهر لا يجوز استمرار الحبس الاحتياطي إلا إذا أمرت محكمة باستمراره لأسباب خاصة.
+@Untersuchungshaft|3|§ 128 StPO
+Eine Person wurde vorläufig festgenommen und sitzt auf der Wache. :: أُعتقل شخص مؤقتاً ويجلس في مركز الشرطة. :: Der Festgenommene ist unverzüglich, spätestens am Tag nach der Ergreifung, einem Richter vorzuführen. :: يجب تقديم المعتقل إلى القاضي دون تأخير وفي موعد أقصاه اليوم التالي للقبض.
+@Untersuchungshaft|2|§ 114a StPO
+Ein Haftbefehl wird bei der Festnahme nicht bekannt gegeben. :: لا يُبلَّغ أمر الحبس عند القبض. :: Der Haftbefehl ist dem Beschuldigten bei der Ergreifung bekannt zu geben und seine Rechte sind zu erläutern. :: يجب إبلاغ المتهم بأمر الحبس عند القبض وشرح حقوقه له.
+
+@Abschluss des Verfahrens|2|§ 153 StPO
+Ein Ladendiebstahl mit sehr geringem Schaden wird angezeigt. :: يُبلَّغ عن سرقة متجر بضرر ضئيل جداً. :: Bei geringer Schuld und fehlendem öffentlichen Interesse kann das Verfahren mit Zustimmung des Gerichts eingestellt werden. :: عند قلة الذنب وانعدام المصلحة العامة يمكن إنهاء الإجراءات بموافقة المحكمة.
+@Abschluss des Verfahrens|2|§ 152 Abs. 2 StPO
+Ein Sicherheitsmitarbeiter beobachtet eine Körperverletzung und erstattet Anzeige. :: يلاحظ موظف أمن اعتداءً جسدياً ويقدم بلاغاً. :: Bei zureichenden tatsächlichen Anhaltspunkten für eine Straftat muss die Staatsanwaltschaft einschreiten. :: عند وجود مؤشرات واقعية كافية على جريمة يجب على النيابة التصرف.
+@Abschluss des Verfahrens|3|§ 160 StPO
+Die Staatsanwaltschaft ermittelt nur in eine Richtung und ignoriert entlastende Hinweise. :: تحقق النيابة في اتجاه واحد وتتجاهل إشارات مبرئة. :: Die Ermittlungspflicht umfasst auch die Umstände, die für den Beschuldigten sprechen. :: يشمل واجب التحقيق أيضاً الظروف التي تخدم المتهم.
+@Abschluss des Verfahrens|2|§ 165 StPO
+Ein Polizeibeamter handelt bei Gefahr im Verzug ohne vorherige Anordnung. :: يتصرف شرطي عند خطر التأخير دون أمر مسبق. :: Bei Gefahr im Verzug darf die Polizei die erforderlichen Maßnahmen treffen und muss die Staatsanwaltschaft unterrichten. :: عند خطر التأخير يجوز للشرطة اتخاذ الإجراءات اللازمة وعليها إبلاغ النيابة.
+@Abschluss des Verfahrens|3|§ 244 Abs. 3 StPO
+Die Verteidigung stellt einen Beweisantrag zu einer bereits erwiesenen Tatsache. :: يقدم الدفاع طلب إثبات حول واقعة مثبتة بالفعل. :: Ein Beweisantrag kann abgelehnt werden, wenn die Tatsache wahr unterstellt wird oder für die Entscheidung ohne Bedeutung ist. :: يمكن رفض طلب الإثبات إذا سُلّمت الواقعة كصحيحة أو كانت بلا أهمية للقرار.
+@Abschluss des Verfahrens|2|§ 240 Abs. 2 StPO
+Ein Zuschauer will in der Hauptverhandlung selbst Fragen stellen. :: يريد متفرج طرح أسئلة بنفسه في الجلسة الرئيسية. :: Fragen der Verfahrensbeteiligten kann der Vorsitzende zurückweisen, wenn sie ungeeignet sind; Unbeteiligte haben kein Fragerecht. :: يمكن لرئيس الجلسة رفض أسئلة المشاركين إذا كانت غير مناسبة وليس لغير المشاركين حق السؤال.
+@Abschluss des Verfahrens|3|§ 252 StPO
+Ein Zeuge beruft sich in der Hauptverhandlung auf sein Schweigerecht, seine frühere Aussage soll verlesen werden. :: يستند شاهد في الجلسة إلى حقه في الصمت ويُطلب تلاوة أقواله السابقة. :: Die frühere Aussage eines Zeugen, der sein Zeugnisverweigerungsrecht ausübt, darf grundsätzlich nicht verlesen werden. :: لا يجوز مبدئياً تلاوة أقوال شاهد سابقة يمارس حقه في الامتناع عن الشهادة.
+@Abschluss des Verfahrens|3|§ 257c StPO
+Gericht und Staatsanwaltschaft besprechen mit der Verteidigung ein Geständnis und die zu erwartende Strafe. :: تناقش المحكمة والنيابة مع الدفاع اعترافاً والعقوبة المتوقعة. :: Eine Verständigung ist nur über den Verfahrensablauf und die Rechtsfolgen zulässig, nicht über den Schuldspruch. :: التفاهم جائز فقط بشأن سير الإجراءات والنتائج القانونية وليس بشأن الحكم بالإدانة.
+@Rechtsmittel und Urteil|2|§ 267 StPO
+Ein Urteil enthält keine Begründung, warum das Gericht den Angeklagten verurteilt hat. :: لا يتضمن حكم ما سبب إدانة المحكمة للمتهم. :: Das Urteil muss die für erwiesen erachteten Tatsachen und die Erwägungen zur Beweiswürdigung enthalten. :: يجب أن يتضمن الحكم الوقائع التي اعتُبرت مثبتة والاعتبارات المتعلقة بتقدير الأدلة.
+@Rechtsmittel und Urteil|2|§ 314 StPO
+Ein Angeklagter will gegen ein Urteil des Amtsgerichts Berufung einlegen. :: يريد متهم الطعن أمام محكمة أعلى ضد حكم محكمة محلية. :: Die Berufung ist binnen einer Woche nach Verkündung schriftlich oder zu Protokoll der Geschäftsstelle einzulegen. :: يجب تقديم الاستئناف خلال أسبوع من النطق بالحكم كتابياً أو في محضر مكتب المحكمة.
+@Rechtsmittel und Urteil|3|§ 345 StPO
+Die Revision wurde eingelegt, aber nicht begründet. :: قُدم طعن قانوني دون تسبيب. :: Die Revision ist binnen eines Monats nach Zustellung des Urteils zu begründen. :: يجب تسبيب الطعن القانوني خلال شهر من تبليغ الحكم.
+@Rechtsmittel und Urteil|2|§ 359 StPO
+Ein Verurteilter legt nach Jahren ein neues Entlastungszeugnis vor. :: يقدم محكوم عليه بعد سنوات شهادة تبرئة جديدة. :: Die Wiederaufnahme zugunsten des Verurteilten ist zulässig, wenn neue Tatsachen oder Beweismittel beigebracht werden. :: إعادة النظر لصالح المحكوم عليه جائزة عند تقديم وقائع أو أدلة جديدة.
+@Rechtsmittel und Urteil|2|§ 111a StPO
+Ein Beschuldigter verursachte unter Alkoholeinfluss einen Unfall. :: تسبب متهم تحت تأثير الكحول في حادث. :: Ist eine Verurteilung zu erwarten, kann die Fahrerlaubnis vorläufig entzogen werden. :: إذا كانت الإدانة متوقعة يمكن سحب رخصة القيادة مؤقتاً.
+@Rechtsmittel und Urteil|2|StPO
+Ein Sicherheitsmitarbeiter will einen Diebstahl selbst aufklären und Zeugen vernehmen. :: يريد موظف أمن كشف سرقة بنفسه واستجواب شهود. :: Private Kräfte führen keine strafprozessualen Ermittlungen; sie sichern Beobachtungen und übergeben sie der Polizei. :: لا يجري حراس الأمن الخاص تحقيقات وفق قانون الإجراءات الجنائية بل يؤمنون الملاحظات ويسلمونها للشرطة.
+
+@Waffenrecht Erwerb|2|§ 5 Abs. 1 WaffG
+Ein Antragsteller wurde wegen einer vorsätzlichen Tat zu einer Freiheitsstrafe von einem Jahr verurteilt. :: أُدين مقدم طلب بجريمة عمدية وحُكم عليه بالسجن سنة. :: Eine rechtskräftige Verurteilung zu einer Freiheitsstrafe von mindestens einem Jahr lässt in der Regel die Zuverlässigkeit entfallen. :: الإدانة النهائية بعقوبة سجن لا تقل عن سنة تُسقط الموثوقية في العادة.
+@Waffenrecht Erwerb|2|§ 6 Abs. 1 WaffG
+Ein Antragsteller ist seit Jahren alkoholabhängig und hat sich nicht behandeln lassen. :: مقدم طلب مدمن على الكحول منذ سنوات ولم يخضع للعلاج. :: Wer alkohol- oder drogenabhängig ist, gilt regelmäßig als persönlich ungeeignet für den Umgang mit Waffen. :: من يعاني إدمان الكحول أو المخدرات يُعد عادة غير مؤهل شخصياً للتعامل مع الأسلحة.
+@Waffenrecht Erwerb|2|§ 8 WaffG
+Ein Sammler historischer Gewehre möchte eine Waffenbesitzkarte. :: يريد جامع بنادق تاريخية الحصول على بطاقة حيازة سلاح. :: Als anerkannte Bedürfnisse gelten insbesondere Sportschützen, Jäger, Sammler und Waffensachverständige. :: تُعد الحاجة معترفاً بها خاصة للرماة الرياضيين والصيادين والجامعين والخبراء الفنيين في الأسلحة.
+@Waffenrecht Erwerb|2|§ 10 Abs. 1 WaffG
+Ein Sportschütze hat eine Waffe bestellt, bevor sie in seiner Waffenbesitzkarte eingetragen war. :: طلب رامٍ رياضي سلاحاً قبل تسجيله في بطاقة حيازته. :: Eine erlaubnispflichtige Schusswaffe darf erst erworben werden, wenn die Erlaubnis dafür in der Waffenbesitzkarte eingetragen ist. :: لا يجوز اقتناء سلاح ناري يحتاج ترخيصاً إلا بعد تسجيل الترخيص في بطاقة حيازة السلاح.
+@Waffenrecht Erwerb|2|§ 4 Abs. 2 WaffG
+Ein Antragsteller legt keinen Versicherungsnachweis zu seinem Waffenantrag vor. :: لا يقدم مقدم الطلب إثبات تأمين مع طلب السلاح. :: Für die Erteilung einer Waffenbesitzkarte oder eines Waffenscheins ist eine Haftpflichtversicherung nachzuweisen. :: للحصول على بطاقة حيازة سلاح أو رخصة حمل يجب إثبات تأمين مسؤولية مدنية.
+@Waffenrecht Erwerb|2|§ 14 WaffG
+Ein Vereinsmitglied möchte nach zwei Monaten schon eine eigene Waffe erwerben. :: يريد عضو نادٍ اقتناء سلاح خاص بعد شهرين فقط. :: Sportschützen benötigen eine Bescheinigung des Vereins und in der Regel zwölf Monate aktiver Schießsporttätigkeit. :: يحتاج الرماة الرياضيون إلى شهادة من النادي وعادة اثني عشر شهراً من النشاط الرياضي الفعلي في الرماية.
+@Waffenrecht Erwerb|1|§ 15 WaffG
+Ein Jäger legt bei der Waffenbehörde seinen Jagdschein vor. :: يقدم صياد رخصة صيده إلى جهة الأسلحة. :: Ein gültiger Jagdschein berechtigt zum Erwerb und Besitz von Jagdwaffen. :: رخصة الصيد السارية تخول اقتناء أسلحة الصيد وحيازتها.
+@Waffenrecht Erwerb|3|§ 16 WaffG
+Ein Jäger beantragt eine zweite Kurzwaffe für die Jagd. :: يطلب صياد سلاحاً نارياً قصيراً ثانياً لأغراض الصيد. :: Für Jäger ist das Bedürfnis für Langwaffen sowie für bis zu zwei Kurzwaffen anerkannt. :: تُعد الحاجة معترفاً بها للصيادين بالنسبة للأسلحة الطويلة وما يصل إلى سلاحين قصيرين.
+@Waffenrecht Erwerb|3|§ 17 WaffG
+Ein Schützenverein will bei einem Volksfest mit historischen Waffen schießen. :: يريد نادٍ للرماية إطلاق النار بأسلحة تاريخية في مهرجان شعبي. :: Für das Schießen bei Brauchtumsveranstaltungen kann die Behörde Ausnahmen von den Erlaubnisvorschriften zulassen. :: يمكن للجهة السماح باستثناءات من أحكام الترخيص عند الرماية في مناسبات التقاليد الشعبية.
+@Waffenrecht Erwerb|1|WaffG
+Ein Interessent möchte ohne Erlaubnis auf einem Vereinsgelände schießen. :: يرغب شخص في الرماية دون ترخيص في ملعب نادٍ. :: Das Schießen mit Schusswaffen ist grundsätzlich nur auf einer behördlich zugelassenen Schießstätte erlaubt. :: الرماية بالأسلحة النارية مسموحة مبدئياً فقط في ميدان رماية مرخص من الجهة المختصة.
+@Waffenrecht Erwerb|2|§ 38 WaffG
+Ein Jugendlicher möchte im Laden Patronen für ein Luftgewehr kaufen. :: يرغب قاصر في شراء خراطيش لبندقية هوائية من المتجر. :: Der Erwerb von Munition setzt grundsätzlich die Volljährigkeit und eine waffenrechtliche Berechtigung voraus. :: اقتناء الذخيرة يفترض مبدئياً بلوغ سن الرشد ووجود ترخيص في قانون الأسلحة.
+@Waffenrecht Erwerb|3|§ 39 WaffG
+Ein Schütze besitzt keine eigene Waffe, will aber Munition für den Stand erwerben. :: لا يملك رامٍ سلاحاً خاصاً لكنه يريد شراء ذخيرة للميدان. :: Wer Munition ohne die zugehörige Waffe erwerben will, benötigt einen Munitionserwerbsschein. :: من يريد شراء ذخيرة دون السلاح المرتبط بها يحتاج إلى شهادة اقتناء ذخيرة.
+@Waffenrecht Erwerb|2|§ 36 Abs. 3 WaffG
+Ein Waffenbesitzer bewahrt seine Pistole in einem einfachen Holzschrank auf. :: يحفظ مالك سلاح مسدسه في خزانة خشبية بسيطة. :: Schusswaffen sind grundsätzlich in einem Sicherheitsbehältnis nach DIN/EN 1143-1 mit mindestens Widerstandsgrad 0 aufzubewahren. :: يجب مبدئياً حفظ الأسلحة النارية في خزانة أمان وفق المعيار الأوروبي بدرجة مقاومة صفر على الأقل.

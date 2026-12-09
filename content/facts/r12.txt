@@ -1,0 +1,85 @@
+# r12 - Dokumentation und Service
+@Einsatzdokumentation|1|BGB
+Ein Wachmann beendet seinen Einsatz. :: ينهي حارس مهمته. :: Jeder Einsatz ist nach den betrieblichen Vorgaben zu dokumentieren. :: يجب توثيق كل مهمة وفق التعليمات الداخلية.
+@Einsatzdokumentation|1|BGB
+Ein Vorfall wird in das Wachbuch eingetragen. :: يُسجل حادث في دفتر الحراسة. :: Die Dokumentation muss Datum, Uhrzeit, Ort und Ablauf enthalten. :: يجب أن يتضمن التوثيق التاريخ والوقت والمكان والمجرى.
+@Einsatzdokumentation|1|BGB
+Ein Bericht wird erstellt. :: يُكتب تقرير. :: Der Bericht muss sachlich und nachvollziehbar formuliert sein. :: يجب أن يكون التقرير موضوعياً وقابلاً للتتبع.
+@Einsatzdokumentation|2|BGB
+Ein Wachmann bewertet einen Vorfall im Bericht. :: يقيّم حارس حادثاً في التقرير. :: Wertende Schuldzuweisungen gehören nicht in einen Tatsachenbericht. :: الاتهامات الشخصية لا تنتمي إلى تقرير وقائعي.
+@Einsatzdokumentation|2|BGB
+Ein Bericht wird ohne Unterschrift abgegeben. :: يُسلَّم تقرير دون توقيع. :: Der Bericht ist zu unterschreiben, um die Verantwortlichkeit zu belegen. :: يجب توقيع التقرير لإثبات المسؤولية.
+@Einsatzdokumentation|2|BGB
+Ein Bericht wird nachträglich geändert. :: يُغيَّر تقرير لاحقاً. :: Änderungen müssen kenntlich gemacht und begründet werden. :: يجب الإشارة إلى التغييرات وتبريرها.
+@Einsatzdokumentation|2|BGB
+Ein Zeuge wird im Bericht genannt. :: يُذكر شاهد في التقرير. :: Zeugen sind mit Namen und Erreichbarkeit zu erfassen. :: يُسجل الشهود بالاسم وإمكانية الاتصال.
+@Einsatzdokumentation|3|BGB
+Ein Bericht enthält personenbezogene Daten. :: يتضمن تقرير بيانات شخصية. :: Personenbezogene Daten sind sparsam zu verwenden und zu schützen. :: يجب استخدام البيانات الشخصية باعتدال وحمايتها.
+@Einsatzdokumentation|1|BGB
+Ein Vorfall mit Personenschaden wird dokumentiert. :: يُوثَّق حادث بأضرار شخصية. :: Bei Personenschäden sind auch die getroffenen Erste-Hilfe-Maßnahmen zu vermerken. :: عند الأضرار بالأشخاص يجب تدوين إجراءات الإسعاف المتخذة.
+@Einsatzdokumentation|2|BGB
+Ein Einsatzbericht wird nicht abgegeben. :: لا يُسلَّم تقرير المهمة. :: Der Bericht ist unverzüglich dem Auftraggeber oder Vorgesetzten zu übermitteln. :: يجب إرسال التقرير فوراً إلى العميل أو المسؤول.
+@Einsatzdokumentation|3|BGB
+Die Aufbewahrungsfrist für Berichte endet. :: تنتهي مدة حفظ التقارير. :: Nach Ablauf der Frist sind die Unterlagen datenschutzgerecht zu vernichten. :: بعد انتهاء المهلة يجب إتلاف المستندات بما يحمي البيانات.
+@Übergabe und Dienstübergabe|1|BGB
+Die Schicht wechselt. :: تتغير الوردية. :: Die Übergabe muss alle sicherheitsrelevanten Informationen enthalten. :: يجب أن يتضمن التسليم كل المعلومات المتعلقة بالأمن.
+@Übergabe und Dienstübergabe|1|BGB
+Schlüssel werden übergeben. :: تُسلَّم مفاتيح. :: Die Schlüsselübergabe ist schriftlich zu dokumentieren. :: يجب توثيق تسليم المفاتيح كتابياً.
+@Übergabe und Dienstübergabe|2|BGB
+Ein Defekt wird bei der Übergabe bemerkt. :: يُلاحظ عيب عند التسليم. :: Defekte und Besonderheiten sind ausdrücklich zu vermerken. :: يجب تدوين العيوب والخصوصيات صراحة.
+@Übergabe und Dienstübergabe|2|BGB
+Ein Mitarbeiter verlässt den Posten ohne Übergabe. :: يترك موظف الموقع دون تسليم. :: Der Posten darf nicht ohne ordnungsgemäße Übergabe verlassen werden. :: لا يجوز ترك الموقع دون تسليم سليم.
+@Übergabe und Dienstübergabe|2|BGB
+Eine Übergabe wird nur mündlich gemacht. :: يُجرى التسليم شفهياً فقط. :: Sicherheitsrelevante Informationen sind zusätzlich schriftlich festzuhalten. :: يجب تدوين المعلومات المتعلقة بالأمن كتابياً إضافة إلى الشفهي.
+@Übergabe und Dienstübergabe|3|BGB
+Ein Kollege erscheint nicht zur Ablösung. :: لا يحضر زميل للتبديل. :: Der Vorgesetzte ist zu informieren und der Posten darf nicht unbesetzt bleiben. :: يجب إبلاغ المسؤول ولا يجوز أن يبقى الموقع دون حراسة.
+@Dienstanweisung|1|BGB
+Ein Mitarbeiter erhält eine Dienstanweisung. :: يتلقى موظف تعليمات خدمة. :: Dienstanweisungen regeln konkrete Aufgaben und sind zu beachten. :: تعليمات الخدمة تنظم مهام محددة ويجب مراعاتها.
+@Dienstanweisung|2|BGB
+Eine Dienstanweisung widerspricht dem Gesetz. :: تتعارض تعليمات خدمة مع القانون. :: Eine gesetzwidrige Anweisung darf nicht befolgt werden. :: لا يجوز تنفيذ تعليمات مخالفة للقانون.
+@Dienstanweisung|2|BGB
+Ein Mitarbeiter versteht eine Anweisung nicht. :: لا يفهم موظف تعليمات. :: Bei Unklarheiten ist vor der Ausführung nachzufragen. :: عند الغموض يجب السؤال قبل التنفيذ.
+@Dienstanweisung|3|BGB
+Eine Dienstanweisung wird geändert. :: تُغيَّر تعليمات الخدمة. :: Änderungen sind zu dokumentieren und den Mitarbeitern bekannt zu geben. :: يجب توثيق التغييرات وإبلاغ الموظفين بها.
+@Serviceorientierung|1|BGB
+Ein Besucher fragt nach dem Weg. :: يسأل زائر عن الطريق. :: Ein Sicherheitsmitarbeiter sollte höflich und hilfsbereit Auskunft geben. :: يجب على موظف الأمن تقديم المعلومات بلطف واستعداد للمساعدة.
+@Serviceorientierung|1|BGB
+Ein Wachmann telefoniert privat während des Dienstes. :: يتحدث حارس هاتفياً بشكل خاص أثناء الخدمة. :: Private Telefonate dürfen die Dienstausübung nicht beeinträchtigen. :: لا يجوز أن تؤثر المكالمات الخاصة على أداء الخدمة.
+@Serviceorientierung|2|BGB
+Ein Besucher beschwert sich über die Wartezeit. :: يشكو زائر من وقت الانتظار. :: Eine ruhige Erklärung und eine Alternative beruhigen die Situation. :: الشرح الهادئ والبديل يهدئان الموقف.
+@Serviceorientierung|2|BGB
+Ein Mitarbeiter erscheint ungepflegt zum Dienst. :: يحضر موظف إلى الخدمة بشكل غير مرتب. :: Ein gepflegtes Erscheinungsbild gehört zum professionellen Auftreten. :: المظهر المرتب يعتبر جزءاً من الحضور المهني.
+@Serviceorientierung|2|BGB
+Ein Mitarbeiter kommt zu spät. :: يصل موظف متأخراً. :: Pünktlichkeit ist für die Sicherheit des Objekts entscheidend. :: الالتزام بالوقت حاسم لأمن المنشأة.
+@Serviceorientierung|3|BGB
+Ein Besucher bietet einem Wachmann Geld für den Zutritt. :: يعرض زائر مالاً على حارس للدخول. :: Die Annahme von Vorteilen im Dienst ist unzulässig und kann strafbar sein. :: قبول منافع أثناء الخدمة غير جائز ويمكن أن يكون معاقباً عليه.
+@Serviceorientierung|2|BGB
+Ein Mitarbeiter gibt interne Informationen weiter. :: يمرر موظف معلومات داخلية. :: Betriebsgeheimnisse und interne Informationen sind vertraulich zu behandeln. :: يجب التعامل بسرية مع أسرار العمل والمعلومات الداخلية.
+@Serviceorientierung|2|DSGVO
+Ein Mitarbeiter postet Fotos vom Arbeitsplatz. :: ينشر موظف صوراً من مكان العمل. :: Das Veröffentlichen von Bildern mit Personen oder Sicherheitseinrichtungen ist unzulässig. :: نشر صور أشخاص أو تجهيزات أمنية غير جائز.
+@Serviceorientierung|3|BGB
+Ein Mitarbeiter nimmt eine Nebentätigkeit auf. :: يبدأ موظف عملاً إضافياً. :: Nebentätigkeiten sind anzuzeigen und dürfen keine Interessenkonflikte erzeugen. :: يجب الإبلاغ عن الأعمال الإضافية ولا يجوز أن تخلق تضارب مصالح.
+@Arbeitsrechtliche Grundlagen|1|BGB
+Ein Arbeitsvertrag wird geschlossen. :: يُبرم عقد عمل. :: Der Arbeitsvertrag regelt Rechte und Pflichten von Arbeitgeber und Arbeitnehmer. :: ينظم عقد العمل حقوق والتزامات صاحب العمل والعامل.
+@Arbeitsrechtliche Grundlagen|1|BGB
+Ein Arbeitgeber erteilt eine Weisung. :: يصدر صاحب العمل تعليمات. :: Der Arbeitgeber hat ein Weisungsrecht im Rahmen des Arbeitsvertrags. :: لصاحب العمل حق إصدار التعليمات في إطار عقد العمل.
+@Arbeitsrechtliche Grundlagen|2|BGB
+Ein Mitarbeiter meldet sich krank. :: يبلغ موظف عن مرضه. :: Die Krankmeldung muss unverzüglich erfolgen und die Arbeitsunfähigkeit nachgewiesen werden. :: يجب الإبلاغ عن المرض فوراً وإثبات عدم القدرة على العمل.
+@Arbeitsrechtliche Grundlagen|2|BGB
+Ein Mitarbeiter verletzt seine Pflichten. :: يخل موظف بواجباته. :: Arbeitsrechtliche Maßnahmen reichen von der Ermahnung bis zur Kündigung. :: التدابير العمالية تمتد من التنبيه إلى الإنهاء.
+@Arbeitsrechtliche Grundlagen|2|BGB
+Ein Arbeitnehmer beantragt Urlaub. :: يطلب عامل إجازة. :: Urlaubsansprüche richten sich nach dem Arbeitsvertrag und dem Bundesurlaubsgesetz. :: حقوق الإجازة تحددها عقد العمل وقانون الإجازة الاتحادي.
+@Arbeitsrechtliche Grundlagen|3|BetrVG
+Ein Betriebsrat wird gewählt. :: يُنتخب مجلس عمال. :: Der Betriebsrat vertritt die Interessen der Beschäftigten. :: يمثل مجلس العمال مصالح العاملين.
+@Arbeitsrechtliche Grundlagen|2|AGG
+Ein Bewerber wird wegen seiner Herkunft abgelehnt. :: يُرفض متقدم بسبب أصله. :: Das Allgemeine Gleichbehandlungsgesetz verbietet Diskriminierung aus bestimmten Gründen. :: قانون المساواة العام يحظر التمييز لأسباب معينة.
+@Arbeitsrechtliche Grundlagen|3|AGG
+Ein Mitarbeiter wird wegen seines Alters benachteiligt. :: يُعامل موظف بشكل أدنى بسبب عمره. :: Benachteiligungen wegen Alters sind nach dem AGG unzulässig. :: التمييز بسبب العمر غير جائز وفق قانون المساواة.
+@Arbeitsrechtliche Grundlagen|2|BGB
+Ein Mitarbeiter wird von Kollegen schikaniert. :: يتعرض موظف لمضايقات من زملاء. :: Mobbing kann arbeitsrechtliche und strafrechtliche Folgen haben. :: التحرش الوظيفي يمكن أن تكون له تبعات عمالية وجنائية.
+@Arbeitsrechtliche Grundlagen|2|BGB
+Ein Mitarbeiter möchte im Dienst rauchen. :: يريد موظف التدخين أثناء الخدمة. :: Rauchen ist nur an den dafür vorgesehenen Orten erlaubt. :: التدخين مسموح فقط في الأماكن المخصصة.
+@Arbeitsrechtliche Grundlagen|2|BGB
+Ein Mitarbeiter trinkt Alkohol im Dienst. :: يشرب موظف كحولاً في الخدمة. :: Alkohol im Dienst beeinträchtigt die Sicherheit und ist unzulässig. :: الكحول في الخدمة يضر بالأمن وهو غير جائز.
+@Arbeitsrechtliche Grundlagen|3|BGB
+Ein Mitarbeiter verlässt seinen Arbeitsplatz ohne Erlaubnis. :: يترك موظف مكان عمله دون إذن. :: Unerlaubtes Fernbleiben kann arbeitsrechtliche Konsequenzen haben. :: الغياب غير المصرح يمكن أن تكون له نتائج عمالية.

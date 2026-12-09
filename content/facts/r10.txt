@@ -1,0 +1,119 @@
+# r10 - Arbeitsschutz und Arbeitssicherheit
+@Pflichten des Arbeitgebers|1|§ 3 ArbSchG
+Ein Bewachungsunternehmen beschäftigt neue Mitarbeiter. :: تشغل شركة حراسة موظفين جدداً. :: Der Arbeitgeber muss die erforderlichen Maßnahmen des Arbeitsschutzes treffen. :: يجب على صاحب العمل اتخاذ تدابير السلامة المهنية اللازمة.
+@Pflichten des Arbeitgebers|1|§ 5 ArbSchG
+Ein Betrieb führt keine Gefährdungsbeurteilung durch. :: لا تجري مؤسسة تقييماً للمخاطر. :: Der Arbeitgeber muss die Gefährdungen der Arbeit beurteilen und Maßnahmen festlegen. :: يجب على صاحب العمل تقييم مخاطر العمل وتحديد الإجراءات.
+@Pflichten des Arbeitgebers|2|§ 5 ArbSchG
+Eine Gefährdungsbeurteilung wird erstellt. :: يُعد تقييم للمخاطر. :: Die Beurteilung muss dokumentiert und bei Änderungen fortgeschrieben werden. :: يجب توثيق التقييم وتحديثه عند التغييرات.
+@Pflichten des Arbeitgebers|1|§ 12 ArbSchG
+Ein Mitarbeiter beginnt seine Tätigkeit. :: يبدأ موظف عمله. :: Beschäftigte sind vor Aufnahme der Tätigkeit und danach regelmäßig zu unterweisen. :: يجب تدريب العاملين قبل بدء العمل وبعد ذلك بانتظام.
+@Pflichten des Arbeitgebers|2|§ 12 ArbSchG
+Ein Betrieb unterweist seine Mitarbeiter einmal jährlich. :: تدرب مؤسسة موظفيها مرة في السنة. :: Die Unterweisung ist mindestens einmal jährlich zu wiederholen. :: يجب تكرار التدريب مرة على الأقل في السنة.
+@Pflichten des Arbeitgebers|2|§ 12 ArbSchG
+Eine Unterweisung wird nicht dokumentiert. :: لا يُوثَّق التدريب. :: Die Unterweisung soll dokumentiert werden, um die Durchführung nachweisen zu können. :: يجب توثيق التدريب لإثبات تنفيذه.
+@Pflichten des Arbeitgebers|2|§ 15 ArbSchG
+Ein Mitarbeiter ignoriert Sicherheitsanweisungen. :: يتجاهل موظف تعليمات السلامة. :: Beschäftigte müssen die Sicherheitsmaßnahmen nach Weisung des Arbeitgebers beachten. :: يجب على العاملين مراعاة إجراءات السلامة وفق تعليمات صاحب العمل.
+@Pflichten des Arbeitgebers|3|§ 15 ArbSchG
+Ein Mitarbeiter bemerkt einen Defekt an einem Gerät. :: يلاحظ موظف عيباً في جهاز. :: Beschäftigte müssen Gefahren melden und defekte Arbeitsmittel dürfen nicht genutzt werden. :: يجب على العاملين الإبلاغ عن المخاطر ولا يجوز استخدام معدات معيبة.
+@Pflichten des Arbeitgebers|2|§ 16 ArbSchG
+Ein Arbeitgeber verlangt besondere Schutzmaßnahmen. :: يطلب صاحب عمل تدابير حماية خاصة. :: Der Arbeitgeber muss die Wirksamkeit der Schutzmaßnahmen überprüfen. :: يجب على صاحب العمل التحقق من فعالية تدابير الحماية.
+@Pflichten des Arbeitgebers|3|§ 4 ArbSchG
+Ein Arbeitgeber plant eine neue Arbeitsaufgabe. :: يخطط صاحب عمل لمهمة عمل جديدة. :: Die Arbeit ist so zu gestalten, dass Gefährdungen nach Möglichkeit vermieden werden. :: يجب تصميم العمل لتجنب المخاطر قدر الإمكان.
+@Arbeitszeit und Pausen|1|§ 3 ArbZG
+Ein Wachmann arbeitet acht Stunden. :: يعمل حارس ثماني ساعات. :: Die werktägliche Arbeitszeit beträgt grundsätzlich acht Stunden. :: وقت العمل اليومي ثماني ساعات مبدئياً.
+@Arbeitszeit und Pausen|2|§ 3 ArbZG
+Ein Wachmann soll zehn Stunden arbeiten. :: يجب أن يعمل حارس عشر ساعات. :: Die Arbeitszeit kann auf zehn Stunden verlängert werden, wenn der Ausgleich gesichert ist. :: يمكن تمديد وقت العمل إلى عشر ساعات إذا كان التعويض مضموناً.
+@Arbeitszeit und Pausen|1|§ 4 ArbZG
+Ein Mitarbeiter arbeitet sechs Stunden ohne Pause. :: يعمل موظف ست ساعات دون راحة. :: Bei mehr als sechs Stunden ist eine Pause von mindestens 30 Minuten vorgeschrieben. :: عند أكثر من ست ساعات يجب راحة 30 دقيقة على الأقل.
+@Arbeitszeit und Pausen|2|§ 4 ArbZG
+Ein Mitarbeiter arbeitet neun Stunden. :: يعمل موظف تسع ساعات. :: Bei mehr als neun Stunden beträgt die Pause mindestens 45 Minuten. :: عند أكثر من تسع ساعات تكون الراحة 45 دقيقة على الأقل.
+@Arbeitszeit und Pausen|1|§ 5 ArbZG
+Ein Mitarbeiter beendet den Dienst um 22 Uhr und beginnt um 6 Uhr. :: ينهي موظف خدمته الساعة 22 ويبدأ الساعة 6. :: Nach Beendigung der Arbeitszeit ist eine Ruhezeit von mindestens elf Stunden einzuhalten. :: بعد انتهاء وقت العمل يجب مراعاة راحة لا تقل عن إحدى عشرة ساعة.
+@Arbeitszeit und Pausen|2|§ 6 ArbZG
+Ein Wachmann arbeitet regelmäßig nachts. :: يعمل حارس بانتظام ليلاً. :: Nachtarbeit ist besonders zu regeln und kann Ausgleich erfordern. :: العمل الليلي يحتاج تنظيماً خاصاً وقد يتطلب تعويضاً.
+@Arbeitszeit und Pausen|3|ArbZG
+Ein Arbeitgeber verkürzt die Ruhezeit ohne Ausgleich. :: يقصر صاحب العمل وقت الراحة دون تعويض. :: Die Verkürzung der Ruhezeit ist nur in gesetzlich geregelten Ausnahmefällen zulässig. :: تقصير وقت الراحة جائز فقط في حالات استثنائية ينظمها القانون.
+@Jugendliche und Mutterschutz|1|§ 8 JArbSchG
+Ein Auszubildender ist siebzehn Jahre alt. :: متدرب عمره سبعة عشر عاماً. :: Jugendliche dürfen grundsätzlich nicht mehr als acht Stunden täglich beschäftigt werden. :: لا يجوز تشغيل الأحداث عادةً أكثر من ثماني ساعات يومياً.
+@Jugendliche und Mutterschutz|2|§ 11 JArbSchG
+Ein Jugendlicher soll um 23 Uhr arbeiten. :: يجب أن يعمل شاب الساعة 23. :: Jugendliche dürfen grundsätzlich nicht zwischen 20 und 6 Uhr beschäftigt werden. :: لا يجوز عادةً تشغيل الأحداث بين الساعة 20 و6.
+@Jugendliche und Mutterschutz|2|§ 11 JArbSchG
+Ein Jugendlicher beginnt um 6 Uhr morgens. :: يبدأ شاب الساعة 6 صباحاً. :: Ausnahmen von den Nachtarbeitszeiten sind gesetzlich geregelt und an Bedingungen gebunden. :: استثناءات أوقات العمل الليلي منظمة قانوناً ومرتبطة بشروط.
+@Jugendliche und Mutterschutz|1|MuSchG
+Eine schwangere Mitarbeiterin meldet ihre Schwangerschaft. :: تبلغ موظفة حامل عن حملها. :: Der Arbeitgeber muss die Schwangerschaft berücksichtigen und Schutzmaßnahmen ergreifen. :: يجب على صاحب العمل مراعاة الحمل واتخاذ تدابير حماية.
+@Jugendliche und Mutterschutz|2|MuSchG
+Eine schwangere Mitarbeiterin soll schwere Lasten heben. :: يجب على موظفة حامل رفع أحمال ثقيلة. :: Für Schwangere gelten besondere Beschäftigungsbeschränkungen. :: للحوامل قيود خاصة على العمل.
+@Jugendliche und Mutterschutz|2|MuSchG
+Eine Mitarbeiterin arbeitet nach der Geburt wieder. :: تعمل موظفة بعد الولادة. :: Die Mutterschutzfristen sind einzuhalten und Beschäftigungsverbote zu beachten. :: يجب مراعاة مدد حماية الأم وقيود العمل.
+@Persönliche Schutzausrüstung|1|PSA-BV
+Ein Mitarbeiter soll schwere Teile tragen. :: يجب على موظف حمل قطع ثقيلة. :: Der Arbeitgeber muss geeignete persönliche Schutzausrüstung bereitstellen. :: يجب على صاحب العمل توفير معدات وقاية شخصية مناسبة.
+@Persönliche Schutzausrüstung|2|PSA-BV
+Schutzausrüstung ist beschädigt. :: معدات الحماية تالفة. :: Beschädigte Schutzausrüstung muss ersetzt und darf nicht weiter verwendet werden. :: يجب استبدال معدات الحماية التالفة ولا يجوز استخدامها.
+@Persönliche Schutzausrüstung|2|PSA-BV
+Ein Mitarbeiter weigert sich, Sicherheitsschuhe zu tragen. :: يرفض موظف ارتداء حذاء أمني. :: Der Arbeitgeber muss die Benutzung der Schutzausrüstung durchsetzen. :: يجب على صاحب العمل فرض استخدام معدات الحماية.
+@Persönliche Schutzausrüstung|1|EN ISO 20471
+Ein Wachmann arbeitet im Straßenbereich. :: يعمل حارس في منطقة الطريق. :: Warnkleidung erhöht die Sichtbarkeit und ist bei Verkehrsgefährdung zu tragen. :: ملابس التحذير تزيد الظهور ويجب ارتداؤها عند خطر المرور.
+@Persönliche Schutzausrüstung|2|DIN EN 166
+Ein Mitarbeiter arbeitet mit umherfliegenden Teilen. :: يعمل موظف مع قطع متناثرة. :: Augenschutz schützt vor Verletzungen durch Fremdkörper. :: واقي العين يحمي من إصابات الأجسام الغريبة.
+@Persönliche Schutzausrüstung|2|DIN EN 352
+Ein Mitarbeiter arbeitet in einer lauten Umgebung. :: يعمل موظف في بيئة صاخبة. :: Gehörschutz ist bei Überschreitung der Lärmgrenzwerte bereitzustellen. :: يجب توفير واقي السمع عند تجاوز حدود الضوضاء.
+@Persönliche Schutzausrüstung|2|DIN EN 388
+Ein Mitarbeiter hantiert mit scharfen Gegenständen. :: يتعامل موظف مع أشياء حادة. :: Schutzhandschuhe sind je nach Gefährdung auszuwählen. :: تُختار قفازات الحماية وفق نوع الخطر.
+@Persönliche Schutzausrüstung|3|PSA-BV
+Ein Arbeitgeber kauft Schutzausrüstung ohne Kennzeichnung. :: يشتري صاحب العمل معدات حماية دون علامة. :: Persönliche Schutzausrüstung muss den geltenden Normen entsprechen. :: يجب أن تتوافق معدات الوقاية الشخصية مع المعايير المعمول بها.
+@Arbeitsmittel und Prüfungen|1|BetrSichV
+Ein Gerät wird ohne Prüfung benutzt. :: يُستخدم جهاز دون فحص. :: Arbeitsmittel müssen regelmäßig auf ihren sicheren Zustand geprüft werden. :: يجب فحص معدات العمل بانتظام للتأكد من سلامتها.
+@Arbeitsmittel und Prüfungen|2|DGUV Vorschrift 3
+Ein elektrisches Gerät wird im Betrieb verwendet. :: يُستخدم جهاز كهربائي في المؤسسة. :: Elektrische Betriebsmittel sind nach den Vorgaben der DGUV regelmäßig zu prüfen. :: يجب فحص المعدات الكهربائية بانتظام وفق متطلبات DGUV.
+@Arbeitsmittel und Prüfungen|2|BetrSichV
+Eine Leiter wird im Lager benutzt. :: يُستخدم سلم في المخزن. :: Leitern müssen vor der Benutzung auf Schäden geprüft werden. :: يجب فحص السلالم قبل استخدامها من حيث الأضرار.
+@Arbeitsmittel und Prüfungen|2|BetrSichV
+Ein Mitarbeiter benutzt eine defekte Leiter. :: يستخدم موظف سلماً معيباً. :: Defekte Arbeitsmittel sind der Nutzung zu entziehen. :: يجب سحب المعدات المعيبة من الاستخدام.
+@Arbeitsmittel und Prüfungen|3|BetrSichV
+Ein Prüfprotokoll fehlt. :: يغيب سجل الفحص. :: Prüfungen sind zu dokumentieren. :: يجب توثيق الفحوصات.
+@Ergonomie und Lastenhandhabung|1|LastenhandhabungsV
+Ein Mitarbeiter hebt schwere Kisten. :: يرفع موظف صناديق ثقيلة. :: Beim Heben sind ergonomische Regeln und Hilfsmittel zu nutzen. :: عند الرفع يجب استخدام قواعد بيئية ووسائل مساعدة.
+@Ergonomie und Lastenhandhabung|2|LastenhandhabungsV
+Ein Mitarbeiter hebt mit gekrümmtem Rücken. :: يرفع موظف بظهر منحني. :: Die Last sollte körpernah und mit geradem Rücken gehoben werden. :: يجب رفع الحمل قريباً من الجسم وبظهر مستقيم.
+@Ergonomie und Lastenhandhabung|2|ArbStättV
+Ein Arbeitsplatz am Bildschirm wird eingerichtet. :: يُجهز مكان عمل أمام شاشة. :: Die Gestaltung muss ergonomischen Anforderungen entsprechen. :: يجب أن يلبي التصميم المتطلبات البيئية.
+@Ergonomie und Lastenhandhabung|3|ArbStättV
+Ein Bildschirmarbeiter klagt über Sehprobleme. :: يشكو عامل شاشة من مشاكل بصرية. :: Arbeitgeber müssen Bildschirmarbeitern eine angemessene Vorsorge ermöglichen. :: يجب على أصحاب العمل تمكين عاملي الشاشات من رعاية مناسبة.
+@Ergonomie und Lastenhandhabung|2|ArbStättV
+Ein Lagerweg ist zu eng. :: ممر المخزن ضيق جداً. :: Verkehrswege müssen ausreichend breit und frei sein. :: يجب أن تكون ممرات الحركة واسعة وكافية وحرة.
+@Notfall und Erste Hilfe|1|ArbSchG
+Ein Betrieb hat keinen Alarmplan. :: لا توجد خطة إنذار في المؤسسة. :: Der Arbeitgeber muss Maßnahmen für Notfälle und Erste Hilfe festlegen. :: يجب على صاحب العمل تحديد إجراءات الطوارئ والإسعافات الأولية.
+@Notfall und Erste Hilfe|1|DGUV Vorschrift 1
+Ein Mitarbeiter verletzt sich bei der Arbeit. :: يُصاب موظف أثناء العمل. :: Erste Hilfe muss im Betrieb organisiert und Material bereitgestellt werden. :: يجب تنظيم الإسعافات الأولية في المؤسسة وتوفير المواد.
+@Notfall und Erste Hilfe|2|DGUV Vorschrift 1
+Ein Ersthelfer ist nicht ausgebildet. :: المسعف غير مدرب. :: Eine ausreichende Zahl von Beschäftigten ist als Ersthelfer auszubilden. :: يجب تدريب عدد كافٍ من العاملين كمسعفين.
+@Notfall und Erste Hilfe|2|SGB VII
+Ein Arbeitsunfall wird nicht gemeldet. :: لا يُبلغ عن حادث عمل. :: Arbeitsunfälle sind dem Arbeitgeber zu melden und je nach Schwere der Berufsgenossenschaft anzuzeigen. :: يجب إبلاغ صاحب العمل بحوادث العمل وإبلاغ اتحاد الضمان حسب الجسامة.
+@Notfall und Erste Hilfe|3|SGB VII
+Ein Unfall führt zu einer Verletzung. :: يؤدي حادث إلى إصابة. :: Die Unfallanzeige ist innerhalb von drei Tagen zu erstatten. :: يجب تقديم إبلاغ الحادث خلال ثلاثة أيام.
+@Notfall und Erste Hilfe|2|DGUV Vorschrift 23
+Ein Wachmann arbeitet allein in der Nacht. :: يعمل حارس وحيداً ليلاً. :: Alleinarbeit erfordert organisatorische Schutzmaßnahmen und eine Notrufmöglichkeit. :: العمل المنفرد يتطلب تدابير حماية تنظيمية وإمكانية نداء طوارئ.
+@Notfall und Erste Hilfe|2|ArbSchG
+Ein Fluchtweg ist versperrt. :: مسار هروب مسدود. :: Fluchtwege müssen frei und gekennzeichnet bleiben. :: يجب أن تبقى مسارات الهروب حرة ومعلمة.
+@Notfall und Erste Hilfe|1|ArbSchG
+Ein Brandalarm ertönt. :: يسمع إنذار حريق. :: Ein Alarmplan regelt die Evakuierung und die Aufgaben der Beschäftigten. :: خطة الإنذار تنظم الإخلاء ومهام العاملين.
+@Arbeitsschutzorganisation|1|ASiG
+Ein Betrieb bestellt einen Betriebsarzt. :: تعين مؤسسة طبيب عمل. :: Der Betriebsarzt unterstützt den Arbeitgeber im Arbeitsschutz. :: يدعم طبيب العمل صاحب العمل في السلامة المهنية.
+@Arbeitsschutzorganisation|1|ASiG
+Ein Betrieb braucht eine Fachkraft für Arbeitssicherheit. :: تحتاج مؤسسة إلى خبير للسلامة المهنية. :: Die Fachkraft für Arbeitssicherheit berät zu Sicherheit und Gesundheitsschutz. :: يقدم خبير السلامة المهنية المشورة في الأمن والصحة.
+@Arbeitsschutzorganisation|3|ASiG
+Ein Betrieb beschäftigt mehr als zwanzig Personen. :: تشغل مؤسسة أكثر من عشرين شخصاً. :: Bei mehr als zwanzig Beschäftigten ist ein Arbeitsschutzausschuss zu bilden. :: عند أكثر من عشرين عاملاً يجب تشكيل لجنة السلامة المهنية.
+@Arbeitsschutzorganisation|2|§ 20 SGB VII
+Ein Sicherheitsbeauftragter wird bestellt. :: يُعين مسؤول سلامة. :: Sicherheitsbeauftragte unterstützen den Arbeitgeber bei der Verhütung von Arbeitsunfällen. :: مسؤولو السلامة يدعمون صاحب العمل في منع حوادث العمل.
+@Arbeitsschutzorganisation|2|ArbMedVV
+Ein Mitarbeiter wird zu einer Vorsorgeuntersuchung eingeladen. :: يُدعى موظف لفحص وقائي. :: Bestimmte Tätigkeiten erfordern arbeitsmedizinische Vorsorge. :: أنشطة معينة تتطلب رعاية طبية مهنية.
+@Arbeitsschutzorganisation|3|ArbSchG
+Ein Betrieb beschäftigt Fremdfirmen. :: تشغل مؤسسة شركات خارجية. :: Der Arbeitgeber muss auch bei Fremdfirmen die Sicherheit koordinieren. :: يجب على صاحب العمل تنسيق الأمن أيضاً مع الشركات الخارجية.
+@Arbeitsschutzorganisation|2|ArbSchG
+Ein Arbeitgeber überträgt Sicherheitsaufgaben. :: ينقل صاحب عمل مهام السلامة. :: Die Verantwortung für den Arbeitsschutz bleibt beim Arbeitgeber. :: تبقى مسؤولية السلامة المهنية على صاحب العمل.
+@Arbeitsschutzorganisation|2|ArbSchG
+Ein Mitarbeiter trinkt Alkohol im Dienst. :: يشرب موظف كحولاً في الخدمة. :: Alkohol und bestimmte Medikamente können die Sicherheit beeinträchtigen und den Einsatz verbieten. :: الكحول وأدوية معينة يمكن أن تضر بالسلامة وتمنع العمل.
+@Arbeitsschutzorganisation|3|ArbSchG
+Ein Wachmann ist übermüdet. :: يعاني حارس من إرهاق شديد. :: Müdigkeit erhöht die Unfallgefahr und muss ernst genommen werden. :: الإرهاق يزيد خطر الحوادث ويجب أخذه بجدية.
+@Arbeitsschutzorganisation|2|ArbSchG
+Ein Betrieb ändert die Arbeitsabläufe. :: تغير مؤسسة إجراءات العمل. :: Bei Änderungen sind die Gefährdungsbeurteilung und die Unterweisung anzupassen. :: عند التغييرات يجب تحديث تقييم المخاطر والتدريب.

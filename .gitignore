@@ -1,0 +1,56 @@
+# dependencies
+node_modules/
+
+# quarantined legacy scratch scripts (kept on disk, never shipped)
+_legacy/
+
+# build output
+dist/
+dist-ssr/
+.vite/
+*.local
+
+# packaging output (keep the distribution readme + checksums tracked)
+release/*
+!release/README-DISTRIBUTION.md
+!release/SHA256SUMS.txt
+release/android/*.keystore
+release/android/.keystore-pass
+release/ios/*
+
+# capacitor native build artefacts
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+android/app/src/main/assets/public/
+ios/App/Pods/
+ios/App/build/
+ios/App/App/public/
+ios/App/*.xcworkspace/xcuserdata/
+ios/DerivedData/
+
+# editor / os
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# environment / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.key
+*.keystore
+!release/android/*.keystore.example

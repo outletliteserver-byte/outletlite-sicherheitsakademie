@@ -1,0 +1,2396 @@
+[
+  {
+    "id": "SK-R12-0001",
+    "section": "r12",
+    "topic": "Einsatzdokumentation",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Wachmann beendet seinen Einsatz. Welche Aussage trifft zu?",
+      "options": [
+        "Die Übergabe zwischen Schichten braucht keine Dokumentation.",
+        "Videoaufnahmen dürfen ohne Rechtsgrundlage veröffentlicht werden.",
+        "Ein Einsatzbericht darf wertende Schuldzuweisungen enthalten.",
+        "Jeder Einsatz ist nach den betrieblichen Vorgaben zu dokumentieren."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Jeder Einsatz ist nach den betrieblichen Vorgaben zu dokumentieren. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "ينهي حارس مهمته. ما الحكم الصحيح؟",
+      "options": [
+        "تسليم الوردية لا يحتاج إلى توثيق.",
+        "يجوز نشر تسجيلات الفيديو دون أساس قانوني.",
+        "يجوز أن يتضمن تقرير المهمة اتهامات شخصية.",
+        "يجب توثيق كل مهمة وفق التعليمات الداخلية."
+      ],
+      "explanation": "الصحيح: يجب توثيق كل مهمة وفق التعليمات الداخلية. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R12-0002",
+    "section": "r12",
+    "topic": "Einsatzdokumentation",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Vorfall wird in das Wachbuch eingetragen. Welche Aussage ist richtig?",
+      "options": [
+        "Meldepflichten gelten nur für Beamte.",
+        "Die Einsatzdokumentation ist freiwillig.",
+        "Die Dokumentation muss Datum, Uhrzeit, Ort und Ablauf enthalten.",
+        "Ein Vorfall mit Personenschaden muss nicht dokumentiert werden."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Die Dokumentation muss Datum, Uhrzeit, Ort und Ablauf enthalten. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "يُسجل حادث في دفتر الحراسة. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "واجبات الإبلاغ تسري على الموظفين الرسميين فقط.",
+        "توثيق المهمة تطوعي.",
+        "يجب أن يتضمن التوثيق التاريخ والوقت والمكان والمجرى.",
+        "الحادث الذي يسبب أضراراً بالأشخاص لا يلزم توثيقه."
+      ],
+      "explanation": "الصحيح: يجب أن يتضمن التوثيق التاريخ والوقت والمكان والمجرى. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R12-0003",
+    "section": "r12",
+    "topic": "Einsatzdokumentation",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Wachmann beendet seinen Einsatz. Fall 2: Ein Vorfall wird in das Wachbuch eingetragen. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Berichte dürfen ohne Datum und Uhrzeit erstellt werden.",
+        "Jeder Einsatz ist nach den betrieblichen Vorgaben zu dokumentieren.",
+        "Die Weitergabe von Einsatzdaten an Dritte ist immer erlaubt.",
+        "Die Dokumentation muss Datum, Uhrzeit, Ort und Ablauf enthalten."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Jeder Einsatz ist nach den betrieblichen Vorgaben zu dokumentieren. Und: Die Dokumentation muss Datum, Uhrzeit, Ort und Ablauf enthalten. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: ينهي حارس مهمته. الحالة 2: يُسجل حادث في دفتر الحراسة. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "يجوز كتابة التقارير دون تاريخ ووقت.",
+        "يجب توثيق كل مهمة وفق التعليمات الداخلية.",
+        "تمرير بيانات المهمة إلى الغير مسموح دائماً.",
+        "يجب أن يتضمن التوثيق التاريخ والوقت والمكان والمجرى."
+      ],
+      "explanation": "الصحيح عبارتان: يجب توثيق كل مهمة وفق التعليمات الداخلية. وأيضاً: يجب أن يتضمن التوثيق التاريخ والوقت والمكان والمجرى. الأساس القانوني: BGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R12-0004",
+    "section": "r12",
+    "topic": "Einsatzdokumentation",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Bericht wird erstellt. Welche Antwort ist zutreffend?",
+      "options": [
+        "Der Bericht muss sachlich und nachvollziehbar formuliert sein.",
+        "Ein Sicherheitskonzept ist nur einmalig zu prüfen.",
+        "Ein Bericht muss nur einmal jährlich erstellt werden.",
+        "Vorfallmeldungen sind nur mündlich zulässig."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Der Bericht muss sachlich und nachvollziehbar formuliert sein. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "يُكتب تقرير. أي إجابة هي الصحيحة؟",
+      "options": [
+        "يجب أن يكون التقرير موضوعياً وقابلاً للتتبع.",
+        "خطة الأمن تُفحص مرة واحدة فقط.",
+        "التقرير يُكتب مرة واحدة في السنة فقط.",
+        "إبلاغ الحوادث جائز شفهياً فقط."
+      ],
+      "explanation": "الصحيح: يجب أن يكون التقرير موضوعياً وقابلاً للتتبع. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R12-0005",
+    "section": "r12",
+    "topic": "Einsatzdokumentation",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Wachmann bewertet einen Vorfall im Bericht. Wie ist die Rechtslage?",
+      "options": [
+        "Die Dokumentation darf nachträglich verändert werden.",
+        "Der Auftraggeber hat kein Recht auf einen Einsatzbericht.",
+        "Ein Vorfall muss nicht an die Behörde gemeldet werden.",
+        "Wertende Schuldzuweisungen gehören nicht in einen Tatsachenbericht."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Wertende Schuldzuweisungen gehören nicht in einen Tatsachenbericht. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "يقيّم حارس حادثاً في التقرير. كيف هي الوضعية القانونية؟",
+      "options": [
+        "يجوز تعديل التوثيق لاحقاً.",
+        "ليس للعميل حق في تقرير المهمة.",
+        "لا يلزم إبلاغ الجهة عن الحادث.",
+        "الاتهامات الشخصية لا تنتمي إلى تقرير وقائعي."
+      ],
+      "explanation": "الصحيح: الاتهامات الشخصية لا تنتمي إلى تقرير وقائعي. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R12-0006",
+    "section": "r12",
+    "topic": "Einsatzdokumentation",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Bericht wird erstellt. Fall 2: Ein Wachmann bewertet einen Vorfall im Bericht. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Wertende Schuldzuweisungen gehören nicht in einen Tatsachenbericht.",
+        "Dienstbücher dürfen ohne Unterschrift geführt werden.",
+        "Der Bericht muss sachlich und nachvollziehbar formuliert sein.",
+        "Ein Notfallplan ist für Wachdienste entbehrlich."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Der Bericht muss sachlich und nachvollziehbar formuliert sein. Und: Wertende Schuldzuweisungen gehören nicht in einen Tatsachenbericht. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يُكتب تقرير. الحالة 2: يقيّم حارس حادثاً في التقرير. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "الاتهامات الشخصية لا تنتمي إلى تقرير وقائعي.",
+        "يجوز إمساك دفاتر الخدمة دون توقيع.",
+        "يجب أن يكون التقرير موضوعياً وقابلاً للتتبع.",
+        "خطة الطوارئ غير لازمة لخدمات الحراسة."
+      ],
+      "explanation": "الصحيح عبارتان: يجب أن يكون التقرير موضوعياً وقابلاً للتتبع. وأيضاً: الاتهامات الشخصية لا تنتمي إلى تقرير وقائعي. الأساس القانوني: BGB.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R12-0007",
+    "section": "r12",
+    "topic": "Einsatzdokumentation",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Bericht wird ohne Unterschrift abgegeben. Welche Aussage trifft zu?",
+      "options": [
+        "Die Übergabe zwischen Schichten braucht keine Dokumentation.",
+        "Der Bericht ist zu unterschreiben, um die Verantwortlichkeit zu belegen.",
+        "Videoaufnahmen dürfen ohne Rechtsgrundlage veröffentlicht werden.",
+        "Ein Einsatzbericht darf wertende Schuldzuweisungen enthalten."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Der Bericht ist zu unterschreiben, um die Verantwortlichkeit zu belegen. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "يُسلَّم تقرير دون توقيع. ما الحكم الصحيح؟",
+      "options": [
+        "تسليم الوردية لا يحتاج إلى توثيق.",
+        "يجب توقيع التقرير لإثبات المسؤولية.",
+        "يجوز نشر تسجيلات الفيديو دون أساس قانوني.",
+        "يجوز أن يتضمن تقرير المهمة اتهامات شخصية."
+      ],
+      "explanation": "الصحيح: يجب توقيع التقرير لإثبات المسؤولية. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R12-0008",
+    "section": "r12",
+    "topic": "Einsatzdokumentation",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Bericht wird nachträglich geändert. Welche Aussage ist richtig?",
+      "options": [
+        "Änderungen müssen kenntlich gemacht und begründet werden.",
+        "Meldepflichten gelten nur für Beamte.",
+        "Die Einsatzdokumentation ist freiwillig.",
+        "Ein Vorfall mit Personenschaden muss nicht dokumentiert werden."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Änderungen müssen kenntlich gemacht und begründet werden. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "يُغيَّر تقرير لاحقاً. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "يجب الإشارة إلى التغييرات وتبريرها.",
+        "واجبات الإبلاغ تسري على الموظفين الرسميين فقط.",
+        "توثيق المهمة تطوعي.",
+        "الحادث الذي يسبب أضراراً بالأشخاص لا يلزم توثيقه."
+      ],
+      "explanation": "الصحيح: يجب الإشارة إلى التغييرات وتبريرها. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R12-0009",
+    "section": "r12",
+    "topic": "Einsatzdokumentation",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Bericht wird ohne Unterschrift abgegeben. Fall 2: Ein Bericht wird nachträglich geändert. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Berichte dürfen ohne Datum und Uhrzeit erstellt werden.",
+        "Änderungen müssen kenntlich gemacht und begründet werden.",
+        "Die Weitergabe von Einsatzdaten an Dritte ist immer erlaubt.",
+        "Der Bericht ist zu unterschreiben, um die Verantwortlichkeit zu belegen."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Der Bericht ist zu unterschreiben, um die Verantwortlichkeit zu belegen. Und: Änderungen müssen kenntlich gemacht und begründet werden. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يُسلَّم تقرير دون توقيع. الحالة 2: يُغيَّر تقرير لاحقاً. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "يجوز كتابة التقارير دون تاريخ ووقت.",
+        "يجب الإشارة إلى التغييرات وتبريرها.",
+        "تمرير بيانات المهمة إلى الغير مسموح دائماً.",
+        "يجب توقيع التقرير لإثبات المسؤولية."
+      ],
+      "explanation": "الصحيح عبارتان: يجب توقيع التقرير لإثبات المسؤولية. وأيضاً: يجب الإشارة إلى التغييرات وتبريرها. الأساس القانوني: BGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R12-0010",
+    "section": "r12",
+    "topic": "Einsatzdokumentation",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Zeuge wird im Bericht genannt. Welche Antwort ist zutreffend?",
+      "options": [
+        "Ein Sicherheitskonzept ist nur einmalig zu prüfen.",
+        "Ein Bericht muss nur einmal jährlich erstellt werden.",
+        "Zeugen sind mit Namen und Erreichbarkeit zu erfassen.",
+        "Vorfallmeldungen sind nur mündlich zulässig."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Zeugen sind mit Namen und Erreichbarkeit zu erfassen. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "يُذكر شاهد في التقرير. أي إجابة هي الصحيحة؟",
+      "options": [
+        "خطة الأمن تُفحص مرة واحدة فقط.",
+        "التقرير يُكتب مرة واحدة في السنة فقط.",
+        "يُسجل الشهود بالاسم وإمكانية الاتصال.",
+        "إبلاغ الحوادث جائز شفهياً فقط."
+      ],
+      "explanation": "الصحيح: يُسجل الشهود بالاسم وإمكانية الاتصال. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R12-0011",
+    "section": "r12",
+    "topic": "Einsatzdokumentation",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Bericht enthält personenbezogene Daten. Wie ist die Rechtslage?",
+      "options": [
+        "Die Dokumentation darf nachträglich verändert werden.",
+        "Personenbezogene Daten sind sparsam zu verwenden und zu schützen.",
+        "Der Auftraggeber hat kein Recht auf einen Einsatzbericht.",
+        "Ein Vorfall muss nicht an die Behörde gemeldet werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Personenbezogene Daten sind sparsam zu verwenden und zu schützen. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "يتضمن تقرير بيانات شخصية. كيف هي الوضعية القانونية؟",
+      "options": [
+        "يجوز تعديل التوثيق لاحقاً.",
+        "يجب استخدام البيانات الشخصية باعتدال وحمايتها.",
+        "ليس للعميل حق في تقرير المهمة.",
+        "لا يلزم إبلاغ الجهة عن الحادث."
+      ],
+      "explanation": "الصحيح: يجب استخدام البيانات الشخصية باعتدال وحمايتها. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R12-0012",
+    "section": "r12",
+    "topic": "Einsatzdokumentation",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Zeuge wird im Bericht genannt. Fall 2: Ein Bericht enthält personenbezogene Daten. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Zeugen sind mit Namen und Erreichbarkeit zu erfassen.",
+        "Dienstbücher dürfen ohne Unterschrift geführt werden.",
+        "Personenbezogene Daten sind sparsam zu verwenden und zu schützen.",
+        "Ein Notfallplan ist für Wachdienste entbehrlich."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Zeugen sind mit Namen und Erreichbarkeit zu erfassen. Und: Personenbezogene Daten sind sparsam zu verwenden und zu schützen. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يُذكر شاهد في التقرير. الحالة 2: يتضمن تقرير بيانات شخصية. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "يُسجل الشهود بالاسم وإمكانية الاتصال.",
+        "يجوز إمساك دفاتر الخدمة دون توقيع.",
+        "يجب استخدام البيانات الشخصية باعتدال وحمايتها.",
+        "خطة الطوارئ غير لازمة لخدمات الحراسة."
+      ],
+      "explanation": "الصحيح عبارتان: يُسجل الشهود بالاسم وإمكانية الاتصال. وأيضاً: يجب استخدام البيانات الشخصية باعتدال وحمايتها. الأساس القانوني: BGB.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R12-0013",
+    "section": "r12",
+    "topic": "Einsatzdokumentation",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Vorfall mit Personenschaden wird dokumentiert. Welche Aussage trifft zu?",
+      "options": [
+        "Die Übergabe zwischen Schichten braucht keine Dokumentation.",
+        "Videoaufnahmen dürfen ohne Rechtsgrundlage veröffentlicht werden.",
+        "Ein Einsatzbericht darf wertende Schuldzuweisungen enthalten.",
+        "Bei Personenschäden sind auch die getroffenen Erste-Hilfe-Maßnahmen zu vermerken."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Bei Personenschäden sind auch die getroffenen Erste-Hilfe-Maßnahmen zu vermerken. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "يُوثَّق حادث بأضرار شخصية. ما الحكم الصحيح؟",
+      "options": [
+        "تسليم الوردية لا يحتاج إلى توثيق.",
+        "يجوز نشر تسجيلات الفيديو دون أساس قانوني.",
+        "يجوز أن يتضمن تقرير المهمة اتهامات شخصية.",
+        "عند الأضرار بالأشخاص يجب تدوين إجراءات الإسعاف المتخذة."
+      ],
+      "explanation": "الصحيح: عند الأضرار بالأشخاص يجب تدوين إجراءات الإسعاف المتخذة. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R12-0014",
+    "section": "r12",
+    "topic": "Einsatzdokumentation",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Einsatzbericht wird nicht abgegeben. Welche Aussage ist richtig?",
+      "options": [
+        "Meldepflichten gelten nur für Beamte.",
+        "Die Einsatzdokumentation ist freiwillig.",
+        "Der Bericht ist unverzüglich dem Auftraggeber oder Vorgesetzten zu übermitteln.",
+        "Ein Vorfall mit Personenschaden muss nicht dokumentiert werden."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Der Bericht ist unverzüglich dem Auftraggeber oder Vorgesetzten zu übermitteln. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "لا يُسلَّم تقرير المهمة. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "واجبات الإبلاغ تسري على الموظفين الرسميين فقط.",
+        "توثيق المهمة تطوعي.",
+        "يجب إرسال التقرير فوراً إلى العميل أو المسؤول.",
+        "الحادث الذي يسبب أضراراً بالأشخاص لا يلزم توثيقه."
+      ],
+      "explanation": "الصحيح: يجب إرسال التقرير فوراً إلى العميل أو المسؤول. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R12-0015",
+    "section": "r12",
+    "topic": "Einsatzdokumentation",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Vorfall mit Personenschaden wird dokumentiert. Fall 2: Ein Einsatzbericht wird nicht abgegeben. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Berichte dürfen ohne Datum und Uhrzeit erstellt werden.",
+        "Bei Personenschäden sind auch die getroffenen Erste-Hilfe-Maßnahmen zu vermerken.",
+        "Die Weitergabe von Einsatzdaten an Dritte ist immer erlaubt.",
+        "Der Bericht ist unverzüglich dem Auftraggeber oder Vorgesetzten zu übermitteln."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Bei Personenschäden sind auch die getroffenen Erste-Hilfe-Maßnahmen zu vermerken. Und: Der Bericht ist unverzüglich dem Auftraggeber oder Vorgesetzten zu übermitteln. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يُوثَّق حادث بأضرار شخصية. الحالة 2: لا يُسلَّم تقرير المهمة. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "يجوز كتابة التقارير دون تاريخ ووقت.",
+        "عند الأضرار بالأشخاص يجب تدوين إجراءات الإسعاف المتخذة.",
+        "تمرير بيانات المهمة إلى الغير مسموح دائماً.",
+        "يجب إرسال التقرير فوراً إلى العميل أو المسؤول."
+      ],
+      "explanation": "الصحيح عبارتان: عند الأضرار بالأشخاص يجب تدوين إجراءات الإسعاف المتخذة. وأيضاً: يجب إرسال التقرير فوراً إلى العميل أو المسؤول. الأساس القانوني: BGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R12-0016",
+    "section": "r12",
+    "topic": "Einsatzdokumentation",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Die Aufbewahrungsfrist für Berichte endet. Welche Antwort ist zutreffend?",
+      "options": [
+        "Nach Ablauf der Frist sind die Unterlagen datenschutzgerecht zu vernichten.",
+        "Ein Sicherheitskonzept ist nur einmalig zu prüfen.",
+        "Ein Bericht muss nur einmal jährlich erstellt werden.",
+        "Vorfallmeldungen sind nur mündlich zulässig."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Nach Ablauf der Frist sind die Unterlagen datenschutzgerecht zu vernichten. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "تنتهي مدة حفظ التقارير. أي إجابة هي الصحيحة؟",
+      "options": [
+        "بعد انتهاء المهلة يجب إتلاف المستندات بما يحمي البيانات.",
+        "خطة الأمن تُفحص مرة واحدة فقط.",
+        "التقرير يُكتب مرة واحدة في السنة فقط.",
+        "إبلاغ الحوادث جائز شفهياً فقط."
+      ],
+      "explanation": "الصحيح: بعد انتهاء المهلة يجب إتلاف المستندات بما يحمي البيانات. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R12-0017",
+    "section": "r12",
+    "topic": "Übergabe und Dienstübergabe",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Die Schicht wechselt. Wie ist die Rechtslage?",
+      "options": [
+        "Die Dokumentation darf nachträglich verändert werden.",
+        "Der Auftraggeber hat kein Recht auf einen Einsatzbericht.",
+        "Ein Vorfall muss nicht an die Behörde gemeldet werden.",
+        "Die Übergabe muss alle sicherheitsrelevanten Informationen enthalten."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Die Übergabe muss alle sicherheitsrelevanten Informationen enthalten. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "تتغير الوردية. كيف هي الوضعية القانونية؟",
+      "options": [
+        "يجوز تعديل التوثيق لاحقاً.",
+        "ليس للعميل حق في تقرير المهمة.",
+        "لا يلزم إبلاغ الجهة عن الحادث.",
+        "يجب أن يتضمن التسليم كل المعلومات المتعلقة بالأمن."
+      ],
+      "explanation": "الصحيح: يجب أن يتضمن التسليم كل المعلومات المتعلقة بالأمن. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R12-0018",
+    "section": "r12",
+    "topic": "Einsatzdokumentation",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Die Aufbewahrungsfrist für Berichte endet. Fall 2: Die Schicht wechselt. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Die Übergabe muss alle sicherheitsrelevanten Informationen enthalten.",
+        "Dienstbücher dürfen ohne Unterschrift geführt werden.",
+        "Nach Ablauf der Frist sind die Unterlagen datenschutzgerecht zu vernichten.",
+        "Ein Notfallplan ist für Wachdienste entbehrlich."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Nach Ablauf der Frist sind die Unterlagen datenschutzgerecht zu vernichten. Und: Die Übergabe muss alle sicherheitsrelevanten Informationen enthalten. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: تنتهي مدة حفظ التقارير. الحالة 2: تتغير الوردية. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "يجب أن يتضمن التسليم كل المعلومات المتعلقة بالأمن.",
+        "يجوز إمساك دفاتر الخدمة دون توقيع.",
+        "بعد انتهاء المهلة يجب إتلاف المستندات بما يحمي البيانات.",
+        "خطة الطوارئ غير لازمة لخدمات الحراسة."
+      ],
+      "explanation": "الصحيح عبارتان: بعد انتهاء المهلة يجب إتلاف المستندات بما يحمي البيانات. وأيضاً: يجب أن يتضمن التسليم كل المعلومات المتعلقة بالأمن. الأساس القانوني: BGB.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R12-0019",
+    "section": "r12",
+    "topic": "Übergabe und Dienstübergabe",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Schlüssel werden übergeben. Welche Aussage trifft zu?",
+      "options": [
+        "Die Übergabe zwischen Schichten braucht keine Dokumentation.",
+        "Die Schlüsselübergabe ist schriftlich zu dokumentieren.",
+        "Videoaufnahmen dürfen ohne Rechtsgrundlage veröffentlicht werden.",
+        "Ein Einsatzbericht darf wertende Schuldzuweisungen enthalten."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Die Schlüsselübergabe ist schriftlich zu dokumentieren. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "تُسلَّم مفاتيح. ما الحكم الصحيح؟",
+      "options": [
+        "تسليم الوردية لا يحتاج إلى توثيق.",
+        "يجب توثيق تسليم المفاتيح كتابياً.",
+        "يجوز نشر تسجيلات الفيديو دون أساس قانوني.",
+        "يجوز أن يتضمن تقرير المهمة اتهامات شخصية."
+      ],
+      "explanation": "الصحيح: يجب توثيق تسليم المفاتيح كتابياً. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R12-0020",
+    "section": "r12",
+    "topic": "Übergabe und Dienstübergabe",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Defekt wird bei der Übergabe bemerkt. Welche Aussage ist richtig?",
+      "options": [
+        "Defekte und Besonderheiten sind ausdrücklich zu vermerken.",
+        "Meldepflichten gelten nur für Beamte.",
+        "Die Einsatzdokumentation ist freiwillig.",
+        "Ein Vorfall mit Personenschaden muss nicht dokumentiert werden."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Defekte und Besonderheiten sind ausdrücklich zu vermerken. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "يُلاحظ عيب عند التسليم. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "يجب تدوين العيوب والخصوصيات صراحة.",
+        "واجبات الإبلاغ تسري على الموظفين الرسميين فقط.",
+        "توثيق المهمة تطوعي.",
+        "الحادث الذي يسبب أضراراً بالأشخاص لا يلزم توثيقه."
+      ],
+      "explanation": "الصحيح: يجب تدوين العيوب والخصوصيات صراحة. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R12-0021",
+    "section": "r12",
+    "topic": "Übergabe und Dienstübergabe",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Schlüssel werden übergeben. Fall 2: Ein Defekt wird bei der Übergabe bemerkt. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Berichte dürfen ohne Datum und Uhrzeit erstellt werden.",
+        "Defekte und Besonderheiten sind ausdrücklich zu vermerken.",
+        "Die Weitergabe von Einsatzdaten an Dritte ist immer erlaubt.",
+        "Die Schlüsselübergabe ist schriftlich zu dokumentieren."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Die Schlüsselübergabe ist schriftlich zu dokumentieren. Und: Defekte und Besonderheiten sind ausdrücklich zu vermerken. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: تُسلَّم مفاتيح. الحالة 2: يُلاحظ عيب عند التسليم. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "يجوز كتابة التقارير دون تاريخ ووقت.",
+        "يجب تدوين العيوب والخصوصيات صراحة.",
+        "تمرير بيانات المهمة إلى الغير مسموح دائماً.",
+        "يجب توثيق تسليم المفاتيح كتابياً."
+      ],
+      "explanation": "الصحيح عبارتان: يجب توثيق تسليم المفاتيح كتابياً. وأيضاً: يجب تدوين العيوب والخصوصيات صراحة. الأساس القانوني: BGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R12-0022",
+    "section": "r12",
+    "topic": "Übergabe und Dienstübergabe",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Mitarbeiter verlässt den Posten ohne Übergabe. Welche Antwort ist zutreffend?",
+      "options": [
+        "Ein Sicherheitskonzept ist nur einmalig zu prüfen.",
+        "Ein Bericht muss nur einmal jährlich erstellt werden.",
+        "Der Posten darf nicht ohne ordnungsgemäße Übergabe verlassen werden.",
+        "Vorfallmeldungen sind nur mündlich zulässig."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Der Posten darf nicht ohne ordnungsgemäße Übergabe verlassen werden. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "يترك موظف الموقع دون تسليم. أي إجابة هي الصحيحة؟",
+      "options": [
+        "خطة الأمن تُفحص مرة واحدة فقط.",
+        "التقرير يُكتب مرة واحدة في السنة فقط.",
+        "لا يجوز ترك الموقع دون تسليم سليم.",
+        "إبلاغ الحوادث جائز شفهياً فقط."
+      ],
+      "explanation": "الصحيح: لا يجوز ترك الموقع دون تسليم سليم. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R12-0023",
+    "section": "r12",
+    "topic": "Übergabe und Dienstübergabe",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Eine Übergabe wird nur mündlich gemacht. Wie ist die Rechtslage?",
+      "options": [
+        "Die Dokumentation darf nachträglich verändert werden.",
+        "Sicherheitsrelevante Informationen sind zusätzlich schriftlich festzuhalten.",
+        "Der Auftraggeber hat kein Recht auf einen Einsatzbericht.",
+        "Ein Vorfall muss nicht an die Behörde gemeldet werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Sicherheitsrelevante Informationen sind zusätzlich schriftlich festzuhalten. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "يُجرى التسليم شفهياً فقط. كيف هي الوضعية القانونية؟",
+      "options": [
+        "يجوز تعديل التوثيق لاحقاً.",
+        "يجب تدوين المعلومات المتعلقة بالأمن كتابياً إضافة إلى الشفهي.",
+        "ليس للعميل حق في تقرير المهمة.",
+        "لا يلزم إبلاغ الجهة عن الحادث."
+      ],
+      "explanation": "الصحيح: يجب تدوين المعلومات المتعلقة بالأمن كتابياً إضافة إلى الشفهي. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R12-0024",
+    "section": "r12",
+    "topic": "Übergabe und Dienstübergabe",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Mitarbeiter verlässt den Posten ohne Übergabe. Fall 2: Eine Übergabe wird nur mündlich gemacht. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Der Posten darf nicht ohne ordnungsgemäße Übergabe verlassen werden.",
+        "Dienstbücher dürfen ohne Unterschrift geführt werden.",
+        "Sicherheitsrelevante Informationen sind zusätzlich schriftlich festzuhalten.",
+        "Ein Notfallplan ist für Wachdienste entbehrlich."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Der Posten darf nicht ohne ordnungsgemäße Übergabe verlassen werden. Und: Sicherheitsrelevante Informationen sind zusätzlich schriftlich festzuhalten. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يترك موظف الموقع دون تسليم. الحالة 2: يُجرى التسليم شفهياً فقط. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "لا يجوز ترك الموقع دون تسليم سليم.",
+        "يجوز إمساك دفاتر الخدمة دون توقيع.",
+        "يجب تدوين المعلومات المتعلقة بالأمن كتابياً إضافة إلى الشفهي.",
+        "خطة الطوارئ غير لازمة لخدمات الحراسة."
+      ],
+      "explanation": "الصحيح عبارتان: لا يجوز ترك الموقع دون تسليم سليم. وأيضاً: يجب تدوين المعلومات المتعلقة بالأمن كتابياً إضافة إلى الشفهي. الأساس القانوني: BGB.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R12-0025",
+    "section": "r12",
+    "topic": "Übergabe und Dienstübergabe",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Kollege erscheint nicht zur Ablösung. Welche Aussage trifft zu?",
+      "options": [
+        "Die Übergabe zwischen Schichten braucht keine Dokumentation.",
+        "Videoaufnahmen dürfen ohne Rechtsgrundlage veröffentlicht werden.",
+        "Ein Einsatzbericht darf wertende Schuldzuweisungen enthalten.",
+        "Der Vorgesetzte ist zu informieren und der Posten darf nicht unbesetzt bleiben."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Der Vorgesetzte ist zu informieren und der Posten darf nicht unbesetzt bleiben. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "لا يحضر زميل للتبديل. ما الحكم الصحيح؟",
+      "options": [
+        "تسليم الوردية لا يحتاج إلى توثيق.",
+        "يجوز نشر تسجيلات الفيديو دون أساس قانوني.",
+        "يجوز أن يتضمن تقرير المهمة اتهامات شخصية.",
+        "يجب إبلاغ المسؤول ولا يجوز أن يبقى الموقع دون حراسة."
+      ],
+      "explanation": "الصحيح: يجب إبلاغ المسؤول ولا يجوز أن يبقى الموقع دون حراسة. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R12-0026",
+    "section": "r12",
+    "topic": "Dienstanweisung",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Mitarbeiter erhält eine Dienstanweisung. Welche Aussage ist richtig?",
+      "options": [
+        "Meldepflichten gelten nur für Beamte.",
+        "Die Einsatzdokumentation ist freiwillig.",
+        "Dienstanweisungen regeln konkrete Aufgaben und sind zu beachten.",
+        "Ein Vorfall mit Personenschaden muss nicht dokumentiert werden."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Dienstanweisungen regeln konkrete Aufgaben und sind zu beachten. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "يتلقى موظف تعليمات خدمة. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "واجبات الإبلاغ تسري على الموظفين الرسميين فقط.",
+        "توثيق المهمة تطوعي.",
+        "تعليمات الخدمة تنظم مهام محددة ويجب مراعاتها.",
+        "الحادث الذي يسبب أضراراً بالأشخاص لا يلزم توثيقه."
+      ],
+      "explanation": "الصحيح: تعليمات الخدمة تنظم مهام محددة ويجب مراعاتها. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R12-0027",
+    "section": "r12",
+    "topic": "Übergabe und Dienstübergabe",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Kollege erscheint nicht zur Ablösung. Fall 2: Ein Mitarbeiter erhält eine Dienstanweisung. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Berichte dürfen ohne Datum und Uhrzeit erstellt werden.",
+        "Der Vorgesetzte ist zu informieren und der Posten darf nicht unbesetzt bleiben.",
+        "Die Weitergabe von Einsatzdaten an Dritte ist immer erlaubt.",
+        "Dienstanweisungen regeln konkrete Aufgaben und sind zu beachten."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Der Vorgesetzte ist zu informieren und der Posten darf nicht unbesetzt bleiben. Und: Dienstanweisungen regeln konkrete Aufgaben und sind zu beachten. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: لا يحضر زميل للتبديل. الحالة 2: يتلقى موظف تعليمات خدمة. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "يجوز كتابة التقارير دون تاريخ ووقت.",
+        "يجب إبلاغ المسؤول ولا يجوز أن يبقى الموقع دون حراسة.",
+        "تمرير بيانات المهمة إلى الغير مسموح دائماً.",
+        "تعليمات الخدمة تنظم مهام محددة ويجب مراعاتها."
+      ],
+      "explanation": "الصحيح عبارتان: يجب إبلاغ المسؤول ولا يجوز أن يبقى الموقع دون حراسة. وأيضاً: تعليمات الخدمة تنظم مهام محددة ويجب مراعاتها. الأساس القانوني: BGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R12-0028",
+    "section": "r12",
+    "topic": "Dienstanweisung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Eine Dienstanweisung widerspricht dem Gesetz. Welche Antwort ist zutreffend?",
+      "options": [
+        "Eine gesetzwidrige Anweisung darf nicht befolgt werden.",
+        "Ein Sicherheitskonzept ist nur einmalig zu prüfen.",
+        "Ein Bericht muss nur einmal jährlich erstellt werden.",
+        "Vorfallmeldungen sind nur mündlich zulässig."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Eine gesetzwidrige Anweisung darf nicht befolgt werden. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "تتعارض تعليمات خدمة مع القانون. أي إجابة هي الصحيحة؟",
+      "options": [
+        "لا يجوز تنفيذ تعليمات مخالفة للقانون.",
+        "خطة الأمن تُفحص مرة واحدة فقط.",
+        "التقرير يُكتب مرة واحدة في السنة فقط.",
+        "إبلاغ الحوادث جائز شفهياً فقط."
+      ],
+      "explanation": "الصحيح: لا يجوز تنفيذ تعليمات مخالفة للقانون. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R12-0029",
+    "section": "r12",
+    "topic": "Dienstanweisung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Mitarbeiter versteht eine Anweisung nicht. Wie ist die Rechtslage?",
+      "options": [
+        "Die Dokumentation darf nachträglich verändert werden.",
+        "Der Auftraggeber hat kein Recht auf einen Einsatzbericht.",
+        "Ein Vorfall muss nicht an die Behörde gemeldet werden.",
+        "Bei Unklarheiten ist vor der Ausführung nachzufragen."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Bei Unklarheiten ist vor der Ausführung nachzufragen. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "لا يفهم موظف تعليمات. كيف هي الوضعية القانونية؟",
+      "options": [
+        "يجوز تعديل التوثيق لاحقاً.",
+        "ليس للعميل حق في تقرير المهمة.",
+        "لا يلزم إبلاغ الجهة عن الحادث.",
+        "عند الغموض يجب السؤال قبل التنفيذ."
+      ],
+      "explanation": "الصحيح: عند الغموض يجب السؤال قبل التنفيذ. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R12-0030",
+    "section": "r12",
+    "topic": "Dienstanweisung",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Eine Dienstanweisung widerspricht dem Gesetz. Fall 2: Ein Mitarbeiter versteht eine Anweisung nicht. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Bei Unklarheiten ist vor der Ausführung nachzufragen.",
+        "Dienstbücher dürfen ohne Unterschrift geführt werden.",
+        "Eine gesetzwidrige Anweisung darf nicht befolgt werden.",
+        "Ein Notfallplan ist für Wachdienste entbehrlich."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Eine gesetzwidrige Anweisung darf nicht befolgt werden. Und: Bei Unklarheiten ist vor der Ausführung nachzufragen. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: تتعارض تعليمات خدمة مع القانون. الحالة 2: لا يفهم موظف تعليمات. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "عند الغموض يجب السؤال قبل التنفيذ.",
+        "يجوز إمساك دفاتر الخدمة دون توقيع.",
+        "لا يجوز تنفيذ تعليمات مخالفة للقانون.",
+        "خطة الطوارئ غير لازمة لخدمات الحراسة."
+      ],
+      "explanation": "الصحيح عبارتان: لا يجوز تنفيذ تعليمات مخالفة للقانون. وأيضاً: عند الغموض يجب السؤال قبل التنفيذ. الأساس القانوني: BGB.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R12-0031",
+    "section": "r12",
+    "topic": "Dienstanweisung",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Eine Dienstanweisung wird geändert. Welche Aussage trifft zu?",
+      "options": [
+        "Die Übergabe zwischen Schichten braucht keine Dokumentation.",
+        "Änderungen sind zu dokumentieren und den Mitarbeitern bekannt zu geben.",
+        "Videoaufnahmen dürfen ohne Rechtsgrundlage veröffentlicht werden.",
+        "Ein Einsatzbericht darf wertende Schuldzuweisungen enthalten."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Änderungen sind zu dokumentieren und den Mitarbeitern bekannt zu geben. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "تُغيَّر تعليمات الخدمة. ما الحكم الصحيح؟",
+      "options": [
+        "تسليم الوردية لا يحتاج إلى توثيق.",
+        "يجب توثيق التغييرات وإبلاغ الموظفين بها.",
+        "يجوز نشر تسجيلات الفيديو دون أساس قانوني.",
+        "يجوز أن يتضمن تقرير المهمة اتهامات شخصية."
+      ],
+      "explanation": "الصحيح: يجب توثيق التغييرات وإبلاغ الموظفين بها. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R12-0032",
+    "section": "r12",
+    "topic": "Serviceorientierung",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Besucher fragt nach dem Weg. Welche Aussage ist richtig?",
+      "options": [
+        "Ein Sicherheitsmitarbeiter sollte höflich und hilfsbereit Auskunft geben.",
+        "Meldepflichten gelten nur für Beamte.",
+        "Die Einsatzdokumentation ist freiwillig.",
+        "Ein Vorfall mit Personenschaden muss nicht dokumentiert werden."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Ein Sicherheitsmitarbeiter sollte höflich und hilfsbereit Auskunft geben. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "يسأل زائر عن الطريق. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "يجب على موظف الأمن تقديم المعلومات بلطف واستعداد للمساعدة.",
+        "واجبات الإبلاغ تسري على الموظفين الرسميين فقط.",
+        "توثيق المهمة تطوعي.",
+        "الحادث الذي يسبب أضراراً بالأشخاص لا يلزم توثيقه."
+      ],
+      "explanation": "الصحيح: يجب على موظف الأمن تقديم المعلومات بلطف واستعداد للمساعدة. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R12-0033",
+    "section": "r12",
+    "topic": "Dienstanweisung",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Eine Dienstanweisung wird geändert. Fall 2: Ein Besucher fragt nach dem Weg. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Berichte dürfen ohne Datum und Uhrzeit erstellt werden.",
+        "Ein Sicherheitsmitarbeiter sollte höflich und hilfsbereit Auskunft geben.",
+        "Die Weitergabe von Einsatzdaten an Dritte ist immer erlaubt.",
+        "Änderungen sind zu dokumentieren und den Mitarbeitern bekannt zu geben."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Änderungen sind zu dokumentieren und den Mitarbeitern bekannt zu geben. Und: Ein Sicherheitsmitarbeiter sollte höflich und hilfsbereit Auskunft geben. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: تُغيَّر تعليمات الخدمة. الحالة 2: يسأل زائر عن الطريق. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "يجوز كتابة التقارير دون تاريخ ووقت.",
+        "يجب على موظف الأمن تقديم المعلومات بلطف واستعداد للمساعدة.",
+        "تمرير بيانات المهمة إلى الغير مسموح دائماً.",
+        "يجب توثيق التغييرات وإبلاغ الموظفين بها."
+      ],
+      "explanation": "الصحيح عبارتان: يجب توثيق التغييرات وإبلاغ الموظفين بها. وأيضاً: يجب على موظف الأمن تقديم المعلومات بلطف واستعداد للمساعدة. الأساس القانوني: BGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R12-0034",
+    "section": "r12",
+    "topic": "Serviceorientierung",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Wachmann telefoniert privat während des Dienstes. Welche Antwort ist zutreffend?",
+      "options": [
+        "Ein Sicherheitskonzept ist nur einmalig zu prüfen.",
+        "Ein Bericht muss nur einmal jährlich erstellt werden.",
+        "Private Telefonate dürfen die Dienstausübung nicht beeinträchtigen.",
+        "Vorfallmeldungen sind nur mündlich zulässig."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Private Telefonate dürfen die Dienstausübung nicht beeinträchtigen. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "يتحدث حارس هاتفياً بشكل خاص أثناء الخدمة. أي إجابة هي الصحيحة؟",
+      "options": [
+        "خطة الأمن تُفحص مرة واحدة فقط.",
+        "التقرير يُكتب مرة واحدة في السنة فقط.",
+        "لا يجوز أن تؤثر المكالمات الخاصة على أداء الخدمة.",
+        "إبلاغ الحوادث جائز شفهياً فقط."
+      ],
+      "explanation": "الصحيح: لا يجوز أن تؤثر المكالمات الخاصة على أداء الخدمة. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R12-0035",
+    "section": "r12",
+    "topic": "Serviceorientierung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Besucher beschwert sich über die Wartezeit. Wie ist die Rechtslage?",
+      "options": [
+        "Die Dokumentation darf nachträglich verändert werden.",
+        "Eine ruhige Erklärung und eine Alternative beruhigen die Situation.",
+        "Der Auftraggeber hat kein Recht auf einen Einsatzbericht.",
+        "Ein Vorfall muss nicht an die Behörde gemeldet werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Eine ruhige Erklärung und eine Alternative beruhigen die Situation. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "يشكو زائر من وقت الانتظار. كيف هي الوضعية القانونية؟",
+      "options": [
+        "يجوز تعديل التوثيق لاحقاً.",
+        "الشرح الهادئ والبديل يهدئان الموقف.",
+        "ليس للعميل حق في تقرير المهمة.",
+        "لا يلزم إبلاغ الجهة عن الحادث."
+      ],
+      "explanation": "الصحيح: الشرح الهادئ والبديل يهدئان الموقف. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R12-0036",
+    "section": "r12",
+    "topic": "Serviceorientierung",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Wachmann telefoniert privat während des Dienstes. Fall 2: Ein Besucher beschwert sich über die Wartezeit. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Private Telefonate dürfen die Dienstausübung nicht beeinträchtigen.",
+        "Dienstbücher dürfen ohne Unterschrift geführt werden.",
+        "Eine ruhige Erklärung und eine Alternative beruhigen die Situation.",
+        "Ein Notfallplan ist für Wachdienste entbehrlich."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Private Telefonate dürfen die Dienstausübung nicht beeinträchtigen. Und: Eine ruhige Erklärung und eine Alternative beruhigen die Situation. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يتحدث حارس هاتفياً بشكل خاص أثناء الخدمة. الحالة 2: يشكو زائر من وقت الانتظار. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "لا يجوز أن تؤثر المكالمات الخاصة على أداء الخدمة.",
+        "يجوز إمساك دفاتر الخدمة دون توقيع.",
+        "الشرح الهادئ والبديل يهدئان الموقف.",
+        "خطة الطوارئ غير لازمة لخدمات الحراسة."
+      ],
+      "explanation": "الصحيح عبارتان: لا يجوز أن تؤثر المكالمات الخاصة على أداء الخدمة. وأيضاً: الشرح الهادئ والبديل يهدئان الموقف. الأساس القانوني: BGB.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R12-0037",
+    "section": "r12",
+    "topic": "Serviceorientierung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Mitarbeiter erscheint ungepflegt zum Dienst. Welche Aussage trifft zu?",
+      "options": [
+        "Die Übergabe zwischen Schichten braucht keine Dokumentation.",
+        "Videoaufnahmen dürfen ohne Rechtsgrundlage veröffentlicht werden.",
+        "Ein Einsatzbericht darf wertende Schuldzuweisungen enthalten.",
+        "Ein gepflegtes Erscheinungsbild gehört zum professionellen Auftreten."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Ein gepflegtes Erscheinungsbild gehört zum professionellen Auftreten. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "يحضر موظف إلى الخدمة بشكل غير مرتب. ما الحكم الصحيح؟",
+      "options": [
+        "تسليم الوردية لا يحتاج إلى توثيق.",
+        "يجوز نشر تسجيلات الفيديو دون أساس قانوني.",
+        "يجوز أن يتضمن تقرير المهمة اتهامات شخصية.",
+        "المظهر المرتب يعتبر جزءاً من الحضور المهني."
+      ],
+      "explanation": "الصحيح: المظهر المرتب يعتبر جزءاً من الحضور المهني. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R12-0038",
+    "section": "r12",
+    "topic": "Serviceorientierung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Mitarbeiter kommt zu spät. Welche Aussage ist richtig?",
+      "options": [
+        "Meldepflichten gelten nur für Beamte.",
+        "Die Einsatzdokumentation ist freiwillig.",
+        "Pünktlichkeit ist für die Sicherheit des Objekts entscheidend.",
+        "Ein Vorfall mit Personenschaden muss nicht dokumentiert werden."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Pünktlichkeit ist für die Sicherheit des Objekts entscheidend. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "يصل موظف متأخراً. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "واجبات الإبلاغ تسري على الموظفين الرسميين فقط.",
+        "توثيق المهمة تطوعي.",
+        "الالتزام بالوقت حاسم لأمن المنشأة.",
+        "الحادث الذي يسبب أضراراً بالأشخاص لا يلزم توثيقه."
+      ],
+      "explanation": "الصحيح: الالتزام بالوقت حاسم لأمن المنشأة. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R12-0039",
+    "section": "r12",
+    "topic": "Serviceorientierung",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Mitarbeiter erscheint ungepflegt zum Dienst. Fall 2: Ein Mitarbeiter kommt zu spät. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Berichte dürfen ohne Datum und Uhrzeit erstellt werden.",
+        "Ein gepflegtes Erscheinungsbild gehört zum professionellen Auftreten.",
+        "Die Weitergabe von Einsatzdaten an Dritte ist immer erlaubt.",
+        "Pünktlichkeit ist für die Sicherheit des Objekts entscheidend."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Ein gepflegtes Erscheinungsbild gehört zum professionellen Auftreten. Und: Pünktlichkeit ist für die Sicherheit des Objekts entscheidend. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يحضر موظف إلى الخدمة بشكل غير مرتب. الحالة 2: يصل موظف متأخراً. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "يجوز كتابة التقارير دون تاريخ ووقت.",
+        "المظهر المرتب يعتبر جزءاً من الحضور المهني.",
+        "تمرير بيانات المهمة إلى الغير مسموح دائماً.",
+        "الالتزام بالوقت حاسم لأمن المنشأة."
+      ],
+      "explanation": "الصحيح عبارتان: المظهر المرتب يعتبر جزءاً من الحضور المهني. وأيضاً: الالتزام بالوقت حاسم لأمن المنشأة. الأساس القانوني: BGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R12-0040",
+    "section": "r12",
+    "topic": "Serviceorientierung",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Besucher bietet einem Wachmann Geld für den Zutritt. Welche Antwort ist zutreffend?",
+      "options": [
+        "Die Annahme von Vorteilen im Dienst ist unzulässig und kann strafbar sein.",
+        "Ein Sicherheitskonzept ist nur einmalig zu prüfen.",
+        "Ein Bericht muss nur einmal jährlich erstellt werden.",
+        "Vorfallmeldungen sind nur mündlich zulässig."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Die Annahme von Vorteilen im Dienst ist unzulässig und kann strafbar sein. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "يعرض زائر مالاً على حارس للدخول. أي إجابة هي الصحيحة؟",
+      "options": [
+        "قبول منافع أثناء الخدمة غير جائز ويمكن أن يكون معاقباً عليه.",
+        "خطة الأمن تُفحص مرة واحدة فقط.",
+        "التقرير يُكتب مرة واحدة في السنة فقط.",
+        "إبلاغ الحوادث جائز شفهياً فقط."
+      ],
+      "explanation": "الصحيح: قبول منافع أثناء الخدمة غير جائز ويمكن أن يكون معاقباً عليه. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R12-0041",
+    "section": "r12",
+    "topic": "Serviceorientierung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Mitarbeiter gibt interne Informationen weiter. Wie ist die Rechtslage?",
+      "options": [
+        "Die Dokumentation darf nachträglich verändert werden.",
+        "Der Auftraggeber hat kein Recht auf einen Einsatzbericht.",
+        "Ein Vorfall muss nicht an die Behörde gemeldet werden.",
+        "Betriebsgeheimnisse und interne Informationen sind vertraulich zu behandeln."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Betriebsgeheimnisse und interne Informationen sind vertraulich zu behandeln. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "يمرر موظف معلومات داخلية. كيف هي الوضعية القانونية؟",
+      "options": [
+        "يجوز تعديل التوثيق لاحقاً.",
+        "ليس للعميل حق في تقرير المهمة.",
+        "لا يلزم إبلاغ الجهة عن الحادث.",
+        "يجب التعامل بسرية مع أسرار العمل والمعلومات الداخلية."
+      ],
+      "explanation": "الصحيح: يجب التعامل بسرية مع أسرار العمل والمعلومات الداخلية. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R12-0042",
+    "section": "r12",
+    "topic": "Serviceorientierung",
+    "level": 3,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Besucher bietet einem Wachmann Geld für den Zutritt. Fall 2: Ein Mitarbeiter gibt interne Informationen weiter. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Betriebsgeheimnisse und interne Informationen sind vertraulich zu behandeln.",
+        "Dienstbücher dürfen ohne Unterschrift geführt werden.",
+        "Die Annahme von Vorteilen im Dienst ist unzulässig und kann strafbar sein.",
+        "Ein Notfallplan ist für Wachdienste entbehrlich."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Die Annahme von Vorteilen im Dienst ist unzulässig und kann strafbar sein. Und: Betriebsgeheimnisse und interne Informationen sind vertraulich zu behandeln. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يعرض زائر مالاً على حارس للدخول. الحالة 2: يمرر موظف معلومات داخلية. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "يجب التعامل بسرية مع أسرار العمل والمعلومات الداخلية.",
+        "يجوز إمساك دفاتر الخدمة دون توقيع.",
+        "قبول منافع أثناء الخدمة غير جائز ويمكن أن يكون معاقباً عليه.",
+        "خطة الطوارئ غير لازمة لخدمات الحراسة."
+      ],
+      "explanation": "الصحيح عبارتان: قبول منافع أثناء الخدمة غير جائز ويمكن أن يكون معاقباً عليه. وأيضاً: يجب التعامل بسرية مع أسرار العمل والمعلومات الداخلية. الأساس القانوني: BGB.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R12-0043",
+    "section": "r12",
+    "topic": "Serviceorientierung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Mitarbeiter postet Fotos vom Arbeitsplatz. Welche Aussage trifft zu?",
+      "options": [
+        "Die Übergabe zwischen Schichten braucht keine Dokumentation.",
+        "Das Veröffentlichen von Bildern mit Personen oder Sicherheitseinrichtungen ist unzulässig.",
+        "Videoaufnahmen dürfen ohne Rechtsgrundlage veröffentlicht werden.",
+        "Ein Einsatzbericht darf wertende Schuldzuweisungen enthalten."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Das Veröffentlichen von Bildern mit Personen oder Sicherheitseinrichtungen ist unzulässig. Rechtsgrundlage: DSGVO.",
+      "ref": "DSGVO"
+    },
+    "ar": {
+      "q": "ينشر موظف صوراً من مكان العمل. ما الحكم الصحيح؟",
+      "options": [
+        "تسليم الوردية لا يحتاج إلى توثيق.",
+        "نشر صور أشخاص أو تجهيزات أمنية غير جائز.",
+        "يجوز نشر تسجيلات الفيديو دون أساس قانوني.",
+        "يجوز أن يتضمن تقرير المهمة اتهامات شخصية."
+      ],
+      "explanation": "الصحيح: نشر صور أشخاص أو تجهيزات أمنية غير جائز. الأساس القانوني: DSGVO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R12-0044",
+    "section": "r12",
+    "topic": "Serviceorientierung",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Mitarbeiter nimmt eine Nebentätigkeit auf. Welche Aussage ist richtig?",
+      "options": [
+        "Nebentätigkeiten sind anzuzeigen und dürfen keine Interessenkonflikte erzeugen.",
+        "Meldepflichten gelten nur für Beamte.",
+        "Die Einsatzdokumentation ist freiwillig.",
+        "Ein Vorfall mit Personenschaden muss nicht dokumentiert werden."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Nebentätigkeiten sind anzuzeigen und dürfen keine Interessenkonflikte erzeugen. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "يبدأ موظف عملاً إضافياً. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "يجب الإبلاغ عن الأعمال الإضافية ولا يجوز أن تخلق تضارب مصالح.",
+        "واجبات الإبلاغ تسري على الموظفين الرسميين فقط.",
+        "توثيق المهمة تطوعي.",
+        "الحادث الذي يسبب أضراراً بالأشخاص لا يلزم توثيقه."
+      ],
+      "explanation": "الصحيح: يجب الإبلاغ عن الأعمال الإضافية ولا يجوز أن تخلق تضارب مصالح. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R12-0045",
+    "section": "r12",
+    "topic": "Serviceorientierung",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Mitarbeiter postet Fotos vom Arbeitsplatz. Fall 2: Ein Mitarbeiter nimmt eine Nebentätigkeit auf. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Berichte dürfen ohne Datum und Uhrzeit erstellt werden.",
+        "Nebentätigkeiten sind anzuzeigen und dürfen keine Interessenkonflikte erzeugen.",
+        "Die Weitergabe von Einsatzdaten an Dritte ist immer erlaubt.",
+        "Das Veröffentlichen von Bildern mit Personen oder Sicherheitseinrichtungen ist unzulässig."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Das Veröffentlichen von Bildern mit Personen oder Sicherheitseinrichtungen ist unzulässig. Und: Nebentätigkeiten sind anzuzeigen und dürfen keine Interessenkonflikte erzeugen. Rechtsgrundlage: DSGVO.",
+      "ref": "DSGVO"
+    },
+    "ar": {
+      "q": "الحالة 1: ينشر موظف صوراً من مكان العمل. الحالة 2: يبدأ موظف عملاً إضافياً. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "يجوز كتابة التقارير دون تاريخ ووقت.",
+        "يجب الإبلاغ عن الأعمال الإضافية ولا يجوز أن تخلق تضارب مصالح.",
+        "تمرير بيانات المهمة إلى الغير مسموح دائماً.",
+        "نشر صور أشخاص أو تجهيزات أمنية غير جائز."
+      ],
+      "explanation": "الصحيح عبارتان: نشر صور أشخاص أو تجهيزات أمنية غير جائز. وأيضاً: يجب الإبلاغ عن الأعمال الإضافية ولا يجوز أن تخلق تضارب مصالح. الأساس القانوني: DSGVO.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R12-0046",
+    "section": "r12",
+    "topic": "Arbeitsrechtliche Grundlagen",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Arbeitsvertrag wird geschlossen. Welche Antwort ist zutreffend?",
+      "options": [
+        "Ein Sicherheitskonzept ist nur einmalig zu prüfen.",
+        "Ein Bericht muss nur einmal jährlich erstellt werden.",
+        "Der Arbeitsvertrag regelt Rechte und Pflichten von Arbeitgeber und Arbeitnehmer.",
+        "Vorfallmeldungen sind nur mündlich zulässig."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Der Arbeitsvertrag regelt Rechte und Pflichten von Arbeitgeber und Arbeitnehmer. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "يُبرم عقد عمل. أي إجابة هي الصحيحة؟",
+      "options": [
+        "خطة الأمن تُفحص مرة واحدة فقط.",
+        "التقرير يُكتب مرة واحدة في السنة فقط.",
+        "ينظم عقد العمل حقوق والتزامات صاحب العمل والعامل.",
+        "إبلاغ الحوادث جائز شفهياً فقط."
+      ],
+      "explanation": "الصحيح: ينظم عقد العمل حقوق والتزامات صاحب العمل والعامل. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R12-0047",
+    "section": "r12",
+    "topic": "Arbeitsrechtliche Grundlagen",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Arbeitgeber erteilt eine Weisung. Wie ist die Rechtslage?",
+      "options": [
+        "Die Dokumentation darf nachträglich verändert werden.",
+        "Der Arbeitgeber hat ein Weisungsrecht im Rahmen des Arbeitsvertrags.",
+        "Der Auftraggeber hat kein Recht auf einen Einsatzbericht.",
+        "Ein Vorfall muss nicht an die Behörde gemeldet werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Der Arbeitgeber hat ein Weisungsrecht im Rahmen des Arbeitsvertrags. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "يصدر صاحب العمل تعليمات. كيف هي الوضعية القانونية؟",
+      "options": [
+        "يجوز تعديل التوثيق لاحقاً.",
+        "لصاحب العمل حق إصدار التعليمات في إطار عقد العمل.",
+        "ليس للعميل حق في تقرير المهمة.",
+        "لا يلزم إبلاغ الجهة عن الحادث."
+      ],
+      "explanation": "الصحيح: لصاحب العمل حق إصدار التعليمات في إطار عقد العمل. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R12-0048",
+    "section": "r12",
+    "topic": "Arbeitsrechtliche Grundlagen",
+    "level": 1,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Arbeitsvertrag wird geschlossen. Fall 2: Ein Arbeitgeber erteilt eine Weisung. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Der Arbeitsvertrag regelt Rechte und Pflichten von Arbeitgeber und Arbeitnehmer.",
+        "Dienstbücher dürfen ohne Unterschrift geführt werden.",
+        "Der Arbeitgeber hat ein Weisungsrecht im Rahmen des Arbeitsvertrags.",
+        "Ein Notfallplan ist für Wachdienste entbehrlich."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Der Arbeitsvertrag regelt Rechte und Pflichten von Arbeitgeber und Arbeitnehmer. Und: Der Arbeitgeber hat ein Weisungsrecht im Rahmen des Arbeitsvertrags. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يُبرم عقد عمل. الحالة 2: يصدر صاحب العمل تعليمات. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "ينظم عقد العمل حقوق والتزامات صاحب العمل والعامل.",
+        "يجوز إمساك دفاتر الخدمة دون توقيع.",
+        "لصاحب العمل حق إصدار التعليمات في إطار عقد العمل.",
+        "خطة الطوارئ غير لازمة لخدمات الحراسة."
+      ],
+      "explanation": "الصحيح عبارتان: ينظم عقد العمل حقوق والتزامات صاحب العمل والعامل. وأيضاً: لصاحب العمل حق إصدار التعليمات في إطار عقد العمل. الأساس القانوني: BGB.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R12-0049",
+    "section": "r12",
+    "topic": "Arbeitsrechtliche Grundlagen",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Mitarbeiter meldet sich krank. Welche Aussage trifft zu?",
+      "options": [
+        "Die Übergabe zwischen Schichten braucht keine Dokumentation.",
+        "Videoaufnahmen dürfen ohne Rechtsgrundlage veröffentlicht werden.",
+        "Ein Einsatzbericht darf wertende Schuldzuweisungen enthalten.",
+        "Die Krankmeldung muss unverzüglich erfolgen und die Arbeitsunfähigkeit nachgewiesen werden."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Die Krankmeldung muss unverzüglich erfolgen und die Arbeitsunfähigkeit nachgewiesen werden. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "يبلغ موظف عن مرضه. ما الحكم الصحيح؟",
+      "options": [
+        "تسليم الوردية لا يحتاج إلى توثيق.",
+        "يجوز نشر تسجيلات الفيديو دون أساس قانوني.",
+        "يجوز أن يتضمن تقرير المهمة اتهامات شخصية.",
+        "يجب الإبلاغ عن المرض فوراً وإثبات عدم القدرة على العمل."
+      ],
+      "explanation": "الصحيح: يجب الإبلاغ عن المرض فوراً وإثبات عدم القدرة على العمل. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R12-0050",
+    "section": "r12",
+    "topic": "Arbeitsrechtliche Grundlagen",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Mitarbeiter verletzt seine Pflichten. Welche Aussage ist richtig?",
+      "options": [
+        "Meldepflichten gelten nur für Beamte.",
+        "Die Einsatzdokumentation ist freiwillig.",
+        "Arbeitsrechtliche Maßnahmen reichen von der Ermahnung bis zur Kündigung.",
+        "Ein Vorfall mit Personenschaden muss nicht dokumentiert werden."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Arbeitsrechtliche Maßnahmen reichen von der Ermahnung bis zur Kündigung. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "يخل موظف بواجباته. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "واجبات الإبلاغ تسري على الموظفين الرسميين فقط.",
+        "توثيق المهمة تطوعي.",
+        "التدابير العمالية تمتد من التنبيه إلى الإنهاء.",
+        "الحادث الذي يسبب أضراراً بالأشخاص لا يلزم توثيقه."
+      ],
+      "explanation": "الصحيح: التدابير العمالية تمتد من التنبيه إلى الإنهاء. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R12-0051",
+    "section": "r12",
+    "topic": "Arbeitsrechtliche Grundlagen",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Mitarbeiter meldet sich krank. Fall 2: Ein Mitarbeiter verletzt seine Pflichten. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Berichte dürfen ohne Datum und Uhrzeit erstellt werden.",
+        "Die Krankmeldung muss unverzüglich erfolgen und die Arbeitsunfähigkeit nachgewiesen werden.",
+        "Die Weitergabe von Einsatzdaten an Dritte ist immer erlaubt.",
+        "Arbeitsrechtliche Maßnahmen reichen von der Ermahnung bis zur Kündigung."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Die Krankmeldung muss unverzüglich erfolgen und die Arbeitsunfähigkeit nachgewiesen werden. Und: Arbeitsrechtliche Maßnahmen reichen von der Ermahnung bis zur Kündigung. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يبلغ موظف عن مرضه. الحالة 2: يخل موظف بواجباته. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "يجوز كتابة التقارير دون تاريخ ووقت.",
+        "يجب الإبلاغ عن المرض فوراً وإثبات عدم القدرة على العمل.",
+        "تمرير بيانات المهمة إلى الغير مسموح دائماً.",
+        "التدابير العمالية تمتد من التنبيه إلى الإنهاء."
+      ],
+      "explanation": "الصحيح عبارتان: يجب الإبلاغ عن المرض فوراً وإثبات عدم القدرة على العمل. وأيضاً: التدابير العمالية تمتد من التنبيه إلى الإنهاء. الأساس القانوني: BGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R12-0052",
+    "section": "r12",
+    "topic": "Arbeitsrechtliche Grundlagen",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Arbeitnehmer beantragt Urlaub. Welche Antwort ist zutreffend?",
+      "options": [
+        "Urlaubsansprüche richten sich nach dem Arbeitsvertrag und dem Bundesurlaubsgesetz.",
+        "Ein Sicherheitskonzept ist nur einmalig zu prüfen.",
+        "Ein Bericht muss nur einmal jährlich erstellt werden.",
+        "Vorfallmeldungen sind nur mündlich zulässig."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Urlaubsansprüche richten sich nach dem Arbeitsvertrag und dem Bundesurlaubsgesetz. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "يطلب عامل إجازة. أي إجابة هي الصحيحة؟",
+      "options": [
+        "حقوق الإجازة تحددها عقد العمل وقانون الإجازة الاتحادي.",
+        "خطة الأمن تُفحص مرة واحدة فقط.",
+        "التقرير يُكتب مرة واحدة في السنة فقط.",
+        "إبلاغ الحوادث جائز شفهياً فقط."
+      ],
+      "explanation": "الصحيح: حقوق الإجازة تحددها عقد العمل وقانون الإجازة الاتحادي. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R12-0053",
+    "section": "r12",
+    "topic": "Arbeitsrechtliche Grundlagen",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Betriebsrat wird gewählt. Wie ist die Rechtslage?",
+      "options": [
+        "Die Dokumentation darf nachträglich verändert werden.",
+        "Der Auftraggeber hat kein Recht auf einen Einsatzbericht.",
+        "Ein Vorfall muss nicht an die Behörde gemeldet werden.",
+        "Der Betriebsrat vertritt die Interessen der Beschäftigten."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Der Betriebsrat vertritt die Interessen der Beschäftigten. Rechtsgrundlage: BetrVG.",
+      "ref": "BetrVG"
+    },
+    "ar": {
+      "q": "يُنتخب مجلس عمال. كيف هي الوضعية القانونية؟",
+      "options": [
+        "يجوز تعديل التوثيق لاحقاً.",
+        "ليس للعميل حق في تقرير المهمة.",
+        "لا يلزم إبلاغ الجهة عن الحادث.",
+        "يمثل مجلس العمال مصالح العاملين."
+      ],
+      "explanation": "الصحيح: يمثل مجلس العمال مصالح العاملين. الأساس القانوني: BetrVG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R12-0054",
+    "section": "r12",
+    "topic": "Arbeitsrechtliche Grundlagen",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Arbeitnehmer beantragt Urlaub. Fall 2: Ein Betriebsrat wird gewählt. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Der Betriebsrat vertritt die Interessen der Beschäftigten.",
+        "Dienstbücher dürfen ohne Unterschrift geführt werden.",
+        "Urlaubsansprüche richten sich nach dem Arbeitsvertrag und dem Bundesurlaubsgesetz.",
+        "Ein Notfallplan ist für Wachdienste entbehrlich."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Urlaubsansprüche richten sich nach dem Arbeitsvertrag und dem Bundesurlaubsgesetz. Und: Der Betriebsrat vertritt die Interessen der Beschäftigten. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يطلب عامل إجازة. الحالة 2: يُنتخب مجلس عمال. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "يمثل مجلس العمال مصالح العاملين.",
+        "يجوز إمساك دفاتر الخدمة دون توقيع.",
+        "حقوق الإجازة تحددها عقد العمل وقانون الإجازة الاتحادي.",
+        "خطة الطوارئ غير لازمة لخدمات الحراسة."
+      ],
+      "explanation": "الصحيح عبارتان: حقوق الإجازة تحددها عقد العمل وقانون الإجازة الاتحادي. وأيضاً: يمثل مجلس العمال مصالح العاملين. الأساس القانوني: BGB.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R12-0055",
+    "section": "r12",
+    "topic": "Arbeitsrechtliche Grundlagen",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Bewerber wird wegen seiner Herkunft abgelehnt. Welche Aussage trifft zu?",
+      "options": [
+        "Die Übergabe zwischen Schichten braucht keine Dokumentation.",
+        "Das Allgemeine Gleichbehandlungsgesetz verbietet Diskriminierung aus bestimmten Gründen.",
+        "Videoaufnahmen dürfen ohne Rechtsgrundlage veröffentlicht werden.",
+        "Ein Einsatzbericht darf wertende Schuldzuweisungen enthalten."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Das Allgemeine Gleichbehandlungsgesetz verbietet Diskriminierung aus bestimmten Gründen. Rechtsgrundlage: AGG.",
+      "ref": "AGG"
+    },
+    "ar": {
+      "q": "يُرفض متقدم بسبب أصله. ما الحكم الصحيح؟",
+      "options": [
+        "تسليم الوردية لا يحتاج إلى توثيق.",
+        "قانون المساواة العام يحظر التمييز لأسباب معينة.",
+        "يجوز نشر تسجيلات الفيديو دون أساس قانوني.",
+        "يجوز أن يتضمن تقرير المهمة اتهامات شخصية."
+      ],
+      "explanation": "الصحيح: قانون المساواة العام يحظر التمييز لأسباب معينة. الأساس القانوني: AGG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R12-0056",
+    "section": "r12",
+    "topic": "Arbeitsrechtliche Grundlagen",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Mitarbeiter wird wegen seines Alters benachteiligt. Welche Aussage ist richtig?",
+      "options": [
+        "Benachteiligungen wegen Alters sind nach dem AGG unzulässig.",
+        "Meldepflichten gelten nur für Beamte.",
+        "Die Einsatzdokumentation ist freiwillig.",
+        "Ein Vorfall mit Personenschaden muss nicht dokumentiert werden."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Richtig ist: Benachteiligungen wegen Alters sind nach dem AGG unzulässig. Rechtsgrundlage: AGG.",
+      "ref": "AGG"
+    },
+    "ar": {
+      "q": "يُعامل موظف بشكل أدنى بسبب عمره. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "التمييز بسبب العمر غير جائز وفق قانون المساواة.",
+        "واجبات الإبلاغ تسري على الموظفين الرسميين فقط.",
+        "توثيق المهمة تطوعي.",
+        "الحادث الذي يسبب أضراراً بالأشخاص لا يلزم توثيقه."
+      ],
+      "explanation": "الصحيح: التمييز بسبب العمر غير جائز وفق قانون المساواة. الأساس القانوني: AGG. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        0
+      ]
+    },
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "SK-R12-0057",
+    "section": "r12",
+    "topic": "Arbeitsrechtliche Grundlagen",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Bewerber wird wegen seiner Herkunft abgelehnt. Fall 2: Ein Mitarbeiter wird wegen seines Alters benachteiligt. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Berichte dürfen ohne Datum und Uhrzeit erstellt werden.",
+        "Benachteiligungen wegen Alters sind nach dem AGG unzulässig.",
+        "Die Weitergabe von Einsatzdaten an Dritte ist immer erlaubt.",
+        "Das Allgemeine Gleichbehandlungsgesetz verbietet Diskriminierung aus bestimmten Gründen."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Das Allgemeine Gleichbehandlungsgesetz verbietet Diskriminierung aus bestimmten Gründen. Und: Benachteiligungen wegen Alters sind nach dem AGG unzulässig. Rechtsgrundlage: AGG.",
+      "ref": "AGG"
+    },
+    "ar": {
+      "q": "الحالة 1: يُرفض متقدم بسبب أصله. الحالة 2: يُعامل موظف بشكل أدنى بسبب عمره. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "يجوز كتابة التقارير دون تاريخ ووقت.",
+        "التمييز بسبب العمر غير جائز وفق قانون المساواة.",
+        "تمرير بيانات المهمة إلى الغير مسموح دائماً.",
+        "قانون المساواة العام يحظر التمييز لأسباب معينة."
+      ],
+      "explanation": "الصحيح عبارتان: قانون المساواة العام يحظر التمييز لأسباب معينة. وأيضاً: التمييز بسبب العمر غير جائز وفق قانون المساواة. الأساس القانوني: AGG.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "SK-R12-0058",
+    "section": "r12",
+    "topic": "Arbeitsrechtliche Grundlagen",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Mitarbeiter wird von Kollegen schikaniert. Welche Antwort ist zutreffend?",
+      "options": [
+        "Ein Sicherheitskonzept ist nur einmalig zu prüfen.",
+        "Ein Bericht muss nur einmal jährlich erstellt werden.",
+        "Mobbing kann arbeitsrechtliche und strafrechtliche Folgen haben.",
+        "Vorfallmeldungen sind nur mündlich zulässig."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Mobbing kann arbeitsrechtliche und strafrechtliche Folgen haben. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "يتعرض موظف لمضايقات من زملاء. أي إجابة هي الصحيحة؟",
+      "options": [
+        "خطة الأمن تُفحص مرة واحدة فقط.",
+        "التقرير يُكتب مرة واحدة في السنة فقط.",
+        "التحرش الوظيفي يمكن أن تكون له تبعات عمالية وجنائية.",
+        "إبلاغ الحوادث جائز شفهياً فقط."
+      ],
+      "explanation": "الصحيح: التحرش الوظيفي يمكن أن تكون له تبعات عمالية وجنائية. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R12-0059",
+    "section": "r12",
+    "topic": "Arbeitsrechtliche Grundlagen",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Mitarbeiter möchte im Dienst rauchen. Wie ist die Rechtslage?",
+      "options": [
+        "Die Dokumentation darf nachträglich verändert werden.",
+        "Rauchen ist nur an den dafür vorgesehenen Orten erlaubt.",
+        "Der Auftraggeber hat kein Recht auf einen Einsatzbericht.",
+        "Ein Vorfall muss nicht an die Behörde gemeldet werden."
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Richtig ist: Rauchen ist nur an den dafür vorgesehenen Orten erlaubt. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "يريد موظف التدخين أثناء الخدمة. كيف هي الوضعية القانونية؟",
+      "options": [
+        "يجوز تعديل التوثيق لاحقاً.",
+        "التدخين مسموح فقط في الأماكن المخصصة.",
+        "ليس للعميل حق في تقرير المهمة.",
+        "لا يلزم إبلاغ الجهة عن الحادث."
+      ],
+      "explanation": "الصحيح: التدخين مسموح فقط في الأماكن المخصصة. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        1
+      ]
+    },
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "SK-R12-0060",
+    "section": "r12",
+    "topic": "Arbeitsrechtliche Grundlagen",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Mitarbeiter wird von Kollegen schikaniert. Fall 2: Ein Mitarbeiter möchte im Dienst rauchen. Welche zwei Antworten sind zutreffend?",
+      "options": [
+        "Mobbing kann arbeitsrechtliche und strafrechtliche Folgen haben.",
+        "Dienstbücher dürfen ohne Unterschrift geführt werden.",
+        "Rauchen ist nur an den dafür vorgesehenen Orten erlaubt.",
+        "Ein Notfallplan ist für Wachdienste entbehrlich."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Mobbing kann arbeitsrechtliche und strafrechtliche Folgen haben. Und: Rauchen ist nur an den dafür vorgesehenen Orten erlaubt. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يتعرض موظف لمضايقات من زملاء. الحالة 2: يريد موظف التدخين أثناء الخدمة. أي إجابتين من التالي صحيحتان؟",
+      "options": [
+        "التحرش الوظيفي يمكن أن تكون له تبعات عمالية وجنائية.",
+        "يجوز إمساك دفاتر الخدمة دون توقيع.",
+        "التدخين مسموح فقط في الأماكن المخصصة.",
+        "خطة الطوارئ غير لازمة لخدمات الحراسة."
+      ],
+      "explanation": "الصحيح عبارتان: التحرش الوظيفي يمكن أن تكون له تبعات عمالية وجنائية. وأيضاً: التدخين مسموح فقط في الأماكن المخصصة. الأساس القانوني: BGB.",
+      "correct": [
+        0,
+        2
+      ]
+    },
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": "SK-R12-0061",
+    "section": "r12",
+    "topic": "Arbeitsrechtliche Grundlagen",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Mitarbeiter trinkt Alkohol im Dienst. Welche Aussage trifft zu?",
+      "options": [
+        "Die Übergabe zwischen Schichten braucht keine Dokumentation.",
+        "Videoaufnahmen dürfen ohne Rechtsgrundlage veröffentlicht werden.",
+        "Ein Einsatzbericht darf wertende Schuldzuweisungen enthalten.",
+        "Alkohol im Dienst beeinträchtigt die Sicherheit und ist unzulässig."
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Richtig ist: Alkohol im Dienst beeinträchtigt die Sicherheit und ist unzulässig. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "يشرب موظف كحولاً في الخدمة. ما الحكم الصحيح؟",
+      "options": [
+        "تسليم الوردية لا يحتاج إلى توثيق.",
+        "يجوز نشر تسجيلات الفيديو دون أساس قانوني.",
+        "يجوز أن يتضمن تقرير المهمة اتهامات شخصية.",
+        "الكحول في الخدمة يضر بالأمن وهو غير جائز."
+      ],
+      "explanation": "الصحيح: الكحول في الخدمة يضر بالأمن وهو غير جائز. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        3
+      ]
+    },
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "SK-R12-0062",
+    "section": "r12",
+    "topic": "Arbeitsrechtliche Grundlagen",
+    "level": 3,
+    "type": "single",
+    "de": {
+      "q": "Ein Mitarbeiter verlässt seinen Arbeitsplatz ohne Erlaubnis. Welche Aussage ist richtig?",
+      "options": [
+        "Meldepflichten gelten nur für Beamte.",
+        "Die Einsatzdokumentation ist freiwillig.",
+        "Unerlaubtes Fernbleiben kann arbeitsrechtliche Konsequenzen haben.",
+        "Ein Vorfall mit Personenschaden muss nicht dokumentiert werden."
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Richtig ist: Unerlaubtes Fernbleiben kann arbeitsrechtliche Konsequenzen haben. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "يترك موظف مكان عمله دون إذن. أي من العبارات التالية صحيحة؟",
+      "options": [
+        "واجبات الإبلاغ تسري على الموظفين الرسميين فقط.",
+        "توثيق المهمة تطوعي.",
+        "الغياب غير المصرح يمكن أن تكون له نتائج عمالية.",
+        "الحادث الذي يسبب أضراراً بالأشخاص لا يلزم توثيقه."
+      ],
+      "explanation": "الصحيح: الغياب غير المصرح يمكن أن تكون له نتائج عمالية. الأساس القانوني: BGB. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "correct": [
+        2
+      ]
+    },
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "SK-R12-0063",
+    "section": "r12",
+    "topic": "Arbeitsrechtliche Grundlagen",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Fall 1: Ein Mitarbeiter trinkt Alkohol im Dienst. Fall 2: Ein Mitarbeiter verlässt seinen Arbeitsplatz ohne Erlaubnis. Welche zwei Aussagen sind richtig?",
+      "options": [
+        "Berichte dürfen ohne Datum und Uhrzeit erstellt werden.",
+        "Alkohol im Dienst beeinträchtigt die Sicherheit und ist unzulässig.",
+        "Die Weitergabe von Einsatzdaten an Dritte ist immer erlaubt.",
+        "Unerlaubtes Fernbleiben kann arbeitsrechtliche Konsequenzen haben."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "Richtig sind zwei Aussagen: Alkohol im Dienst beeinträchtigt die Sicherheit und ist unzulässig. Und: Unerlaubtes Fernbleiben kann arbeitsrechtliche Konsequenzen haben. Rechtsgrundlage: BGB.",
+      "ref": "BGB"
+    },
+    "ar": {
+      "q": "الحالة 1: يشرب موظف كحولاً في الخدمة. الحالة 2: يترك موظف مكان عمله دون إذن. أي عبارتين من التالي صحيحتان؟",
+      "options": [
+        "يجوز كتابة التقارير دون تاريخ ووقت.",
+        "الكحول في الخدمة يضر بالأمن وهو غير جائز.",
+        "تمرير بيانات المهمة إلى الغير مسموح دائماً.",
+        "الغياب غير المصرح يمكن أن تكون له نتائج عمالية."
+      ],
+      "explanation": "الصحيح عبارتان: الكحول في الخدمة يضر بالأمن وهو غير جائز. وأيضاً: الغياب غير المصرح يمكن أن تكون له نتائج عمالية. الأساس القانوني: BGB.",
+      "correct": [
+        1,
+        3
+      ]
+    },
+    "correct": [
+      1,
+      3
+    ]
+  }
+]

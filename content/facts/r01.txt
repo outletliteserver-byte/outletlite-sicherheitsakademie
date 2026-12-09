@@ -1,0 +1,253 @@
+# r01 - Recht der öffentlichen Sicherheit und Ordnung, Gewerberecht
+@Erlaubnispflicht nach § 34a GewO|1|§ 34a Abs. 1 GewO
+Ein Unternehmen möchte gewerbsmäßig fremde Personen bewachen. :: تريد شركة حراسة أشخاصاً آخرين بشكل تجاري. :: Wer gewerbsmäßig Leben oder Eigentum fremder Personen bewachen will, benötigt die Erlaubnis nach § 34a GewO. :: من يريد حراسة حياة أو ممتلكات أشخاص آخرين بشكل تجاري يحتاج إلى تصريح وفق المادة 34a من قانون تنظيم الحرف.
+@Erlaubnispflicht nach § 34a GewO|1|§ 34a Abs. 1 GewO
+Ein Unternehmer will ausschließlich Wohnungen und Wohnanlagen bewachen. :: يريد صاحب مشروع حراسة الشقق والمجمعات السكنية فقط. :: Auch die Bewachung von Wohnungen ist erlaubnispflichtig, wenn sie gewerbsmäßig erfolgt. :: حراسة الشقق أيضاً تحتاج إلى تصريح إذا كانت تُمارس بشكل تجاري.
+@Erlaubnispflicht nach § 34a GewO|1|§ 34a Abs. 1 GewO
+Ein Bewachungsunternehmen nimmt die Arbeit ohne Erlaubnis auf. :: تبدأ شركة حراسة العمل دون تصريح. :: Die Bewachung ohne Erlaubnis ist eine Ordnungswidrigkeit und die Tätigkeit kann untersagt werden. :: الحراسة دون تصريح مخالفة إدارية ويمكن منع النشاط.
+@Erlaubnispflicht nach § 34a GewO|1|§ 34a Abs. 1 GewO
+Ein Unternehmer fragt, welche Stelle über seinen Erlaubnisantrag entscheidet. :: يسأل صاحب مشروع عن الجهة التي تقرر في طلب تصريحه. :: Zuständig ist die nach Landesrecht bestimmte Behörde, in der Regel die Kreisverwaltungsbehörde. :: الجهة المختصة هي السلطة التي يحددها قانون الولاية وهي عادة إدارة المقاطعة.
+@Erlaubnispflicht nach § 34a GewO|1|§ 34a Abs. 1 GewO
+Ein Inhaber möchte seine Erlaubnis an einen Geschäftspartner weitergeben. :: يريد صاحب التصريح تمرير تصريحه إلى شريك تجاري. :: Die Erlaubnis ist personenbezogen und kann nicht auf andere Personen übertragen werden. :: التصريح مرتبط بالشخص ولا يمكن نقله إلى أشخاص آخرين.
+@Erlaubnispflicht nach § 34a GewO|2|§ 34a Abs. 1 GewO
+Ein Bewachungsunternehmen möchte in mehreren Bundesländern tätig werden. :: تريد شركة حراسة العمل في عدة ولايات ألمانية. :: Die Erlaubnis gilt grundsätzlich bundesweit und kann mit Nebenbestimmungen versehen werden. :: التصريح يسري مبدئياً على كل أنحاء البلاد ويمكن إرفاقه بشروط.
+@Erlaubnispflicht nach § 34a GewO|2|§ 34a Abs. 1 GewO
+Die Behörde stellt fest, dass ein Erlaubnisinhaber nicht mehr zuverlässig ist. :: تثبت الجهة أن صاحب التصريح لم يعد موثوقاً. :: Die Behörde kann die Erlaubnis widerrufen, wenn eine Voraussetzung entfällt. :: يجوز للجهة سحب التصريح إذا سقط أحد شروطه.
+@Erlaubnispflicht nach § 34a GewO|2|§ 34a Abs. 1 GewO
+Ein Antragsteller fragt nach den Voraussetzungen der Erlaubnis. :: يسأل مقدم الطلب عن شروط التصريح. :: Voraussetzungen sind Zuverlässigkeit, geordnete Vermögensverhältnisse, Haftpflichtversicherung und die erforderliche Qualifikation. :: الشروط هي الموثوقية والأوضاع المالية المنظمة وتأمين المسؤولية المدنية والمؤهل المطلوب.
+@Erlaubnispflicht nach § 34a GewO|2|§ 34a Abs. 1 GewO
+Ein Unternehmen will nur einen einzigen Auftrag pro Jahr übernehmen. :: تريد شركة تنفيذ مهمة واحدة فقط في السنة. :: Die Erlaubnispflicht besteht unabhängig vom Umfang der Bewachungstätigkeit. :: واجب التصريح قائم بغض النظر عن حجم نشاط الحراسة.
+@Erlaubnispflicht nach § 34a GewO|2|§ 34a Abs. 1 GewO
+Eine GmbH möchte ein Bewachungsgewerbe betreiben. :: ترغب شركة ذات مسؤولية محدودة في ممارسة نشاط الحراسة. :: Die Erlaubnis wird auch juristischen Personen erteilt, wenn die gesetzlichen Voraussetzungen erfüllt sind. :: يُمنح التصريح أيضاً للأشخاص الاعتباريين إذا توفرت الشروط القانونية.
+@Erlaubnispflicht nach § 34a GewO|2|§ 34a Abs. 1 GewO
+Ein Bewachungsunternehmen bewacht nur ein einziges Bürogebäude. :: تحرس شركة حراسة مبنى إدارياً واحداً فقط. :: Auch die Objektbewachung ist erlaubnispflichtig, wenn sie gewerbsmäßig ausgeübt wird. :: حراسة المنشآت أيضاً تحتاج إلى تصريح إذا مُورست بشكل تجاري.
+@Erlaubnispflicht nach § 34a GewO|3|§ 34a Abs. 1 GewO
+Ein Mitbewerber erstattet Anzeige gegen ein Unternehmen ohne Erlaubnis. :: يقدم منافس بلاغاً ضد شركة تعمل دون تصريح. :: Die Behörde kann die Ausübung des Gewerbes untersagen und ein Bußgeld verhängen. :: يجوز للجهة منع ممارسة النشاط وفرض غرامة إدارية.
+@Unterrichtung nach § 34a GewO|1|§ 34a Abs. 1a GewO
+Ein neuer Mitarbeiter soll im Objektschutz eingesetzt werden. :: سيُوظف موظف جديد في حراسة المنشآت. :: Vor dem Einsatz muss die Unterrichtung nach § 34a GewO nachgewiesen werden. :: يجب إثبات التوعية وفق المادة 34a قبل بدء العمل.
+@Unterrichtung nach § 34a GewO|1|§ 34a Abs. 1a GewO
+Ein Bewerber fragt nach der Dauer der Unterrichtung. :: يسأل متقدم عن مدة التوعية. :: Die Unterrichtung umfasst 40 Stunden und endet mit einer Prüfung vor der Industrie- und Handelskammer. :: تشمل التوعية 40 ساعة وتنتهي باختبار أمام غرفة التجارة والصناعة.
+@Unterrichtung nach § 34a GewO|2|§ 34a Abs. 1a GewO
+Ein Teilnehmer will wissen, welche Inhalte die Unterrichtung vermittelt. :: يريد مشارك معرفة المحتوى الذي تقدمه التوعية. :: Vermittelt werden Rechtskunde, Umgang mit Menschen, Sicherheitstechnik und Erste Hilfe. :: تُقدَّم المعرفة القانونية والتعامل مع الناس وتقنية الأمن والإسعافات الأولية.
+@Unterrichtung nach § 34a GewO|1|§ 34a Abs. 1a GewO
+Ein Bewacher behauptet, die Unterrichtung sei für ihn freiwillig. :: يدعي حارس أن التوعية اختيارية بالنسبة له. :: Die Unterrichtung ist für alle Beschäftigten verbindlich, die Bewachungsaufgaben wahrnehmen. :: التوعية إلزامية لكل العاملين الذين يؤدون مهام الحراسة.
+@Unterrichtung nach § 34a GewO|2|§ 34a Abs. 1a GewO
+Ein Mitarbeiter möchte die Unterrichtung erst nach einem Jahr nachholen. :: يريد موظف إتمام التوعية بعد سنة فقط. :: Die Unterrichtung muss vor Aufnahme der Bewachungstätigkeit abgeschlossen sein. :: يجب إتمام التوعية قبل بدء نشاط الحراسة.
+@Unterrichtung nach § 34a GewO|1|§ 34a Abs. 1a GewO
+Ein Absolvent fragt nach seinem Nachweis. :: يسأل متخرج عن إثباته. :: Die Industrie- und Handelskammer stellt ein Zertifikat über die erfolgreiche Unterrichtung aus. :: تصدر غرفة التجارة والصناعة شهادة بإتمام التوعية بنجاح.
+@Unterrichtung nach § 34a GewO|2|§ 34a Abs. 1a GewO
+Ein Bewacher wurde bisher nur als Aushilfe eingesetzt. :: عمل حارس حتى الآن كمساعد فقط. :: Die Unterrichtungspflicht gilt auch für Aushilfen und Teilzeitkräfte. :: واجب التوعية يسري أيضاً على المساعدين والعاملين بدوام جزئي.
+@Unterrichtung nach § 34a GewO|2|§ 34a Abs. 1a GewO
+Ein Bewachungsunternehmen wechselt den Auftraggeber. :: تغير شركة الحراسة العميل. :: Die einmal erworbene Unterrichtung bleibt gültig und muss nicht wiederholt werden. :: التوعية التي تم الحصول عليها تبقى صالحة ولا يلزم تكرارها.
+@Unterrichtung nach § 34a GewO|3|§ 34a Abs. 1a GewO
+Ein Teilnehmer besteht die Abschlussprüfung der Unterrichtung nicht. :: لا ينجح مشارك في اختبار التوعية النهائي. :: Die Prüfung kann bei der Industrie- und Handelskammer wiederholt werden. :: يمكن إعادة الاختبار لدى غرفة التجارة والصناعة.
+@Unterrichtung nach § 34a GewO|2|§ 34a Abs. 1a GewO
+Ein Bewacher will die Unterrichtung im Ausland absolvieren. :: يريد حارس إتمام التوعية في الخارج. :: Die Unterrichtung muss bei einer inländischen Industrie- und Handelskammer nachgewiesen werden. :: يجب إثبات التوعية أمام غرفة تجارة وصناعة داخل البلاد.
+@Sachkundeprüfung nach § 34a GewO|1|§ 34a Abs. 1a GewO
+Ein Bewacher soll regelmäßig Kontrollgänge im öffentlichen Verkehrsraum durchführen. :: سيقوم حارس بجولات مراقبة في الفضاء العام للمرور. :: Für Kontrollgänge im öffentlichen Verkehrsraum ist die Sachkundeprüfung erforderlich. :: جولات المراقبة في الفضاء العام للمرور تتطلب اختبار المعرفة الفنية.
+@Sachkundeprüfung nach § 34a GewO|1|§ 34a Abs. 1a GewO
+Ein Auftraggeber sucht einen Personenschützer für eine Veranstaltung. :: يبحث عميل عن حارس شخصي لفعالية. :: Der Schutz von Personen gehört zu den Tätigkeiten, die die Sachkundeprüfung voraussetzen. :: حماية الأشخاص من الأنشطة التي تفترض اختبار المعرفة الفنية.
+@Sachkundeprüfung nach § 34a GewO|1|§ 34a Abs. 1a GewO
+Ein Kaufhaus möchte einen Ladendetektiv beschäftigen. :: يريد متجر كبير توظيف محقق متجر. :: Für die Tätigkeit als Ladendetektiv ist die Sachkundeprüfung erforderlich. :: نشاط محقق المتجر يتطلب اختبار المعرفة الفنية.
+@Sachkundeprüfung nach § 34a GewO|1|§ 34a Abs. 1a GewO
+Ein Veranstalter braucht Personal für die Einlasskontrolle. :: يحتاج منظم فعالية إلى موظفين لمراقبة الدخول. :: Die Einlasskontrolle bei Veranstaltungen setzt die Sachkundeprüfung voraus. :: مراقبة الدخول في الفعاليات تفترض اختبار المعرفة الفنية.
+@Sachkundeprüfung nach § 34a GewO|2|§ 34a Abs. 1a GewO
+Ein Bewachungsunternehmen bewacht eine Großveranstaltung. :: تحرس شركة حراسة فعالية كبرى. :: Die Bewachung von Großveranstaltungen gehört zu den sachkundepflichtigen Tätigkeiten. :: حراسة الفعاليات الكبرى من الأنشطة التي تتطلب اختبار المعرفة الفنية.
+@Sachkundeprüfung nach § 34a GewO|2|§ 34a Abs. 1a GewO
+Ein Unternehmen bewacht eine Unterkunft für Geflüchtete. :: تحرس شركة مأوى للاجئين. :: Die Bewachung von Flüchtlingsunterkünften setzt die Sachkundeprüfung voraus. :: حراسة مآوي اللاجئين تفترض اختبار المعرفة الفنية.
+@Sachkundeprüfung nach § 34a GewO|1|§ 34a Abs. 1a GewO
+Ein Bewerber fragt, wer die Sachkundeprüfung abnimmt. :: يسأل متقدم من يجري اختبار المعرفة الفنية. :: Die Sachkundeprüfung wird von der Industrie- und Handelskammer durchgeführt. :: يجري اختبار المعرفة الفنية لدى غرفة التجارة والصناعة.
+@Sachkundeprüfung nach § 34a GewO|2|§ 34a Abs. 1a GewO
+Ein Bewerber fragt nach dem Aufbau der Sachkundeprüfung. :: يسأل متقدم عن بنية اختبار المعرفة الفنية. :: Die Prüfung besteht aus einem schriftlichen und einem mündlichen Teil. :: يتكون الاختبار من جزء كتابي وجزء شفهي.
+@Sachkundeprüfung nach § 34a GewO|2|§ 34a Abs. 1a GewO
+Ein Mitarbeiter hat nur die Unterrichtung und soll eine Leitungsfunktion übernehmen. :: يمتلك موظف التوعية فقط وسيتولى وظيفة قيادية. :: Für leitende Funktionen in der Bewachung ist die Sachkundeprüfung erforderlich. :: الوظائف القيادية في الحراسة تتطلب اختبار المعرفة الفنية.
+@Sachkundeprüfung nach § 34a GewO|2|§ 34a Abs. 1a GewO
+Ein Bewerber möchte die Sachkundeprüfung wiederholen. :: يريد متقدم إعادة اختبار المعرفة الفنية. :: Die Sachkundeprüfung kann bei der Industrie- und Handelskammer wiederholt werden. :: يمكن إعادة اختبار المعرفة الفنية لدى غرفة التجارة والصناعة.
+@Sachkundeprüfung nach § 34a GewO|3|§ 34a Abs. 1a GewO
+Ein Bewachungsunternehmen setzt einen Mitarbeiter ohne Sachkunde bei einer Großveranstaltung ein. :: تستخدم شركة حراسة موظفاً دون معرفة فنية في فعالية كبرى. :: Der Einsatz ist unzulässig und kann behördliche Maßnahmen gegen das Unternehmen auslösen. :: الاستخدام غير جائز ويمكن أن يثير إجراءات إدارية ضد الشركة.
+@Zuverlässigkeit und Vermögen|1|§ 34a Abs. 1 Nr. 1 GewO
+Die Behörde prüft die Zuverlässigkeit eines Antragstellers. :: تفحص الجهة موثوقية مقدم الطلب. :: Grundlage sind Auskünfte aus dem Bundeszentralregister und dem Gewerbezentralregister. :: الأساس معلومات من السجل المركزي الاتحادي وسجل الأنشطة التجارية.
+@Zuverlässigkeit und Vermögen|2|§ 34a Abs. 1 Nr. 1 GewO
+Ein Antragsteller hat erhebliche Steuerrückstände. :: على مقدم الطلب متأخرات ضريبية كبيرة. :: Steuerrückstände können die erforderliche Zuverlässigkeit in Frage stellen. :: المتأخرات الضريبية يمكن أن تضع الموثوقية المطلوبة موضع شك.
+@Zuverlässigkeit und Vermögen|2|§ 34a Abs. 1 Nr. 1 GewO
+Die Behörde zweifelt an den Vermögensverhältnissen. :: تشكك الجهة في الأوضاع المالية. :: Die Behörde kann Auskunft bei der Finanzbehörde einholen und Nachweise verlangen. :: يمكن للجهة طلب معلومات من مصلحة الضرائب ومستندات إثبات.
+@Zuverlässigkeit und Vermögen|2|§ 34a Abs. 1 Nr. 2 GewO
+Ein Bewachungsunternehmen hat keine geordneten Vermögensverhältnisse. :: لا تمتلك شركة حراسة أوضاعاً مالية منظمة. :: Geordnete Vermögensverhältnisse sind eine zwingende Voraussetzung für die Erlaubnis. :: الأوضاع المالية المنظمة شرط إلزامي للحصول على التصريح.
+@Zuverlässigkeit und Vermögen|1|§ 34a Abs. 1 Nr. 3 GewO
+Ein Antragsteller fragt nach der Versicherungspflicht. :: يسأل مقدم الطلب عن واجب التأمين. :: Der Unternehmer muss eine Haftpflichtversicherung mit ausreichender Deckung nachweisen. :: يجب على صاحب المشروع إثبات تأمين مسؤولية مدنية بتغطية كافية.
+@Zuverlässigkeit und Vermögen|2|§ 34a Abs. 1 Nr. 3 GewO
+Die Haftpflichtversicherung wird gekündigt und nicht ersetzt. :: يُنهى تأمين المسؤولية المدنية ولا يُستبدل. :: Der Wegfall der Versicherung kann zum Widerruf der Erlaubnis führen. :: سقوط التأمين يمكن أن يؤدي إلى سحب التصريح.
+@Zuverlässigkeit und Vermögen|3|§ 34a Abs. 1 GewO
+Ein Bewachungsunternehmen meldet der Behörde eine Änderung der Geschäftsleitung nicht. :: لا تبلغ شركة الحراسة الجهة عن تغيير الإدارة. :: Änderungen der für die Erlaubnis maßgeblichen Verhältnisse sind der Behörde unverzüglich mitzuteilen. :: يجب إبلاغ الجهة فوراً بالتغييرات في الظروف المؤثرة على التصريح.
+@Gewerberecht allgemein|1|§ 14 GewO
+Ein Bewachungsunternehmer eröffnet seinen Betrieb. :: يفتتح صاحب مشروع حراسة نشاطه. :: Das Gewerbe muss bei der zuständigen Behörde angemeldet werden; die Erlaubnis nach § 34a bleibt zusätzlich erforderlich. :: يجب الإبلاغ عن النشاط لدى الجهة المختصة ويبقى تصريح المادة 34a لازماً إضافة إلى ذلك.
+@Gewerberecht allgemein|2|§ 15 GewO
+Die Behörde will die Ausübung eines erlaubnispflichtigen Gewerbes verhindern. :: تريد الجهة منع ممارسة نشاط يحتاج إلى تصريح. :: Die Behörde kann die Fortsetzung des Gewerbes untersagen. :: يجوز للجهة منع استمرار النشاط.
+@Gewerberecht allgemein|2|§ 35 GewO
+Ein Gewerbetreibender beschäftigt Personen ohne die erforderliche Zuverlässigkeit. :: يشغل صاحب نشاط أشخاصاً دون الموثوقية المطلوبة. :: Die Behörde kann die Beschäftigung unzuverlässiger Personen untersagen. :: يجوز للجهة منع تشغيل أشخاص غير موثوقين.
+@Gewerberecht allgemein|1|Art. 12 Abs. 1 GG
+Ein Unternehmer beruft sich auf seine Berufsfreiheit. :: يستند صاحب مشروع إلى حرية المهنة. :: Die Berufsfreiheit ist durch Art. 12 Abs. 1 GG geschützt und kann durch Gesetz beschränkt werden. :: حرية المهنة محمية بالمادة 12 فقرة 1 من الدستور ويمكن تقييدها بقانون.
+@Gewerberecht allgemein|2|§ 1 GewO
+Ein Bürger fragt, was ein Gewerbe rechtlich ausmacht. :: يسأل مواطن ما الذي يجعل النشاط تجارياً قانوناً. :: Ein Gewerbe ist eine erlaubte, selbständige, nach außen gerichtete Tätigkeit mit Gewinnerzielungsabsicht. :: النشاط التجاري هو نشاط مسموح ومستقل وموجه للخارج بهدف تحقيق الربح.
+@Gewerberecht allgemein|2|§ 2 GewO
+Ein Freiberufler will eine Bewachungserlaubnis umgehen. :: يريد صاحب مهنة حرة التحايل على تصريح الحراسة. :: Die Vorschriften des Bewachungsgewerbes gelten unabhängig von der Bezeichnung der Tätigkeit. :: أحكام نشاط الحراسة تسري بصرف النظر عن تسمية النشاط.
+@Gewerberecht allgemein|2|§ 3 GewO
+Die Industrie- und Handelskammer informiert über ihre Rechtsstellung. :: تبلغ غرفة التجارة والصناعة عن وضعها القانوني. :: Die Industrie- und Handelskammer ist eine Körperschaft des öffentlichen Rechts. :: غرفة التجارة والصناعة هي هيئة من هيئات القانون العام.
+@Gewerberecht allgemein|3|§ 34a GewO
+Ein Bewachungsunternehmen wirbt mit einem staatlichen Gütesiegel ohne Grundlage. :: تعلن شركة حراسة عن شهادة جودة حكومية دون أساس. :: Werbung mit einer staatlichen Anerkennung ist unzulässig, wenn keine solche Anerkennung besteht. :: الإعلان عن اعتراف حكومي غير جائز إذا لم يكن هذا الاعتراف موجوداً.
+@Öffentliche Sicherheit und Ordnung|1|Polizeirecht der Länder
+Ein Bürger fragt, was der Begriff der öffentlichen Sicherheit umfasst. :: يسأل مواطن عما يشمل مفهوم الأمن العام. :: Öffentliche Sicherheit umfasst den Schutz der Rechtsordnung, der Rechte und Rechtsgüter des Einzelnen sowie der Einrichtungen des Staates. :: الأمن العام يشمل حماية النظام القانوني وحقوق الفرد وممتلكاته ومؤسسات الدولة.
+@Öffentliche Sicherheit und Ordnung|2|Polizeirecht der Länder
+Ein Bürger fragt nach dem Unterschied zur öffentlichen Ordnung. :: يسأل مواطن عن الفرق مع النظام العام. :: Die öffentliche Ordnung umfasst ungeschriebene Regeln, deren Befolgung nach den Anschauungen der Zeit erforderlich ist. :: النظام العام يشمل قواعد غير مكتوبة يكون الالتزام بها لازماً حسب مفاهيم العصر.
+@Öffentliche Sicherheit und Ordnung|2|Polizeirecht der Länder
+Die Polizei stellt fest, wer eine Gefahr verursacht hat. :: تحدد الشرطة من تسبب في الخطر. :: Störer ist, wer eine Gefahr für die öffentliche Sicherheit oder Ordnung verursacht hat. :: المتسبب في الخطر هو من أحدث خطراً على الأمن العام أو النظام العام.
+@Öffentliche Sicherheit und Ordnung|2|Polizeirecht der Länder
+Ein Bürger fragt, wann eine Gefahr vorliegt. :: يسأل مواطن متى يوجد خطر. :: Eine Gefahr ist eine Sachlage, die bei ungehindertem Ablauf mit hinreichender Wahrscheinlichkeit zu einem Schaden führt. :: الخطر هو حالة تؤدي في حال استمرارها دون عائق وباحتمال كافٍ إلى ضرر.
+@Öffentliche Sicherheit und Ordnung|3|Polizeirecht der Länder
+Eine polizeiliche Maßnahme muss sofort erfolgen, die Behörde ist nicht erreichbar. :: يجب تنفيذ إجراء شرطي فوراً والجهة غير متاحة. :: Gefahr im Verzug liegt vor, wenn die Entscheidung der zuständigen Behörde nicht rechtzeitig eingeholt werden kann. :: خطر التأخير موجود إذا تعذر الحصول على قرار الجهة المختصة في الوقت المناسب.
+@Öffentliche Sicherheit und Ordnung|1|Art. 20 GG
+Ein Bürger fragt, wer in Deutschland Zwang ausüben darf. :: يسأل مواطن من يحق له استخدام القوة في ألمانيا. :: Das Recht zur Anwendung von Zwang liegt grundsätzlich beim Staat, der es durch Polizei und Gerichte ausübt. :: حق استخدام القوة يعود مبدئياً للدولة وتمارسه عبر الشرطة والمحاكم.
+@Öffentliche Sicherheit und Ordnung|1|Art. 20 Abs. 3 GG
+Ein Sicherheitsmitarbeiter will Festnahmen durchführen wie ein Polizist. :: يريد موظف أمن تنفيذ اعتقالات مثل الشرطي. :: Private Sicherheitskräfte haben keine polizeilichen Befugnisse. :: حراس الأمن الخاص لا يملكون صلاحيات الشرطة.
+@Öffentliche Sicherheit und Ordnung|2|Art. 20 Abs. 3 GG
+Die Behörde erlässt eine belastende Verfügung. :: تصدر الجهة قراراً مضراً. :: Staatliche Maßnahmen benötigen eine Rechtsgrundlage und müssen den Grundsatz der Verhältnismäßigkeit beachten. :: الإجراءات الحكومية تحتاج إلى أساس قانوني ويجب أن تراعي مبدأ التناسب.
+@Öffentliche Sicherheit und Ordnung|2|§ 903 BGB
+Ein Sicherheitsdienst soll Besucher von einem Privatgrundstück verweisen. :: يجب على خدمة أمن إبعاد زوار عن أرض خاصة. :: Grundlage ist das Hausrecht des Eigentümers oder Besitzers, das er auf den Sicherheitsdienst übertragen kann. :: الأساس هو حق المنزل للمالك أو الحائز ويمكن تفويضه لخدمة الأمن.
+@Öffentliche Sicherheit und Ordnung|1|§ 903 BGB
+Ein Ladeninhaber möchte einem Kunden den Zutritt verbieten. :: يريد صاحب متجر منع عميل من الدخول. :: Der Hausrechtsinhaber kann ein Hausverbot aussprechen. :: يمكن لصاحب حق المنزل إصدار منع دخول.
+@Öffentliche Sicherheit und Ordnung|2|Polizeirecht der Länder
+Ein Sicherheitsmitarbeiter will einen Besucher selbst des Platzes verweisen. :: يريد موظف أمن إبعاد زائر بنفسه عن المكان. :: Ein Platzverweis ist eine polizeiliche Maßnahme und kann nicht von privaten Kräften erlassen werden. :: الإبعاد من المكان إجراء شرطي ولا يجوز لحراس الأمن الخاص إصداره.
+@Öffentliche Sicherheit und Ordnung|3|§ 34a GewO
+Ein Sicherheitsmitarbeiter will eine Person gegen ihren Willen durchsuchen. :: يريد موظف أمن تفتيش شخص ضد إرادته. :: Private Kräfte dürfen nur auf vertraglicher Grundlage und ohne Zwang durchsuchen; Zwang ist der Polizei vorbehalten. :: يجوز لحراس الأمن الخاص التفتيش فقط على أساس تعاقدي ودون إكراه والإكراه مخصص للشرطة.
+@Öffentliche Sicherheit und Ordnung|1|Art. 1 Abs. 1 GG
+Ein Bewacher will einen Besucher beleidigen und einschüchtern. :: يريد حارس إهانة زائر وترهيبه. :: Die Menschenwürde ist unantastbar und bindet auch private Sicherheitskräfte bei ihrer Tätigkeit. :: الكرامة الإنسانية مصونة وتلزم أيضاً حراس الأمن الخاص أثناء عملهم.
+@Öffentliche Sicherheit und Ordnung|2|Art. 2 Abs. 2 GG
+Ein Bewacher will eine Person zur Abschreckung längere Zeit einsperren. :: يريد حارس حبس شخص لفترة طويلة للردع. :: Die Freiheit der Person ist geschützt; eine Freiheitsentziehung ist nur auf gesetzlicher Grundlage zulässig. :: حرية الشخص محمية ولا يجوز سلب الحرية إلا على أساس قانوني.
+@Öffentliche Sicherheit und Ordnung|2|Polizeirecht der Länder
+Ein Sicherheitsdienst beobachtet eine Straftat und will selbst ermitteln. :: تلاحظ خدمة أمن جريمة وتريد التحقيق بنفسها. :: Private Sicherheitskräfte dürfen keine Ermittlungen wie die Polizei führen; sie sichern Beweise und verständigen die Polizei. :: لا يجوز لحراس الأمن الخاص التحقيق مثل الشرطة بل يؤمنون الأدلة ويبلغون الشرطة.
+@Öffentliche Sicherheit und Ordnung|2|§ 34a GewO
+Ein Bürger fragt nach dem Verhältnis von Polizei und privater Sicherheit. :: يسأل مواطن عن علاقة الشرطة بالأمن الخاص. :: Private Sicherheitsdienste ergänzen die Polizei, ersetzen sie aber nicht. :: خدمات الأمن الخاص تساند الشرطة ولا تحل محلها.
+@Öffentliche Sicherheit und Ordnung|1|§ 34a GewO
+Ein Sicherheitsmitarbeiter entdeckt eine verletzte Person. :: يكتشف موظف أمن شخصاً مصاباً. :: Bei Gefahr für Leib und Leben ist unverzüglich die Polizei oder der Rettungsdienst zu verständigen. :: عند خطر على الحياة والسلامة الجسدية يجب إبلاغ الشرطة أو خدمة الإنقاذ فوراً.
+@Verhältnismäßigkeit und Ermessen|2|Art. 20 Abs. 3 GG
+Die Behörde prüft, ob eine Maßnahme geeignet ist. :: تفحص الجهة مدى ملاءمة إجراء ما. :: Geeignet ist eine Maßnahme, die den angestrebten Erfolg überhaupt fördern kann. :: الإجراء الملائم هو الذي يمكنه أصلاً تحقيق النتيجة المرجوة.
+@Verhältnismäßigkeit und Ermessen|2|Art. 20 Abs. 3 GG
+Die Behörde prüft, ob eine Maßnahme erforderlich ist. :: تفحص الجهة مدى ضرورة إجراء ما. :: Erforderlich ist die Maßnahme, wenn kein milderes Mittel mit gleicher Wirkung verfügbar ist. :: الإجراء ضروري إذا لم تتوفر وسيلة أخف ذات أثر مماثل.
+@Verhältnismäßigkeit und Ermessen|3|Art. 20 Abs. 3 GG
+Die Behörde wählt zwischen mehreren möglichen Maßnahmen. :: تختار الجهة بين عدة إجراءات ممكنة. :: Bei der Angemessenheit werden Zweck und Belastung gegeneinander abgewogen. :: عند التناسب تُوازن الغاية مع العبء.
+@Verhältnismäßigkeit und Ermessen|3|Art. 20 Abs. 3 GG
+Eine Maßnahme ist geeignet und erforderlich, belastet den Betroffenen aber unverhältnismäßig. :: إجراء ملائم وضروري لكنه يثقل الشخص المعني بشكل غير متناسب. :: Die Maßnahme ist unzulässig, weil die Angemessenheit fehlt. :: الإجراء غير جائز لأنه يفتقد التناسب.
+@Verhältnismäßigkeit und Ermessen|3|Polizeirecht der Länder
+Die Behörde entscheidet nach eigenem Ermessen. :: تقرر الجهة وفق سلطتها التقديرية. :: Ermessen ist pflichtgemäß auszuüben und darf nicht willkürlich sein. :: يجب ممارسة السلطة التقديرية وفق الواجب ولا يجوز أن تكون تعسفية.
+@Verhältnismäßigkeit und Ermessen|2|Polizeirecht der Länder
+Ein Betroffener fragt, warum die Behörde eine mildere Maßnahme wählen muss. :: يسأل شخص معني لماذا يجب على الجهة اختيار إجراء أخف. :: Der Grundsatz der Verhältnismäßigkeit schützt den Einzelnen vor übermäßigen staatlichen Eingriffen. :: مبدأ التناسب يحمي الفرد من التدخلات الحكومية المفرطة.
+@Grenzen privater Sicherheit|2|§ 34a GewO
+Ein Auftraggeber verlangt von einer Wachkraft, Straftäter zu bestrafen. :: يطلب عميل من حارس معاقبة الجناة. :: Private Sicherheitskräfte dürfen keine Strafen verhängen; Strafen sind staatlichen Organen vorbehalten. :: لا يجوز لحراس الأمن الخاص فرض عقوبات فالعقوبات من اختصاص أجهزة الدولة.
+@Grenzen privater Sicherheit|2|§ 34a GewO
+Ein Bewacher will eine Person zur Herausgabe von Dokumenten zwingen. :: يريد حارس إجبار شخص على تسليم وثائق. :: Ohne gesetzliche Grundlage darf kein Zwang ausgeübt werden; die Polizei ist einzuschalten. :: لا يجوز استخدام الإكراه دون أساس قانوني ويجب إشراك الشرطة.
+@Grenzen privater Sicherheit|3|§ 34a GewO
+Ein Sicherheitsmitarbeiter filmt einen Besucher heimlich im Intimbereich. :: يصور موظف أمن زائراً سراً في منطقة حساسة. :: Heimliche Aufnahmen verletzen das allgemeine Persönlichkeitsrecht und sind unzulässig. :: التسجيلات السرية تنتهك حق الشخصية العام وهي غير جائزة.
+@Grenzen privater Sicherheit|2|§ 34a GewO
+Ein Sicherheitsdienst sammelt Daten über Besucher ohne Auftrag. :: تجمع خدمة أمن بيانات عن الزوار دون تفويض. :: Die Verarbeitung von Besucherdaten bedarf einer Rechtsgrundlage und eines festgelegten Zwecks. :: معالجة بيانات الزوار تحتاج إلى أساس قانوني وغرض محدد.
+@Grenzen privater Sicherheit|3|§ 34a GewO
+Ein Bewachungsunternehmen soll einen Streit schlichten und droht mit Schlägen. :: يجب على شركة حراسة تهدئة نزاع فتهدد بالضرب. :: Drohungen mit Gewalt sind unzulässig und können strafbar sein. :: التهديد بالعنف غير جائز ويمكن أن يكون معاقباً عليه.
+@Öffentliche Sicherheit und Ordnung|1|Polizeirecht der Länder
+Eine Stadt richtet eine gemeinsame Leitstelle für Polizei und Ordnungsamt ein. :: تنشئ مدينة مركز عمليات مشتركاً للشرطة ومكتب النظام العام. :: Gefahrenabwehr ist eine hoheitliche Aufgabe des Staates und wird von Polizei und Ordnungsbehörden wahrgenommen. :: درء الأخطار مهمة سيادية للدولة تتولاها الشرطة وسلطات النظام العام.
+@Öffentliche Sicherheit und Ordnung|2|Polizeirecht der Länder
+Ein Sicherheitsdienst überwacht im Auftrag der Stadt ein Parkhaus und will dort eigene Anordnungen treffen. :: تتولى خدمة أمن مراقبة مبنى لركن السيارات بتكليف من المدينة وتريد إصدار أوامر خاصة بها هناك. :: Der Auftrag ist privatrechtlich; hoheitliche Anordnungen bleiben der Ordnungsbehörde vorbehalten. :: التكليف مدني الطابع، وتبقى الأوامر السيادية من اختصاص سلطة النظام العام.
+@Öffentliche Sicherheit und Ordnung|3|Art. 20 Abs. 3 GG
+Ein Wachdienst wird durch Landesgesetz mit der Kontrolle von Kurzzeitparkplätzen beliehen. :: تُمنح خدمة حراسة بموجب قانون ولاية صلاحية مراقبة مواقف السيارات القصيرة. :: Ein Beliehener handelt hoheitlich im eigenen Namen, bleibt aber an Gesetz, Ermessen und Verhältnismäßigkeit gebunden. :: من يُمنح صلاحية سيادية يتصرف باسمه الخاص لكنه يبقى ملتزماً بالقانون والسلطة التقديرية ومبدأ التناسب.
+@Öffentliche Sicherheit und Ordnung|2|§ 127 Abs. 1 StPO
+Ein Besucher verweigert jede Angabe zu seiner Person, nachdem er beim Diebstahl erwischt wurde. :: يرفض زائر الإدلاء بأي معلومات عن شخصه بعد ضبطه متلبساً بالسرقة. :: Besteht Fluchtverdacht oder kann die Identität nicht festgestellt werden, darf jedermann den Betroffenen vorläufig festnehmen. :: إذا وُجد شك في الهروب أو تعذر إثبات الهوية جاز لأي شخص توقيف المعني مؤقتاً.
+@Grundrechte|1|Art. 3 Abs. 1 GG
+Ein Türsteher sucht Gäste allein nach ihrer Herkunft für den Club aus. :: ينتقي حارس الباب ضيوف النادي بناءً على أصلهم فقط. :: Der Gleichheitssatz bindet den Staat; im Privatrecht schützt das AGG vor Benachteiligung wegen Herkunft, Religion oder Geschlecht. :: مبدأ المساواة يلزم الدولة، وفي القانون الخاص يحمي قانون المساواة العامة من التمييز بسبب الأصل أو الدين أو الجنس.
+@Grundrechte|2|Art. 4 Abs. 1 GG
+Ein Besucher trägt aus religiösen Gründen eine Kopfbedeckung, die der Wachdienst entfernen will. :: يرتدي زائر غطاء رأس لأسباب دينية وتريد خدمة الحراسة إزالته. :: Die Religionsfreiheit ist zu achten; ein Verbot braucht einen sachlichen Grund und muss verhältnismäßig sein. :: يجب احترام حرية الدين، والحظر يحتاج إلى سبب موضوعي ويجب أن يكون متناسباً.
+@Grundrechte|2|Art. 5 Abs. 1 GG
+Ein Besucher äußert auf dem Gelände scharfe Kritik an der Geschäftsführung. :: يعبّر زائر داخل الموقع عن نقد لاذع للإدارة. :: Die Meinungsfreiheit schützt auch scharfe Kritik; sie endet erst bei Beleidigung oder Verleumdung. :: حرية التعبير تحمي النقد اللاذع أيضاً ولا تنتهي إلا عند الإهانة أو التشهير.
+@Grundrechte|3|Art. 19 Abs. 2 GG
+Der Gesetzgeber erwägt, ein Grundrecht durch eine neue Vorschrift vollständig auszuhöhlen. :: يفكر المشرع في إفراغ حق أساسي تماماً من مضمونه عبر نص جديد. :: Der Wesensgehalt eines Grundrechts darf auch durch den Gesetzgeber nicht angetastet werden. :: لا يجوز المساس بجوهر الحق الأساسي حتى من قبل المشرع.
+@Grundrechte|2|Art. 19 Abs. 4 GG
+Ein Betroffener sucht Schutz gegen eine belastende behördliche Verfügung. :: يبحث شخص معني عن حماية ضد قرار إداري مُثقِل. :: Gegen Akte der öffentlichen Gewalt steht der Rechtsweg offen; der Zugang zu Gerichten darf nicht versperrt werden. :: الطريق القضائي متاح ضد أعمال السلطة العامة ولا يجوز إغلاق الوصول إلى المحاكم.
+@Grundrechte|2|Art. 2 Abs. 2 GG
+Ein Rausschmeißer will einen Gast mit einem Griff an den Hals zu Boden zwingen. :: يريد قاذف عنيف إسقاط ضيف أرضاً بالضغط على رقبته. :: Die körperliche Unversehrtheit ist geschützt; körperlicher Zwang muss erforderlich und angemessen bleiben. :: السلامة الجسدية محمية، والإكراه الجسدي يجب أن يبقى ضرورياً ومتناسباً.
+@Grundrechte|3|Art. 1 Abs. 3 GG
+Ein Arbeitgeber behauptet, Grundrechte gälten für ihn als Privatperson überhaupt nicht. :: يدّعي صاحب عمل أن الحقوق الأساسية لا تسري عليه إطلاقاً كشخص خاص. :: Grundrechte binden unmittelbar den Staat; unter Privaten wirken sie mittelbar über Generalklauseln wie § 138 und § 242 BGB. :: الحقوق الأساسية تلزم الدولة مباشرة، وبين الأفراد تعمل بشكل غير مباشر عبر البنود العامة مثل المادة 138 والمادة 242 من القانون المدني.
+@Grundrechte|1|Art. 8 Abs. 1 GG
+Eine Gruppe möchte auf dem Marktplatz friedlich für mehr Klimaschutz demonstrieren. :: تريد مجموعة التظاهر سلمياً في ساحة السوق من أجل حماية أكبر للمناخ. :: Friedliche Versammlungen ohne Waffen sind geschützt; eine behördliche Erlaubnis ist dafür nicht nötig. :: التجمعات السلمية دون أسلحة محمية ولا تحتاج إلى ترخيص إداري.
+@Versammlungsrecht|2|§ 14 VersG
+Ein Bündnis plant einen Demonstrationszug durch die Innenstadt für Samstag. :: يحضّر تحالف مسيرة تظاهر عبر وسط المدينة يوم السبت. :: Die Versammlung ist spätestens 48 Stunden vorher bei der zuständigen Behörde anzumelden. :: يجب الإبلاغ عن التجمع لدى الجهة المختصة قبل 48 ساعة على الأقل.
+@Versammlungsrecht|3|§ 15 VersG
+Die Behörde will eine angemeldete Kundgebung vorsorglich verbieten, weil Gerüchte über Störer kursieren. :: تريد الجهة حظر تجمع مُبلَّغ عنه احتياطياً بسبب شائعات عن مثيري شغب. :: Ein Verbot setzt eine unmittelbare Gefahr für die öffentliche Sicherheit voraus; bloße Vermutungen reichen nicht. :: يفترض الحظر وجود خطر مباشر على الأمن العام، ولا تكفي مجرد التخمينات.
+@Versammlungsrecht|2|§ 15 Abs. 2 VersG
+Während einer Demonstration fliegen aus der Menge Steine auf Passanten. :: أثناء تظاهرة تُقذف الحجارة من الحشد نحو المارة. :: Die Behörde kann die Versammlung auflösen, wenn eine unmittelbare Gefahr nicht anders abwehrbar ist. :: يجوز للجهة حل التجمع إذا تعذر درء الخطر المباشر بطريقة أخرى.
+@Versammlungsrecht|2|§ 17a VersG
+Mehrere Teilnehmer eines Aufzugs verdecken ihre Gesichter vollständig mit Masken. :: يغطي عدة مشاركين في مسيرة وجوههم بالكامل بأقنعة. :: Das Vermummungsverbot soll die Verfolgung von Straftaten ermöglichen; Verstöße sind Ordnungswidrigkeiten. :: حظر التقنع يهدف إلى تمكين ملاحقة الجرائم، والمخالفات تُعد مخالفات إدارية.
+@Versammlungsrecht|2|§ 16 VersG
+Ein Verband will direkt vor dem Reichstagsgebäude eine Mahnwache abhalten. :: تريد رابطة تنظيم وقفة احتجاجية أمام مبنى البرلمان مباشرة. :: Im Bereich der Bannmeile gelten besondere Beschränkungen für Versammlungen. :: في نطاق المنطقة المحظورة تسري قيود خاصة على التجمعات.
+@Versammlungsrecht|2|Art. 8 Abs. 2 GG
+Ein Ordner soll einen Gegendemonstranten am Betreten der abgesperrten Fläche hindern. :: يجب على منظم منع متظاهر مضاد من دخول المنطقة المغلقة. :: Der Veranstalter regelt den Zugang über die Versammlungsleitung; körperlicher Zwang ist nur nach Notwehrrecht zulässig. :: ينظم المنظم الدخول عبر قيادة التجمع، ولا يجوز الإكراه الجسدي إلا وفق حق الدفاع الشرعي.
+@Versammlungsrecht|3|§ 15 Abs. 3 VersG
+Die Polizei löst eine Versammlung auf, obwohl nur ein einzelner Teilnehmer pöbelt. :: تحل الشرطة تجمعاً رغم أن مشاركاً واحداً فقط يتبجح. :: Die Auflösung ist ultima ratio und muss verhältnismäßig sein; gegen einzelne Störer genügen mildere Mittel. :: الحل هو الوسيلة الأخيرة ويجب أن يكون متناسباً، ويكفي تجاه مثيري الشغب الأفراد إجراء أخف.
+@Versammlungsrecht|2|§ 18 VersG
+Ein Sicherheitsdienst baut für den Veranstalter Absperrgitter auf und sichert den Zugang. :: تنصب خدمة أمن حواجز حديدية للمنظم وتؤمّن المدخل. :: Private Kräfte unterstützen den Veranstalter, dürfen aber keine hoheitlichen Maßnahmen wie Festnahmen treffen. :: الحراس الخاصون يساندون المنظم لكن لا يجوز لهم اتخاذ إجراءات سيادية مثل التوقيف.
+@Gewerberecht § 34a|1|§ 34a Abs. 1 GewO
+Ein Bewachungsunternehmer fragt, ob jede einzelne Wachperson eine eigene Erlaubnis beantragen muss. :: يسأل صاحب شركة حراسة إن كان كل حارس يحتاج إلى تصريح خاص به. :: Die Erlaubnis erhält der Gewerbetreibende; die Beschäftigten werden über die Anzeige und die Zuverlässigkeitsprüfung erfasst. :: التصريح يحصل عليه صاحب النشاط، ويُشمَل العاملون عبر الإبلاغ وفحص الموثوقية.
+@Gewerberecht § 34a|1|§ 34a Abs. 5 GewO
+Eine Firma stellt einen neuen Wachmann ein und beginnt sofort mit dem Einsatz. :: توظف شركة حارساً جديداً وتبدأ العمل به فوراً. :: Die Beschäftigung ist der zuständigen Behörde vorher anzuzeigen; diese prüft die Zuverlässigkeit und teilt das Ergebnis mit. :: يجب إبلاغ الجهة المختصة بالتوظيف مسبقاً، فتفحص الموثوقية وتُعلم بالنتيجة.
+@Gewerberecht § 34a|2|§ 34a Abs. 5 GewO
+Bei einer Überprüfung stellt sich heraus, dass ein Mitarbeiter wegen einschlägiger Straftaten unzuverlässig ist. :: يتبين في فحص أن موظفاً غير موثوق بسبب جرائم ذات صلة. :: Die Behörde kann die Beschäftigung untersagen; das Unternehmen muss den Mitarbeiter aus dem Bewachungsdienst nehmen. :: يجوز للجهة منع التوظيف، وعلى الشركة إخراج الموظف من خدمة الحراسة.
+@Gewerberecht § 34a|1|§ 34a Abs. 5 GewO
+Eine Bewachungsfirma setzt einen Praktikanten ohne abgeschlossene Unterrichtung bei einer Messe ein. :: تشغّل شركة حراسة متدرباً دون إتمام التوعية في معرض. :: Wer keine Unterrichtung nachweist, darf keine Bewachungsaufgaben übernehmen, auch nicht als Praktikant. :: من لا يثبت التوعية لا يجوز له أداء مهام الحراسة ولو كان متدرباً.
+@Gewerberecht § 34a|1|§ 34a Abs. 1 GewO
+Ein Auftraggeber vergibt die Objektbewachung an eine Firma, deren Erlaubnis soeben widerrufen wurde. :: يسند عميل حراسة منشأة إلى شركة سُحب تصريحها للتو. :: Ohne gültige Erlaubnis darf das Bewachungsgewerbe nicht ausgeübt werden; der Auftraggeber sollte den Nachweis vorher prüfen. :: لا يجوز ممارسة نشاط الحراسة دون تصريح ساري، وعلى العميل التحقق من الإثبات مسبقاً.
+@Gewerberecht § 34a|2|§ 144 GewO
+Eine Wachfirma beschäftigt einen Mann weiter, obwohl die Behörde die Beschäftigung ausdrücklich untersagt hat. :: تواصل شركة حراسة تشغيل شخص رغم أن الجهة منعت توظيفه صراحة. :: Der Verstoß ist eine Ordnungswidrigkeit; die Behörde kann ein Bußgeld verhängen und den Einsatz beenden lassen. :: المخالفة إدارية، ويمكن للجهة فرض غرامة وإيقاف العمل.
+@Gewerberecht § 34a|2|§ 34a Abs. 1 GewO
+Ein selbstständiger Wachmann bietet seine Dienste direkt auf einer Plattform an. :: يعرض حارس مستقل خدماته مباشرة على منصة. :: Auch wer als Selbstständiger gewerbsmäßig bewacht, braucht eine eigene Erlaubnis nach § 34a GewO. :: حتى من يحرس بشكل تجاري كمستقل يحتاج إلى تصريح خاص وفق المادة 34a من قانون تنظيم الحرف.
+@Gewerberecht § 34a|3|§ 34a Abs. 1 GewO
+Ein Unternehmer will die Erlaubnis auf seinen Sohn übertragen, der die Firma übernehmen soll. :: يريد صاحب مشروع نقل التصريح إلى ابنه الذي سيتولى الشركة. :: Die Erlaubnis ist höchstpersönlich und nicht übertragbar; der Sohn muss ein eigenes Verfahren durchlaufen. :: التصريح شخصي ولا يمكن نقله، وعلى الابن اجتياز إجراء خاص به.
+@Private Befugnisse|1|§ 32 StGB
+Ein Betrunkener greift einen Wachmann mit einer zerbrochenen Flasche an. :: يهجم سكران على حارس بزجاجة مكسورة. :: Notwehr ist die erforderliche Verteidigung gegen einen gegenwärtigen rechtswidrigen Angriff; sie muss sich auf das Nötige beschränken. :: الدفاع الشرعي هو الدفاع الضروري ضد هجوم حال غير مشروع، ويجب أن يقتصر على ما يلزم.
+@Private Befugnisse|2|§ 32 StGB
+Ein Mitarbeiter verfolgt den Angreifer nach dem Ende des Angriffs und schlägt ihn nieder. :: يطارد موظف المهاجم بعد انتهاء الهجوم ويطرحه أرضاً بالضرب. :: Nach Beendigung des Angriffs entfällt das Notwehrrecht; Vergeltung ist strafbar. :: بانتهاء الهجوم يسقط حق الدفاع الشرعي، والانتقام يعاقب عليه.
+@Private Befugnisse|2|§ 34 StGB
+Zwei Männer bedrängen eine Passantin, ein Wachmann kommt ihr zu Hilfe. :: يزعج رجلان سيدة عابرة، فيأتي حارس لنجدتها. :: Nothilfe ist zulässig, wenn die Verteidigung erforderlich ist, um einen Angriff auf einen anderen abzuwenden. :: نجدة الغير جائزة إذا كان الدفاع ضرورياً لدرء هجوم على شخص آخر.
+@Private Befugnisse|3|§ 127 Abs. 1 StPO
+Ein Detektiv will einen Mann festhalten, der zwei Stunden zuvor Ware entwendet haben soll. :: يريد محقق توقيف رجل يُشتبه في أنه سرق بضاعة قبل ساعتين. :: Die Festnahme setzt das Betreffen auf frischer Tat oder die Verfolgung im unmittelbaren Zusammenhang voraus; Vermutungen genügen nicht. :: يفترض التوقيف ضبط الشخص متلبساً أو مطاردته في سياق مباشر، ولا تكفي التخمينات.
+@Private Befugnisse|2|§ 127 Abs. 1 StPO
+Ein festgehaltener Ladendieb wird im Lagerraum stundenlang befragt. :: يُستجوب سارق متجر موقوف في المخزن لساعات. :: Die vorläufige Festnahme dient allein der Übergabe an die Polizei; Verhöre und längeres Festhalten sind unzulässig. :: التوقيف المؤقت يهدف فقط إلى تسليم الشخص للشرطة، والاستجواب والاحتجاز الطويل غير جائزين.
+@Private Befugnisse|3|§ 127 Abs. 2 StPO
+Ein Sicherheitsmitarbeiter kündigt an, einen bestehenden Haftbefehl selbst zu vollstrecken. :: يعلن موظف أمن أنه سينفذ بنفسه أمر قبض قائم. :: Die Festnahme auf Grund eines Haftbefehls obliegt der Staatsanwaltschaft und der Polizei; Private dürfen nur nach § 127 Abs. 1 StPO handeln. :: التوقيف بموجب أمر قبض من اختصاص النيابة والشرطة، ولا يجوز للخاص التصرف إلا وفق المادة 127 فقرة 1 من قانون الإجراءات الجزائية.
+@Private Befugnisse|3|§ 229 BGB
+Ein Gläubiger will sein Auto vom Hof des Schuldners holen, weil die Polizei nicht erreichbar ist. :: يريد دائن أخذ سيارته من فناء المدين لأن الشرطة غير متاحة. :: Selbsthilfe ist nur zulässig, wenn obrigkeitliche Hilfe nicht rechtzeitig zu erlangen ist und ohne sofortiges Handeln der Anspruch vereitelt würde. :: المساعدة الذاتية جائزة فقط إذا تعذر الحصول على مساعدة رسمية في الوقت المناسب وكان التأخير سيبطل الحق.
+@Private Befugnisse|2|§ 859 BGB
+Ein Unbekannter versucht, einem Wachmann den Schlüsselbund zu entreißen. :: يحاول شخص مجهول انتزاع مجموعة المفاتيح من حارس. :: Der Besitzer darf sich verbotener Eigenmacht mit Gewalt erwehren; die Verteidigung muss unmittelbar und angemessen sein. :: يجوز للحائز مقاومة التعدي المحظور بالقوة، ويجب أن يكون الدفاع فورياً ومتناسباً.
+@Hausrecht|1|§ 903 BGB
+Ein Gast belästigt im Restaurant andere Gäste und will trotz Aufforderung nicht gehen. :: يزعج ضيف في مطعم ضيوفاً آخرين ويرفض المغادرة رغم الطلب. :: Der Inhaber übt sein Hausrecht aus und fordert den Gast zum Gehen auf; bleibt er, wird die Polizei gerufen. :: يمارس صاحب المكان حقه في المنزل ويطلب من الضيف المغادرة، وإن رفض تُستدعى الشرطة.
+@Hausrecht|2|§ 123 StGB
+Ein Besucher bleibt nach Ladenschluss im Verkaufsraum und ignoriert die Aufforderung zu gehen. :: يبقى زائر في قاعة البيع بعد إغلاق المتجر ويتجاهل طلب المغادرة. :: Wer trotz Aufforderung des Berechtigten nicht geht, begeht Hausfriedensbruch. :: من لا يغادر رغم طلب صاحب الحق يرتكب جريمة انتهاك حرمة المنزل.
+@Hausrecht|2|§ 903 BGB
+Ein Einkaufszentrum überträgt einem Sicherheitsdienst die Aufgabe, Hausverbote auszusprechen. :: ينقل مركز تسوق إلى خدمة أمن مهمة إصدار منع الدخول. :: Das Hausrecht kann vertraglich übertragen werden; der Dienst handelt im Namen des Inhabers und muss das Verbot begründen. :: يمكن نقل حق المنزل تعاقدياً، وتتصرف الخدمة باسم صاحب الحق ويجب أن تبرر المنع.
+@Hausrecht|2|§ 21 AGG
+Ein Club verweigert einem Bewerber den Einlass allein wegen seiner dunklen Hautfarbe. :: يرفض نادٍ دخول شخص بسبب لون بشرته الداكن فقط. :: Das ist eine unzulässige Benachteiligung nach dem AGG; der Betroffene kann Entschädigung verlangen. :: هذا تمييز غير جائز وفق قانون المساواة العامة، ويمكن للمعني المطالبة بتعويض.
+@Hausrecht|2|§ 903 BGB
+Ein Wachmann will einem Besucher den Zutritt verwehren, nur weil dieser die Preise kritisiert hat. :: يريد حارس منع زائر من الدخول فقط لأنه انتقد الأسعار. :: Sachliche Kritik trägt kein Hausverbot; das Hausrecht darf nicht willkürlich ausgeübt werden. :: النقد الموضوعي لا يبرر منع الدخول، ولا يجوز ممارسة حق المنزل تعسفاً.
+@Amtsanmaßung|1|§ 132 StGB
+Ein Sicherheitsmitarbeiter stellt sich Besuchern als Polizeibeamter vor. :: يقدم موظف أمن نفسه للزوار على أنه شرطي. :: Wer unbefugt die Stellung eines Amtsträgers vortäuscht, begeht Amtsanmaßung. :: من يوهم دون حق بأنه موظف عام يرتكب جريمة انتحال الوظيفة العامة.
+@Amtsanmaßung|2|§ 132 StGB
+Eine Wachfirma lässt Uniformen nähen, die auf den ersten Blick wie Polizeiuniformen wirken. :: تطلب شركة حراسة خياطة أزياء تشبه للوهلة الأولى أزياء الشرطة. :: Die Verwechslung mit der Polizei ist unzulässig und kann Amtsanmaßung sowie gewerberechtliche Folgen auslösen. :: الالتباس مع الشرطة غير جائز ويمكن أن يستدعي المسؤولية عن انتحال الوظيفة العامة وعواقب تجارية.
+@Amtsanmaßung|2|§ 132a StGB
+Ein Bewacher nennt sich gegenüber Gästen Kommissar und zeigt einen gefälschten Dienstausweis. :: يسمي حارس نفسه أمام الضيوف مفوضاً ويعرض بطاقة خدمة مزورة. :: Das unbefugte Führen eines Amtszeichens und das Vortäuschen einer Amtsstellung sind strafbar. :: حمل شارة رسمية دون حق والإيهام بمنصب رسمي أمران يعاقب عليهما.
+@Amtsanmaßung|3|§ 132 StGB
+Ein Wachmann nimmt eine Zeugenaussage auf und belehrt den Zeugen über dessen Rechte. :: يسجل حارس إفادة شاهد ويرشده بشأن حقوقه. :: Private dürfen keine Vernehmungen durchführen; wer dabei amtliche Befugnisse beansprucht, macht sich der Amtsanmaßung schuldig. :: لا يجوز للخاص إجراء استجوابات، ومن يدّعي صلاحيات رسمية أثناء ذلك يرتكب انتحال الوظيفة العامة.
+@Amtsanmaßung|2|§ 113 StGB
+Ein Sicherheitsmitarbeiter will einen Gast wegen Widerstands anzeigen, weil dieser seiner Aufforderung nicht folgt. :: يريد موظف أمن الإبلاغ عن ضيف بسبب المقاومة لأنه لم يمتثل لطلبه. :: Widerstand gegen Vollstreckungsbeamte setzt einen Amtsträger bei einer Amtshandlung voraus; ein privater Wachmann kann sich darauf nicht berufen. :: مقاومة موظفي التنفيذ تفترض وجود موظف عام أثناء عمل رسمي، ولا يمكن لحارس خاص الاستناد إليها.
+@Verhältnismäßigkeit|2|Art. 20 Abs. 3 GG
+Ein Sicherheitsdienst will gegen einen Jugendlichen, der Kaugummi kaut, ein Hausverbot für alle Filialen verhängen. :: تريد خدمة أمن فرض منع دخول من كل الفروع على شاب يمضغ علكة. :: Die Maßnahme muss geeignet, erforderlich und angemessen sein; ein geringfügiger Anlass rechtfertigt keine weitreichende Sanktion. :: يجب أن يكون الإجراء ملائماً وضرورياً ومتناسباً، والسبب التافه لا يبرر جزاءً واسعاً.
+@Verhältnismäßigkeit|2|Art. 20 Abs. 3 GG
+Eine Behörde prüft, ob sie statt einer Schließung auch eine Auflage erteilen könnte. :: تفحص جهة إن كان بإمكانها فرض شرط بدلاً من الإغلاق. :: Von mehreren gleich geeigneten Mitteln ist das mildeste zu wählen. :: من بين عدة وسائل متساوية الملاءمة يجب اختيار الأخف.
+@Öffentliche Sicherheit und Ordnung|1|Art. 2 Abs. 1 GG
+Ein Sicherheitsdienst untersagt das Fotografieren auf einem öffentlichen Platz. :: تمنع خدمة أمن التصوير في ساحة عامة. :: Auf öffentlichen Flächen kann ein privater Dienst das Fotografieren nicht generell verbieten; Grundlage wäre das Hausrecht auf privaten Flächen. :: في الأماكن العامة لا يجوز لخدمة خاصة منع التصوير بشكل عام، والأساس سيكون حق المنزل في الأماكن الخاصة.
+@Öffentliche Sicherheit und Ordnung|2|§ 127 Abs. 1 StPO
+Ein Sicherheitsmitarbeiter will einen Randalierer mit auf die Wache nehmen, um den Fall zu klären. :: يريد موظف أمن اصطحاب مثير شغب إلى مركز الشركة لتوضيح الحادثة. :: Private dürfen niemanden zu einer Vernehmung mitnehmen; sie übergeben die Person der Polizei, wenn die Voraussetzungen vorliegen. :: لا يجوز للخاص اصطحاب أحد للاستجواب، بل يسلّم الشخص للشرطة إذا توفرت الشروط.

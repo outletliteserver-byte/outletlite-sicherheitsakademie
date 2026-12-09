@@ -1,0 +1,131 @@
+# r09 - Konfliktmanagement und Deeskalation
+@Grundlagen des Konflikts|1|DGUV Vorschrift 23
+Ein Kunde beschwert sich lautstark an der Pforte. :: يشكو عميل بصوت عالٍ عند البوابة. :: Ein Konflikt entsteht, wenn unterschiedliche Interessen oder Erwartungen aufeinandertreffen. :: ينشأ النزاع عندما تتقابل مصالح أو توقعات مختلفة.
+@Grundlagen des Konflikts|1|DGUV Vorschrift 23
+Zwei Mitarbeiter streiten über die Schichtplanung. :: يتنازع موظفان حول جدول الورديات. :: Sachkonflikte betreffen unterschiedliche Positionen zu einer Frage. :: النزاعات الموضوعية تتعلق بمواقف مختلفة حول مسألة.
+@Grundlagen des Konflikts|2|DGUV Vorschrift 23
+Ein Kunde fühlt sich ungerecht behandelt. :: يشعر عميل أنه عومل بظلم. :: Beziehungskonflikte entstehen aus verletzten Gefühlen und mangelndem Vertrauen. :: نزاعات العلاقة تنشأ من مشاعر مجروحة وانعدام الثقة.
+@Grundlagen des Konflikts|2|DGUV Vorschrift 23
+Ein Konflikt schwelt über Wochen. :: نزاع يرقد أسابيع. :: Unbearbeitete Konflikte können sich verschärfen und die Sicherheit beeinträchtigen. :: النزاعات غير المعالجة يمكن أن تتفاقم وتضر بالأمن.
+@Grundlagen des Konflikts|2|DGUV Vorschrift 23
+Ein Wachmann wird provoziert. :: يُستفز حارس. :: Provokationen sollen nicht mit Gegenaggression beantwortet werden. :: لا يجوز الرد على الاستفزازات بعدوانية مضادة.
+@Grundlagen des Konflikts|3|DGUV Vorschrift 23
+Ein Konflikt eskaliert zunehmend. :: يتصاعد نزاع تدريجياً. :: Eskalationsstufen reichen von Verhärtung über Drohungen bis zur offenen Gewalt. :: مراحل التصعيد تمتد من التصلب عبر التهديد إلى العنف المفتوح.
+@Kommunikation|1|DGUV Vorschrift 23
+Ein Besucher ist aufgebracht. :: زائر منفعل. :: Aktives Zuhören signalisiert Aufmerksamkeit und beruhigt das Gegenüber. :: الاستماع الفعّال يعبر عن الاهتمام ويهدئ الطرف الآخر.
+@Kommunikation|1|DGUV Vorschrift 23
+Ein Wachmann will eine Beschwerde aufnehmen. :: يريد حارس تسجيل شكوى. :: Offene Fragen liefern mehr Informationen als geschlossene Fragen. :: الأسئلة المفتوحة تعطي معلومات أكثر من الأسئلة المغلقة.
+@Kommunikation|2|DGUV Vorschrift 23
+Ein Besucher schildert sein Problem. :: يشرح زائر مشكلته. :: Paraphrasieren zeigt, dass die Botschaft verstanden wurde. :: إعادة الصياغة تُظهر أن الرسالة قد فُهمت.
+@Kommunikation|2|DGUV Vorschrift 23
+Ein Mitarbeiter kritisiert einen Kollegen. :: ينتقد موظف زميلاً. :: Ich-Botschaften beschreiben die eigene Wahrnehmung ohne den anderen anzugreifen. :: رسائل الأنا تصف الإدراك الذاتي دون مهاجمة الآخر.
+@Kommunikation|2|DGUV Vorschrift 23
+Ein Konfliktgespräch wird geführt. :: يُجرى حوار نزاع. :: Eine ruhige Stimme und ein sachlicher Ton senken die Eskalation. :: الصوت الهادئ والنبرة الموضوعية يخفضان التصعيد.
+@Kommunikation|3|DGUV Vorschrift 23
+Ein Gesprächspartner fühlt sich nicht ernst genommen. :: يشعر المحاور بأنه غير مأخوذ بجدية. :: Wertschätzung und Respekt sind Grundlage jeder Deeskalation. :: التقدير والاحترام أساس كل خفض للتصعيد.
+@Kommunikation|2|DGUV Vorschrift 23
+Ein Wachmann unterbricht den Besucher ständig. :: يقاطع حارس الزائر باستمرار. :: Ausreden lassen verhindert zusätzliche Frustration. :: ترك الشخص يكمل كلامه يمنع إحباطاً إضافياً.
+@Körpersprache und Distanz|1|DGUV Vorschrift 23
+Ein Aggressor tritt sehr nah an den Wachmann heran. :: يقترب معتدٍ كثيراً من الحارس. :: Die Intimsphäre beginnt bei etwa einer Armlänge und sollte gewahrt bleiben. :: المنطقة الحميمة تبدأ من نحو طول الذراع ويجب الحفاظ عليها.
+@Körpersprache und Distanz|1|DGUV Vorschrift 23
+Ein Wachmann steht mit verschränkten Armen vor dem Besucher. :: يقف حارس ذراعاه متشابكتان أمام الزائر. :: Verschränkte Arme können als abweisend wahrgenommen werden. :: الذراعان المتشابكتان قد يُنظر إليهما كرفض.
+@Körpersprache und Distanz|2|DGUV Vorschrift 23
+Ein Wachmann baut sich vor dem Besucher auf. :: ينتصب حارس أمام الزائر. :: Eine offene Körperhaltung und Augenhöhe wirken deeskalierend. :: الوضعية المنفتحة ومستوى النظر المتساوي يخفضان التصعيد.
+@Körpersprache und Distanz|2|DGUV Vorschrift 23
+Ein Konflikt findet in einem engen Flur statt. :: يحدث نزاع في ممر ضيق. :: Der Fluchtweg muss für alle Beteiligten frei bleiben. :: يجب أن يبقى طريق الهروب حراً لجميع المشاركين.
+@Körpersprache und Distanz|3|DGUV Vorschrift 23
+Ein Besucher schreit und gestikuliert wild. :: يصرخ زائر ويشير بقوة. :: Anzeichen für Eskalation sind geballte Fäuste, starre Blicke und schneller Atem. :: علامات التصعيد هي القبضات المشدودة والنظرات الثابتة والتنفس السريع.
+@Körpersprache und Distanz|2|DGUV Vorschrift 23
+Ein Wachmann will einen Streit schlichten. :: يريد حارس تهدئة نزاع. :: Ein seitlicher Stand und ausreichender Abstand schützen vor plötzlichen Angriffen. :: الوقوف الجانبي والمسافة الكافية يحميان من الهجمات المفاجئة.
+@Deeskalation|1|DGUV Vorschrift 23
+Ein Besucher ist wütend und droht. :: زائر غاضب ويهدد. :: Deeskalation setzt auf Ruhe, klare Sprache und das Anbieten von Lösungen. :: خفض التصعيد يعتمد على الهدوء والوضوح وتقديم الحلول.
+@Deeskalation|1|DGUV Vorschrift 23
+Ein Besucher will den Bereich nicht verlassen. :: لا يريد زائر مغادرة المنطقة. :: Das Hausrecht erlaubt es, den Aufenthalt zu beenden und die Polizei zu verständigen. :: حق المنزل يسمح بإنهاء التواجد وإبلاغ الشرطة.
+@Deeskalation|2|DGUV Vorschrift 23
+Ein Konflikt droht zu eskalieren. :: نزاع يهدد بالتصعيد. :: Zusätzliche Kräfte sollen frühzeitig angefordert werden. :: يجب طلب قوى إضافية في وقت مبكر.
+@Deeskalation|2|DGUV Vorschrift 23
+Ein Wachmann wird beleidigt. :: يُهان حارس. :: Beleidigungen sollen nicht erwidert werden; sie können angezeigt werden. :: لا يجوز الرد على الإهانات ويمكن تقديم بلاغ بشأنها.
+@Deeskalation|2|DGUV Vorschrift 23
+Ein Besucher beruhigt sich langsam. :: يهدأ زائر تدريجياً. :: Der erfolgreiche Abbau von Spannung soll durch ruhige Gesprächsführung unterstützt werden. :: يجب دعم تخفيف التوتر بحوار هادئ.
+@Deeskalation|3|DGUV Vorschrift 23
+Ein Konflikt wird vor Publikum ausgetragen. :: يُدار نزاع أمام الجمهور. :: Konflikte sollen abseits von Zuschauern geführt werden, um Gesichtsverlust zu vermeiden. :: يجب إدارة النزاعات بعيداً عن المتفرجين لتجنب فقدان الكرامة.
+@Deeskalation|2|DGUV Vorschrift 23
+Ein Besucher droht mit einer Waffe. :: يهدد زائر بسلاح. :: Bei Lebensgefahr ist sofort die Polizei zu rufen und der Bereich zu räumen. :: عند خطر على الحياة يجب استدعاء الشرطة فوراً وإخلاء المنطقة.
+@Deeskalation|3|DGUV Vorschrift 23
+Ein Betrunkener randaliert. :: يتصرف سكران بعنف. :: Alkoholisiertes Verhalten erfordert klare Grenzen und ruhiges Auftreten. :: السلوك تحت تأثير الكحول يتطلب حدوداً واضحة وحضوراً هادئاً.
+@Deeskalation|2|DGUV Vorschrift 23
+Ein Mitarbeiter will einen Streit mit Gewalt beenden. :: يريد موظف إنهاء نزاع بالعنف. :: Gewalt ist nur als Notwehr oder Nothilfe zulässig. :: العنف جائز فقط كدفاع شرعي أو دفاع عن الغير.
+@Grenzen und Eigensicherung|1|DGUV Vorschrift 23
+Ein Wachmann soll eine Person festhalten. :: يجب على حارس احتجاز شخص. :: Eine Festhaltung ist nur nach § 127 StPO zulässig und unverzüglich der Polizei zu melden. :: الاحتجاز جائز فقط وفق المادة 127 من قانون الإجراءات الجنائية ويجب إبلاغ الشرطة فوراً.
+@Grenzen und Eigensicherung|1|DGUV Vorschrift 23
+Ein Wachmann will einen Besucher zur Strafe einsperren. :: يريد حارس حبس زائر كعقاب. :: Private Sicherheitskräfte dürfen keine Strafen verhängen. :: لا يجوز لحراس الأمن فرض عقوبات.
+@Grenzen und Eigensicherung|2|DGUV Vorschrift 23
+Ein Konflikt wird gewalttätig. :: يصبح نزاع عنيفاً. :: Eigensicherung hat Vorrang vor der Durchsetzung von Ansprüchen. :: تأمين النفس له أولوية على تنفيذ المطالبات.
+@Grenzen und Eigensicherung|2|DGUV Vorschrift 23
+Ein Sicherheitsmitarbeiter wird von mehreren Personen bedrängt. :: يُحاصر عدة أشخاص موظف أمن. :: Rückzug und Verstärkung sind besser als ein aussichtsloser Kampf. :: الانسحاب وتعزيز القوة أفضل من قتال لا جدوى منه.
+@Grenzen und Eigensicherung|2|DGUV Vorschrift 23
+Ein Besucher greift einen Wachmann an. :: يعتدي زائر على حارس. :: Der Wachmann darf sich im Rahmen der Notwehr wehren. :: يجوز للحارس الدفاع عن نفسه في حدود الدفاع الشرعي.
+@Grenzen und Eigensicherung|3|DGUV Vorschrift 23
+Ein Angreifer ist bereits überwältigt. :: المعتدي مكبول بالفعل. :: Weitere Gewalt ist nicht mehr erforderlich und kann strafbar sein. :: القوة الإضافية لم تعد لازمة ويمكن أن تكون معاقباً عليها.
+@Grenzen und Eigensicherung|2|DGUV Vorschrift 23
+Ein Wachmann ist allein im Nachtdienst. :: حارس وحيد في وردية ليلية. :: Alleinarbeit erfordert eine funktionierende Notrufmöglichkeit und regelmäßige Kontrolle. :: العمل المنفرد يتطلب إمكانية نداء طوارئ فعالة ومراقبة منتظمة.
+@Grenzen und Eigensicherung|3|DGUV Vorschrift 23
+Ein Konflikt wird mit einem Messer geführt. :: نزاع بسكين. :: Bei Waffengefahr ist der sofortige Rückzug und die Polizei die richtige Reaktion. :: عند خطر السلاح الانسحاب الفوري والشرطة هو الرد الصحيح.
+@Grenzen und Eigensicherung|2|DGUV Vorschrift 23
+Ein Kollege wird angegriffen. :: يتعرض زميل لاعتداء. :: Nothilfe zugunsten des Kollegen ist zulässig, wenn der Angriff rechtswidrig ist. :: الدفاع عن الزميل جائز إذا كان الاعتداء غير مشروع.
+@Grenzen und Eigensicherung|3|DGUV Vorschrift 23
+Ein Wachmann verfolgt einen flüchtenden Täter in eine dunkle Gasse. :: يطارد حارس فاعلاً في زقاق مظلم. :: Die Verfolgung darf die eigene Sicherheit nicht unverhältnismäßig gefährden. :: لا يجوز أن تعرض المطاردة سلامة الشخص نفسه لخطر غير متناسب.
+@Besondere Personengruppen|2|DGUV Vorschrift 23
+Ein Jugendlicher will trotz Verbots Alkohol kaufen. :: يريد شاب شراء الكحول رغم المنع. :: Der Jugendschutz ist zu beachten und das Verhalten ruhig zu erklären. :: يجب مراعاة حماية الأحداث وشرح السلوك بهدوء.
+@Besondere Personengruppen|2|DGUV Vorschrift 23
+Ein psychisch erkrankter Mensch verhält sich auffällig. :: يتصرف شخص مريض نفسياً بشكل لافت. :: Ruhe und klare, einfache Sprache sind hilfreich; die Polizei kann eingeschaltet werden. :: الهدوء واللغة البسيطة الواضحة مفيدان ويمكن إشراك الشرطة.
+@Besondere Personengruppen|3|DGUV Vorschrift 23
+Ein Besucher spricht kein Deutsch. :: لا يتحدث زائر الألمانية. :: Dolmetscher oder einfache Sprache können Verständigung sichern. :: المترجم أو اللغة البسيطة يمكن أن يضمنا التفاهم.
+@Besondere Personengruppen|2|DGUV Vorschrift 23
+Eine Gruppe Jugendlicher provoziert an der Tür. :: مجموعة شباب تستفز عند الباب. :: Geschlossenes und ruhiges Auftreten verhindert Machtspiele. :: الحضور الهادئ والمتماسك يمنع ألعاب القوة.
+@Besondere Personengruppen|3|DGUV Vorschrift 23
+Ein Besucher mit Migrationshintergrund fühlt sich diskriminiert. :: يشعر زائر من أصل مهاجر بالتمييز. :: Neutrales, respektvolles Verhalten vermeidet Diskriminierung und Eskalation. :: السلوك المحايد والمحترم يمنع التمييز والتصعيد.
+@Besondere Personengruppen|2|DGUV Vorschrift 23
+Eine Person ist alkoholisiert und aggressiv. :: شخص سكران عدواني. :: Klare Grenzen, ruhige Ansprache und ausreichender Abstand sind angezeigt. :: الحدود الواضحة والخطاب الهادئ والمسافة الكافية هي المطلوبة.
+@Besondere Personengruppen|3|DGUV Vorschrift 23
+Ein Besucher erleidet eine Panikattacke. :: يعاني زائر من نوبة هلع. :: Ruhe, frische Luft und das Anbieten von Hilfe beruhigen. :: الهدوء والهواء النقي وتقديم المساعدة تهدئ.
+@Nachbereitung|1|BGB
+Ein Konflikt ist beendet. :: انتهى نزاع. :: Der Vorfall ist zu dokumentieren und auszuwerten. :: يجب توثيق الحادث وتقييمه.
+@Nachbereitung|2|BGB
+Ein Mitarbeiter ist nach einem Vorfall belastet. :: موظف متأثر بعد حادث. :: Nachsorge und professionelle Unterstützung sind wichtig. :: الرعاية اللاحقة والدعم المهني مهمان.
+@Nachbereitung|2|BGB
+Ein Zeuge beobachtet einen Vorfall. :: يشاهد شاهد حادثاً. :: Zeugenaussagen und Aufzeichnungen werden zur Aufklärung gesichert. :: تُجمع شهادات الشهود والتسجيلات للتوضيح.
+@Nachbereitung|2|BGB
+Ein Wachmann erstattet Anzeige. :: يقدم حارس بلاغاً. :: Eine Strafanzeige kann schriftlich oder online erstattet werden. :: يمكن تقديم البلاغ كتابياً أو عبر الإنترنت.
+@Nachbereitung|3|BGB
+Ein Konflikt wiederholt sich mehrfach. :: يتكرر نزاع عدة مرات. :: Ursachen are zu analysieren und Maßnahmen anzupassen. :: يجب تحليل الأسباب وتعديل الإجراءات.
+@Stress und Belastung|2|DGUV Vorschrift 23
+Ein Wachmann arbeitet dauerhaft unter Stress. :: يعمل حارس تحت ضغط دائم. :: Dauerbelastung kann zu Überforderung und Fehlern führen. :: الضغط المستمر يمكن أن يؤدي إلى إرهاق وأخطاء.
+@Stress und Belastung|3|DGUV Vorschrift 23
+Ein Mitarbeiter zeigt Anzeichen von Burnout. :: يظهر موظف علامات الاحتراق الوظيفي. :: Überforderung sollte frühzeitig erkannt und angesprochen werden. :: يجب اكتشاف الإجهاد المبكر ومناقشته مبكراً.
+@Stress und Belastung|2|DGUV Vorschrift 23
+Ein Konflikt wird vom Team ignoriert. :: يتجاهل الفريق نزاعاً. :: Schweigen verschärft Konflikte; Teamgespräche und Supervision helfen. :: الصمت يفاقم النزاعات وحوارات الفريق والإشراف تساعد.
+@Stress und Belastung|2|DGUV Vorschrift 23
+Ein Wachmann ist nach einem Angriff unsicher. :: حارس غير واثق بعد اعتداء. :: Nach einem Angriff sind Pausen und Gespräche mit Vorgesetzten wichtig. :: بعد الاعتداء تكون الراحات والحوار مع المسؤولين مهمة.
+@Hausverbot und Platzverweis|1|BGB
+Ein Besucher ignoriert ein ausgesprochenes Hausverbot. :: يتجاهل زائر منع دخول صادراً. :: Das Hausrecht erlaubt es, den Aufenthalt zu beenden und die Polizei zu rufen. :: حق المنزل يسمح بإنهاء التواجد واستدعاء الشرطة.
+@Hausverbot und Platzverweis|2|StGB
+Ein Besucher betritt trotz Verbots das Objekt. :: يدخل زائر المنشأة رغم المنع. :: Hausfriedensbruch kann strafbar sein. :: انتهاك حرمة المكان يمكن أن يكون معاقباً عليه.
+@Hausverbot und Platzverweis|2|BGB
+Ein Sicherheitsmitarbeiter soll einen Platzverweis aussprechen. :: يجب على موظف أمن إصدار إبعاد من المكان. :: Ein Platzverweis ist eine polizeiliche Maßnahme und darf privat nicht erlassen werden. :: الإبعاد من المكان إجراء شرطي ولا يجوز إصداره بشكل خاص.
+@Hausverbot und Platzverweis|3|BGB
+Ein Besucher weigert sich zu gehen. :: يرفض زائر المغادرة. :: Die Polizei kann die Durchsetzung des Hausrechts unterstützen. :: يمكن للشرطة دعم تنفيذ حق المنزل.
+@Hausverbot und Platzverweis|2|BGB
+Ein Hausverbot wird mündlich ausgesprochen. :: يُصدر منع دخول شفهياً. :: Ein Hausverbot kann mündlich oder schriftlich erteilt werden. :: يمكن إصدار منع الدخول شفهياً أو كتابياً.
+@Hausverbot und Platzverweis|3|BGB
+Ein Hausverbot soll dauerhaft gelten. :: يجب أن يكون منع الدخول دائماً. :: Dauerhafte Verbote sollten schriftlich und nachvollziehbar dokumentiert werden. :: يجب توثيق المنع الدائم كتابياً وبشكل واضح.
+@Beschwerdemanagement|2|DGUV Vorschrift 23
+Ein Kunde beschwert sich über einen Mitarbeiter. :: يشكو عميل من موظف. :: Beschwerden sollen ernst genommen, aufgenommen und nachverfolgt werden. :: يجب أخذ الشكاوى بجدية وتسجيلها ومتابعتها.
+@Beschwerdemanagement|2|DGUV Vorschrift 23
+Eine Beschwerde ist unbegründet. :: الشكوى غير مبررة. :: Auch unbegründete Beschwerden sind höflich zu beantworten. :: الشكاوى غير المبررة أيضاً يجب الرد عليها بلطف.
+@Beschwerdemanagement|3|DGUV Vorschrift 23
+Eine Beschwerde ist berechtigt. :: الشكوى مبررة. :: Eine Entschuldigung und eine konkrete Lösung beruhigen den Konflikt. :: الاعتذار والحل المحدد يهدئان النزاع.
+@Beschwerdemanagement|2|DGUV Vorschrift 23
+Ein Beschwerdeführer wird an den Vorgesetzten verwiesen. :: يُحال شاكٍ إلى المسؤول. :: Die Weitergabe erfolgt mit Information und ohne Schuldzuweisung. :: يتم النقل مع الإبلاغ ودون لوم.
+@Beschwerdemanagement|3|DGUV Vorschrift 23
+Ein Beschwerdegespräch wird nicht dokumentiert. :: لا يُوثق حوار شكوى. :: Beschwerden sind nachvollziehbar zu dokumentieren. :: يجب توثيق الشكاوى بشكل قابل للتتبع.

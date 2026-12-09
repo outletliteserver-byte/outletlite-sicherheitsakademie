@@ -1,0 +1,231 @@
+# r07 - Datenschutz (DSGVO/BDSG)
+@Grundbegriffe und Grundsätze|1|Art. 4 Nr. 1 DSGVO
+Ein Mitarbeiter fragt, was personenbezogene Daten sind. :: يسأل موظف عما هي البيانات الشخصية. :: Personenbezogene Daten sind alle Informationen über eine identifizierte oder identifizierbare natürliche Person. :: البيانات الشخصية هي كل المعلومات عن شخص طبيعي محدد أو قابل للتحديد.
+@Grundbegriffe und Grundsätze|1|Art. 4 Nr. 2 DSGVO
+Ein Unternehmen speichert Besucherdaten. :: تخزن شركة بيانات الزوار. :: Verarbeitung umfasst jedes Erheben, Speichern, Verändern, Übermitteln und Löschen personenbezogener Daten. :: المعالجة تشمل كل جمع وتخزين وتغيير ونقل وحذف للبيانات الشخصية.
+@Grundbegriffe und Grundsätze|1|Art. 5 Abs. 1 DSGVO
+Ein Unternehmen erhebt Daten ohne festgelegten Zweck. :: تجمع شركة بيانات دون غرض محدد. :: Personenbezogene Daten müssen für festgelegte, eindeutige und legitime Zwecke verarbeitet werden. :: يجب معالجة البيانات الشخصية لأغراض محددة وواضحة ومشروعة.
+@Grundbegriffe und Grundsätze|1|Art. 5 Abs. 1 DSGVO
+Ein Unternehmen sammelt mehr Daten als nötig. :: تجمع شركة بيانات أكثر من اللازم. :: Der Grundsatz der Datenminimierung verlangt, nur angemessene und erhebliche Daten zu verarbeiten. :: مبدأ تقليل البيانات يقتضي معالجة البيانات المناسبة والضرورية فقط.
+@Grundbegriffe und Grundsätze|1|Art. 5 Abs. 1 DSGVO
+Ein Unternehmen speichert Daten unbegrenzt. :: تخزن شركة بيانات دون حد. :: Die Speicherbegrenzung verlangt, Daten nur so lange zu speichern, wie es erforderlich ist. :: تحديد التخزين يقتضي حفظ البيانات فقط للمدة اللازمة.
+@Grundbegriffe und Grundsätze|2|Art. 5 Abs. 1 DSGVO
+Ein Unternehmen speichert falsche Kundendaten. :: تخزن شركة بيانات عملاء خاطئة. :: Der Grundsatz der Richtigkeit verlangt, unrichtige Daten zu berichtigen oder zu löschen. :: مبدأ الصحة يقتضي تصحيح البيانات غير الصحيحة أو حذفها.
+@Grundbegriffe und Grundsätze|2|Art. 5 Abs. 1 DSGVO
+Ein Unternehmen kann die Einhaltung nicht nachweisen. :: لا تستطيع شركة إثبات الالتزام. :: Die Rechenschaftspflicht verlangt, die Einhaltung der Datenschutzgrundsätze nachweisen zu können. :: مسؤولية الإثبات تقتضي القدرة على إثبات الالتزام بمبادئ حماية البيانات.
+@Grundbegriffe und Grundsätze|2|Art. 5 Abs. 1 DSGVO
+Ein Unternehmen gibt Daten ohne Prüfung weiter. :: تمرر شركة بيانات دون فحص. :: Der Grundsatz der Integrität und Vertraulichkeit verlangt angemessene Sicherheitsmaßnahmen. :: مبدأ السلامة والسرية يقتضي تدابير أمنية مناسبة.
+@Rechtsgrundlagen der Verarbeitung|1|Art. 6 Abs. 1 DSGVO
+Ein Unternehmen will Kundendaten verarbeiten. :: تريد شركة معالجة بيانات العملاء. :: Jede Verarbeitung benötigt eine Rechtsgrundlage, etwa Vertrag, Einwilligung oder berechtigtes Interesse. :: كل معالجة تحتاج إلى أساس قانوني مثل العقد أو الموافقة أو المصلحة المشروعة.
+@Rechtsgrundlagen der Verarbeitung|1|Art. 6 Abs. 1 DSGVO
+Ein Kunde gibt seine Daten freiwillig an. :: يقدم عميل بياناته طوعاً. :: Eine Einwilligung ist eine wirksame Rechtsgrundlage für die Verarbeitung. :: الموافقة أساس قانوني نافذ للمعالجة.
+@Rechtsgrundlagen der Verarbeitung|2|Art. 6 Abs. 1 DSGVO
+Ein Arbeitgeber verarbeitet Daten zur Vertragserfüllung. :: يعالج صاحب عمل بيانات لتنفيذ العقد. :: Die Verarbeitung ist zulässig, wenn sie zur Erfüllung eines Vertrags erforderlich ist. :: المعالجة جائزة إذا كانت لازمة لتنفيذ عقد.
+@Rechtsgrundlagen der Verarbeitung|2|Art. 6 Abs. 1 DSGVO
+Ein Unternehmen beruft sich auf berechtigtes Interesse. :: تستند شركة إلى مصلحة مشروعة. :: Das berechtigte Interesse muss gegenüber den Interessen der betroffenen Person überwiegen. :: يجب أن تتفوق المصلحة المشروعة على مصالح الشخص المعني.
+@Rechtsgrundlagen der Verarbeitung|2|Art. 6 Abs. 1 DSGVO
+Ein Unternehmen verarbeitet Daten zur Erfüllung einer gesetzlichen Pflicht. :: تعالج شركة بيانات لتنفيذ واجب قانوني. :: Die rechtliche Verpflichtung kann eine Rechtsgrundlage für die Verarbeitung sein. :: الالتزام القانوني يمكن أن يكون أساساً قانونياً للمعالجة.
+@Rechtsgrundlagen der Verarbeitung|3|Art. 6 Abs. 1 DSGVO
+Ein Unternehmen ändert den Verarbeitungszweck. :: تغير شركة غرض المعالجة. :: Eine Zweckänderung ist nur zulässig, wenn eine neue Rechtsgrundlage vorliegt. :: تغيير الغرض جائز فقط عند وجود أساس قانوني جديد.
+@Einwilligung|1|Art. 7 DSGVO
+Ein Kunde unterschreibt eine Einwilligung. :: يوقّع عميل موافقة. :: Die Einwilligung muss freiwillig, informiert und eindeutig sein. :: يجب أن تكون الموافقة طوعية ومستنيرة وواضحة.
+@Einwilligung|2|Art. 7 Abs. 3 DSGVO
+Ein Kunde möchte seine Einwilligung zurückziehen. :: يريد عميل سحب موافقته. :: Die Einwilligung kann jederzeit mit Wirkung für die Zukunft widerrufen werden. :: يمكن سحب الموافقة في أي وقت بأثر للمستقبل.
+@Einwilligung|2|Art. 7 DSGVO
+Ein Unternehmen koppelt einen Vertrag an eine Dateneinwilligung. :: تربط شركة عقداً بموافقة على البيانات. :: Die Einwilligung darf nicht mit anderen Erklärungen vermischt werden, wenn die Freiwilligkeit beeinträchtigt wird. :: لا يجوز خلط الموافقة بتصريحات أخرى إذا تأثرت الطوعية.
+@Einwilligung|3|Art. 9 DSGVO
+Ein Unternehmen will Gesundheitsdaten verarbeiten. :: تريد شركة معالجة بيانات صحية. :: Für besondere Kategorien personenbezogener Daten gelten strengere Anforderungen. :: لفئات البيانات الشخصية الخاصة تطبق متطلبات أشد.
+@Einwilligung|2|Art. 8 DSGVO
+Ein Jugendlicher will in eine Datenverarbeitung einwilligen. :: يريد شاب الموافقة على معالجة بيانات. :: Bei Kindern unter sechzehn Jahren ist die Einwilligung des Trägers der elterlichen Verantwortung erforderlich. :: لمن دون السادسة عشرة يلزم قبول من يتولى المسؤولية الوالدية.
+@Betroffenenrechte|1|Art. 15 DSGVO
+Ein Kunde fragt, welche Daten über ihn gespeichert sind. :: يسأل عميل عن البيانات المحفوظة عنه. :: Die betroffene Person hat ein Recht auf Auskunft über ihre verarbeiteten Daten. :: للشخص المعني حق الاطلاع على بياناته المعالجة.
+@Betroffenenrechte|1|Art. 16 DSGVO
+Ein Kunde findet falsche Daten in seinem Konto. :: يجد عميل بيانات خاطئة في حسابه. :: Die betroffene Person kann die Berichtigung unrichtiger Daten verlangen. :: يمكن للشخص المعني طلب تصحيح البيانات غير الصحيحة.
+@Betroffenenrechte|1|Art. 17 DSGVO
+Ein Kunde will nicht mehr gespeichert werden. :: لا يريد عميل أن تُحفظ بياناته. :: Unter den Voraussetzungen des Art. 17 DSGVO besteht ein Recht auf Löschung. :: وفق شروط المادة 17 من اللائحة يوجد حق في الحذف.
+@Betroffenenrechte|2|Art. 18 DSGVO
+Ein Kunde bestreitet die Richtigkeit seiner Daten. :: يشكك عميل في صحة بياناته. :: Die betroffene Person kann die Einschränkung der Verarbeitung verlangen. :: يمكن للشخص المعني طلب تقييد المعالجة.
+@Betroffenenrechte|2|Art. 20 DSGVO
+Ein Kunde will seine Daten mitnehmen. :: يريد عميل نقل البيانات. :: Das Recht auf Datenübertragbarkeit setzt eine Einwilligung oder einen Vertrag als Grundlage voraus. :: حق قابلية نقل البيانات يفترض وجود موافقة أو عقد كأساس.
+@Betroffenenrechte|2|Art. 21 DSGVO
+Ein Kunde widerspricht der Nutzung für Werbung. :: يعترض عميل على الاستخدام للإعلان. :: Gegen die Verarbeitung für Direktwerbung besteht ein unbedingtes Widerspruchsrecht. :: ضد المعالجة للإعلان المباشر يوجد حق اعتراض غير مشروط.
+@Betroffenenrechte|3|Art. 21 DSGVO
+Ein Kunde widerspricht einer Verarbeitung auf Basis berechtigten Interesses. :: يعترض عميل على معالجة مستندة إلى مصلحة مشروعة. :: Der Verantwortliche darf nur weiterverarbeiten, wenn zwingende schutzwürdige Gründe überwiegen. :: لا يجوز للمسؤول مواصلة المعالجة إلا إذا تفوقت أسباب حماية ملزمة.
+@Datenschutzorganisation|1|Art. 4 Nr. 7 DSGVO
+Ein Unternehmen entscheidet über die Verarbeitung. :: تقرر شركة بشأن المعالجة. :: Verantwortlicher ist, wer über die Zwecke und Mittel der Verarbeitung entscheidet. :: المسؤول هو من يقرر أغراض المعالجة ووسائلها.
+@Datenschutzorganisation|1|Art. 4 Nr. 8 DSGVO
+Ein Dienstleister verarbeitet Daten im Auftrag. :: يعالج مزود خدمة بيانات بالنيابة. :: Auftragsverarbeiter ist, wer personenbezogene Daten im Auftrag des Verantwortlichen verarbeitet. :: المعالج بالنيابة هو من يعالج البيانات الشخصية لحساب المسؤول.
+@Datenschutzorganisation|1|Art. 28 DSGVO
+Ein Unternehmen beauftragt einen externen Dienstleister. :: تكلف شركة مزود خدمة خارجياً. :: Die Auftragsverarbeitung erfordert einen schriftlichen Vertrag mit den gesetzlichen Pflichten. :: المعالجة بالنيابة تتطلب عقداً كتابياً بالواجبات القانونية.
+@Datenschutzorganisation|2|Art. 30 DSGVO
+Ein Unternehmen führt kein Verarbeitungsverzeichnis. :: لا تحتفظ شركة بسجل المعالجة. :: Der Verantwortliche muss ein Verzeichnis der Verarbeitungstätigkeiten führen. :: يجب على المسؤول الاحتفاظ بسجل لأنشطة المعالجة.
+@Datenschutzorganisation|2|Art. 35 DSGVO
+Ein Unternehmen will ein neues Überwachungssystem einführen. :: تريد شركة إدخال نظام مراقبة جديد. :: Bei hohem Risiko ist eine Datenschutz-Folgenabschätzung durchzuführen. :: عند ارتفاع المخاطر يجب إجراء تقييم لأثر حماية البيانات.
+@Datenschutzorganisation|2|Art. 37 DSGVO
+Ein Unternehmen bestellt einen Datenschutzbeauftragten. :: تعين شركة مسؤولاً لحماية البيانات. :: Der Datenschutzbeauftragte überwacht die Einhaltung des Datenschutzrechts. :: يراقب مسؤول حماية البيانات الالتزام بقانون حماية البيانات.
+@Datenschutzorganisation|2|§ 38 BDSG
+Ein Unternehmen beschäftigt ständig zwanzig Personen mit automatisierter Verarbeitung. :: تشغل شركة عشرين شخصاً باستمرار في معالجة آلية. :: Ab zwanzig ständig damit befassten Personen ist ein Datenschutzbeauftragter zu benennen. :: من عشرين شخصاً يعملون باستمرار في ذلك يجب تعيين مسؤول لحماية البيانات.
+@Datenschutzorganisation|3|Art. 25 DSGVO
+Ein Unternehmen entwickelt eine neue Anwendung. :: تطور شركة تطبيقاً جديداً. :: Datenschutz durch Technikgestaltung und datenschutzfreundliche Voreinstellungen sind zu beachten. :: يجب مراعاة حماية البيانات بالتصميم والإعدادات الافتراضية الصديقة للبيانات.
+@Datenschutzverletzungen|1|Art. 33 DSGVO
+Ein Unternehmen verliert einen Datenträger. :: تفقد شركة وسيط بيانات. :: Eine Verletzung des Schutzes personenbezogener Daten ist der Aufsichtsbehörde unverzüglich zu melden. :: يجب إبلاغ سلطة الرقابة فوراً بانتهاك حماية البيانات الشخصية.
+@Datenschutzverletzungen|2|Art. 33 DSGVO
+Ein Unternehmen meldet eine Datenpanne verspätet. :: تبلغ شركة عن حادث بيانات متأخراً. :: Die Meldung muss grundsätzlich innerhalb von 72 Stunden nach Bekanntwerden erfolgen. :: يجب أن يتم الإبلاغ مبدئياً خلال 72 ساعة من العلم.
+@Datenschutzverletzungen|2|Art. 34 DSGVO
+Ein Datenleck betrifft sensible Kundendaten. :: تسرب بيانات يتعلق ببيانات عملاء حساسة. :: Bei hohem Risiko sind auch die betroffenen Personen zu benachrichtigen. :: عند ارتفاع المخاطر يجب إبلاغ الأشخاص المعنيين أيضاً.
+@Datenschutzverletzungen|3|Art. 32 DSGVO
+Ein Unternehmen speichert Daten ohne Verschlüsselung. :: تخزن شركة بيانات دون تشفير. :: Der Verantwortliche muss angemessene technische und organisatorische Maßnahmen treffen. :: يجب على المسؤول اتخاذ تدابير تقنية وتنظيمية مناسبة.
+@Datenschutzverletzungen|2|Art. 83 DSGVO
+Eine Aufsichtsbehörde prüft einen Verstoß. :: تفحص سلطة رقابة مخالفة. :: Bei Verstößen können Bußgelder verhängt werden. :: عند المخالفات يمكن فرض غرامات.
+@Videoüberwachung|1|Art. 6 DSGVO
+Ein Unternehmen installiert Kameras im Eingangsbereich. :: تثبت شركة كاميرات في منطقة الدخول. :: Videoüberwachung ist nur mit Rechtsgrundlage und unter Beachtung der Transparenz zulässig. :: المراقبة بالفيديو جائزة فقط بأساس قانوني ومع مراعاة الشفافية.
+@Videoüberwachung|2|Art. 12 DSGVO
+Ein Kunde betritt einen videoüberwachten Bereich. :: يدخل عميل منطقة مراقبة بالفيديو. :: Auf die Videoüberwachung ist durch geeignete Hinweise aufmerksam zu machen. :: يجب التنبيه إلى المراقبة بالفيديو بإشارات مناسبة.
+@Videoüberwachung|2|Art. 5 DSGVO
+Eine Kamera zeichnet rund um die Uhr auf. :: تسجل كاميرا على مدار الساعة. :: Aufzeichnungen sind zu löschen, sobald der Zweck erreicht ist. :: يجب حذف التسجيلات بمجرد تحقق الغرض.
+@Videoüberwachung|3|Art. 6 DSGVO
+Ein Unternehmen filmt einen öffentlichen Gehweg. :: تصور شركة رصيفاً عاماً. :: Die Überwachung öffentlicher Flächen ist nur bei überwiegendem berechtigtem Interesse zulässig. :: مراقبة المساحات العامة جائزة فقط عند وجود مصلحة مشروعة راجحة.
+@Videoüberwachung|2|Art. 9 DSGVO
+Eine Kamera erfasst den Umkleidebereich. :: تلتقط كاميرا منطقة تغيير الملابس. :: Die Überwachung von Intimbereichen ist unzulässig. :: مراقبة المناطق الحميمة غير جائزة.
+@Beschäftigtendatenschutz|2|§ 26 BDSG
+Ein Arbeitgeber verarbeitet Mitarbeiterdaten. :: يعالج صاحب عمل بيانات الموظفين. :: Die Verarbeitung von Beschäftigtendaten ist zulässig, wenn sie für das Beschäftigungsverhältnis erforderlich ist. :: معالجة بيانات الموظفين جائزة إذا كانت لازمة لعلاقة العمل.
+@Beschäftigtendatenschutz|2|§ 26 BDSG
+Ein Arbeitgeber will Mitarbeiter heimlich filmen. :: يريد صاحب عمل تصوير الموظفين سراً. :: Heimliche Videoüberwachung von Beschäftigten ist nur in eng begrenzten Ausnahmefällen zulässig. :: المراقبة السرية للموظفين جائزة فقط في حالات استثنائية ضيقة.
+@Beschäftigtendatenschutz|3|Art. 88 DSGVO
+Ein Betrieb vereinbart eine Datenschutzregelung mit dem Betriebsrat. :: تتفق مؤسسة على لائحة حماية بيانات مع مجلس العمال. :: Betriebsvereinbarungen können die Verarbeitung von Beschäftigtendaten regeln. :: يمكن لاتفاقيات العمل تنظيم معالجة بيانات الموظفين.
+@Beschäftigtendatenschutz|2|§ 26 BDSG
+Ein Bewerber fragt, was mit seinen Unterlagen passiert. :: يسأل متقدم عما يحدث بمستنداته. :: Bewerberdaten sind nach Abschluss des Verfahrens zu löschen, wenn keine Aufbewahrungspflicht besteht. :: يجب حذف بيانات المتقدمين بعد انتهاء الإجراء إذا لم يوجد واجب حفظ.
+@Datenschutz im Sicherheitsgewerbe|2|Art. 28 DSGVO
+Ein Auftraggeber überlässt einem Sicherheitsdienst Besucherdaten. :: يسلم عميل بيانات زوار لخدمة أمن. :: Der Sicherheitsdienst darf die Daten nur im Rahmen des Auftrags und eines Auftragsverarbeitungsvertrags nutzen. :: يجوز لخدمة الأمن استخدام البيانات فقط في حدود المهمة وعقد المعالجة بالنيابة.
+@Datenschutz im Sicherheitsgewerbe|2|Art. 5 DSGVO
+Ein Wachmann notiert Namen von Besuchern ohne Auftrag. :: يسجل حارس أسماء زوار دون تفويض. :: Die Erhebung von Besucherdaten bedarf eines festgelegten Zwecks und einer Rechtsgrundlage. :: جمع بيانات الزوار يحتاج إلى غرض محدد وأساس قانوني.
+@Datenschutz im Sicherheitsgewerbe|3|Art. 32 DSGVO
+Ein Sicherheitsdienst übermittelt Einsatzberichte per unverschlüsselter E-Mail. :: ترسل خدمة أمن تقارير المهمة ببريد غير مشفر. :: Einsatzberichte mit personenbezogenen Daten sind sicher zu übermitteln. :: يجب إرسال تقارير المهمة التي تحتوي بيانات شخصية بشكل آمن.
+@Datenschutz im Sicherheitsgewerbe|2|Art. 44 DSGVO
+Ein Auftraggeber will Daten in ein Drittland übermitteln. :: يريد عميل نقل بيانات إلى دولة ثالثة. :: Die Übermittlung in Drittländer ist nur bei geeigneten Garantien zulässig. :: النقل إلى دول ثالثة جائز فقط بضمانات مناسبة.
+@Datenschutz im Sicherheitsgewerbe|2|Art. 77 DSGVO
+Ein Bürger beschwert sich über einen Sicherheitsdienst. :: يشتكي مواطن من خدمة أمن. :: Jede betroffene Person hat ein Beschwerderecht bei der Aufsichtsbehörde. :: لكل شخص معني حق الشكوى لدى سلطة الرقابة.
+@Datenschutz im Sicherheitsgewerbe|3|Art. 82 DSGVO
+Ein Kunde erleidet durch eine Datenpanne einen Schaden. :: يتعرض عميل لضرر بسبب حادث بيانات. :: Bei einem immateriellen Schaden kann ein Anspruch auf Schadensersatz bestehen. :: عند الضرر المعنوي يمكن وجود حق في التعويض.
+@Datenschutz im Sicherheitsgewerbe|2|Art. 4 Nr. 5 DSGVO
+Ein Unternehmen ersetzt Namen durch Kennzahlen. :: تستبدل شركة الأسماء بأرقام. :: Pseudonymisierte Daten bleiben personenbezogen, wenn sie einer Person zugeordnet werden können. :: البيانات المستعارة تبقى شخصية إذا أمكن نسبتها إلى شخص.
+@Datenschutz im Sicherheitsgewerbe|2|Art. 4 Nr. 5 DSGVO
+Ein Unternehmen entfernt alle Bezüge zu Personen. :: تحذف شركة كل المراجع إلى الأشخاص. :: Anonyme Daten sind nicht personenbezogen und fallen nicht unter die DSGVO. :: البيانات المجهولة ليست شخصية ولا تخضع للائحة العامة.
+@Grundbegriffe und Grundsätze|1|Art. 5 Abs. 1 lit. c DSGVO
+Beim Anmeldeformular für ein Firmenseminar werden nur Name und E-Mail-Adresse verlangt. :: في استمارة التسجيل في ندوة للشركات يُطلب الاسم والبريد الإلكتروني فقط. :: Die Erhebung ist auf das Maß zu begrenzen, das für den Zweck erforderlich ist. :: يجب قصر الجمع على القدر اللازم لتحقيق الغرض.
+@Grundbegriffe und Grundsätze|2|Art. 5 Abs. 1 lit. b DSGVO
+Weil Kundendaten später für Werbung genutzt werden sollen, prüft die Rechtsabteilung die Zulässigkeit. :: لأن بيانات العملاء ستُستخدم لاحقاً للإعلان تفحص الإدارة القانونية مدى الجواز. :: Eine Weiterverwendung für andere Zwecke ist nur zulässig, wenn sie mit dem ursprünglichen Zweck vereinbar ist. :: إعادة الاستخدام لأغراض أخرى جائزة فقط إذا كانت متوافقة مع الغرض الأصلي.
+@Grundbegriffe und Grundsätze|3|Art. 5 Abs. 2 DSGVO
+Im Rahmen einer Prüfung muss der Mittelständler belegen, wie er die Datenschutzregeln einhält. :: في إطار تدقيق يجب على الشركة المتوسطة إثبات كيف تلتزم بقواعد حماية البيانات. :: Die Rechenschaftspflicht verlangt dokumentierte Maßnahmen und deren regelmäßige Überprüfung. :: مسؤولية الإثبات تقتضي تدابير موثقة ومراجعة منتظمة لها.
+@Grundbegriffe und Grundsätze|2|Art. 5 Abs. 1 lit. f DSGVO
+Ein Auszubildender fotografiert den Bildschirm einer Kollegin und teilt das Bild in einer privaten Gruppe. :: متدرب يصوّر شاشة زميلة ويشارك الصورة في مجموعة خاصة. :: Der Grundsatz der Integrität und Vertraulichkeit verlangt Schutz vor unbefugtem Zugriff. :: مبدأ السلامة والسرية يقتضي الحماية من الوصول غير المصرح.
+@Rechtsgrundlagen der Verarbeitung|1|Art. 6 Abs. 1 lit. b DSGVO
+Eine Sparkasse führt Überweisungen für ihre Kunden aus und speichert dabei die Kontodaten. :: بنك تنفيذ تحويلات لعملائه ويحفظ بذلك بيانات الحساب. :: Die Verarbeitung ist zur Erfüllung des Vertrags erforderlich und deshalb zulässig. :: المعالجة لازمة لتنفيذ العقد ولذلك جائزة.
+@Rechtsgrundlagen der Verarbeitung|1|Art. 6 Abs. 1 DSGVO
+Ein Kiosk will beim Verkauf einer Zeitung die Telefonnummer des Käufers erfassen. :: كشك يريد عند بيع صحيفة تسجيل رقم هاتف المشتري. :: Dafür fehlt eine Rechtsgrundlage, weil die Angabe für den Kauf nicht erforderlich ist. :: لا يوجد لذلك أساس قانوني لأن الإفصاح غير لازم للشراء.
+@Rechtsgrundlagen der Verarbeitung|2|Art. 6 Abs. 1 lit. c DSGVO
+Ein Reisebüro meldet Buchungen an die Meldebehörde, weil das Gesetz es vorschreibt. :: وكالة سفر تبلغ بيانات الحجوزات إلى سلطة التسجيل لأن القانون يفرض ذلك. :: Die Erfüllung einer rechtlichen Pflicht ist eine tragfähige Rechtsgrundlage. :: الوفاء بواجب قانوني أساس قانوني صالح.
+@Rechtsgrundlagen der Verarbeitung|2|Art. 6 Abs. 1 lit. d DSGVO
+Nach einem Unfall im Markt gibt der Wachdienst den Rettungskräften die Adresse des Verletzten. :: بعد حادث في المتجر يسلّم حارس الأمن عنوان المصاب إلى فرق الإنقاذ. :: Zum Schutz lebenswichtiger Interessen dürfen notwendige Daten weitergegeben werden. :: يجوز تمرير البيانات اللازمة لحماية المصالح الحيوية.
+@Rechtsgrundlagen der Verarbeitung|3|Art. 6 Abs. 4 DSGVO
+Ein Versicherer möchte Schadensdaten aus der Vertragsabwicklung für ein Scoring nutzen. :: شركة تأمين تريد استخدام بيانات الأضرار من تنفيذ العقد لأغراض التقييم. :: Eine Zweckänderung braucht eine neue Rechtsgrundlage oder eine bestandene Vereinbarkeitsprüfung. :: تغيير الغرض يحتاج أساساً قانونياً جديداً أو فحص توافق ناجحاً.
+@Rechtsgrundlagen der Verarbeitung|2|Art. 6 Abs. 1 lit. e DSGVO
+Eine Kommune veröffentlicht die Namen der Mitglieder eines Beirats im Amtsblatt. :: بلدية تنشر أسماء أعضاء مجلس استشاري في الجريدة الرسمية. :: Für die Wahrnehmung einer öffentlichen Aufgabe kann auf Art. 6 Abs. 1 lit. e zurückgegriffen werden. :: يمكن الاستناد إلى المادة 6 الفقرة 1 حرف هـ عند أداء مهمة عامة.
+@Einwilligung|2|Art. 4 Nr. 11 DSGVO
+Im Onlineshop ist das Kästchen für den Newsletter bereits angekreuzt. :: في المتجر الإلكتروني يكون مربع النشرة البريدية محدداً مسبقاً. :: Eine Einwilligung setzt eine aktive Handlung voraus, voreingestellte Häkchen reichen nicht. :: الموافقة تفترض إجراءً نشطاً, والمربعات المحددة مسبقاً لا تكفي.
+@Einwilligung|2|Art. 7 Abs. 1 DSGVO
+Der Veranstalter kann nicht belegen, dass der Besucher in Werbemails eingewilligt hat. :: المنظم لا يستطيع إثبات أن الزائر وافق على رسائل الإعلان. :: Der Verantwortliche muss eine erteilte Einwilligung nachweisen können. :: يجب على المسؤول أن يستطيع إثبات الموافقة الممنوحة.
+@Einwilligung|3|Art. 7 Abs. 3 DSGVO
+Eine Kundin widerruft ihre Einwilligung, doch der Versand läuft unverändert weiter. :: عميلة تسحب موافقتها لكن الإرسال يستمر دون تغيير. :: Nach dem Widerruf ist die Verarbeitung ohne andere Rechtsgrundlage einzustellen. :: بعد السحب يجب وقف المعالجة ما لم يوجد أساس قانوني آخر.
+@Einwilligung|1|Art. 7 Abs. 2 DSGVO
+Im Vertrag steht die Datenschutzerklärung im Kleingedruckten zwischen anderen Klauseln. :: في العقد يوجد بيان حماية البيانات بالخط الصغير بين بنود أخرى. :: Die Einwilligung muss klar von anderen Erklärungen getrennt und verständlich formuliert sein. :: يجب فصل الموافقة بوضوح عن التصريحات الأخرى وصياغتها بشكل مفهوم.
+@Betroffenenrechte|1|Art. 15 Abs. 1 lit. c DSGVO
+Ein Versicherungsnehmer fragt, an welche Stellen seine Gesundheitsdaten gegangen sind. :: مؤمن له يسأل إلى أي جهات ذهبت بياناته الصحية. :: Die Auskunft erstreckt sich auch auf die Empfänger oder Kategorien von Empfängern. :: الاطلاع يشمل أيضاً الجهات المتلقية أو فئاتها.
+@Betroffenenrechte|1|Art. 15 Abs. 3 DSGVO
+Eine Kundin verlangt eine Abschrift der Daten, die über sie gespeichert sind. :: عميلة تطلب نسخة من البيانات المحفوظة عنها. :: Der Verantwortliche hat eine Kopie der verarbeiteten personenbezogenen Daten bereitzustellen. :: على المسؤول تقديم نسخة من البيانات الشخصية المعالجة.
+@Betroffenenrechte|2|Art. 12 Abs. 3 DSGVO
+Ein Auskunftsantrag liegt seit acht Wochen unbearbeitet in der Poststelle. :: طلب اطلاع ملقى منذ ثمانية أسابيع دون معالجة في مكتب البريد. :: Die Auskunft ist unverzüglich, spätestens innerhalb eines Monats zu erteilen. :: يجب تقديم الاطلاع فوراً وفي موعد أقصاه شهر واحد.
+@Betroffenenrechte|2|Art. 17 Abs. 3 lit. b DSGVO
+Ein Kunde verlangt Löschung, obwohl die Rechnungen wegen steuerlicher Pflichten aufzubewahren sind. :: عميل يطلب الحذف رغم وجوب حفظ الفواتير لأسباب ضريبية. :: Das Löschrecht besteht nicht, soweit gesetzliche Aufbewahrungspflichten entgegenstehen. :: لا يوجد حق الحذف بقدر ما تتعارض واجبات الحفظ القانونية.
+@Betroffenenrechte|2|Art. 12 Abs. 6 DSGVO
+Bei einem Löschantrag ist unklar, ob der Absender wirklich der Betroffene ist. :: في طلب حذف ليس واضحاً إن كان المرسل هو الشخص المعني فعلاً. :: Bei begründeten Zweifeln darf zusätzliche Information zur Identitätsprüfung verlangt werden. :: عند شكوك مبررة يجوز طلب معلومات إضافية للتحقق من الهوية.
+@Betroffenenrechte|3|Art. 17 Abs. 3 lit. e DSGVO
+Eine Frau verlangt die Löschung von Daten, die ein Anwalt für einen Rechtsstreit benötigt. :: امرأة تطلب حذف بيانات يحتاجها محامٍ لنزاع قانوني. :: Die Löschung tritt zurück, wenn die Daten zur Verteidigung von Rechtsansprüchen nötig sind. :: يتأخر الحذف إذا كانت البيانات لازمة للدفاع عن حقوق قانونية.
+@Auftragsverarbeitung|1|Art. 28 Abs. 3 DSGVO
+Der Rechenzentrumsdienstleister legt für sich eigene Auswertungen der Kundendaten an. :: مزود مركز البيانات يجري تحليلات خاصة به لبيانات العملاء. :: Der Auftragsverarbeiter darf Daten nur auf dokumentierte Weisung und nicht für eigene Zwecke verarbeiten. :: لا يجوز للمعالج بالنيابة معالجة البيانات إلا بتعليمات موثقة ودون أغراض خاصة.
+@Auftragsverarbeitung|2|Art. 28 Abs. 2 DSGVO
+Ein IT-Dienstleister vergibt die Wartung an einen weiteren Anbieter, ohne den Kunden zu fragen. :: مزود خدمات تقنية يمنح الصيانة لمزود آخر دون سؤال العميل. :: Unterauftragsverhältnisse brauchen eine vorherige Genehmigung des Verantwortlichen. :: علاقات المعالجة الفرعية تحتاج موافقة مسبقة من المسؤول.
+@Auftragsverarbeitung|2|Art. 28 Abs. 3 lit. g DSGVO
+Nach dem Auslaufen des Vertrags behält der Dienstleister die Kundendaten auf seinem Server. :: بعد انتهاء العقد يحتفظ مزود الخدمة ببيانات العملاء على خادمه. :: Nach Beendigung des Auftrags sind die Daten zu löschen oder zurückzugeben. :: بعد انتهاء المهمة يجب حذف البيانات أو إعادتها.
+@Auftragsverarbeitung|3|Art. 28 Abs. 4 DSGVO
+In der Notrufzentrale nimmt ein externer Partner die Alarme entgegen und dokumentiert sie. :: في مركز النداء الطارئ يستقبل شريك خارجي الإنذارات ويوثقها. :: Für jeden Unterauftragnehmer gelten dieselben Datenschutzpflichten wie im Hauptvertrag. :: تنطبق على كل معالج فرعي الواجبات نفسها المتفق عليها في العقد الرئيسي.
+@Datenschutzorganisation|2|Art. 30 Abs. 1 DSGVO
+Ein Handwerksbetrieb kann auf Anfrage nicht sagen, welche Datenflüsse er überhaupt hat. :: مؤسسة حرفية لا تستطيع عند الطلب بيان تدفقات البيانات الموجودة لديها. :: Ein Verzeichnis der Verarbeitungstätigkeiten schafft den geforderten Überblick. :: سجل أنشطة المعالجة يوفر النظرة العامة المطلوبة.
+@Datenschutzorganisation|2|Art. 35 Abs. 1 DSGVO
+Vor dem Start eines neuen Analysesystems bewertet das Team mögliche Risiken für Kunden. :: قبل تشغيل نظام تحليل جديد يقيّم الفريق المخاطر المحتملة على العملاء. :: Bei voraussichtlich hohem Risiko ist vorab eine Datenschutz-Folgenabschätzung durchzuführen. :: عند مخاطر مرتفعة متوقعة يجب إجراء تقييم لأثر حماية البيانات مسبقاً.
+@Datenschutzorganisation|2|Art. 38 Abs. 3 DSGVO
+Der Datenschutzbeauftragte eines Konzerns berichtet direkt an den Vorstandsvorsitzenden. :: مسؤول حماية البيانات في مجموعة يقدم تقاريره مباشرة إلى رئيس المجلس. :: Der Datenschutzbeauftragte ist unmittelbar der höchsten Managementebene zu unterstellen. :: يجب إلحاق مسؤول حماية البيانات مباشرة بأعلى مستوى إداري.
+@Datenschutzorganisation|3|Art. 38 Abs. 6 DSGVO
+In einem Betrieb leitet dieselbe Person die IT-Abteilung und die Datenschutzstelle. :: في مؤسسة يقود الشخص نفسه قسم تقنية المعلومات ووحدة حماية البيانات. :: Interessenkonflikte sind zu vermeiden, deshalb sind die Aufgaben zu trennen. :: يجب تجنب تضارب المصالح, ولذلك تُفصل المهام.
+@Datenschutzorganisation|1|Art. 37 Abs. 6 DSGVO
+Ein Mittelständler sucht einen Datenschutzbeauftragten und denkt an eine externe Kanzlei. :: شركة متوسطة تبحث عن مسؤول لحماية البيانات وتفكر في مكتب خارجي. :: Der Datenschutzbeauftragte kann auch extern bestellt werden. :: يمكن تعيين مسؤول حماية البيانات من خارج المؤسسة أيضاً.
+@Datenschutzorganisation|2|Art. 39 Abs. 1 DSGVO
+Die Geschäftsleitung fragt, welche Aufgaben die neu benannte Datenschutzbeauftragte hat. :: الإدارة تسأل عن مهام مسؤولة حماية البيانات المعينة حديثاً. :: Zu den Aufgaben gehören Schulungen und die Beratung bei der Folgenabschätzung. :: من المهام التدريب والمشورة في تقييم الأثر.
+@Datenschutzverletzungen|2|Art. 33 Abs. 1 DSGVO
+Nach dem Diebstahl eines gesicherten Laptops prüft das Team, ob überhaupt ein Risiko entsteht. :: بعد سرقة حاسوب محمول مؤمن يفحص الفريق ما إذا كان هناك خطر أصلاً. :: Besteht voraussichtlich kein Risiko für die Rechte der Personen, entfällt die Meldepflicht. :: إذا لم يكن هناك خطر متوقع على حقوق الأشخاص يسقط واجب الإبلاغ.
+@Datenschutzverletzungen|2|Art. 33 Abs. 2 DSGVO
+Ein Callcenter-Dienstleister entdeckt eine Fehlkonfiguration in der Kundenverwaltung. :: مزود مركز اتصالات يكتشف إعداداً خاطئاً في إدارة العملاء. :: Der Auftragsverarbeiter muss den Verantwortlichen unverzüglich unterrichten. :: يجب على المعالج بالنيابة إبلاغ المسؤول فوراً.
+@Datenschutzverletzungen|2|Art. 33 Abs. 5 DSGVO
+Ein kleiner Vorfall mit geringem Umfang wird als nicht meldepflichtig eingeschätzt. :: حادث صغير محدود النطاق يُقيَّم كغير واجب الإبلاغ. :: Auch nicht meldepflichtige Vorfälle sind intern zu dokumentieren. :: يجب توثيق الحوادث غير الواجب الإبلاغ عنها داخلياً أيضاً.
+@Datenschutzverletzungen|3|Art. 34 Abs. 3 lit. a DSGVO
+Der gestohlene Datenträger war vollständig verschlüsselt, der Schlüssel blieb im Haus. :: وسيط البيانات المسروق كان مشفراً بالكامل وبقي المفتاح في المؤسسة. :: Die Benachrichtigung der Betroffenen ist entbehrlich, wenn das Risiko durch Verschlüsselung entfällt. :: إبلاغ الأشخاص المعنيين غير لازم إذا انعدم الخطر بفضل التشفير.
+@Videoüberwachung|1|Art. 6 Abs. 1 lit. f DSGVO
+Ein Elektromarkt möchte Diebstähle an den Ausgangstüren mit Kameras eindämmen. :: متجر إلكترونيات يريد الحد من السرقات عند أبواب الخروج بالكاميرات. :: Die Überwachung kann bei überwiegendem Interesse des Betreibers gerechtfertigt sein. :: يمكن تبرير المراقبة عند تفوق مصلحة المشغّل.
+@Videoüberwachung|1|Art. 5 Abs. 1 lit. c DSGVO
+Die Kamera am Seiteneingang erfasst zusätzlich den öffentlichen Gehweg und die Straße. :: كاميرا المدخل الجانبي تلتقط إضافة إلى ذلك الرصيف العام والشارع. :: Der Kamerabereich ist auf die eigene Fläche zu begrenzen und technisch abzudecken. :: يجب قصر نطاق الكاميرا على المساحة الخاصة.
+@Videoüberwachung|2|Art. 5 Abs. 1 lit. e DSGVO
+Für die Videoanlage fehlt jede Festlegung, wann die Dateien gelöscht werden. :: لا يوجد أي تحديد لنظام الفيديو بشأن موعد حذف الملفات. :: Für die Aufbewahrung ist eine konkrete Frist festzulegen und zu begründen. :: يجب تحديد مدة حفظ محددة وتبريرها.
+@Videoüberwachung|3|Art. 9 Abs. 1 DSGVO
+Ein Betreiber will die Gesichter der Kunden automatisch mit einer Datenbank abgleichen. :: مشغّل يريد مطابقة وجوه العملاء آلياً مع قاعدة بيانات. :: Biometrische Gesichtserkennung braucht eine ausdrückliche Einwilligung oder eine gesetzliche Grundlage. :: التعرف البيومتري على الوجوه يحتاج موافقة صريحة أو أساساً قانونياً.
+@Videoüberwachung|1|Art. 13 Abs. 1 DSGVO
+Am Eingang hängt ein Schild, das lediglich auf eine Kamera hinweist, ohne Betreiber zu nennen. :: عند المدخل لافتة تشير فقط إلى كاميرا دون ذكر المشغّل. :: Die Information muss den Verantwortlichen und den Zweck der Überwachung nennen. :: يجب أن تذكر المعلومات المسؤول وغرض المراقبة.
+@Beschäftigtendatenschutz|2|§ 26 Abs. 1 BDSG
+Im Bewerbungsgespräch fragt der Personalleiter eine Bewerberin, ob sie schwanger ist. :: في مقابلة التوظيف يسأل مدير الموارد البشرية متقدمة إن كانت حاملاً. :: Fragen nach Umständen ohne Bezug zur Tätigkeit sind unzulässig. :: الأسئلة عن أمور لا صلة لها بالوظيفة غير جائزة.
+@Beschäftigtendatenschutz|2|§ 26 Abs. 1 BDSG
+Ein Vorgesetzter will die Tastatureingaben aller Beschäftigten heimlich mitschneiden. :: مدير يريد تسجيل ضغطات لوحة مفاتيح جميع الموظفين سراً. :: Heimliche Leistungsüberwachung ist nur bei konkretem Verdacht einer Straftat zulässig. :: المراقبة السرية للأداء جائزة فقط عند اشتباه محدد بجريمة.
+@Beschäftigtendatenschutz|2|§ 26 Abs. 1 BDSG
+Der Betrieb erfasst Beginn und Ende der Arbeitszeit der Mitarbeiter elektronisch. :: المؤسسة تسجل بداية ونهاية وقت عمل الموظفين إلكترونياً. :: Arbeitszeitdaten dürfen zur Erfüllung gesetzlicher Dokumentationspflichten verarbeitet werden. :: يجوز معالجة بيانات وقت العمل للوفاء بواجبات التوثيق القانونية.
+@Beschäftigtendatenschutz|3|§ 26 Abs. 3 BDSG
+Die Personalabteilung möchte die konkreten Krankheitsdiagnosen aller Mitarbeiter sammeln. :: قسم الموارد البشرية يريد جمع تشخيصات الأمراض المحددة لكل الموظفين. :: Der Arbeitgeber darf regelmäßig nur die Arbeitsunfähigkeit erfahren, nicht die Diagnose. :: يجوز لصاحب العمل عادة معرفة عدم القدرة على العمل فقط وليس التشخيص.
+@Beschäftigtendatenschutz|1|§ 26 Abs. 1 BDSG
+Ein neuer Mitarbeiter soll ohne Erklärung für den Intranet-Auftritt fotografiert werden. :: موظف جديد يُطلب تصويره لصفحة الإنترانت دون توضيح. :: Die Nutzung von Beschäftigtenfotos braucht eine Rechtsgrundlage oder eine Einwilligung. :: استخدام صور الموظفين يحتاج أساساً قانونياً أو موافقة.
+@Beschäftigtendatenschutz|2|§ 26 Abs. 1 BDSG
+Der Arbeitgeber speichert private Handynummern der Beschäftigten für den Notfallkontakt. :: صاحب العمل يحفظ أرقام الهواتف الخاصة للموظفين للاتصال في الطوارئ. :: Die Erhebung ist auf den dienstlichen Bedarf zu beschränken und transparent zu erklären. :: يجب قصر الجمع على الحاجة الوظيفية وشرحه بشفافية.
+@Drittlandtransfer|1|Art. 44 DSGVO
+Ein Cloud-Anbieter mit Sitz in Irland speichert die Daten in einem Rechenzentrum in Singapur. :: مزود سحابي مقره أيرلندا يخزن البيانات في مركز بيانات في سنغافورة. :: Jede Übermittlung in ein Drittland setzt eine der Garantien des Kapitels V voraus. :: كل نقل إلى دولة ثالثة يفترض أحد ضمانات الفصل الخامس.
+@Drittlandtransfer|1|Art. 45 DSGVO
+Ein Reiseveranstalter übermittelt Kundennamen an sein eigenes Büro in der Schweiz. :: منظم رحلات ينقل أسماء العملاء إلى مكتبه في سويسرا. :: Für die Schweiz besteht ein Angemessenheitsbeschluss, die Übermittlung ist erleichtert. :: يوجد لسويسرا قرار ملاءمة, ما يسهّل عملية النقل.
+@Drittlandtransfer|2|Art. 46 Abs. 2 lit. c DSGVO
+Ein Support-Team in Indien bearbeitet Tickets für einen deutschen Händler. :: فريق دعم في الهند يعالج تذاكر لتاجر ألماني. :: Standardvertragsklauseln können die erforderliche Garantie für den Transfer schaffen. :: الشروط التعاقدية النموذجية يمكن أن توفر الضمان المطلوب للنقل.
+@Drittlandtransfer|3|Art. 47 DSGVO
+Ein Konzern will Kundendaten konzernintern in die USA übertragen und prüft interne Regelwerke. :: مجموعة تريد نقل بيانات العملاء داخلياً إلى الولايات المتحدة وتفحص لوائح داخلية. :: Verbindliche interne Datenschutzvorschriften können konzerninterne Übermittlungen tragen. :: قواعد حماية البيانات الداخلية الملزمة يمكن أن تحمل النقل داخل المجموعة.
+@Drittlandtransfer|3|Art. 46 Abs. 1 DSGVO
+Der Konzern prüft, ob im Empfängerland ein vergleichbares Schutzniveau tatsächlich besteht. :: المجموعة تفحص ما إذا كان مستوى حماية مماثل موجود فعلاً في بلد المستقبل. :: Auch bei Standardvertragsklauseln ist die Rechtslage im Drittland zu bewerten. :: حتى مع الشروط النموذجية يجب تقييم الوضع القانوني في الدولة الثالثة.
+@Drittlandtransfer|2|Art. 49 Abs. 1 DSGVO
+Ein Techniker soll während einer Dienstreise im Drittland auf Störungsdaten zugreifen. :: فني يجب أن يصل خلال رحلة عمل في دولة ثالثة إلى بيانات الأعطال. :: Ausnahmen nach Art. 49 sind eng auszulegen und nur bei gelegentlichem Zugriff tragfähig. :: الاستثناءات في المادة 49 تُفسَّر بضيق وتصلح فقط للوصول العارض.
+@Bußgelder und Aufsicht|1|Art. 83 Abs. 5 DSGVO
+Die Aufsichtsbehörde beanstandet, dass ein Händler Kundendaten ohne Grundlage verarbeitet. :: سلطة الرقابة تعترض على تاجر يعالج بيانات العملاء دون أساس. :: Der Rahmen reicht bis zu 20 Millionen Euro oder vier Prozent des Jahresumsatzes. :: الحد يصل إلى 20 مليون يورو أو أربعة في المئة من رقم الأعمال السنوي.
+@Bußgelder und Aufsicht|2|Art. 83 Abs. 2 DSGVO
+Ein Unternehmen kooperiert früh mit der Behörde und behebt den Fehler sofort. :: شركة تتعاون مبكراً مع السلطة وتصلح الخطأ فوراً. :: Bei der Bemessung sind Schwere, Dauer und die Mitwirkung des Unternehmens zu berücksichtigen. :: عند التقدير يجب مراعاة الجسامة والمدة وتعاون الشركة.
+@Bußgelder und Aufsicht|3|Art. 83 Abs. 2 lit. b DSGVO
+Die Behörde prüft, ob der Verantwortliche den Verstoß vorsätzlich oder fahrlässig begangen hat. :: السلطة تفحص ما إذا ارتكب المسؤول المخالفة عمداً أو بإهمال. :: Vorsatz und Fahrlässigkeit sind bei der Bußgeldbemessung zu berücksichtigen. :: يجب مراعاة العمد والإهمال عند تقدير الغرامة.
+@Bußgelder und Aufsicht|2|Art. 58 Abs. 1 DSGVO
+Eine Behörde verlangt vom Betreiber Unterlagen zur Verarbeitung und setzt eine Frist. :: سلطة تطلب من المشغّل مستندات عن المعالجة وتحدد مهلة. :: Die Aufsichtsbehörde kann Auskünfte und Unterlagen verlangen sowie Fristen setzen. :: يمكن لسلطة الرقابة طلب معلومات ومستندات وتحديد مهل.
+@Datenschutz im Sicherheitsgewerbe|2|Art. 14 Abs. 1 DSGVO
+Ein Sicherheitsdienst erhält Personendaten von der Polizei, nicht vom Betroffenen selbst. :: خدمة أمن تتلقى بيانات شخصية من الشرطة لا من الشخص المعني نفسه. :: Werden Daten nicht bei der Person erhoben, ist sie darüber zu informieren. :: إذا جُمعت البيانات من غير الشخص يجب إبلاغه بذلك.
+@Datenschutz im Sicherheitsgewerbe|2|Art. 32 Abs. 4 DSGVO
+Im Wachbüro nutzen alle Kollegen denselben Zugangscode für die Einsatzsoftware. :: في مكتب الحراسة يستخدم جميع الزملاء الرمز نفسه لبرنامج المهام. :: Zugriffsrechte sind nach Aufgaben zu trennen und persönliche Konten zu verwenden. :: يجب فصل صلاحيات الوصول حسب المهام واستخدام حسابات شخصية.
+@Datenschutz im Sicherheitsgewerbe|3|Art. 22 Abs. 1 DSGVO
+Ein Onlinehändler lehnt Ratenzahlungen automatisch per Algorithmus ab, ohne Eingreifen von Menschen. :: تاجر إلكتروني يرفض الدفع بالتقسيط آلياً بخوارزمية دون تدخل بشري. :: Ausschließlich automatisierte Entscheidungen sind nur unter engen Voraussetzungen zulässig. :: القرارات الآلية حصراً جائزة فقط في ظروف ضيقة.
+@Datenschutz im Sicherheitsgewerbe|2|Art. 9 Abs. 1 DSGVO
+Ein Sicherheitsdienst führt eine Liste mit den Religionen der Besucher eines Festes. :: خدمة أمن تحتفظ بقائمة بأديان زوار مهرجان. :: Religiöse Angaben gehören zu den besonders geschützten Datenkategorien. :: المعلومات الدينية تنتمي إلى فئات البيانات المحمية بشكل خاص.

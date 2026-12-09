@@ -1,0 +1,111 @@
+# r03 - Sachenrecht: Besitz, Eigentum, Pfand, Selbsthilfe
+@Besitz|1|§ 854 BGB
+Ein Bewacher fragt, was Besitz rechtlich bedeutet. :: يسأل حارس عما تعنيه الحيازة قانوناً. :: Besitz ist die tatsächliche Sachherrschaft über eine Sache. :: الحيازة هي السيطرة الفعلية على الشيء.
+@Besitz|1|§ 903 BGB
+Ein Bürger verwechselt Besitz und Eigentum. :: يخلط مواطن بين الحيازة والملكية. :: Eigentum ist die rechtliche Herrschaft über eine Sache, Besitz die tatsächliche. :: الملكية هي السيطرة القانونية على الشيء والحيازة هي السيطرة الفعلية.
+@Besitz|2|§ 855 BGB
+Ein Mitarbeiter bewacht fremde Waren im Auftrag des Eigentümers. :: يحرس موظف بضاعة الغير لحساب المالك. :: Der Besitzdiener übt die Sachherrschaft für einen anderen im Haushalt oder Erwerbsgeschäft aus. :: خادم الحيازة يمارس السيطرة الفعلية لحساب شخص آخر في المنزل أو العمل.
+@Besitz|2|§ 868 BGB
+Ein Mieter nutzt eine Wohnung. :: يستخدم مستأجر شقة. :: Der Mieter ist mittelbarer Besitzer, weil er die Sache auf Zeit nutzen darf. :: المستأجر حائز غير مباشر لأنه يحق له استخدام الشيء مؤقتاً.
+@Besitz|2|§ 865 BGB
+Ein Untervermieter nutzt einen Teil der Wohnung. :: يستخدم مستأجر من الباطن جزءاً من الشقة. :: Auch der Teilbesitz an einem abgrenzbaren Teil einer Sache ist geschützt. :: الحيازة الجزئية على جزء قابل للتحديد من الشيء محمية أيضاً.
+@Besitz|1|§ 856 BGB
+Der Besitzer gibt die Sache endgültig auf. :: يتخلى الحائز عن الشيء نهائياً. :: Der Besitz endet, wenn der Besitzer die tatsächliche Sachherrschaft aufgibt. :: تنتهي الحيازة عندما يتخلى الحائز عن السيطرة الفعلية.
+@Besitz|3|§ 854 Abs. 2 BGB
+Die Parteien streiten über die Begründung von Besitz. :: يتنازع الطرفان حول نشوء الحيازة. :: Die Einigung über die Besitzbegründung genügt, wenn der Erwerber die tatsächliche Gewalt ausüben kann. :: يكفي الاتفاق على نشوء الحيازة إذا كان المتملك قادراً على ممارسة السلطة الفعلية.
+@Besitzschutz|1|§ 858 BGB
+Ein Unbefugter nimmt einem Berechtigten die Sache weg. :: يأخذ غير مخول شيئاً من صاحبه. :: Verbotene Eigenmacht liegt vor, wenn der Besitz ohne Willen des Besitzers entzogen wird. :: التعدي الممنوع موجود إذا سُلبت الحيازة دون إرادة الحائز.
+@Besitzschutz|2|§ 859 BGB
+Ein Besitzer will sich gegen einen Angriff wehren. :: يريد حائز الدفاع عن نفسه ضد اعتداء. :: Der Besitzer darf sich verbotener Eigenmacht mit Gewalt erwehren. :: يجوز للحائز مقاومة التعدي الممنوع بالقوة.
+@Besitzschutz|2|§ 859 Abs. 2 BGB
+Ein weggenommener Gegenstand wird beim Täter entdeckt. :: يُكتشف الشيء المسلوب عند الجاني. :: Bei sofortigem Betreffen darf der Besitzer die Sache dem auf frischer Tat betroffenen Täter mit Gewalt wieder abnehmen. :: عند ضبط الجاني في الحال يجوز للحائز استعادة الشيء منه بالقوة.
+@Besitzschutz|2|§ 860 BGB
+Ein Besitzdiener wird bei der Bewachung angegriffen. :: يتعرض خادم حيازة لاعتداء أثناء الحراسة. :: Auch der Besitzdiener darf die Rechte des Besitzers wahrnehmen und Selbsthilfe ausüben. :: يجوز لخادم الحيازة أيضاً ممارسة حقوق الحائز واستخدام المساعدة الذاتية.
+@Besitzschutz|2|§ 861 BGB
+Ein Besitzer wurde ohne Urteil vertrieben. :: طُرد حائز دون حكم قضائي. :: Der frühere Besitzer kann die Wiedereinräumung des Besitzes verlangen, wenn die Eigenmacht nicht rechtzeitig anerkannt wird. :: يمكن للحائز السابق طلب إعادة الحيازة إذا لم يُعترف بالتعدي في الوقت المناسب.
+@Besitzschutz|3|§ 861 BGB
+Ein Händler will sich nach einem Jahr auf Besitzentziehung berufen. :: يريد تاجر التمسك بسلب الحيازة بعد سنة. :: Der Anspruch wegen verbotener Eigenmacht erlischt ein Jahr nach der Tat. :: تسقط المطالبة بسبب التعدي الممنوع بعد سنة من الفعل.
+@Besitzschutz|2|§ 862 BGB
+Ein Eigentümer wird in der Nutzung gestört. :: يُعاق مالك في استخدامه. :: Bei verbotener Eigenmacht kann der Besitzer Beseitigung und Unterlassung verlangen. :: عند التعدي الممنوع يمكن للحائز طلب الإزالة والامتناع.
+@Besitzschutz|3|§ 863 BGB
+Ein Störer wendet gegen den Besitzschutzanspruch ein, er sei Eigentümer. :: يدفع المعتدي ضد دعوى حماية الحيازة بأنه المالك. :: Einwendungen aus eigenem Recht sind gegenüber Besitzschutzansprüchen nur eingeschränkt zulässig. :: الدفوع المستندة إلى حق ذاتي مسموحة فقط بشكل محدود تجاه دعاوى حماية الحيازة.
+@Selbsthilfe|1|§ 229 BGB
+Ein Gläubiger will seine Forderung selbst mit Gewalt durchsetzen. :: يريد دائن تنفيذ مطالبه بنفسه بالقوة. :: Selbsthilfe ist nur zulässig, wenn obrigkeitliche Hilfe nicht rechtzeitig zu erlangen ist und ohne sofortiges Eingreifen die Durchsetzung vereitelt würde. :: المساعدة الذاتية جائزة فقط إذا تعذر الحصول على المساعدة الرسمية في الوقت المناسب وكان التأخير سيفسد التنفيذ.
+@Selbsthilfe|2|§ 229 BGB
+Ein Bewachungsmitarbeiter hält einen flüchtenden Schuldner fest. :: يمسك موظف أمن بمدين هارب. :: Selbsthilfe erlaubt nur die Sicherung, nicht die eigenmächtige Befriedigung des Anspruchs. :: المساعدة الذاتية تسمح بالتأمين فقط لا بالاستيفاء الذاتي للمطالبة.
+@Selbsthilfe|2|§ 230 BGB
+Eine Selbsthilfe war zulässig, verursacht aber Schaden. :: كانت المساعدة الذاتية جائزة لكنها سببت ضرراً. :: Der Handelnde muss den Schaden ersetzen, wenn er sich über das notwendige Maß hinaus verhielt. :: يجب على المتصرف تعويض الضرر إذا تجاوز الحد الضروري.
+@Selbsthilfe|3|§ 230 Abs. 2 BGB
+Nach einer Selbsthilfe wird ein Gegenstand beschlagnahmt. :: بعد مساعدة ذاتية يُحجز شيء. :: Bei unzulässiger Selbsthilfe kann die Herausgabe und Schadensersatz verlangt werden. :: في المساعدة الذاتية غير الجائزة يمكن طلب الإعادة والتعويض.
+@Selbsthilfe|2|§ 231 BGB
+Ein Täter irrt sich über die Voraussetzungen der Selbsthilfe. :: يخطئ الفاعل في شروط المساعدة الذاتية. :: Bei schuldlosem Irrtum über die Voraussetzungen der Selbsthilfe besteht keine Schadensersatzpflicht. :: عند الغلط غير المذموم في شروط المساعدة الذاتية لا يوجد واجب تعويض.
+@Selbsthilfe|3|§ 34 StGB
+Ein Bewacher greift in einer Gefahrenlage ein. :: يتدخل حارس في حالة خطر. :: Der rechtfertigende Notstand erlaubt Eingriffe, wenn eine gegenwärtige Gefahr nur so abwendbar ist und das Interesse überwiegt. :: الضرورة المبررة تسمح بالتدخل إذا كان الخطر الحاضر لا يُدفع إلا بذلك وكانت المصلحة أرجح.
+@Eigentum|1|§ 903 BGB
+Ein Eigentümer fragt nach seinen Befugnissen. :: يسأل مالك عن صلاحياته. :: Der Eigentümer kann mit seiner Sache nach Belieben verfahren und andere von der Einwirkung ausschließen. :: يمكن للمالك التصرف في ملكه كما يشاء ومنع الآخرين من التأثير عليه.
+@Eigentum|2|§ 903 BGB
+Ein Eigentümer wird durch Gesetz beschränkt. :: يُقيّد مالك بقانون. :: Die Eigentumsfreiheit gilt nur, soweit nicht Gesetze oder Rechte Dritter entgegenstehen. :: حرية الملكية قائمة فقط في حدود عدم مخالفة القوانين أو حقوق الغير.
+@Eigentum|2|§ 904 BGB
+Eine Person betritt fremdes Grundstück zur Gefahrenabwehr. :: يدخل شخص أرض الغير لدفع خطر. :: Der Eigentümer muss eine Einwirkung dulden, wenn sie zur Abwendung einer gegenwärtigen Gefahr notwendig ist und der drohende Schaden unverhältnismäßig groß ist. :: يجب على المالك تحمل التأثير إذا كان لازماً لدفع خطر حاضر وكان الضرر المهدد غير متناسب.
+@Eigentum|1|§ 929 BGB
+Ein Verkäufer übergibt eine bewegliche Sache. :: يسلّم بائع شيئاً منقولاً. :: Für die Übereignung beweglicher Sachen sind Einigung und Übergabe erforderlich. :: لنقل ملكية المنقولات يلزم الاتفاق والتسليم.
+@Eigentum|2|§ 930 BGB
+Ein Eigentümer behält die Sache und überträgt das Eigentum. :: يحتفظ المالك بالشيء وينقل الملكية. :: Die Übereignung durch Besitzkonstitut ist zulässig, wenn ein Besitzmittlungsverhältnis vereinbart wird. :: نقل الملكية عبر وسيط حيازة جائز إذا اتُّفق على علاقة وساطة حيازة.
+@Eigentum|2|§ 932 BGB
+Ein Käufer erwirbt Ware von einem Nichtberechtigten im guten Glauben. :: يشتري مشترٍ بضاعة من غير مخول بحسن نية. :: Der gutgläubige Erwerb schützt den Erwerber, wenn der Veräußerer Besitzer war und der Erwerber nicht bösgläubig ist. :: التملك بحسن النية يحمي المتملك إذا كان الناقل حائزاً ولم يكن المتملك سيئ النية.
+@Eigentum|2|§ 935 BGB
+Einem Eigentümer wird die Sache gestohlen und weiterverkauft. :: تُسرق من مالك قطعة وتُباع. :: An abhandengekommenen Sachen ist gutgläubiger Erwerb ausgeschlossen. :: التملك بحسن النية مستبعد في الأشياء المسلوبة.
+@Eigentum|3|§ 937 BGB
+Ein Nutzer besitzt eine fremde bewegliche Sache zehn Jahre lang. :: يستخدم شخص شيئاً منقولاً للغير عشر سنوات. :: Durch Ersitzung kann der gutgläubige Eigenbesitzer nach zehn Jahren Eigentum erwerben. :: بالتقادم يمكن للحائز بحسن نية أن يملك بعد عشر سنوات.
+@Eigentum|2|§ 985 BGB
+Ein Eigentümer verlangt seine Sache zurück. :: يطالب مالك بإعادة شيءه. :: Der Eigentümer kann vom Besitzer die Herausgabe der Sache verlangen. :: يمكن للمالك مطالبة الحائز بإعادة الشيء.
+@Eigentum|2|§ 986 BGB
+Ein Mieter will die Sache behalten. :: يريد مستأجر الاحتفاظ بالشيء. :: Der Besitzer darf die Herausgabe verweigern, wenn ihm ein Recht zum Besitz zusteht. :: يجوز للحائز رفض الإعادة إذا كان له حق في الحيازة.
+@Eigentum|3|§ 1004 BGB
+Ein Nachbar beeinträchtigt das Grundstück durch Lärm. :: يضر جار بالأرض بالضوضاء. :: Der Eigentümer kann Beseitigung und bei Wiederholung Unterlassung verlangen. :: يمكن للمالك طلب الإزالة والامتناع عند التكرار.
+@Eigentum|2|§ 987 BGB
+Ein unrechtmäßiger Besitzer zieht Nutzungen. :: يستخرج حائز غير شرعي منافع. :: Der unrechtmäßige Besitzer muss gezogene Nutzungen herausgeben, wenn er bösgläubig ist. :: يجب على الحائز غير الشرعي تسليم المنافع إذا كان سيئ النية.
+@Grundstücke|2|§ 873 BGB
+Ein Grundstück wechselt den Eigentümer. :: تنتقل ملكية عقار. :: Für die Übertragung des Eigentums an einem Grundstück sind Einigung und Eintragung ins Grundbuch erforderlich. :: لنقل ملكية العقار يلزم الاتفاق والتسجيل في السجل العقاري.
+@Grundstücke|1|§ 925 BGB
+Ein Eigentümer überträgt ein Grundstück. :: ينقل مالك عقاراً. :: Die Auflassung muss bei gleichzeitiger Anwesenheit beider Teile vor der zuständigen Stelle erklärt werden. :: يجب التصريح بنقل الملكية بحضور الطرفين معاً أمام الجهة المختصة.
+@Grundstücke|2|§ 891 BGB
+Ein Grundbuchauszug zeigt einen Eigentümer. :: يُظهر مستخرج السجل العقاري مالكاً. :: Das Grundbuch genießt öffentlichen Glauben, soweit nicht ein Widerspruch eingetragen ist. :: يتمتع السجل العقاري بحجية عامة ما لم يُسجل اعتراض.
+@Grundstücke|2|§ 912 BGB
+Ein Bauwerk ragt auf das Nachbargrundstück. :: يمتد بناء إلى الأرض المجاورة. :: Der Überbau kann unter bestimmten Voraussetzungen geduldet werden, löst aber einen Anspruch auf Überbaurente aus. :: يمكن تحمل البناء الممتد في شروط معينة لكنه ينشئ حق ريع.
+@Grundstücke|3|§ 1018 BGB
+Ein Grundstück wird zugunsten eines anderen belastet. :: تُثقَّل أرض لصالح أرض أخرى. :: Eine Grunddienstbarkeit belastet ein Grundstück zugunsten eines anderen Grundstücks. :: حق الارتفاق يثقل أرضاً لصالح أرض أخرى.
+@Grundstücke|2|§ 1030 BGB
+Ein Nießbraucher nutzt ein Grundstück. :: ينتفع شخص بأرض. :: Der Nießbrauch berechtigt, die Nutzungen einer Sache zu ziehen. :: حق الانتفاع يخول استخراج منافع الشيء.
+@Grundstücke|2|§ 1113 BGB
+Eine Bank sichert ein Darlehen an einem Grundstück. :: يضمن بنك قرضاً بعقار. :: Die Hypothek dient der Sicherung einer Forderung und wird ins Grundbuch eingetragen. :: الرهن العقاري يضمن مطالبة ويُسجل في السجل العقاري.
+@Grundstücke|3|§ 1191 BGB
+Ein Kreditgeber will eine Grundschuld bestellen. :: يريد مقرض إنشاء دين عقاري. :: Die Grundschuld ist von einer Forderung unabhängig und belastet das Grundstück mit einer Geldsumme. :: الدين العقاري مستقل عن أي مطالبة ويثقل الأرض بمبلغ مالي.
+@Pfandrecht|1|§ 1204 BGB
+Ein Kunde verpfändet sein Fahrrad für ein Darlehen. :: يرهن عميل دراجته مقابل قرض. :: Das Pfandrecht an einer beweglichen Sache entsteht durch Einigung und Übergabe an den Pfandgläubiger. :: ينشأ حق الرهن على المنقول بالاتفاق والتسليم إلى المرتهن.
+@Pfandrecht|2|§ 1205 BGB
+Der Pfandgeber behält die Sache bei sich. :: يحتفظ الراهن بالشيء لديه. :: Die Verpfändung setzt grundsätzlich die Übergabe des Pfandes an den Gläubiger voraus. :: الرهن يفترض مبدئياً تسليم الشيء المرهون إلى الدائن.
+@Pfandrecht|2|§ 1228 BGB
+Der Schuldner zahlt das Darlehen nicht zurück. :: لا يسدد المدين القرض. :: Der Pfandgläubiger darf sich bei Fälligkeit aus dem Pfand befriedigen. :: يجوز للمرتهن عند الاستحقاق أن يستوفي حقه من الشيء المرهون.
+@Pfandrecht|2|§ 1234 BGB
+Der Pfandgläubiger will das Pfand verkaufen. :: يريد المرتهن بيع الشيء المرهون. :: Der Pfandverkauf muss durch öffentliche Versteigerung erfolgen und vorher angedroht werden. :: يجب بيع الشيء المرهون بالمزاد العلني مع إنذار مسبق.
+@Pfandrecht|3|§ 1230 BGB
+Ein Pfand haftet für Nebenforderungen. :: يضمن الرهن مطالبات فرعية. :: Das Pfandrecht sichert auch Zinsen und Kosten, soweit sie gesetzlich erfasst sind. :: يضمن حق الرهن أيضاً الفوائد والتكاليف في حدود القانون.
+@Pfandrecht|2|§ 1258 BGB
+Ein Pfandgläubiger erhält Nutzungen aus dem Pfand. :: يحصل المرتهن على منافع من الشيء المرهون. :: Der Pfandgläubiger muss gezogene Nutzungen auf die Forderung anrechnen. :: يجب على المرتهن خصم المنافع المحصلة من المطالبة.
+@Fund und Verbindung|2|§ 965 BGB
+Ein Wachmann findet im Dienst eine Geldbörse. :: يجد حارس محفظة أثناء الخدمة. :: Der Finder hat den Fund unverzüglich der zuständigen Behörde oder dem Verlierer anzuzeigen. :: يجب على الواجد الإبلاغ الفوري للجهة المختصة أو للفقد.
+@Fund und Verbindung|2|§ 973 BGB
+Der Eigentümer einer Fundsache ist unbekannt. :: مالك اللقطة غير معروف. :: Der Finder erwirbt Eigentum an der Sache, wenn sich innerhalb von sechs Monaten kein Empfangsberechtigter meldet. :: يتملك الواجد الشيء إذا لم يتقدم صاحب حق خلال ستة أشهر.
+@Fund und Verbindung|3|§ 984 BGB
+Ein Schatz wird in einem Grundstück entdeckt. :: يُكتشف كنز في أرض. :: Der Schatz fällt je zur Hälfte dem Entdecker und dem Grundstückseigentümer zu. :: يعود الكنز نصفه للاكتشاف ونصفه لمالك الأرض.
+@Fund und Verbindung|2|§ 946 BGB
+Ein Bauteil wird fest mit einem Gebäude verbunden. :: يُدمج جزء بناء بشكل ثابت في مبنى. :: Wird eine Sache wesentlicher Bestandteil eines Grundstücks, so erstreckt sich das Eigentum auf die Sache. :: إذا أصبح الشيء جزءاً جوهرياً من الأرض تمتد الملكية إليه.
+@Fund und Verbindung|3|§ 950 BGB
+Aus fremdem Material wird ein neues Produkt hergestellt. :: يُصنع منتج جديد من مادة الغير. :: Wer durch Verarbeitung eine neue Sache herstellt, wird Eigentümer, wenn der Wert der Verarbeitung nicht geringer ist. :: من ينتج شيئاً جديداً بالمعالجة يصبح مالكاً إذا لم تكن قيمة المعالجة أقل.
+@Sicherungsübereignung|2|§ 930 BGB
+Eine Bank lässt sich eine Maschine zur Sicherheit übereignen. :: يطلب بنك نقل ملكية آلة إليه كضمان. :: Bei der Sicherungsübereignung bleibt der Sicherungsgeber im Besitz, das Eigentum geht auf den Sicherungsnehmer über. :: في نقل الملكية الضماني يبقى مقدم الضمان حائزاً وتنتقل الملكية إلى متلقي الضمان.
+@Sicherungsübereignung|3|§ 449 BGB
+Ein Verkäufer liefert Ware und behält sich das Eigentum vor. :: يسلّم بائع بضاعة ويحتفظ بالملكية. :: Der Eigentumsvorbehalt sichert den Verkäufer bis zur vollständigen Zahlung des Kaufpreises. :: التحفظ بالملكية يضمن البائع حتى السداد الكامل للثمن.
+@Sicherungsübereignung|3|§ 929 BGB
+Ein Käufer erwirbt eine Sache unter Eigentumsvorbehalt. :: يشتري مشترٍ شيئاً مع تحفظ بالملكية. :: Der Käufer erhält ein Anwartschaftsrecht, das ihm bei vollständiger Zahlung das Eigentum verschafft. :: يحصل المشتري على حق انتظار يمنحه الملكية عند السداد الكامل.

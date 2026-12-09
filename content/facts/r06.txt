@@ -1,0 +1,135 @@
+# r06 - Bewachungsverordnung und besondere Vorschriften
+@Anwendungsbereich der BewachV|1|BewachV
+Ein Unternehmer fragt, für wen die Bewachungsverordnung gilt. :: يسأل صاحب مشروع عن الجهات التي تسري عليها لائحة الحراسة. :: Die BewachV gilt für Gewerbetreibende, die gewerbsmäßig Leben oder Eigentum fremder Personen bewachen. :: تسري لائحة الحراسة على أصحاب الأنشطة الذين يحرسون بشكل تجاري حياة أو ممتلكات الغير.
+@Anwendungsbereich der BewachV|2|BewachV
+Ein Unternehmen bewacht nur eigene Betriebsangehörige. :: تحرس شركة موظفيها فقط. :: Die BewachV betrifft die Bewachung fremder Personen und Sachen, nicht die reine Eigensicherung. :: تتعلق لائحة الحراسة بحراسة أشخاص وأشياء الغير لا بالتأمين الذاتي المحض.
+@Anwendungsbereich der BewachV|2|BewachV
+Ein Sicherheitsdienst übernimmt den Pfortendienst für ein Unternehmen. :: تتولى خدمة أمن خدمة البوابة لشركة. :: Auch der Pfortendienst ist eine Bewachungstätigkeit, wenn er der Sicherung des Objekts dient. :: خدمة البوابة أيضاً نشاط حراسة إذا كانت تخدم تأمين المنشأة.
+@Anwendungsbereich der BewachV|2|BewachV
+Ein Dienstleister begleitet Geldtransporte. :: يرافق مزود خدمة نقل الأموال. :: Für Geld- und Werttransporte gelten besondere Anforderungen der BewachV. :: لنقل الأموال والقيم متطلبات خاصة في لائحة الحراسة.
+@Anwendungsbereich der BewachV|3|BewachV
+Ein Unternehmen bewacht eine Veranstaltung und kontrolliert den Einlass. :: تحرس شركة فعالية وتراقب الدخول. :: Einlasskontrollen sind Bewachungstätigkeiten und unterliegen den Vorschriften des Bewachungsrechts. :: مراقبة الدخول من أنشطة الحراسة وتخضع لأحكام قانون الحراسة.
+@Dienstkleidung|1|BewachV
+Ein Wachmann trägt eine Uniform, die der Polizei ähnelt. :: يرتدي حارس زياً يشبه زي الشرطة. :: Die Dienstkleidung darf nicht geeignet sein, mit der Uniform der Polizei verwechselt zu werden. :: لا يجوز أن يكون الزي الرسمي صالحاً للالتباس بزي الشرطة.
+@Dienstkleidung|1|BewachV
+Ein Unternehmen führt eine neue einheitliche Dienstkleidung ein. :: تُدخل شركة زياً رسمياً موحداً جديداً. :: Die Dienstkleidung muss von der zuständigen Behörde genehmigt werden. :: يجب أن يُعتمد الزي الرسمي من الجهة المختصة.
+@Dienstkleidung|2|BewachV
+Ein Wachmann trägt im Dienst private Freizeitkleidung. :: يرتدي حارس ملابس خاصة في الخدمة. :: Bei Tätigkeiten mit Publikumsverkehr ist die vorgeschriebene Dienstkleidung zu tragen. :: في الأنشطة مع الجمهور يجب ارتداء الزي الرسمي المقرر.
+@Dienstkleidung|2|BewachV
+Ein Uniformträger will Hoheitszeichen der Polizei aufnähen. :: يريد مرتدي الزي خياطة شارات رسمية للشرطة. :: Hoheitszeichen und Dienstgradabzeichen der Polizei dürfen nicht verwendet werden. :: لا يجوز استخدام الشارات الرسمية وعلامات الرتب الخاصة بالشرطة.
+@Dienstkleidung|3|BewachV
+Ein Unternehmen ändert die Dienstkleidung ohne Genehmigung. :: تغير شركة الزي الرسمي دون اعتماد. :: Die eigenmächtige Änderung der genehmigten Dienstkleidung kann untersagt werden. :: يمكن منع التغيير الذاتي للزي الرسمي المعتمد.
+@Kennzeichnung und Dienstausweis|1|BewachV
+Ein Kunde fragt, wie er einen Wachmann erkennen kann. :: يسأل عميل كيف يتعرف على حارس. :: Bewachungskräfte müssen im Dienst ein Kennzeichen tragen, das sie als Mitarbeiter des Bewachungsunternehmens ausweist. :: يجب على حراس الأمن حمل علامة في الخدمة تُثبت أنهم موظفو شركة الحراسة.
+@Kennzeichnung und Dienstausweis|1|BewachV
+Ein Wachmann wird von der Behörde kontrolliert. :: يُراقب حارس من الجهة المختصة. :: Der Dienstausweis ist mitzuführen und auf Verlangen vorzuzeigen. :: يجب حمل بطاقة الخدمة وإظهارها عند الطلب.
+@Kennzeichnung und Dienstausweis|2|BewachV
+Ein Wachmann hat seinen Dienstausweis zu Hause vergessen. :: نسي حارس بطاقة خدمته في المنزل. :: Das Fehlen des Dienstausweises im Dienst ist ein Verstoß gegen die BewachV. :: عدم حمل بطاقة الخدمة أثناء العمل مخالفة للائحة الحراسة.
+@Kennzeichnung und Dienstausweis|2|BewachV
+Ein Unternehmen stellt einen Ausweis ohne Lichtbild aus. :: تصدر شركة بطاقة دون صورة. :: Der Dienstausweis muss die erforderlichen Angaben und ein Lichtbild enthalten. :: يجب أن تتضمن بطاقة الخدمة البيانات اللازمة وصورة شخصية.
+@Kennzeichnung und Dienstausweis|3|BewachV
+Ein Wachmann verweigert die Kontrolle seines Ausweises. :: يرفض حارس التحقق من بطاقته. :: Die Aufsichtsbehörde darf die Einhaltung der BewachV prüfen. :: يجوز لجهة الرقابة التحقق من الالتزام بلائحة الحراسة.
+@Kennzeichnung und Dienstausweis|2|BewachV
+Ein Mitarbeiter trägt das Kennzeichen verdeckt unter der Jacke. :: يحمل موظف العلامة مخفية تحت السترة. :: Das Kennzeichen muss bei Tätigkeiten mit Publikumsverkehr gut sichtbar getragen werden. :: يجب حمل العلامة بشكل واضح في الأنشطة مع الجمهور.
+@Qualifikation und Beschäftigung|1|§ 34a GewO
+Ein Unternehmen beschäftigt einen Wachmann ohne Unterrichtung. :: تشغل شركة حارساً دون توعية. :: Beschäftigte dürfen nur eingesetzt werden, wenn die erforderliche Qualifikation nachgewiesen ist. :: لا يجوز تشغيل العاملين إلا بعد إثبات المؤهل المطلوب.
+@Qualifikation und Beschäftigung|2|§ 34a GewO
+Ein Bewachungsunternehmen will Personal ohne Prüfung einsetzen. :: تريد شركة حراسة تشغيل موظفين دون اختبار. :: Der Unternehmer muss die Qualifikation seiner Mitarbeiter vor dem Einsatz prüfen. :: يجب على صاحب المشروع التحقق من مؤهل موظفيه قبل التشغيل.
+@Qualifikation und Beschäftigung|2|BewachV
+Ein neuer Mitarbeiter beginnt seinen Dienst. :: يبدأ موظف جديد خدمته. :: Der Arbeitgeber muss die Beschäftigung nach den Vorgaben der BewachV dokumentieren. :: يجب على صاحب العمل توثيق التشغيل وفق متطلبات لائحة الحراسة.
+@Qualifikation und Beschäftigung|2|BewachV
+Ein Bewachungsunternehmen führt keine Personalunterlagen. :: لا تحتفظ شركة حراسة بملفات الموظفين. :: Das Unternehmen muss Aufzeichnungen über die Beschäftigten und ihre Qualifikation führen. :: يجب على الشركة الاحتفاظ بسجلات عن الموظفين ومؤهلاتهم.
+@Qualifikation und Beschäftigung|3|BewachV
+Die Behörde verlangt Auskunft über die eingesetzten Wachkräfte. :: تطلب الجهة معلومات عن حراس الأمن المستخدمين. :: Das Unternehmen muss der Behörde die erforderlichen Auskünfte erteilen. :: يجب على الشركة تقديم المعلومات اللازمة للجهة.
+@Qualifikation und Beschäftigung|2|§ 34a GewO
+Ein Bewachungsunternehmen setzt einen Mitarbeiter außerhalb seiner Qualifikation ein. :: تستخدم شركة حراسة موظفاً خارج مؤهله. :: Der Einsatz ohne die erforderliche Qualifikation ist unzulässig. :: التشغيل دون المؤهل المطلوب غير جائز.
+@Qualifikation und Beschäftigung|2|BewachV
+Ein Mitarbeiter wird nur für eine Nacht eingesetzt. :: يُستخدم موظف لليلة واحدة فقط. :: Die Qualifikationsanforderungen gelten unabhängig von der Dauer des Einsatzes. :: متطلبات المؤهل تسري بصرف النظر عن مدة المهمة.
+@Qualifikation und Beschäftigung|3|BewachV
+Ein Bewachungsunternehmen beschäftigt einen Mitarbeiter, der die Unterrichtung in einem anderen Betrieb erworben hat. :: تشغل شركة حراسة موظفاً حصل على التوعية في مؤسسة أخرى. :: Die Unterrichtung ist personenbezogen und gilt auch bei einem Arbeitgeberwechsel. :: التوعية مرتبطة بالشخص وتسري أيضاً عند تغيير صاحب العمل.
+@Haftpflicht und Versicherung|1|BewachV
+Ein Bewachungsunternehmen beginnt die Tätigkeit ohne Versicherung. :: تبدأ شركة حراسة نشاطها دون تأمين. :: Der Unternehmer muss eine Haftpflichtversicherung für die Bewachungstätigkeit unterhalten. :: يجب على صاحب المشروع الاحتفاظ بتأمين مسؤولية مدنية لنشاط الحراسة.
+@Haftpflicht und Versicherung|2|BewachV
+Die Versicherung deckt nur Sachschäden. :: يغطي التأمين الأضرار المادية فقط. :: Die Haftpflichtversicherung muss Personen- und Sachschäden abdecken. :: يجب أن يغطي تأمين المسؤولية الأضرار بالأشخاص والأشياء.
+@Haftpflicht und Versicherung|2|BewachV
+Die Behörde verlangt einen Versicherungsnachweis. :: تطلب الجهة إثبات تأمين. :: Der Nachweis über die Haftpflichtversicherung ist der Behörde vorzulegen. :: يجب تقديم إثبات تأمين المسؤولية للجهة.
+@Haftpflicht und Versicherung|2|BewachV
+Der Versicherer kündigt den Vertrag. :: ينهي المؤمِّن العقد. :: Der Wegfall der Haftpflichtversicherung ist der Behörde unverzüglich mitzuteilen. :: يجب إبلاغ الجهة فوراً بسقوط تأمين المسؤولية.
+@Haftpflicht und Versicherung|3|BewachV
+Ein Bewachungsunternehmen erweitert seine Tätigkeit auf Geldtransporte. :: توسع شركة حراسة نشاطها إلى نقل الأموال. :: Für neue Tätigkeitsbereiche muss der Versicherungsschutz angepasst werden. :: يجب تعديل التغطية التأمينية لمجالات النشاط الجديدة.
+@Haftpflicht und Versicherung|2|BewachV
+Ein Auftraggeber fragt nach dem Versicherungsnachweis. :: يسأل عميل عن إثبات التأمين. :: Der Auftraggeber kann sich den Versicherungsschutz des Bewachungsunternehmens nachweisen lassen. :: يمكن للعميل طلب إثبات التغطية التأمينية لشركة الحراسة.
+@Besondere Bewachungstätigkeiten|2|BewachV
+Ein Unternehmen bewacht eine Großveranstaltung mit vielen Besuchern. :: تحرس شركة فعالية كبرى بعدد كبير من الزوار. :: Für Großveranstaltungen gelten erhöhte Anforderungen an Personal und Organisation. :: للفعاليات الكبرى متطلبات أعلى من حيث الموظفين والتنظيم.
+@Besondere Bewachungstätigkeiten|2|BewachV
+Ein Sicherheitsdienst übernimmt die Bewachung einer Flüchtlingsunterkunft. :: تتولى خدمة أمن حراسة مأوى للاجئين. :: Die Bewachung von Flüchtlingsunterkünften erfordert die Sachkundeprüfung. :: حراسة مآوي اللاجئين تتطلب اختبار المعرفة الفنية.
+@Besondere Bewachungstätigkeiten|2|BewachV
+Ein Wachmann soll Personen im öffentlichen Verkehrsraum kontrollieren. :: يجب على حارس مراقبة أشخاص في الفضاء العام للمرور. :: Kontrollgänge im öffentlichen Verkehrsraum setzen die Sachkundeprüfung voraus. :: جولات المراقبة في الفضاء العام للمرور تفترض اختبار المعرفة الفنية.
+@Besondere Bewachungstätigkeiten|2|BewachV
+Ein Unternehmen bewacht einen Geldautomaten. :: تحرس شركة صرافاً آلياً. :: Geld- und Werttransporte sowie Geldautomatenbewachung unterliegen besonderen Sicherheitsanforderungen. :: نقل الأموال وحراسة الصرافات الآلية يخضعان لمتطلبات أمان خاصة.
+@Besondere Bewachungstätigkeiten|3|BewachV
+Ein Sicherheitsdienst soll einen Streit in einem Objekt schlichten. :: يجب على خدمة أمن تهدئة نزاع في منشأة. :: Die Aufgaben richten sich nach dem Bewachungsvertrag und dürfen die behördlichen Befugnisse nicht überschreiten. :: تتحدد المهام بعقد الحراسة ولا يجوز تجاوز صلاحيات الجهات الرسمية.
+@Besondere Bewachungstätigkeiten|2|BewachV
+Ein Auftraggeber verlangt die Bewachung einer Veranstaltung ohne Ordnungsdienst. :: يطلب عميل حراسة فعالية دون خدمة نظام. :: Der Veranstalter bleibt für die Sicherheit verantwortlich und muss ein Sicherheitskonzept vorhalten. :: يبقى المنظم مسؤولاً عن الأمن ويجب أن يحتفظ بخطة أمنية.
+@Besondere Bewachungstätigkeiten|3|BewachV
+Ein Sicherheitsdienst soll bei einer Veranstaltung Hausverbote durchsetzen. :: يجب على خدمة أمن تنفيذ منع الدخول في فعالية. :: Grundlage ist die Hausordnung und das vom Veranstalter übertragene Hausrecht. :: الأساس هو النظام الداخلي وحق المنزل المفوض من المنظم.
+@Besondere Bewachungstätigkeiten|2|BewachV
+Ein Wachmann kontrolliert Taschen am Einlass. :: يفتش حارس الحقائب عند الدخول. :: Taschenkontrollen sind nur auf vertraglicher oder satzungsrechtlicher Grundlage und freiwillig zulässig. :: تفتيش الحقائب جائز فقط على أساس تعاقدي أو لائحي وبشكل طوعي.
+@Besondere Bewachungstätigkeiten|2|BewachV
+Ein Sicherheitsdienst verweigert einem Besucher den Zutritt. :: ترفض خدمة أمن دخول زائر. :: Die Zutrittsverweigerung stützt sich auf das Hausrecht des Betreibers. :: رفض الدخول يستند إلى حق المنزل للمشغّل.
+@Besondere Bewachungstätigkeiten|3|BewachV
+Ein Ordnungsdienst soll einen Besucher festhalten. :: يجب على خدمة نظام احتجاز زائر. :: Eine Festhaltung ist nur unter den Voraussetzungen des § 127 StPO zulässig und unverzüglich der Polizei zu melden. :: الاحتجاز جائز فقط وفق شروط المادة 127 من قانون الإجراءات الجنائية ويجب إبلاغ الشرطة فوراً.
+@Besondere Bewachungstätigkeiten|2|BewachV
+Ein Sicherheitsmitarbeiter bedroht einen Besucher mit einer Waffe. :: يهدد موظف أمن زائراً بسلاح. :: Der Gebrauch von Waffen im Bewachungsdienst richtet sich nach dem Waffengesetz und dem Bewachungsvertrag. :: استخدام الأسلحة في خدمة الحراسة يخضع لقانون الأسلحة وعقد الحراسة.
+@Besondere Bewachungstätigkeiten|3|BewachV
+Ein Bewachungsunternehmen setzt Drohnen zur Objektüberwachung ein. :: تستخدم شركة حراسة طائرات مسيرة لمراقبة المنشأة. :: Der Einsatz von Drohnen unterliegt luftrechtlichen und datenschutzrechtlichen Anforderungen. :: استخدام الطائرات المسيرة يخضع لمتطلبات قانون الطيران وحماية البيانات.
+@Besondere Bewachungstätigkeiten|2|BewachV
+Ein Auftraggeber verlangt Videoüberwachung im Umkleidebereich. :: يطلب عميل مراقبة فيديو في منطقة تغيير الملابس. :: Videoüberwachung in Intimbereichen ist unzulässig. :: المراقبة بالفيديو في المناطق الحميمة غير جائزة.
+@Besondere Vorschriften|2|ArbSchG
+Ein Wachmann arbeitet zwölf Stunden ohne Pause. :: يعمل حارس اثنتي عشرة ساعة دون راحة. :: Arbeitszeit und Pausen richten sich nach dem Arbeitszeitgesetz. :: وقت العمل والراحات يخضعان لقانون وقت العمل.
+@Besondere Vorschriften|2|ArbSchG
+Ein Bewachungsunternehmen führt keine Gefährdungsbeurteilung durch. :: لا تجري شركة حراسة تقييماً للمخاطر. :: Der Arbeitgeber muss die mit der Tätigkeit verbundenen Gefährdungen beurteilen. :: يجب على صاحب العمل تقييم المخاطر المرتبطة بالنشاط.
+@Besondere Vorschriften|2|DGUV Vorschrift 23
+Ein Wachdienst setzt Alleinarbeiter ohne Notrufmöglichkeit ein. :: تستخدم خدمة حراسة عاملاً منفرداً دون إمكانية نداء طوارئ. :: Bei Alleinarbeit sind geeignete Maßnahmen zur Sicherheit und Notrufmöglichkeiten vorzusehen. :: في العمل المنفرد يجب اتخاذ إجراءات سلامة مناسبة وتوفير إمكانيات نداء طوارئ.
+@Besondere Vorschriften|2|DGUV Vorschrift 23
+Ein Wachmann erhält keine Einweisung in die Dienstanweisung. :: لا يتلقى حارس تدريباً على تعليمات الخدمة. :: Beschäftigte sind vor Aufnahme der Tätigkeit über ihre Aufgaben und Gefahren zu unterweisen. :: يجب تدريب العاملين على مهامهم ومخاطرها قبل بدء النشاط.
+@Besondere Vorschriften|2|BetrVG
+Ein Betriebsrat verlangt Informationen über den Wachdienst. :: يطلب مجلس العمال معلومات عن خدمة الحراسة. :: Der Betriebsrat hat bei Fragen der Sicherheit und Ordnung im Betrieb Mitbestimmungsrechte. :: لمجلس العمال حقوق مشاركة في مسائل الأمن والنظام داخل المؤسسة.
+@Besondere Vorschriften|2|GwG
+Ein Bewachungsunternehmen führt Geldtransporte durch. :: تنفذ شركة حراسة عمليات نقل أموال. :: Bewachungsunternehmen können Verpflichtete des Geldwäschegesetzes sein. :: يمكن أن تكون شركات الحراسة من الجهات الملزمة بقانون مكافحة غسل الأموال.
+@Besondere Vorschriften|2|StVO
+Ein Sicherheitsmitarbeiter will den Verkehr auf einer Straße regeln. :: يريد موظف أمن تنظيم المرور في شارع. :: Verkehrsregelungen sind hoheitliche Aufgaben und privaten Kräften nicht erlaubt. :: تنظيم المرور من المهام السيادية ولا يجوز لحراس الأمن الخاص.
+@Besondere Vorschriften|2|VersammlungsG
+Ein Sicherheitsdienst soll eine Versammlung auflösen. :: يجب على خدمة أمن فض تجمع. :: Die Auflösung einer Versammlung ist eine behördliche Maßnahme. :: فض التجمع إجراء رسمي من اختصاص الجهات.
+@Besondere Vorschriften|2|JuSchG
+Ein Ordnungsdienst kontrolliert den Alkoholausschank an Jugendliche. :: تراقب خدمة نظام بيع الكحول للقاصرين. :: Der Jugendschutz ist bei Veranstaltungen zu beachten und kann durch Ordnungskräfte unterstützt werden. :: يجب مراعاة حماية الأحداث في الفعاليات ويمكن أن تدعمها قوى النظام.
+@Besondere Vorschriften|2|BGB
+Ein Bewachungsunternehmen haftet für den Schaden eines Mitarbeiters. :: تسأل شركة حراسة عن ضرر موظفها. :: Der Arbeitgeber haftet für Schäden, die seine Mitarbeiter in Ausübung ihrer Tätigkeit verursachen. :: يسأل صاحب العمل عن الأضرار التي يسببها موظفوه أثناء عملهم.
+@Besondere Vorschriften|2|BewachV
+Ein Auftraggeber verlangt eine Dienstanweisung für die Wachkräfte. :: يطلب عميل تعليمات خدمة لحراس الأمن. :: Der Unternehmer muss für eine ordnungsgemäße Dienstanweisung und Einweisung sorgen. :: يجب على صاحب المشروع توفير تعليمات خدمة سليمة وتدريب عليها.
+@Besondere Vorschriften|3|BewachV
+Ein Wachmann ignoriert die Dienstanweisung. :: يتجاهل حارس تعليمات الخدمة. :: Die Verletzung der Dienstanweisung kann arbeitsrechtliche Folgen haben. :: الإخلال بتعليمات الخدمة يمكن أن تكون له تبعات عمالية.
+@Besondere Vorschriften|2|GewO
+Ein Bewachungsunternehmen wirbt mit nicht vorhandenen Qualifikationen. :: تعلن شركة حراسة عن مؤهلات غير موجودة. :: Irreführende Werbung ist unzulässig. :: الإعلان المضلل غير جائز.
+@Besondere Vorschriften|2|GewO
+Die Behörde prüft die Einhaltung der BewachV. :: تفحص الجهة الالتزام بلائحة الحراسة. :: Verstöße gegen die BewachV können als Ordnungswidrigkeit geahndet werden. :: مخالفات لائحة الحراسة يمكن معاقبتها كمخالفات إدارية.
+@Besondere Vorschriften|3|GewO
+Ein Bewachungsunternehmen beschäftigt Personal ohne Arbeitsvertrag. :: تشغل شركة حراسة موظفين دون عقد عمل. :: Das Nachweisgesetz verpflichtet den Arbeitgeber, die wesentlichen Arbeitsbedingungen schriftlich niederzulegen. :: يلزم قانون الإثبات صاحب العمل بتدوين شروط العمل الأساسية كتابياً.
+@Besondere Vorschriften|2|ArbSchG
+Ein Wachmann trägt im Winter keine warme Dienstkleidung. :: لا يرتدي حارس ملابس خدمة دافئة في الشتاء. :: Der Arbeitgeber muss geeignete Schutzausrüstung und Bekleidung bereitstellen. :: يجب على صاحب العمل توفير معدات وملابس حماية مناسبة.
+@Besondere Vorschriften|3|BewachV
+Ein Bewachungsunternehmen nutzt Subunternehmer ohne Prüfung. :: تستخدم شركة حراسة مقاولين فرعيين دون فحص. :: Die Verantwortung für die Einhaltung der Bewachungsvorschriften bleibt beim beauftragten Unternehmen. :: تبقى مسؤولية الالتزام بأحكام الحراسة على الشركة المكلفة.
+@Besondere Vorschriften|2|BewachV
+Ein Sicherheitsdienst dokumentiert einen Vorfall nicht. :: لا توثق خدمة أمن حادثاً. :: Vorfälle im Bewachungsdienst sind nach den betrieblichen Vorgaben zu dokumentieren. :: يجب توثيق الحوادث في خدمة الحراسة وفق التعليمات الداخلية.
+@Revier- und Objektdienst|2|BewachV
+Ein Wachmann beginnt seinen Reviergang. :: يبدأ حارس جولة تفتيشه. :: Beim Revierdienst sind festgelegte Kontrollpunkte in der vorgesehenen Reihenfolge zu prüfen. :: في خدمة الجولات يجب فحص نقاط المراقبة المحددة بالترتيب المقرر.
+@Revier- und Objektdienst|2|BewachV
+Ein Alarm geht in der Notrufleitstelle ein. :: يصل إنذار إلى مركز نداء الطوارئ. :: Die Leitstelle muss den Alarm dokumentieren und die vereinbarten Maßnahmen einleiten. :: يجب على المركز توثيق الإنذار وبدء الإجراءات المتفق عليها.
+@Revier- und Objektdienst|3|BewachV
+Ein Interventionsdienst fährt zu einem Einbruchalarm. :: تتحرك خدمة تدخل إلى إنذار اقتحام. :: Die Interventionskraft sichert die Lage und verständigt bei Bedarf die Polizei. :: قوة التدخل تؤمن الوضع وتبلغ الشرطة عند الحاجة.
+@Revier- und Objektdienst|2|BewachV
+Ein Objektschützer übergibt die Schlüssel an die nächste Schicht. :: يسلّم حارس منشأة المفاتيح للوردية التالية. :: Die Schlüsselübergabe ist zu dokumentieren und nachvollziehbar zu gestalten. :: يجب توثيق تسليم المفاتيح وجعله قابلاً للتتبع.
+@Revier- und Objektdienst|3|BewachV
+Ein Wachmann bemerkt eine offene Tür im gesperrten Bereich. :: يلاحظ حارس باباً مفتوحاً في منطقة مغلقة. :: Der Bereich ist zu sichern, der Vorfall zu dokumentieren und der Verantwortliche zu informieren. :: يجب تأمين المنطقة وتوثيق الحادث وإبلاغ المسؤول.
+@Revier- und Objektdienst|2|BewachV
+Ein Sicherheitsmitarbeiter verlässt seinen Posten vorzeitig. :: يترك موظف أمن موقعه مبكراً. :: Der Posten darf nur nach Übergabe an eine geeignete Person verlassen werden. :: لا يجوز ترك الموقع إلا بعد التسليم لشخص مؤهل.

@@ -1,0 +1,1498 @@
+[
+ {
+  "id": "MO-ORA-001",
+  "section": "r01",
+  "situation": "Ein Objektschutzunternehmen setzt ab morgen einen neuen Mitarbeiter allein im Nachtdienst eines Bürogebäudes ein. Er hat weder eine Bescheinigung über die Unterrichtung noch eine Sachkundeprüfung. Der Objektleiter fragt, ob der Einsatz so in Ordnung ist.",
+  "situationAr": "شركة لحراسة المباني تُسند اعتبارًا من الغد إلى موظف جديد حراسة ليلية منفردة في مبنى إداري. لا يحمل الموظف شهادة حضور دورة التأهيل الأساسية ولا شهادة اجتياز اختبار الكفاءة. يسأل مدير الموقع إن كان هذا الإسناد جائزًا.",
+  "question": "Darf der Mitarbeiter ohne diese Nachweise eingesetzt werden? Begründen Sie mit den gewerberechtlichen Voraussetzungen.",
+  "questionAr": "هل يجوز إسناد المهمة إلى الموظف دون هذين الإثباتين؟ اشرح استنادًا إلى الشروط القانونية لمزاولة مهنة الحراسة.",
+  "expected": [
+   "Nein – jede Wachperson braucht vor dem ersten Einsatz die 40-stündige Unterrichtung nach § 34a Abs. 1a Satz 1 GewO.",
+   "Zusätzlich muss die Zuverlässigkeit der Person geprüft und im Bewacherregister eingetragen sein.",
+   "Die Erlaubnis des Unternehmens nach § 34a Abs. 1 GewO ersetzt keine persönliche Qualifikation.",
+   "Der Einsatz ist erst nach Vorlage der Bescheinigung zulässig; sonst drohen Bußgeld und Haftungsrisiken."
+  ],
+  "expectedAr": [
+   "لا، فكل حارس يحتاج قبل أول مهمة إلى دورة التأهيل الأساسية التي مدتها 40 ساعة وفق المادة 34a الفقرة 1a الجملة 1 من قانون تنظيم الحرف.",
+   "بالإضافة إلى ذلك يجب التحقق من موثوقية الشخص وقيده في سجل الحراس.",
+   "ترخيص الشركة وفق المادة 34a الفقرة 1 من قانون تنظيم الحرف لا يعوّض المؤهل الشخصي.",
+   "لا يجوز الإسناد إلا بعد تقديم الشهادة، وإلا تعرّضت الشركة للغرامة ومخاطر المسؤولية."
+  ],
+  "criteria": [
+   "Trennt Firmenerlaubnis und persönliche Voraussetzungen der Wachperson.",
+   "Nennt Unterrichtung und Zuverlässigkeit als zwingende Voraussetzungen."
+  ],
+  "criteriaAr": [
+   "يفرّق بين ترخيص الشركة والشروط الشخصية للحارس.",
+   "يذكر دورة التأهيل والموثوقية كشرطين إلزاميين."
+  ],
+  "ref": "§ 34a Abs. 1, Abs. 1a Satz 1 GewO",
+  "level": 2
+ },
+ {
+  "id": "MO-ORA-002",
+  "section": "r01",
+  "situation": "Im Supermarkt soll ein Mitarbeiter künftig als Ladendetektiv eingesetzt werden, weil die Diebstähle zunehmen. Er hat die 40-Stunden-Unterrichtung, aber keine Sachkundeprüfung. Der Filialleiter will ihn trotzdem im Verkaufsraum beobachten lassen.",
+  "situationAr": "في متجر كبير يُفترض أن يُسند إلى موظف عمل كاشف سرقات لأن حالات السرقة تتزايد. حصل الموظف على دورة التأهيل الأساسية التي مدتها 40 ساعة، لكنه لم يجتز اختبار الكفاءة. يريد مدير الفرع إشراكه في مراقبة قاعة البيع رغم ذلك.",
+  "question": "Ist der Einsatz als Ladendetektiv zulässig? Welche Qualifikation ist erforderlich?",
+  "questionAr": "هل يجوز إسناد مهمة كاشف السرقات إليه؟ وما المؤهل المطلوب؟",
+  "expected": [
+   "Nein – der Schutz vor Ladendieben gehört zu den Tätigkeiten, für die die Sachkundeprüfung vorgeschrieben ist.",
+   "Die Unterrichtung allein genügt nicht; nötig ist die bestandene Sachkundeprüfung vor der IHK.",
+   "Bis dahin darf er nur Aufgaben ohne Sachkundepflicht übernehmen, etwa Empfang oder Objektschutz.",
+   "Der Einsatz ohne Sachkunde ist eine Ordnungswidrigkeit und gefährdet die Erlaubnis des Betriebs."
+  ],
+  "expectedAr": [
+   "لا، فالحماية من سرقات المتاجر من الأعمال التي يُشترط لها اجتياز اختبار الكفاءة.",
+   "دورة التأهيل وحدها لا تكفي، بل يجب اجتياز اختبار الكفاءة أمام غرفة التجارة والصناعة.",
+   "إلى أن يحصل على ذلك لا يجوز تكليفه إلا بمهام لا تشترط اختبار الكفاءة، مثل الاستقبال أو حراسة المبنى.",
+   "الإسناد دون اختبار الكفاءة مخالفة إدارية يعاقب عليها بغرامة ويعرّض ترخيص الشركة للخطر."
+  ],
+  "criteria": [
+   "Erkennt die Sachkundepflicht gerade beim Schutz vor Ladendieben.",
+   "Unterscheidet Unterrichtung und Sachkundeprüfung."
+  ],
+  "criteriaAr": [
+   "يدرك أن الحماية من سرقات المتاجر تستلزم اختبار الكفاءة.",
+   "يفرّق بين دورة التأهيل واختبار الكفاءة."
+  ],
+  "ref": "§ 34a Abs. 1a Satz 2 Nr. 2 GewO",
+  "level": 2
+ },
+ {
+  "id": "MO-ORA-003",
+  "section": "r01",
+  "situation": "Bei einer Einlasskontrolle in einer Diskothek kontrolliert eine Wachperson die Taschen der Gäste. Ein Gast verlangt den Ausweis zu sehen und beschwert sich, der Mitarbeiter trage kein Namensschild. Der Mitarbeiter hat seinen Dienstausweis im Spind liegen lassen.",
+  "situationAr": "أثناء فحص الدخول في ملهى ليلي يفحص حارس جيوب الزوار. يطلب أحد الزوار رؤية بطاقة الخدمة ويشتكي من أن الموظف لا يحمل شارة بالاسم. وقد ترك الموظف بطاقة الخدمة في خزانة العمل.",
+  "question": "Wie ist die Rechtslage zu Dienstausweis und Kennzeichnung, und was tut der Mitarbeiter jetzt?",
+  "questionAr": "ما الوضع القانوني بشأن بطاقة الخدمة والشارة، وماذا يفعل الموظف الآن؟",
+  "expected": [
+   "Der Dienstausweis ist im Wachdienst mitzuführen und auf Verlangen den Vollzugsbehörden vorzuzeigen, nicht jedem Gast.",
+   "Im Einlassbereich einer gastgewerblichen Diskothek ist zusätzlich ein sichtbares Schild mit Namen oder Kennnummer und Firmenbezeichnung zu tragen.",
+   "Beides fehlt hier; der Mitarbeiter holt den Ausweis und meldet den Verstoß dem Vorgesetzten.",
+   "Der Gast muss den Ausweis nicht sehen; die Kontrolle bleibt trotzdem höflich und verhältnismäßig."
+  ],
+  "expectedAr": [
+   "يجب حمل بطاقة الخدمة أثناء الحراسة وإظهارها عند الطلب لموظفي سلطات التنفيذ، لا لكل زائر.",
+   "في منطقة دخول الملهى الليلي يجب أيضًا حمل شارة ظاهرة تحمل الاسم أو رقم التعريف واسم الشركة.",
+   "كلا الأمرين غير متوافر هنا، لذا يحضر الموظف بطاقته ويبلّغ المسؤول عن المخالفة.",
+   "ليس للزائر حق في رؤية البطاقة، لكن يبقى الفحص مهذبًا ومتناسبًا."
+  ],
+  "criteria": [
+   "Nennt die Vorzeigepflicht gegenüber Behörden, nicht gegenüber Gästen.",
+   "Kennt die Kennzeichnungspflicht im Einlassbereich."
+  ],
+  "criteriaAr": [
+   "يذكر وجوب الإظهار أمام السلطات لا أمام الزوار.",
+   "يعرف إلزامية الشارة في منطقة الدخول."
+  ],
+  "ref": "§ 18 Abs. 2, Abs. 3 BewachV",
+  "level": 2
+ },
+ {
+  "id": "MO-ORA-004",
+  "section": "r01",
+  "situation": "Ein Sicherheitsmitarbeiter kauft sich eine schwarze Einsatzjacke mit der großen Aufschrift „POLIZEI“, weil sie abschreckend wirkt. Im Dienst vor einer Bahnhofsfiliale fordert er Passanten auf, sich auszuweisen, und spricht von einer „amtlichen Kontrolle“.",
+  "situationAr": "يشتري أحد عناصر الأمن سترة سوداء تحمل بخط كبير كلمة «POLIZEI» لأنها تبدو رادعة. وأثناء خدمته أمام فرع تجاري قريب من محطة القطار يطلب من المارة إبراز هوياتهم ويتحدث عن «فحص رسمي».",
+  "question": "Wie beurteilen Sie Kleidung und Vorgehen strafrechtlich und gewerberechtlich?",
+  "questionAr": "كيف تقيّم الزي والإجراء من الناحية الجنائية ومن ناحية قانون مزاولة المهنة؟",
+  "expected": [
+   "Die Aufschrift und der polizeiähnliche Schnitt sind unzulässig; Dienstkleidung muss sich deutlich von Uniformen unterscheiden.",
+   "Wer ohne Amt polizeiliche Befugnisse ausübt, macht sich der Amtsanmaßung strafbar.",
+   "Eine Identitätsfeststellung darf er nicht verlangen; er hat nur die Rechte, die jedermann zustehen.",
+   "Sofort: Jacke ablegen, Vorgesetzten informieren, Vorfall dokumentieren; auch das Unternehmen haftet."
+  ],
+  "expectedAr": [
+   "العبارة والتصميم الشبيه بالزي الشرطي غير جائزين، إذ يجب أن يتميز زي الحراسة بوضوح عن الأزياء الرسمية.",
+   "من يمارس صلاحيات شرطية دون أن يكون موظفًا رسميًا يرتكب جريمة انتحال الوظيفة العامة.",
+   "لا يجوز له طلب إثبات الهوية، وله فقط الحقوق الممنوحة لكل شخص.",
+   "فورًا: خلع السترة وإبلاغ المسؤول وتوثيق الواقعة، مع مسؤولية الشركة أيضًا."
+  ],
+  "criteria": [
+   "Trennt Amtsanmaßung von der bloßen Verwechslungsgefahr der Kleidung.",
+   "Erkennt, dass Sicherheitspersonal keine hoheitlichen Befugnisse hat."
+  ],
+  "criteriaAr": [
+   "يفرّق بين انتحال الوظيفة وخطر الالتباس في الزي.",
+   "يدرك أن حراس الأمن لا يملكون صلاحيات سلطوية."
+  ],
+  "ref": "§ 132 StGB; § 19 Abs. 1 BewachV",
+  "level": 3
+ },
+ {
+  "id": "MO-ORA-005",
+  "section": "r01",
+  "situation": "Ein Mitarbeiter hält am Eingang eines Einkaufszentrums einen Jugendlichen auf, weil er ihn für einen Randalierer vom Vortag hält. Er sagt: „Ausweis her, sonst rufe ich die Polizei, und bis die kommt, bleibst du hier.“",
+  "situationAr": "يوقف موظف عند مدخل مركز تجاري شابًا يظنه أحد مثيري الشغب من اليوم السابق. يقول له: «أعطني هويتك، وإلا اتصلت بالشرطة، وإلى أن تأتي ستبقى هنا».",
+  "question": "Darf der Mitarbeiter die Identität feststellen und den Jugendlichen festhalten?",
+  "questionAr": "هل يجوز للموظف التحقق من الهوية واحتجاز الشاب؟",
+  "expected": [
+   "Eine Identitätsfeststellung ist eine hoheitliche Befugnis; Sicherheitspersonal darf sie nicht erzwingen.",
+   "Er darf um freiwillige Angabe von Namen und Anschrift bitten und einen freiwillig gezeigten Ausweis ansehen.",
+   "Festhalten ist nur nach § 127 StPO oder bei gegenwärtigem Angriff zulässig; beides liegt hier nicht vor.",
+   "Die Polizei darf er ankündigen, das Festhalten bis zu ihrem Eintreffen nicht.",
+   "Bei begründetem Verdacht: Polizei rufen, Beobachtung schildern, keine Drohung, keinen Zwang."
+  ],
+  "expectedAr": [
+   "التحقق من الهوية صلاحية سلطوية، ولا يجوز لحراس الأمن فرضها.",
+   "يجوز له أن يطلب طوعًا ذكر الاسم والعنوان وأن ينظر إلى هوية يقدمها الشخص بمحض إرادته.",
+   "الاحتجاز لا يجوز إلا وفق المادة 127 من قانون الإجراءات الجنائية أو في حال اعتداء جارٍ، وكلاهما غير متوافر هنا.",
+   "يجوز له الإعلان عن استدعاء الشرطة، لكن لا يجوز احتجازه حتى وصولها.",
+   "عند وجود شبهة معقولة: استدعاء الشرطة ووصف الملاحظات دون تهديد أو إكراه."
+  ],
+  "criteria": [
+   "Erkennt die fehlende Befugnis zur Identitätsfeststellung.",
+   "Unterscheidet erlaubte Polizei-Ankündigung von unzulässigem Festhalten."
+  ],
+  "criteriaAr": [
+   "يدرك انعدام صلاحية التحقق من الهوية.",
+   "يفرّق بين الإعلان الجائز عن الشرطة والاحتجاز غير الجائز."
+  ],
+  "ref": "§ 163b StPO; § 127 StPO",
+  "level": 3
+ },
+ {
+  "id": "MO-ORA-006",
+  "section": "r01",
+  "situation": "Vor einer Filiale demonstrieren 30 Menschen mit Plakaten gegen den Betreiber. Zwei Sicherheitsmitarbeiter sollen die Kundeneingänge freihalten. Ein Mitarbeiter will die Plakate einsammeln und die Gruppe vom Gehweg drängen.",
+  "situationAr": "أمام أحد الفروع يتظاهر 30 شخصًا بلافتات ضد المشغّل. يُكلَّف حارسان بإبقاء مداخل الزبائن خالية. يريد أحد الموظفين جمع اللافتات وإبعاد المجموعة عن الرصيف.",
+  "question": "Was dürfen die Sicherheitsmitarbeiter, was nicht?",
+  "questionAr": "ما الذي يجوز لحارسي الأمن فعله وما الذي لا يجوز؟",
+  "expected": [
+   "Die Versammlung auf öffentlichem Verkehrsraum ist geschützt; Sicherheitspersonal darf sie nicht auflösen oder behindern.",
+   "Auf dem Gehweg haben sie keine Befugnisse – nur die Polizei kann Maßnahmen treffen, etwa einen Platzverweis.",
+   "Sie sichern den Zugang zum Objekt und die Hausrechtsfläche und halten Pforte und Fluchtwege frei.",
+   "Kein Einsammeln von Plakaten, keine Gewalt, keine Provokation; bei Behinderung Polizei rufen und dokumentieren.",
+   "Nötigenfalls den Betriebsablauf anpassen, etwa einen Nebeneingang öffnen, statt zu eskalieren."
+  ],
+  "expectedAr": [
+   "التجمع في الطريق العام محمي، ولا يجوز لحراس الأمن حله أو إعاقته.",
+   "على الرصيف لا يملكون أي صلاحيات، فالشرطة وحدها يمكنها اتخاذ إجراءات مثل الطرد.",
+   "يؤمّنون مدخل المبنى والمساحة الخاضعة لحق المنزل ويبقون البوابة وطرق النجاة خالية.",
+   "لا جمع للافتات ولا عنف ولا استفزاز؛ وعند الإعاقة تُستدعى الشرطة وتُوثَّق الواقعة.",
+   "عند الحاجة يُعدَّل سير العمل، مثل فتح مدخل جانبي، بدل التصعيد."
+  ],
+  "criteria": [
+   "Erkennt die geschützte Versammlungsfreiheit und die Grenzen des Hausrechts.",
+   "Nennt die Polizei als zuständige Stelle und nicht den Sicherheitsdienst."
+  ],
+  "criteriaAr": [
+   "يدرك حماية حرية التجمع وحدود حق المنزل.",
+   "يذكر الشرطة كجهة مختصة وليس الحراسة الخاصة."
+  ],
+  "ref": "Art. 8 GG; § 15 VersG; § 34a Abs. 5 GewO",
+  "level": 3
+ },
+ {
+  "id": "MO-ORA-007",
+  "section": "r01",
+  "situation": "Ein Fotograf mit Presseausweis will im Foyer eines privat betriebenen Einkaufszentrums Bilder von einer Veranstaltung mit Prominenz machen. Er fotografiert auch Besucher, die das nicht wollen. Der Center-Manager sagt, die Security solle ihn „rauswerfen und die Kamera sicherstellen“.",
+  "situationAr": "مصور يحمل بطاقة صحفية يريد التقاط صور في بهو مركز تجاري خاص لفعالية تضم شخصيات معروفة. ويصوّر أيضًا زوارًا لا يرغبون في ذلك. يقول مدير المركز إن على الأمن «طرده ومصادرة الكاميرا».",
+  "question": "Wie gehen Sie vor?",
+  "questionAr": "كيف تتصرف؟",
+  "expected": [
+   "Die Pressefreiheit gilt auch auf privaten Flächen, aber der Betreiber entscheidet über das Hausrecht; Zutritt und Fotografieren können beschränkt werden.",
+   "Die Kamera darf nicht weggenommen oder gelöscht werden; das wäre Nötigung und verbotene Eigenmacht.",
+   "Höflich auf die Hausordnung hinweisen, nötigenfalls ein Hausverbot durch den Betreiber aussprechen und zum Verlassen auffordern.",
+   "Aufnahmen von Besuchern sind nur mit Einwilligung oder nach den Regeln des Bildnisschutzes zulässig; Betroffene können sich beschweren.",
+   "Bei Weigerung die Polizei hinzuziehen, keine Gewalt anwenden und den Vorfall protokollieren."
+  ],
+  "expectedAr": [
+   "حرية الصحافة تسري أيضًا على الأماكن الخاصة، لكن المشغّل يقرر في إطار حق المنزل، ويمكنه تقييد الدخول والتصوير.",
+   "لا يجوز أخذ الكاميرا أو حذف الصور، فذلك إكراه واعتداء على الحيازة.",
+   "يُنبَّه المصور بأدب إلى لائحة المكان، وعند الحاجة يصدر المشغّل حظر دخول ويُطلب منه المغادرة.",
+   "تصوير الزوار لا يجوز إلا بموافقتهم أو وفق أحكام حماية الصورة، ويمكن للمتضررين تقديم شكوى.",
+   "عند الرفض تُستدعى الشرطة دون عنف وتُوثَّق الواقعة."
+  ],
+  "criteria": [
+   "Wägt Pressefreiheit und Hausrecht gegeneinander ab.",
+   "Lehnt die Wegnahme der Kamera ab und kennt die richtige Eskalationsstufe."
+  ],
+  "criteriaAr": [
+   "يوازن بين حرية الصحافة وحق المنزل.",
+   "يرفض مصادرة الكاميرا ويعرف بديل التصعيد."
+  ],
+  "ref": "Art. 5 GG; § 903 BGB; § 22 KUG",
+  "level": 3
+ },
+ {
+  "id": "MO-ORA-008",
+  "section": "r01",
+  "situation": "Im Einkaufszentrum sitzt ein etwa fünfjähriges Mädchen weinend auf einer Bank. Die Mutter ist nicht auffindbar. Der Sicherheitsmitarbeiter will das Kind ins Büro bringen und dort „festhalten“, bis jemand kommt.",
+  "situationAr": "في مركز تجاري تجلس طفلة في الخامسة تقريبًا وهي تبكي على مقعد. لا أثر لأمها. يريد موظف الأمن أخذها إلى المكتب و«احتجازها» هناك حتى يأتي أحد.",
+  "question": "Was ist zu tun, und wo liegen die Grenzen?",
+  "questionAr": "ما الواجب فعله، وأين تكمن الحدود؟",
+  "expected": [
+   "Das Kind aus der Gefahrenzone holen und beaufsichtigen ist zulässig – Obhut statt Freiheitsentziehung.",
+   "Kein Einsperren, keine Fixierung, keine Zwangsdurchsuchung; die Tür bleibt offen und eine zweite Person ist dabei.",
+   "Fundmeldung über Lautsprecher, Polizei oder Jugendamt informieren, Eltern suchen lassen.",
+   "Bei der Abholung den Ausweis prüfen und die Übergabe mit Zeit und Namen dokumentieren.",
+   "Kindeswohl und Verhältnismäßigkeit gehen vor; keine Weitergabe von Daten an Unbeteiligte."
+  ],
+  "expectedAr": [
+   "إبعاد الطفلة عن منطقة الخطر والاعتناء بها جائز، فهو رعاية وليس سلبًا للحرية.",
+   "لا إغلاق ولا تقييد للحركة ولا تفتيش قسري؛ يبقى الباب مفتوحًا ويحضر شخص ثانٍ.",
+   "إعلان عبر مكبر الصوت والاتصال بالشرطة أو مكتب رعاية الشباب والبحث عن الأهل.",
+   "عند الحضور للاستلام تُفحص الهوية ويُوثَّق التسليم بالوقت والاسم.",
+   "مصلحة الطفل والتناسب مقدمان، ولا تُسلَّم بيانات إلى غير المعنيين."
+  ],
+  "criteria": [
+   "Erkennt die Grenze zwischen Obhut und Freiheitsentziehung.",
+   "Nennt Dokumentation und Behördenkontakt."
+  ],
+  "criteriaAr": [
+   "يفرّق بين الرعاية وسلب الحرية.",
+   "يذكر التوثيق والتواصل مع الجهات."
+  ],
+  "ref": "§ 34 StGB; § 1631b BGB",
+  "level": 2
+ },
+ {
+  "id": "MO-ORA-009",
+  "section": "r01",
+  "situation": "Nach mehreren Diebstählen bittet die Polizei den Sicherheitsdienst, „alle Besucher beim Verlassen zu durchsuchen“. Der Objektleiter ist einverstanden. Ein Mitarbeiter beginnt, Taschen zu öffnen.",
+  "situationAr": "بعد عدة سرقات تطلب الشرطة من الأمن «تفتيش جميع الزوار عند الخروج». يوافق مدير المبنى، ويبدأ أحد الموظفين بفتح الحقائب.",
+  "question": "Ist das zulässig? Wie ist die Rechtslage?",
+  "questionAr": "هل هذا جائز؟ ما الوضع القانوني؟",
+  "expected": [
+   "Eine Durchsuchung greift in das allgemeine Persönlichkeitsrecht ein; Sicherheitspersonal hat dafür keine Befugnis.",
+   "Eine anlasslose Kontrolle aller Besucher ist nur als freiwillige Einlasskontrolle auf privatem Gelände möglich, mit klaren Bedingungen und ohne Zwang.",
+   "Wer die Kontrolle verweigert, dem kann der Betreiber den Zutritt verweigern; durchsuchen darf er ihn nicht.",
+   "Die Polizei kann ihre Maßnahmen nicht auf private Sicherheitskräfte übertragen; Unbeteiligte sind Nichtstörer und dürfen nicht ohne Rechtsgrundlage herangezogen werden.",
+   "Kein Öffnen von Taschen ohne Einwilligung; bei Verdacht die Polizei rufen."
+  ],
+  "expectedAr": [
+   "التفتيش تدخل في الحق العام في الشخصية، ولا يملك حراس الأمن صلاحية له.",
+   "الفحص الشامل دون سبب لا يجوز إلا كفحص دخول طوعي في مكان خاص، بشروط واضحة ودون إكراه.",
+   "من يرفض الفحص يمكن منعه من الدخول، لكن لا يجوز تفتيشه.",
+   "لا يمكن للشرطة نقل إجراءاتها إلى حراس أمن خاصين، والأشخاص غير المعنيين ليسوا مسببين للخطر ولا يجوز استخدامهم دون أساس قانوني.",
+   "لا فتح للحقائب دون موافقة، وعند الشبهة تُستدعى الشرطة."
+  ],
+  "criteria": [
+   "Unterscheidet freiwillige Kontrolle und zwangsweise Durchsuchung.",
+   "Erkennt, dass hoheitliche Befugnisse nicht an Private übertragbar sind."
+  ],
+  "criteriaAr": [
+   "يميّز بين الفحص الطوعي والتفتيش القسري.",
+   "يعرف أن الصلاحيات السلطوية لا تُفوَّض لشركة خاصة."
+  ],
+  "ref": "Art. 2 Abs. 1 GG; § 34a Abs. 5 GewO",
+  "level": 3
+ },
+ {
+  "id": "MO-ORA-010",
+  "section": "r01",
+  "situation": "Drei Jugendliche sitzen im Food-Court, einer von ihnen hat zuvor eine Flasche umgeworfen. Der Sicherheitsmitarbeiter will alle drei des Zentrums verweisen und ihnen ein Hausverbot von einem Jahr erteilen.",
+  "situationAr": "ثلاثة شبان يجلسون في منطقة المطاعم، وأحدهم أسقط زجاجة سابقًا. يريد موظف الأمن طرد الثلاثة جميعًا وإصدار حظر دخول لمدة سنة.",
+  "question": "Bewerten Sie die Maßnahme.",
+  "questionAr": "قيّم الإجراء.",
+  "expected": [
+   "Maßnahmen richten sich gegen den Störer; die beiden Unbeteiligten sind keine Störer.",
+   "Milderes Mittel zuerst: Aufforderung, das Umwerfen zu unterlassen und den Platz zu reinigen.",
+   "Ein Verweis des Störers ist möglich, ein einjähriges Hausverbot für eine Bagatelle aber regelmäßig unangemessen.",
+   "Keine Gruppenhaftung und keine Willkür; die Begründung muss sachlich und nachvollziehbar sein.",
+   "Alles dokumentieren, damit die Maßnahme überprüfbar bleibt."
+  ],
+  "expectedAr": [
+   "الإجراءات تُوجَّه ضد المسبب للاضطراب، والشخصان الآخران ليسا مسببين.",
+   "الأخف أولًا: الطلب من المسبب عدم تكرار الفعل وتنظيف المكان.",
+   "طرد المسبب ممكن، لكن حظر دخول لسنة بسبب أمر تافه غالبًا غير مناسب.",
+   "لا مسؤولية جماعية ولا تعسف، ويجب أن يكون التبرير موضوعيًا ومفهومًا.",
+   "يُوثَّق كل شيء ليكون الإجراء قابلًا للمراجعة."
+  ],
+  "criteria": [
+   "Wendet den Störerbegriff richtig an.",
+   "Prüft Erforderlichkeit und Angemessenheit der Maßnahme."
+  ],
+  "criteriaAr": [
+   "يطبّق مفهوم المسبب للاضطراب بشكل صحيح.",
+   "يفحص ضرورة الإجراء وملاءمته."
+  ],
+  "ref": "§ 903 BGB; § 34a Abs. 5 GewO",
+  "level": 3
+ },
+ {
+  "id": "MO-ORA-011",
+  "section": "r01",
+  "situation": "Ein Auftraggeber stellt fest, dass die Firma, die sein Wohnhaus bewacht, die Nachtschicht an einen Einzelunternehmer weitergegeben hat, der keine Erlaubnis nach § 34a GewO besitzt. Der Mann trägt eine Weste mit dem Logo der beauftragten Firma.",
+  "situationAr": "يكتشف صاحب الطلب أن الشركة المكلفة بحراسة مبناه السكني أحالت وردية الليل إلى مقاول فردي لا يملك ترخيصًا وفق المادة 34a من قانون تنظيم الحرف. ويرتدي الرجل سترة تحمل شعار الشركة المتعاقدة.",
+  "question": "Welche gewerberechtlichen Probleme sehen Sie, und was ist zu veranlassen?",
+  "questionAr": "ما المشاكل القانونية التي تراها، وما الواجب فعله؟",
+  "expected": [
+   "Bewachung ist erlaubnispflichtig; ohne Erlaubnis ist die Tätigkeit unzulässig.",
+   "Eine Weitergabe an einen nicht erlaubten Dritten ist unzulässig; der Auftragnehmer bleibt für die ordnungsgemäße Durchführung verantwortlich.",
+   "Auch die Wachperson selbst braucht Zuverlässigkeit und Unterrichtung.",
+   "Abhilfe: Einsatz sofort beenden, zuständige Behörde informieren, Vertrag prüfen und schriftlich Abhilfe verlangen.",
+   "Das Firmenlogo auf fremder Kleidung täuscht eine Zuständigkeit vor, die nicht besteht."
+  ],
+  "expectedAr": [
+   "الحراسة تستلزم ترخيصًا، وممارستها دون ترخيص غير جائزة.",
+   "لا يجوز للمتعاقد إحالة مهام الحراسة إلى طرف غير مرخّص، ويبقى مسؤولًا عن التنفيذ السليم.",
+   "الحارس نفسه يحتاج أيضًا إلى الموثوقية ودورة التأهيل.",
+   "المعالجة: إيقاف الإسناد فورًا وإبلاغ الجهة المختصة ومراجعة العقد والمطالبة كتابيًا بالتصحيح.",
+   "شعار الشركة على زي شخص آخر يوهم بتبعية غير قائمة."
+  ],
+  "criteria": [
+   "Erkennt die Erlaubnispflicht als höchstpersönliche Voraussetzung.",
+   "Nennt Meldung an die Behörde und vertragliche Verantwortung."
+  ],
+  "criteriaAr": [
+   "يدرك أن الترخيص شرط شخصي غير قابل للنقل.",
+   "يذكر الإبلاغ والمسؤولية التعاقدية."
+  ],
+  "ref": "§ 34a Abs. 1, Abs. 1a GewO",
+  "level": 2
+ },
+ {
+  "id": "MO-ORA-012",
+  "section": "r01",
+  "situation": "Bei einem verkaufsoffenen Sonntag staut sich der Verkehr vor dem Parkhaus. Der Center-Manager fordert die Security auf, „den Verkehr auf der Straße zu regeln und Autos anzuhalten“. Ein Mitarbeiter stellt sich mit Kelle auf die Fahrbahn.",
+  "situationAr": "في أحد أيام الأحد المفتوحة تتكدس السيارات أمام المرآب. يطلب مدير المركز من الأمن «تنظيم المرور في الشارع وإيقاف السيارات». يقف موظف بإشارة يد على الطريق.",
+  "question": "Darf der Sicherheitsdienst den Verkehr auf der öffentlichen Straße regeln?",
+  "questionAr": "هل يجوز لشركة الحراسة تنظيم المرور في الطريق العام؟",
+  "expected": [
+   "Nein – Verkehrsregelung auf öffentlichen Straßen ist Aufgabe der Polizei und der Straßenverkehrsbehörde.",
+   "Private dürfen nur auf privatem Gelände einweisen, etwa an der Einfahrt zum Parkhaus.",
+   "Auf der Fahrbahn besteht große Eigengefährdung; ohne Absicherung darf sich dort niemand aufstellen.",
+   "Richtig: Polizei oder Ordnungsamt anfordern, die Zufahrt auf dem Grundstück steuern und Absperrungen nur nach Anordnung aufstellen.",
+   "Bei Gefahr sofort zurückziehen und den Vorgang dokumentieren."
+  ],
+  "expectedAr": [
+   "لا، فتنظيم المرور في الطرق العامة من مهام الشرطة وهيئة المرور المختصة.",
+   "للأفراد تنظيم الدخول داخل الملكية الخاصة فقط، مثل مدخل المرآب.",
+   "الوقوف على الطريق يعرّض الشخص لخطر كبير، ولا يجوز دون تأمين.",
+   "الصواب: طلب الشرطة أو مكتب النظام العام، وتنظيم الوصول داخل العقار ووضع الحواجز وفق تعليمات.",
+   "عند الخطر يُنسحب فورًا وتُوثَّق الواقعة."
+  ],
+  "criteria": [
+   "Unterscheidet öffentlichen Verkehrsraum und private Fläche.",
+   "Erkennt die Grenzen privater Sicherheitsdienste."
+  ],
+  "criteriaAr": [
+   "يفرّق بين الطريق العام والملكية الخاصة.",
+   "يدرك حدود صلاحيات الحراسة الخاصة."
+  ],
+  "ref": "§ 44 Abs. 1, 2 StVO; § 34a Abs. 5 GewO",
+  "level": 2
+ },
+ {
+  "id": "MO-ORA-013",
+  "section": "r02",
+  "situation": "Ein Elektromarkt betreibt zwei Kameras im Eingangsbereich, die auch den Gehweg und die Nachbarfiliale erfassen. Der Hinweis hängt erst hinter der Tür. Die Aufnahmen werden 90 Tage gespeichert, „falls mal etwas ist“.",
+  "situationAr": "متجر إلكترونيات يشغّل كاميرتين في منطقة الدخول تصوّران أيضًا الرصيف والفرع المجاور. لافتة الإشعار معلّقة خلف الباب فقط. وتُحفظ التسجيلات 90 يومًا «لأي حالة قد تحدث».",
+  "question": "Welche datenschutzrechtlichen Anforderungen sind verletzt, und wie muss es richtig sein?",
+  "questionAr": "أي شروط حماية البيانات قد خُولفت، وكيف يكون الوضع الصحيح؟",
+  "expected": [
+   "Erforderlichkeit und Zweckbindung: nur der eigene Eingangsbereich, nicht Gehweg und Nachbargeschäft.",
+   "Hinweis nach Art. 13 DSGVO vor dem Betreten, mit Zweck, Verantwortlichem und Kontakt.",
+   "Speicherdauer so kurz wie nötig, in der Regel wenige Tage statt pauschal 90.",
+   "Zugriff nur für befugte Personen, mit Protokoll und Löschkonzept.",
+   "Rechtsgrundlage ist das berechtigte Interesse nach Art. 6 Abs. 1 lit. f DSGVO und § 4 BDSG; die Abwägung ist zu dokumentieren."
+  ],
+  "expectedAr": [
+   "الضرورة وتحديد الغرض: فقط منطقة الدخول الخاصة، لا الرصيف ولا المتجر المجاور.",
+   "إشعار وفق المادة 13 من اللائحة العامة لحماية البيانات قبل الدخول، يذكر الغرض والمسؤول وجهة الاتصال.",
+   "مدة الحفظ أقصر ما يمكن، عادة أيام قليلة لا 90 يومًا بشكل ثابت.",
+   "الوصول للمصرح لهم فقط مع سجل وحذف منظم.",
+   "الأساس القانوني هو المصلحة المشروعة وفق المادة 6 الفقرة 1 حرف f واللائحة الألمانية لحماية البيانات، مع توثيق الموازنة."
+  ],
+  "criteria": [
+   "Erkennt die unzulässige Erfassung fremder Flächen.",
+   "Nennt Hinweispflicht, Speicherbegrenzung und Rechtsgrundlage."
+  ],
+  "criteriaAr": [
+   "يدرك عدم جواز تصوير مساحات الغير.",
+   "يذكر الإشعار وتحديد مدة الحفظ والأساس القانوني."
+  ],
+  "ref": "Art. 6 Abs. 1 lit. f, Art. 13 DSGVO; § 4 BDSG",
+  "level": 2
+ },
+ {
+  "id": "MO-ORA-014",
+  "section": "r02",
+  "situation": "Ein Kunde verlangt vom Sicherheitsdienst „alle Daten und die Videoaufzeichnung von letzter Woche“, in der er bei einem Streit gefilmt wurde. Auf den Bildern sind auch andere Personen zu sehen.",
+  "situationAr": "يطلب زبون من شركة الحراسة «كل البيانات وتسجيل الفيديو من الأسبوع الماضي» الذي ظهر فيه أثناء مشاجرة. وفي الصور أشخاص آخرون أيضًا.",
+  "question": "Wie bearbeiten Sie das Auskunftsersuchen?",
+  "questionAr": "كيف تعالج طلب الاطلاع؟",
+  "expected": [
+   "Zuständigkeit klären: Verantwortlicher ist der Betreiber; der Sicherheitsdienst leitet das Ersuchen weiter oder handelt im Auftrag.",
+   "Identität prüfen und dann unentgeltlich Auskunft erteilen, grundsätzlich binnen eines Monats.",
+   "Videoaufnahmen sind personenbezogene Daten; andere Personen sind unkenntlich zu machen.",
+   "Keine Daten anderer Personen und keine internen Bewertungen herausgeben.",
+   "Ablehnung nur mit Begründung; Aufsichtsbehörde und Gericht bleiben offen."
+  ],
+  "expectedAr": [
+   "توضيح الاختصاص: المسؤول عن المعالجة هو مشغّل المكان، والشركة تحيل الطلب إليه أو تتصرف بموجب التفويض.",
+   "التحقق من هوية الطالب ثم منح المعلومات مجانًا، من حيث المبدأ خلال شهر.",
+   "تسجيلات الفيديو بيانات شخصية، ويجب إخفاء وجوه الأشخاص الآخرين.",
+   "لا تُكشف بيانات أشخاص آخرين ولا التقييمات الداخلية.",
+   "الرفض يكون مسببًا فقط، ويبقى طريق الشكوى والجهة الرقابية مفتوحًا."
+  ],
+  "criteria": [
+   "Unterscheidet Verantwortlichen und Auftragsverarbeiter.",
+   "Kennt Frist, Unentgeltlichkeit und die Rechte Dritter."
+  ],
+  "criteriaAr": [
+   "يفرّق بين المسؤول عن المعالجة والمعالج بالتفويض.",
+   "يعرف المدة والمجانية وحقوق الغير."
+  ],
+  "ref": "Art. 15, Art. 12 Abs. 3, Abs. 6 DSGVO",
+  "level": 2
+ },
+ {
+  "id": "MO-ORA-015",
+  "section": "r02",
+  "situation": "Nach einer Körperverletzung im Club fragt ein Polizist am Telefon nach den Personalien des Gastes und bittet um Übersendung der Videoaufnahme per E-Mail „zur Vereinfachung“. Der Mitarbeiter will kooperieren.",
+  "situationAr": "بعد اعتداء جسدي في ملهى، يسأل شرطي هاتفيًا عن بيانات الزائر ويطلب إرسال تسجيل الفيديو بالبريد الإلكتروني «للتبسيط». الموظف يريد التعاون.",
+  "question": "Dürfen die Daten übermittelt werden, und in welcher Form?",
+  "questionAr": "هل يجوز نقل البيانات، وبأي شكل؟",
+  "expected": [
+   "Personenbezogene Daten nur mit Rechtsgrundlage übermitteln; bei einer Anordnung nach § 95 StPO besteht eine Herausgabepflicht.",
+   "Ohne Anordnung ist die Übermittlung nur bei berechtigtem Interesse und nach dokumentierter Abwägung zulässig.",
+   "Der Sicherheitsdienst gibt nur heraus, was der Verantwortliche freigegeben hat, und dokumentiert die Anfrage.",
+   "Umfang prüfen: nur die erforderliche Szene, nicht pauschal der ganze Datenbestand.",
+   "Übergabe an die Dienststelle oder über den Verantwortlichen, nicht per ungesicherter E-Mail."
+  ],
+  "expectedAr": [
+   "لا تُنقل البيانات الشخصية إلا بأساس قانوني، وعند وجود أمر وفق المادة 95 من قانون الإجراءات الجنائية يوجد واجب تسليم.",
+   "دون أمر، لا يجوز النقل إلا عند مصلحة مشروعة وبعد موازنة موثقة.",
+   "الشركة تسلّم فقط ما أذن به المسؤول وتوثّق الطلب.",
+   "فحص النطاق: فقط المشهد اللازم لا كل البيانات.",
+   "التسليم في مركز الشرطة أو عبر المسؤول، لا ببريد إلكتروني غير مؤمّن."
+  ],
+  "criteria": [
+   "Prüft Rechtsgrundlage und Umfang statt pauschal zu liefern.",
+   "Kennt die Herausgabepflicht nach § 95 StPO."
+  ],
+  "criteriaAr": [
+   "يفحص الأساس القانوني والنطاق بدل التسليم الشامل.",
+   "يعرف واجب التسليم وفق المادة 95 من قانون الإجراءات الجنائية."
+  ],
+  "ref": "Art. 6 DSGVO; § 95 StPO",
+  "level": 3
+ },
+ {
+  "id": "MO-ORA-016",
+  "section": "r02",
+  "situation": "Am Empfang eines Bürogebäudes sollen alle Besucher den Personalausweis abgeben, und die Empfangskraft soll eine Kopie anfertigen. Der Empfangschef sagt: „Das machen alle so.“",
+  "situationAr": "في استقبال مبنى إداري يُفترض أن يسلّم كل زائر بطاقة هويته وأن تنسخ موظفة الاستقبال صورة منها. يقول رئيس الاستقبال: «الجميع يفعل ذلك».",
+  "question": "Ist das datenschutzrechtlich zulässig?",
+  "questionAr": "هل هذا جائز من ناحية حماية البيانات؟",
+  "expected": [
+   "Nein, Ausweiskopien sind dafür nicht erforderlich; Name, Firma und Ansprechpartner genügen in der Regel.",
+   "Datenminimierung: nur erheben, was für den Besucherzweck nötig ist.",
+   "Den Ausweis ansehen ist etwas anderes als ihn kopieren und aufbewahren.",
+   "Ist die Kopie unvermeidbar, braucht es Rechtsgrundlage, Information, kurze Löschfrist und sichere Aufbewahrung.",
+   "Besser: Besucher tragen sich selbst ein, der Ausweis wird nur geprüft."
+  ],
+  "expectedAr": [
+   "لا، فنسخ الهويات غير ضروري لهذا الغرض؛ الاسم والشركة والشخص المسؤول تكفي عادة.",
+   "تقليل البيانات: لا يُجمع إلا ما تحتاجه غاية الزيارة.",
+   "الاطلاع على الهوية ليس كنسخها وحفظها.",
+   "إذا كان النسخ لا مفر منه فهو يحتاج أساسًا قانونيًا وإشعارًا ومدة حذف قصيرة وحفظًا آمنًا.",
+   "الأفضل أن يسجّل الزائر بياناته بنفسه مع الاكتفاء بالاطلاع على الهوية."
+  ],
+  "criteria": [
+   "Wendet Erforderlichkeit und Datenminimierung an.",
+   "Unterscheidet Einsichtnahme und dauerhafte Kopie."
+  ],
+  "criteriaAr": [
+   "يطبّق الضرورة وتقليل البيانات.",
+   "يفرّق بين الاطلاع والنسخة الدائمة."
+  ],
+  "ref": "Art. 5 Abs. 1 lit. c, Art. 6 DSGVO",
+  "level": 2
+ },
+ {
+  "id": "MO-ORA-017",
+  "section": "r02",
+  "situation": "Ein Fitnessstudio will die Gästeliste einer Eröffnung an einen Getränkehersteller weitergeben, damit dieser Werbung schickt. Die Liste enthält Namen, E-Mail-Adressen und Telefonnummern. Der Sicherheitsdienst hat sie beim Einlass geführt.",
+  "situationAr": "يريد نادٍ رياضي تسليم قائمة ضيوف حفل افتتاح إلى شركة مشروبات لإرسال إعلانات. تضم القائمة أسماء وبريدًا إلكترونيًا وأرقام هاتف. وقد أعدّها الأمن عند فحص الدخول.",
+  "question": "Darf die Liste weitergegeben werden?",
+  "questionAr": "هل يجوز تسليم القائمة؟",
+  "expected": [
+   "Nein, nicht ohne Einwilligung der Betroffenen oder eine andere Rechtsgrundlage; Werbung ist ein anderer Zweck.",
+   "Zweckbindung: Daten aus der Einlasskontrolle dürfen nicht für Werbung genutzt werden.",
+   "Eine Einwilligung müsste freiwillig, informiert und getrennt von der Teilnahme sein; der Widerruf muss möglich bleiben.",
+   "Der Sicherheitsdienst als Auftragsverarbeiter gibt nur nach Weisung des Verantwortlichen heraus.",
+   "Richtig: Liste nach der Veranstaltung löschen oder nur für den vereinbarten Zweck aufbewahren."
+  ],
+  "expectedAr": [
+   "لا، ليس دون موافقة أصحاب البيانات أو أساس قانوني آخر، فالإعلان غرض مختلف.",
+   "تحديد الغرض: بيانات فحص الدخول لا تُستخدم للإعلان.",
+   "يجب أن تكون الموافقة حرة ومستنيرة ومنفصلة عن المشاركة، مع إمكانية سحبها.",
+   "الشركة كمعالج بالتفويض تسلّم فقط بناءً على تعليمات المسؤول.",
+   "الصواب: حذف القائمة بعد الفعالية أو حفظها للغرض المتفق عليه فقط."
+  ],
+  "criteria": [
+   "Erkennt die Zweckbindung und das Fehlen einer Einwilligung.",
+   "Trennt Verantwortlichen und Auftragsverarbeiter."
+  ],
+  "criteriaAr": [
+   "يدرك تحديد الغرض وانعدام الموافقة.",
+   "يفرّق بين المسؤول والمعالج بالتفويض."
+  ],
+  "ref": "Art. 6 Abs. 1 lit. a, Art. 5 Abs. 1 lit. b DSGVO",
+  "level": 1
+ },
+ {
+  "id": "MO-ORA-018",
+  "section": "r02",
+  "situation": "Ein Besucher filmt einen Security-Mitarbeiter bei einer Kontrolle und lädt das Video mit dessen Gesicht und Namen in ein soziales Netzwerk. Der Mitarbeiter will ihm das Handy entreißen.",
+  "situationAr": "يصور زائر موظف أمن أثناء فحص ويحمّل الفيديو الذي يظهر فيه وجه الموظف واسمه على شبكة اجتماعية. يريد الموظف انتزاع الهاتف منه.",
+  "question": "Wie ist die Rechtslage, und was tut der Mitarbeiter?",
+  "questionAr": "ما الوضع القانوني، وماذا يفعل الموظف؟",
+  "expected": [
+   "Filmen im halböffentlichen Bereich ist nicht automatisch verboten; die Veröffentlichung braucht eine Rechtsgrundlage.",
+   "Das Handy darf nicht weggenommen oder gelöscht werden; das wäre Nötigung und verbotene Eigenmacht.",
+   "Ruhig bleiben, nicht ins Bild drängen, auf das Persönlichkeitsrecht hinweisen und den Betreiber einschalten.",
+   "Beweise sichern, etwa Screenshot und Zeugen, und zivilrechtlich gegen die Veröffentlichung vorgehen.",
+   "Eine Strafbarkeit nach § 201a StGB kommt nur bei besonders geschützten Situationen in Betracht."
+  ],
+  "expectedAr": [
+   "التصوير في الأماكن شبه العامة ليس ممنوعًا تلقائيًا، لكن النشر يحتاج أساسًا قانونيًا.",
+   "لا يجوز أخذ الهاتف أو حذف المحتوى، فذلك إكراه واعتداء على الحيازة.",
+   "الهدوء وعدم التدافع أمام الكاميرا والتنبيه إلى الحق في الشخصية وإشراك المشغّل.",
+   "تأمين الأدلة مثل لقطة الشاشة والشهود واللجوء إلى الطريق المدني ضد النشر.",
+   "المسؤولية الجنائية وفق المادة 201a من قانون العقوبات لا تتحقق إلا في حالات محمية خاصة."
+  ],
+  "criteria": [
+   "Trennt Aufnahme und Veröffentlichung.",
+   "Lehnt Gewalt und Löschung ab und nennt den rechtlichen Weg."
+  ],
+  "criteriaAr": [
+   "يفرّق بين التسجيل والنشر.",
+   "يرفض العنف والحذف ويذكر الطريق القانوني."
+  ],
+  "ref": "Art. 6 DSGVO; §§ 22, 23 KUG; § 201a StGB",
+  "level": 3
+ },
+ {
+  "id": "MO-ORA-019",
+  "section": "r02",
+  "situation": "Ein Wachmann zeigt seiner Freundin am Monitor die Aufnahme einer bekannten Schauspielerin, die im Objekt war, und macht mit dem Handy ein Foto davon. Er stellt das Bild in eine private Chatgruppe.",
+  "situationAr": "يعرض حارس على صديقته عبر الشاشة تسجيلًا لممثلة مشهورة زارت المبنى، ويصوّره بهاتفه. ثم ينشر الصورة في مجموعة محادثة خاصة.",
+  "question": "Wie ist sein Verhalten zu bewerten?",
+  "questionAr": "كيف تقيّم تصرفه؟",
+  "expected": [
+   "Unzulässige Zweckänderung: Überwachungsdaten dürfen nur für den festgelegten Zweck verarbeitet werden.",
+   "Die Weitergabe an Dritte ohne Rechtsgrundlage verletzt das Persönlichkeitsrecht der Betroffenen.",
+   "Arbeitsrechtlich drohen Abmahnung oder Kündigung, datenschutzrechtlich ein Bußgeld.",
+   "Meldung an den Verantwortlichen, Zugriff sperren, Vorfall dokumentieren.",
+   "Bei besonderer Bloßstellung ist auch eine strafrechtliche Prüfung nötig."
+  ],
+  "expectedAr": [
+   "تغيير غير جائز للغرض: لا تُعالج بيانات المراقبة إلا للغرض المحدد.",
+   "الإفشاء إلى الغير دون أساس قانوني ينتهك الحق في الشخصية.",
+   "على مستوى العمل قد يواجه إنذارًا أو إنهاء الخدمة، وعلى مستوى حماية البيانات غرامة.",
+   "إبلاغ المسؤول وإيقاف صلاحية الوصول وتوثيق الواقعة.",
+   "عند التشهير الجسيم يلزم أيضًا فحص المسؤولية الجنائية."
+  ],
+  "criteria": [
+   "Erkennt die Zweckbindung und den unzulässigen Zugriff.",
+   "Nennt arbeitsrechtliche und datenschutzrechtliche Folgen."
+  ],
+  "criteriaAr": [
+   "يدرك تحديد الغرض والوصول غير الجائز.",
+   "يذكر العواقب العمالية وحماية البيانات."
+  ],
+  "ref": "Art. 5 Abs. 1 lit. b, Art. 6 DSGVO; § 201a StGB",
+  "level": 2
+ },
+ {
+  "id": "MO-ORA-020",
+  "section": "r02",
+  "situation": "Ein Gast verlangt vom Sicherheitsdienst schriftlich die Löschung der Videos, auf denen er zu sehen ist, weil er „nie gefragt wurde“. Die Aufnahmen liegen auf dem Server des Betreibers; der Sicherheitsdienst betreut die Anlage im Auftrag.",
+  "situationAr": "يطلب زائر كتابيًا من شركة الحراسة حذف التسجيلات التي يظهر فيها لأنه «لم يُسأل أبدًا». التسجيلات موجودة على خادم المشغّل، والشركة تدير النظام بالتفويض.",
+  "question": "Wer muss entscheiden, und wie gehen Sie vor?",
+  "questionAr": "من يقرر، وكيف تتصرف؟",
+  "expected": [
+   "Verantwortlicher ist der Betreiber; der Sicherheitsdienst ist Auftragsverarbeiter und entscheidet nicht selbst.",
+   "Das Ersuchen unverzüglich an den Verantwortlichen weiterleiten und den Eingang dokumentieren.",
+   "Löschung prüfen: Zweck erledigt, keine Aufbewahrungspflicht, keine überwiegenden Gegeninteressen.",
+   "Den Betroffenen über das Ergebnis informieren; bei Ablehnung die Gründe nennen.",
+   "Die Löschung technisch nachweisen und protokollieren."
+  ],
+  "expectedAr": [
+   "المسؤول هو مشغّل المكان، والشركة معالج بالتفويض ولا تقرر بنفسها.",
+   "إحالة الطلب فورًا إلى المسؤول وتوثيق تاريخ استلامه.",
+   "فحص الحذف: انتهاء الغرض وعدم وجود واجب حفظ أو مصالح مضادة راجحة.",
+   "إبلاغ صاحب الطلب بالنتيجة، وذكر الأسباب عند الرفض.",
+   "إثبات الحذف تقنيًا وتوثيقه."
+  ],
+  "criteria": [
+   "Ordnet die Rollen richtig zu.",
+   "Kennt die Prüfschritte des Löschanspruchs."
+  ],
+  "criteriaAr": [
+   "يرتّب الأدوار بشكل صحيح.",
+   "يعرف خطوات فحص حق الحذف."
+  ],
+  "ref": "Art. 17, Art. 28, Art. 12 Abs. 3 DSGVO",
+  "level": 3
+ },
+ {
+  "id": "MO-ORA-021",
+  "section": "r02",
+  "situation": "Ein Mitarbeiter verliert das Protokollbuch mit Namen, Ausweisnummern und Telefonnummern von 40 Besuchern im Bus. Er meldet es erst drei Tage später dem Objektleiter.",
+  "situationAr": "يفقد موظف في الباص دفتر البروتوكول الذي يضم أسماء وأرقام هويات وأرقام هاتف 40 زائرًا. ولا يبلّغ مدير الموقع إلا بعد ثلاثة أيام.",
+  "question": "Was muss jetzt passieren?",
+  "questionAr": "ما الذي يجب أن يحدث الآن؟",
+  "expected": [
+   "Die Datenpanne ernst nehmen und das Risiko für die Betroffenen bewerten.",
+   "Meldung an die Aufsichtsbehörde unverzüglich, spätestens binnen 72 Stunden, wenn ein Risiko besteht.",
+   "Betroffene informieren, wenn ein hohes Risiko besteht, etwa Identitätsmissbrauch.",
+   "Sofortmaßnahmen: Verlust dokumentieren, Zugänge ändern, künftig keine Ausweisnummern protokollieren.",
+   "Der Verantwortliche meldet, nicht der einzelne Mitarbeiter; Meldung und Nachweis intern ablegen."
+  ],
+  "expectedAr": [
+   "التعامل بجدية مع حادث البيانات وتقييم الخطر على أصحابها.",
+   "إبلاغ الجهة الرقابية فورًا، وبحد أقصى خلال 72 ساعة عند وجود خطر.",
+   "إبلاغ أصحاب البيانات عند وجود خطر مرتفع، مثل خطر انتحال الهوية.",
+   "إجراءات فورية: توثيق الفقد وتغيير صلاحيات الوصول وعدم تسجيل أرقام الهويات مستقبلًا.",
+   "المسؤول هو من يبلّغ لا الموظف وحده، مع حفظ الإبلاغ وإثباته داخليًا."
+  ],
+  "criteria": [
+   "Kennt die 72-Stunden-Frist und die Risikobewertung.",
+   "Unterscheidet Meldung an die Behörde und Information der Betroffenen."
+  ],
+  "criteriaAr": [
+   "يعرف مهلة 72 ساعة وتقييم الخطر.",
+   "يفرّق بين الإبلاغ للجهة وإبلاغ أصحاب البيانات."
+  ],
+  "ref": "Art. 33, Art. 34 DSGVO",
+  "level": 3
+ },
+ {
+  "id": "MO-ORA-022",
+  "section": "r02",
+  "situation": "Ein Sicherheitsunternehmen soll für einen Kunden Besucherdaten in einem Cloud-Tool erfassen. Der Kunde will keinen schriftlichen Vertrag, „das regeln wir per Handschlag“.",
+  "situationAr": "يُفترض أن تسجّل شركة حراسة بيانات الزوار لصالح عميل في أداة سحابية. يرفض العميل عقدًا مكتوبًا ويقول: «ننظّم الأمر بالمصافحة».",
+  "question": "Wie ist das datenschutzrechtlich zu bewerten?",
+  "questionAr": "كيف تقيّم ذلك من ناحية حماية البيانات؟",
+  "expected": [
+   "Auftragsverarbeitung braucht einen schriftlichen Vertrag mit den Pflichten nach Art. 28 DSGVO.",
+   "Ohne Vertrag ist die Verarbeitung rechtswidrig und der Sicherheitsdienst handelt ohne wirksame Weisung.",
+   "Inhalt: Gegenstand, Dauer, Zweck, Datenarten, Weisungsbindung, Sicherheit, Löschung und Subunternehmer.",
+   "Der Cloud-Anbieter darf nur mit Genehmigung des Verantwortlichen eingesetzt werden und braucht eigene Garantien.",
+   "Vor Beginn klären; sonst den Auftrag ablehnen."
+  ],
+  "expectedAr": [
+   "المعالجة بالتفويض تحتاج عقدًا مكتوبًا يتضمن الالتزامات وفق المادة 28 من اللائحة العامة لحماية البيانات.",
+   "دون عقد تكون المعالجة غير قانونية وتعمل الشركة دون تعليمات سارية.",
+   "المحتوى: الموضوع والمدة والغرض وأنواع البيانات والتقيد بالتعليمات والأمن والحذف والمقاولون الفرعيون.",
+   "لا يجوز استخدام مزوّد سحابي إلا بموافقة المسؤول وبضمانات خاصة به.",
+   "التوضيح قبل البدء، وإلا رفض المهمة."
+  ],
+  "criteria": [
+   "Kennt die Pflicht zum Auftragsverarbeitungsvertrag.",
+   "Nennt die wesentlichen Vertragsinhalte."
+  ],
+  "criteriaAr": [
+   "يعرف إلزامية عقد المعالجة بالتفويض.",
+   "يذكر المحتويات الأساسية للعقد."
+  ],
+  "ref": "Art. 28 DSGVO",
+  "level": 2
+ },
+ {
+  "id": "MO-ORA-023",
+  "section": "r02",
+  "situation": "Der Betreiber möchte die Videoüberwachung im Kassenbereich um Ton erweitern, „damit man die Beschimpfungen später beweisen kann“. Die Kamera hängt über der Kasse, Kunden werden nicht gesondert informiert.",
+  "situationAr": "يريد المشغّل توسيع مراقبة الفيديو عند الصندوق لتشمل الصوت «حتى يمكن إثبات الإهانات لاحقًا». الكاميرا معلقة فوق الصندوق ولا يُبلَّغ الزبائن بشكل خاص.",
+  "question": "Ist die Tonaufnahme zulässig?",
+  "questionAr": "هل تسجيل الصوت جائز؟",
+  "expected": [
+   "Nein – Tonaufnahmen sind ein zusätzlicher, intensiver Eingriff und ohne Einwilligung regelmäßig unzulässig.",
+   "Die Videoüberwachung deckt das gesprochene Wort nicht ab; § 201 StGB schützt die Vertraulichkeit des Wortes.",
+   "Ein Hinweisschild allein rechtfertigt keine Tonaufnahme.",
+   "Beweissicherung anders: Zeugen, schriftliche Notizen, stille Videoüberwachung ohne Ton.",
+   "Tonfunktion abschalten und den Verantwortlichen datenschutzrechtlich prüfen lassen."
+  ],
+  "expectedAr": [
+   "لا، فتسجيل الصوت تدخل إضافي وجسيم وغير جائز عادة دون موافقة.",
+   "مراقبة الفيديو لا تشمل الكلام المنطوق، والمادة 201 من قانون العقوبات تحمي سرية الكلمة.",
+   "لافتة الإشعار وحدها لا تبرر تسجيل الصوت.",
+   "تأمين الأدلة بطريقة أخرى: شهود وملاحظات مكتوبة ومراقبة صامتة دون صوت.",
+   "إيقاف وظيفة الصوت وترك المسؤول يفحص الأمر من ناحية حماية البيانات."
+  ],
+  "criteria": [
+   "Erkennt den Unterschied zwischen Bild und Ton.",
+   "Nennt § 201 StGB und mildere Beweismittel."
+  ],
+  "criteriaAr": [
+   "يدرك الفرق بين الصورة والصوت.",
+   "يذكر المادة 201 ووسائل إثبات أخف."
+  ],
+  "ref": "§ 201 StGB; Art. 6 DSGVO",
+  "level": 3
+ },
+ {
+  "id": "MO-ORA-024",
+  "section": "r02",
+  "situation": "Nach mehreren Diebstählen hängt der Filialleiter Fotos von vier mutmaßlichen Tätern im Pausenraum aus, mit dem Zusatz „Diese Personen bitte melden“. Die Fotos stammen aus der Videoanlage.",
+  "situationAr": "بعد عدة سرقات يعلّق مدير الفرع صور أربعة مشتبه بهم في غرفة الاستراحة مع عبارة «نرجو الإبلاغ عن هؤلاء الأشخاص». الصور مأخوذة من نظام المراقبة.",
+  "question": "Ist der Aushang zulässig?",
+  "questionAr": "هل التعليق جائز؟",
+  "expected": [
+   "Nein – Fotos aus der Überwachung dürfen nicht zu einem anderen Zweck ausgehängt werden.",
+   "Die Personen sind nicht verurteilt; der Aushang verletzt Persönlichkeitsrecht und Unschuldsvermutung.",
+   "Zweckbindung und Erforderlichkeit rechtfertigen keinen Pranger.",
+   "Richtig: Vorgang der Polizei melden, Aufnahmen sichern und nur Befugten zugänglich machen.",
+   "Aushang sofort entfernen, dokumentieren und den Verantwortlichen informieren."
+  ],
+  "expectedAr": [
+   "لا، فلا يجوز تعليق صور من المراقبة لغرض آخر.",
+   "الأشخاص لم يُدانوا، والتعليق ينتهك الحق في الشخصية وقرينة البراءة.",
+   "تحديد الغرض والضرورة لا يبرران التشهير.",
+   "الصواب: إبلاغ الشرطة وتأمين التسجيلات وإتاحتها للمصرح لهم فقط.",
+   "إزالة الصور فورًا وتوثيق الواقعة وإبلاغ المسؤول."
+  ],
+  "criteria": [
+   "Erkennt den unzulässigen Zweckwechsel.",
+   "Nennt Unschuldsvermutung und richtige Beweissicherung."
+  ],
+  "criteriaAr": [
+   "يدرك تغيير الغرض غير الجائز.",
+   "يذكر قرينة البراءة وتأمين الأدلة الصحيح."
+  ],
+  "ref": "Art. 5 Abs. 1 lit. b DSGVO; Art. 2 Abs. 1 GG",
+  "level": 3
+ },
+ {
+  "id": "MO-ORA-025",
+  "section": "r03",
+  "situation": "Ein Kunde hat im Elektromarkt einen Laptop gekauft, kann aber die Rechnung von 800 Euro nicht bezahlen, weil seine Karte gesperrt ist. Er will den Laptop mitnehmen und „morgen überweisen“. Der Mitarbeiter will das Gerät als Pfand einbehalten.",
+  "situationAr": "اشترى زبون حاسوبًا محمولًا في متجر إلكترونيات لكنه لا يستطيع دفع الفاتورة البالغة 800 يورو لأن بطاقته موقوفة. يريد أخذ الحاسوب و«التحويل غدًا». يريد الموظف حجز الجهاز كضمان.",
+  "question": "Darf er das Gerät zurückhalten?",
+  "questionAr": "هل يجوز له حجز الجهاز؟",
+  "expected": [
+   "Selbsthilfe nach § 229 BGB ist nur zulässig, wenn staatliche Hilfe nicht rechtzeitig zu erlangen ist und der Anspruch sonst vereitelt würde.",
+   "Hier ist der Anspruch nicht gefährdet; der Verkäufer kann vom Kauf zurücktreten oder mahnen.",
+   "Ein Pfand darf er nicht einseitig begründen; § 273 BGB setzt einen fälligen Anspruch aus demselben Verhältnis voraus.",
+   "Richtig: Ware nicht herausgeben, Zahlung oder Ratenzahlung vereinbaren, sonst zivilrechtlich vorgehen.",
+   "Gewalt und Nötigung sind tabu."
+  ],
+  "expectedAr": [
+   "الدفع الذاتي وفق المادة 229 من القانون المدني لا يجوز إلا إذا تعذّر الحصول على مساعدة رسمية في الوقت المناسب وكان الحق مهددًا بالضياع.",
+   "هنا الحق غير مهدد، فيمكن للبائع العدول عن البيع أو المطالبة رسميًا.",
+   "لا يجوز إنشاء حق حجز من طرف واحد، فالمادة 273 تشترط حقًا مستحقًا من العلاقة نفسها.",
+   "الصواب: عدم تسليم السلعة والاتفاق على الدفع أو التقسيط، وإلا اللجوء إلى الطريق المدني.",
+   "العنف والإكراه ممنوعان."
+  ],
+  "criteria": [
+   "Prüft die Voraussetzungen der Selbsthilfe vollständig.",
+   "Unterscheidet Selbsthilfe, Pfand und Zurückbehaltungsrecht."
+  ],
+  "criteriaAr": [
+   "يفحص شروط الدفع الذاتي كاملة.",
+   "يفرّق بين الدفع الذاتي والحجز وحق الاحتباس."
+  ],
+  "ref": "§ 229 BGB; § 273 BGB",
+  "level": 3
+ },
+ {
+  "id": "MO-ORA-026",
+  "section": "r03",
+  "situation": "Der Ladendetektiv sieht, wie ein Mann eine Flasche Whisky in die Jacke steckt und den Kassenbereich passiert. Der Detektiv ist Angestellter des Marktes und will die Flasche zurückholen, als der Mann zum Ausgang rennt.",
+  "situationAr": "يرى كاشف السرقات رجلًا يضع زجاجة ويسكي في سترته ويتجاوز منطقة الصندوق. الكاشف موظف في المتجر ويريد استعادة الزجاجة عندما يركض الرجل نحو المخرج.",
+  "question": "Welche Rechte hat der Detektiv, und in welcher Rolle handelt er?",
+  "questionAr": "ما الحقوق التي يملكها الكاشف، وبأي صفة يتصرف؟",
+  "expected": [
+   "Er ist Besitzdiener des Marktes; Besitzherr ist der Betreiber.",
+   "Als Besitzdiener darf er Besitzwehr und Besitzkehr für den Besitzherrn ausüben.",
+   "Er darf die Ware zurückholen und den Mann auf frischer Tat festhalten.",
+   "Nur erforderliche Mittel, keine Körperverletzung, keine Durchsuchung, Polizei rufen.",
+   "Beobachtung dokumentieren: Tatzeit, Ware, Passieren der Kasse, Zeugen."
+  ],
+  "expectedAr": [
+   "هو حائز بالنيابة عن المتجر، والحائز الأصلي هو المشغّل.",
+   "بصفته حائزًا بالنيابة يجوز له الدفاع عن الحيازة واستعادتها لصالح الحائز الأصلي.",
+   "يجوز له استعادة السلعة وتوقيف الرجل حال ضبطه في الفعل.",
+   "لا يستخدم إلا الوسائل اللازمة، دون إيذاء جسدي أو تفتيش، مع استدعاء الشرطة.",
+   "توثيق الملاحظة: وقت الفعل والسلعة وتجاوز الصندوق والشهود."
+  ],
+  "criteria": [
+   "Ordnet die Rolle als Besitzdiener richtig ein.",
+   "Nennt Besitzwehr, Besitzkehr und Festhalterecht."
+  ],
+  "criteriaAr": [
+   "يحدد صفة الحائز بالنيابة بشكل صحيح.",
+   "يذكر الدفاع عن الحيازة واستعادتها وحق التوقيف."
+  ],
+  "ref": "§ 855, § 859 BGB; § 127 StPO",
+  "level": 2
+ },
+ {
+  "id": "MO-ORA-027",
+  "section": "r03",
+  "situation": "Ein Stammkunde beschimpft regelmäßig das Personal und pöbelt andere Gäste an. Der Filialleiter ist im Urlaub. Der Sicherheitsmitarbeiter will ihm „für immer“ verbieten, den Markt zu betreten.",
+  "situationAr": "زبون دائم يهين الموظفين بانتظام ويستفز الزوار الآخرين. مدير الفرع في إجازة. يريد موظف الأمن أن يمنعه «إلى الأبد» من دخول المتجر.",
+  "question": "Kann der Sicherheitsmitarbeiter das Hausverbot aussprechen, und worauf muss er achten?",
+  "questionAr": "هل يجوز لموظف الأمن إصدار حظر الدخول، وما الذي يجب مراعاته؟",
+  "expected": [
+   "Ja, wenn der Betreiber ihn bevollmächtigt hat oder das Hausrecht auf ihn übertragen ist; im Zweifel entscheidet der Betreiber.",
+   "Das Hausverbot ist eine Erklärung des Hausrechtsinhabers, keine Amtshandlung; die Form ist frei, aber klar und nachweisbar.",
+   "Es gilt für die konkrete Fläche; „für immer“ ist möglich, muss aber sachlich begründet und überprüfbar bleiben.",
+   "Bei Weigerung Hausfriedensbruch anzeigen, nicht selbst Gewalt anwenden.",
+   "Anlass, Zeitpunkt und Zeugen dokumentieren."
+  ],
+  "expectedAr": [
+   "نعم، إذا فوّضه المشغّل أو نُقل إليه حق المنزل، وفي حال الشك يقرر المشغّل.",
+   "حظر الدخول إعلان من صاحب حق المنزل وليس إجراءً رسميًا، وشكله حر لكن يجب أن يكون واضحًا وقابلًا للإثبات.",
+   "يسري على المساحة المعنية، و«إلى الأبد» ممكن لكن يجب أن يكون مسببًا موضوعيًا وقابلًا للمراجعة.",
+   "عند الرفض يُبلَّغ عن التعدي على المنزل، ولا يُستخدم العنف.",
+   "توثيق السبب والوقت والشهود."
+  ],
+  "criteria": [
+   "Klärt die Vollmacht zum Ausspruch des Hausverbots.",
+   "Trennt zivilrechtliches Hausverbot und strafrechtliche Folge."
+  ],
+  "criteriaAr": [
+   "يوضح التفويض بإصدار حظر الدخول.",
+   "يفرّق بين الحظر المدني والأثر الجنائي."
+  ],
+  "ref": "§ 903, § 1004 BGB; § 123 StGB",
+  "level": 2
+ },
+ {
+  "id": "MO-ORA-028",
+  "section": "r03",
+  "situation": "Ein Mitglied im Fitnessstudio hat einen Jahresvertrag. Es beleidigt eine Trainerin und wird vom Sicherheitsdienst des Hauses verwiesen. Es verlangt weiterhin Zutritt, weil es „bezahlt hat“.",
+  "situationAr": "عضو في نادٍ رياضي لديه عقد سنوي. أهان مدربة وطُرد من المبنى بواسطة الأمن. ويطالب بالدخول مجددًا لأنه «دفع».",
+  "question": "Wie ist das Verhältnis von Hausverbot und Vertrag?",
+  "questionAr": "ما العلاقة بين حظر الدخول والعقد؟",
+  "expected": [
+   "Hausverbot und Vertrag sind getrennt zu prüfen; das Hausverbot wirkt sofort als tatsächliche Sperre.",
+   "Der Betreiber kann den Vertrag aus wichtigem Grund kündigen, wenn die Pflichtverletzung erheblich ist.",
+   "Ohne Kündigung bleibt der Vertrag bestehen; der Betreiber muss über Ruhen oder Rückzahlung entscheiden.",
+   "Der Sicherheitsdienst setzt nur die Weisung des Betreibers um.",
+   "Der Kunde kann zivilrechtlich klagen, aber nicht mit Gewalt Zutritt erzwingen."
+  ],
+  "expectedAr": [
+   "يُفحص حظر الدخول والعقد كلٌّ على حدة، والحظر يعمل فورًا كمنع فعلي.",
+   "يمكن للمشغّل إنهاء العقد لسبب جوهري إذا كان الإخلال بالواجب جسيمًا.",
+   "دون إنهاء يبقى العقد قائمًا وعلى المشغّل أن يقرر تعليقه أو رد المبالغ.",
+   "شركة الحراسة تنفّذ فقط تعليمات المشغّل.",
+   "يمكن للعضو اللجوء إلى القضاء، لكن لا يجوز له فرض الدخول بالقوة."
+  ],
+  "criteria": [
+   "Trennt Hausverbot und Vertragsverhältnis.",
+   "Nennt die Kündigung aus wichtigem Grund."
+  ],
+  "criteriaAr": [
+   "يفرّق بين حظر الدخول والعقد.",
+   "يذكر الإنهاء لسبب جوهري."
+  ],
+  "ref": "§ 314 BGB; § 903 BGB",
+  "level": 3
+ },
+ {
+  "id": "MO-ORA-029",
+  "section": "r03",
+  "situation": "Ein Sicherheitsmitarbeiter packt einen Gast, der nur laut geworden ist, am Kragen und drückt ihn gegen eine Glasscheibe. Die Scheibe bricht, der Gast wird verletzt und seine Uhr geht kaputt.",
+  "situationAr": "يمسك موظف أمن بزائر رفع صوته فقط ويضغطه على واجهة زجاجية. تنكسر الواجهة ويُصاب الزائر وتتلف ساعته.",
+  "question": "Wer haftet wofür?",
+  "questionAr": "من المسؤول عن ماذا؟",
+  "expected": [
+   "Körperverletzung und Sachbeschädigung sind rechtswidrig; Notwehr lag nicht vor.",
+   "Der Mitarbeiter haftet persönlich; der Betreiber haftet gegenüber dem Gast aus Vertrag, sonst nach § 831 BGB mit Exkulpationsmöglichkeit.",
+   "Der Sicherheitsdienst haftet gegenüber seinem Auftraggeber für die Pflichtverletzung seines Mitarbeiters.",
+   "Schmerzensgeld, Behandlungskosten und Ersatz der Uhr sind zu leisten; der Regress beim Mitarbeiter ist zu prüfen.",
+   "Vorher: Vorfall dokumentieren, Zeugen sichern, keine Schuldeingeständnisse."
+  ],
+  "expectedAr": [
+   "الإيذاء الجسدي وإتلاف المال غير جائزين، ولم تكن هناك حالة دفاع مشروع.",
+   "الموظف مسؤول شخصيًا، والمشغّل مسؤول تجاه الزائر من العقد أو وفق المادة 831 من القانون المدني مع إمكانية نفي المسؤولية.",
+   "شركة الحراسة مسؤولة تجاه صاحب الطلب عن إخلال موظفها.",
+   "يُدفع التعويض عن الألم والعلاج وقيمة الساعة، ويُدرس الرجوع على الموظف.",
+   "قبل ذلك: توثيق الواقعة وتأمين الشهود وعدم الإقرار بالذنب."
+  ],
+  "criteria": [
+   "Trennt strafrechtliche und zivilrechtliche Haftung.",
+   "Unterscheidet Mitarbeiter, Betreiber und Sicherheitsdienst."
+  ],
+  "criteriaAr": [
+   "يفرّق بين المسؤولية الجنائية والمدنية.",
+   "يميّز بين الموظف والمشغّل وشركة الحراسة."
+  ],
+  "ref": "§ 823 BGB; § 278 BGB; § 831 BGB",
+  "level": 3
+ },
+ {
+  "id": "MO-ORA-030",
+  "section": "r03",
+  "situation": "Ein Mitarbeiter eines Sicherheitsdienstes beschädigt beim Streifengang fahrlässig eine Vitrine, weil er mit dem Schlüsselbund hängen bleibt. Der Betreiber will den Schaden vom Sicherheitsdienst ersetzt haben.",
+  "situationAr": "يتلف موظف في شركة حراسة أثناء جولة تفقدية واجهة عرض بسبب تعليق سلسلة المفاتيح في يده، وذلك بإهمال. يريد المشغّل أن تتحمل شركة الحراسة التعويض.",
+  "question": "Wie ist die Haftung verteilt?",
+  "questionAr": "كيف توزّع المسؤولية؟",
+  "expected": [
+   "Der Mitarbeiter haftet nach § 823 BGB für die fahrlässige Beschädigung.",
+   "Der Sicherheitsdienst haftet gegenüber dem Auftraggeber aus dem Vertrag; der Mitarbeiter ist Erfüllungsgehilfe.",
+   "Im Innenverhältnis gelten Arbeitsrecht und Haftungsbeschränkungen bei einfacher Fahrlässigkeit.",
+   "Die Exkulpation nach § 831 BGB hilft nicht, wenn ein Vertrag mit dem Geschädigten besteht.",
+   "Schaden dokumentieren, Versicherung prüfen und keinen Schuldner willkürlich bestimmen."
+  ],
+  "expectedAr": [
+   "الموظف مسؤول وفق المادة 823 من القانون المدني عن الإتلاف بالإهمال.",
+   "شركة الحراسة مسؤولة تجاه صاحب الطلب من العقد، والموظف مساعد في التنفيذ.",
+   "في العلاقة الداخلية تسري أحكام العمل وحدود المسؤولية عند الإهمال البسيط.",
+   "نفي المسؤولية وفق المادة 831 لا ينفع عند وجود عقد مع المتضرر.",
+   "توثيق الضرر وفحص التأمين وعدم تحميل أي طرف المسؤولية تعسفيًا."
+  ],
+  "criteria": [
+   "Kennt § 278 BGB als Zurechnung im Vertragsverhältnis.",
+   "Unterscheidet Außen- und Innenverhältnis."
+  ],
+  "criteriaAr": [
+   "يعرف المادة 278 كأساس للنسبة في العلاقة التعاقدية.",
+   "يفرّق بين العلاقة الخارجية والداخلية."
+  ],
+  "ref": "§ 278 BGB; § 823 BGB",
+  "level": 2
+ },
+ {
+  "id": "MO-ORA-031",
+  "section": "r03",
+  "situation": "Ein Mann läuft mit einer entwendeten Jacke aus dem Laden. Der Mitarbeiter holt ihn ein und reißt ihm die Jacke aus der Hand, wobei der Mann stürzt und sich das Handgelenk verletzt.",
+  "situationAr": "يهرب رجل من المتجر بسترة مسروقة. يلحق به الموظف وينتزع السترة من يده، فيسقط الرجل ويُصاب في معصمه.",
+  "question": "War die Wiederwegnahme erlaubt, und wie ist die Verletzung zu bewerten?",
+  "questionAr": "هل كانت استعادة السلعة جائزة، وكيف تقيّم الإصابة؟",
+  "expected": [
+   "Besitzkehr ist bei frischer Tat und sofortiger Nachfolge zulässig.",
+   "Die Wiederwegnahme der Ware ist grundsätzlich erlaubt, aber nur mit erforderlicher und angemessener Kraft.",
+   "Der Sturz kann die Grenze überschreiten; dann kommt eine Haftung nach § 823 BGB in Betracht.",
+   "Richtig wäre: ansprechen, festhalten, Polizei rufen, keine hektischen Griffe.",
+   "Vorfall dokumentieren, Verletzten versorgen und die Verhältnismäßigkeit begründen."
+  ],
+  "expectedAr": [
+   "استعادة الحيازة جائزة في الفعل المشهود والمتابعة الفورية.",
+   "استعادة السلعة جائزة من حيث المبدأ، لكن فقط بالقدر اللازم والمناسب من القوة.",
+   "قد يتجاوز السقوط حدود الجواز، وعندها تُدرس المسؤولية وفق المادة 823 من القانون المدني.",
+   "الصواب: مخاطبته وتوقيفه واستدعاء الشرطة دون حركات متسرعة.",
+   "توثيق الواقعة وإسعاف المصاب وتبرير التناسب."
+  ],
+  "criteria": [
+   "Kennt die Voraussetzungen der Besitzkehr.",
+   "Prüft die Kraftanwendung und ihre Folgen."
+  ],
+  "criteriaAr": [
+   "يعرف شروط استعادة الحيازة.",
+   "يفحص استخدام القوة ونتائجه."
+  ],
+  "ref": "§ 859 Abs. 2 BGB; § 823 BGB",
+  "level": 3
+ },
+ {
+  "id": "MO-ORA-032",
+  "section": "r03",
+  "situation": "Ein Gast lässt im Restaurant eine Geldbörse mit 300 Euro und Karten liegen. Der Sicherheitsmitarbeiter steckt sie ein und will sie „am Montag beim Fundbüro abgeben“, nimmt sie aber mit nach Hause.",
+  "situationAr": "يترك زائر في مطعم محفظة فيها 300 يورو وبطاقات. يضعها موظف الأمن في جيبه وينوي «تسليمها يوم الاثنين إلى مكتب المفقودات»، لكنه يأخذها إلى منزله.",
+  "question": "Wie ist richtig vorzugehen?",
+  "questionAr": "كيف يجب التصرف بشكل صحيح؟",
+  "expected": [
+   "Eine Fundsache an sich zu nehmen ist erlaubt, aber Anzeige- und Verwahrungspflicht bestehen.",
+   "Sofort den Betreiber oder das Fundbüro informieren und die Sache dort gegen Quittung abgeben.",
+   "Mitnahme nach Hause und Behalten ist Unterschlagung.",
+   "Persönliche Daten nicht durchsuchen und nicht veröffentlichen.",
+   "Übergabe nur an den Berechtigten nach Prüfung der Identität und mit Dokumentation."
+  ],
+  "expectedAr": [
+   "أخذ الشيء الموجود جائز، لكن مع واجب الإبلاغ والحفظ.",
+   "إبلاغ المشغّل أو مكتب المفقودات فورًا وتسليم الشيء هناك مقابل إيصال.",
+   "أخذه إلى المنزل والاحتفاظ به يُعدّ اختلاسًا.",
+   "لا يجوز تفتيش البيانات الشخصية ولا نشرها.",
+   "التسليم فقط لمن يثبت حقه بعد التحقق من الهوية ومع التوثيق."
+  ],
+  "criteria": [
+   "Kennt Anzeige- und Verwahrungspflicht.",
+   "Erkennt die strafrechtliche Grenze zur Unterschlagung."
+  ],
+  "criteriaAr": [
+   "يعرف واجب الإبلاغ والحفظ.",
+   "يدرك الحد الجنائي للاختلاس."
+  ],
+  "ref": "§ 965 BGB; § 246 StGB",
+  "level": 1
+ },
+ {
+  "id": "MO-ORA-033",
+  "section": "r03",
+  "situation": "Der Wachmann bemerkt nachts Wasseraustritt aus einer Wohnung im bewachten Objekt. Der Mieter ist verreist. Er ruft einen Schlüsseldienst und einen Installateur, lässt die Wohnung öffnen und den Schaden beheben; die Kosten betragen 900 Euro.",
+  "situationAr": "يلاحظ الحارس ليلًا تسرّب ماء من شقة في المبنى المحروس. المستأجر مسافر. يستدعي فني أقفال وسبّاكًا ويفتح الشقة ويصلح الضرر، وتصل التكلفة إلى 900 يورو.",
+  "question": "Durfte er das, und wer zahlt?",
+  "questionAr": "هل كان له فعل ذلك، ومن يدفع؟",
+  "expected": [
+   "Geschäftsführung ohne Auftrag: Handeln im Interesse des Mieters ist zulässig, wenn Gefahr im Verzug ist.",
+   "Die Maßnahme muss dem wirklichen oder mutmaßlichen Willen entsprechen und erforderlich sein.",
+   "Erstattung der Kosten nach § 683 BGB, wenn die Maßnahme berechtigt war.",
+   "Vorher wenn möglich Eigentümer oder Verwaltung informieren; Zeugen und Fotos sichern.",
+   "Keine unnötigen Kosten und keine eigenmächtige Durchsuchung der Wohnung."
+  ],
+  "expectedAr": [
+   "الإدارة بغير تفويض: التصرف لمصلحة المستأجر جائز عند وجود خطر عاجل.",
+   "يجب أن يتوافق الإجراء مع إرادته الفعلية أو المفترضة وأن يكون لازمًا.",
+   "يُسترد المبلغ وفق المادة 683 من القانون المدني إذا كان الإجراء مبررًا.",
+   "قبل ذلك يُبلَّغ المالك أو الإدارة إن أمكن، مع تأمين الشهود والصور.",
+   "لا تكاليف غير لازمة ولا تفتيش تعسفي للشقة."
+  ],
+  "criteria": [
+   "Prüft die Voraussetzungen der Geschäftsführung ohne Auftrag.",
+   "Trennt Erstattungsanspruch und Verhältnismäßigkeit."
+  ],
+  "criteriaAr": [
+   "يفحص شروط الإدارة بغير تفويض.",
+   "يفرّق بين حق الاسترداد والتناسب."
+  ],
+  "ref": "§§ 677, 683 BGB",
+  "level": 3
+ },
+ {
+  "id": "MO-ORA-034",
+  "section": "r03",
+  "situation": "Im Eingangsbereich des Centers ist der Boden nach dem Reinigen nass. Der Sicherheitsmitarbeiter sieht es, stellt aber kein Warnschild auf, weil „der Reinigungsdienst zuständig ist“. Eine Frau stürzt und bricht sich den Arm.",
+  "situationAr": "في منطقة دخول المركز تصبح الأرضية مبللة بعد التنظيف. يراها موظف الأمن لكنه لا يضع لافتة تحذير لأن «التنظيف من اختصاص شركة النظافة». تسقط امرأة وتكسر ذراعها.",
+  "question": "Wer haftet, und was hätte der Mitarbeiter tun müssen?",
+  "questionAr": "من المسؤول، وما الذي كان على الموظف فعله؟",
+  "expected": [
+   "Verkehrssicherungspflicht des Betreibers: Gefahrenquellen beseitigen oder vor ihnen warnen.",
+   "Den Sicherheitsdienst trifft eine Organisations- und Überwachungspflicht, wenn er mit der Sicherheit beauftragt ist.",
+   "Sofort absperren, warnen, die Reinigung informieren und den Vorfall dokumentieren.",
+   "Der Hinweis „nicht zuständig“ entlastet nicht, wenn die Gefahr erkannt wurde.",
+   "Mitverschulden des Gastes prüfen, aber nicht vorschnell unterstellen."
+  ],
+  "expectedAr": [
+   "واجب تأمين الطريق على المشغّل: إزالة مصدر الخطر أو التحذير منه.",
+   "على شركة الحراسة واجب تنظيمي ورقابي عندما تُكلَّف بالأمن.",
+   "الإغلاق الفوري والتحذير وإبلاغ النظافة وتوثيق الواقعة.",
+   "عبارة «ليس اختصاصي» لا تعفي عند رؤية الخطر.",
+   "يُفحص الإهمال المشترك للزائرة دون افتراضه مسبقًا."
+  ],
+  "criteria": [
+   "Kennt die Verkehrssicherungspflicht und ihre Delegation.",
+   "Nennt Sofortmaßnahmen und Dokumentation."
+  ],
+  "criteriaAr": [
+   "يعرف واجب تأمين الطريق وإمكانية تفويضه.",
+   "يذكر الإجراءات الفورية والتوثيق."
+  ],
+  "ref": "§ 823 Abs. 1 BGB; § 254 BGB",
+  "level": 2
+ },
+ {
+  "id": "MO-ORA-035",
+  "section": "r03",
+  "situation": "Ein Handwerker hat im Objekt gearbeitet und wurde nicht bezahlt. Der Auftraggeber sagt zum Sicherheitsdienst: „Der kommt mir nicht mit dem Werkzeug raus.“ Der Mitarbeiter soll die Werkzeugkiste bis zur Zahlung einbehalten.",
+  "situationAr": "عمل حرفي في المبنى ولم يُدفع له. يقول صاحب الطلب لشركة الحراسة: «لن يخرج بأدواته». ويُطلب من الموظف حجز صندوق الأدوات حتى الدفع.",
+  "question": "Darf der Sicherheitsdienst das Werkzeug zurückhalten?",
+  "questionAr": "هل يجوز لشركة الحراسة حجز الأدوات؟",
+  "expected": [
+   "Nein – der Sicherheitsdienst ist nicht Gläubiger und hat kein eigenes Zurückbehaltungsrecht.",
+   "§ 273 BGB setzt einen fälligen Anspruch des Zurückhaltenden aus demselben Verhältnis voraus.",
+   "Der Sicherheitsdienst setzt nur das Hausrecht des Betreibers durch; Werkzeug ist kein Hausrechtsverstoß.",
+   "Die Wegnahme wäre verbotene Eigenmacht und kann Nötigung sein.",
+   "Richtig: auf den zivilrechtlichen Weg verweisen, den Betreiber informieren, nicht eingreifen."
+  ],
+  "expectedAr": [
+   "لا، فشركة الحراسة ليست الدائن ولا تملك حق احتباس خاصًا بها.",
+   "المادة 273 من القانون المدني تشترط حقًا مستحقًا للشخص الحاجز من العلاقة نفسها.",
+   "الشركة تنفّذ فقط حق المنزل، والأدوات ليست انتهاكًا لحق المنزل.",
+   "أخذ الأدوات اعتداء على الحيازة وقد يرقى إلى الإكراه.",
+   "الصواب: الإحالة إلى الطريق المدني وإبلاغ المشغّل وعدم التدخل."
+  ],
+  "criteria": [
+   "Erkennt, dass das Zurückbehaltungsrecht nur dem Gläubiger zusteht.",
+   "Trennt Hausrecht und Geldforderung."
+  ],
+  "criteriaAr": [
+   "يدرك أن حق الاحتباس للدائن فقط.",
+   "يفرّق بين حق المنزل والمطالبة المالية."
+  ],
+  "ref": "§ 273 BGB; § 858 BGB",
+  "level": 3
+ },
+ {
+  "id": "MO-ORA-036",
+  "section": "r04",
+  "situation": "Ein stark alkoholisierter Mann schlägt im Eingangsbereich eines Clubs ohne Vorwarnung auf einen Sicherheitsmitarbeiter ein. Der Mitarbeiter weicht aus, der Mann schlägt weiter. Daraufhin versetzt der Mitarbeiter ihm einen Faustschlag ins Gesicht; der Mann fällt und ist benommen.",
+  "situationAr": "رجل في حالة سكر شديد يضرب موظف أمن عند مدخل ملهى دون سابق إنذار. يتجنب الموظف الضربة لكن الرجل يواصل الضرب. عندها يوجه الموظف لكمة إلى وجهه، فيسقط الرجل ويصاب بدوار.",
+  "question": "Bewerten Sie die Abwehr nach Notwehrrecht.",
+  "questionAr": "قيّم الدفاع وفق أحكام الدفاع المشروع.",
+  "expected": [
+   "Gegenwärtiger rechtswidriger Angriff auf die körperliche Unversehrtheit liegt vor.",
+   "Notwehr ist die erforderliche Verteidigung, die den Angriff sofort beendet.",
+   "Erforderlich ist das mildeste wirksame Mittel; Warnung und Ausweichen reichten hier nicht.",
+   "Der Angreifer handelte rechtswidrig; der Mitarbeiter ist gerechtfertigt.",
+   "Nach dem Angriff: Erste Hilfe, Polizei, Zeugen, Protokoll; keine Nachschläge."
+  ],
+  "expectedAr": [
+   "يوجد اعتداء حالٍ وغير مشروع على السلامة الجسدية.",
+   "الدفاع المشروع هو الدفاع اللازم الذي يوقف الاعتداء فورًا.",
+   "اللازم هو الوسيلة الأخف الفعالة، ولم يكفِ هنا التحذير أو التجنب.",
+   "المعتدي تصرف بغير حق، والموظف كان في حالة دفاع مشروع.",
+   "بعد الاعتداء: إسعاف واستدعاء الشرطة والشهود وتوثيق، دون ضربات لاحقة."
+  ],
+  "criteria": [
+   "Prüft Angriff, Gegenwärtigkeit und Rechtswidrigkeit.",
+   "Prüft Erforderlichkeit und beendet die Verteidigung mit dem Angriff."
+  ],
+  "criteriaAr": [
+   "يفحص وجود الاعتداء وحالته وعدم مشروعيته.",
+   "يفحص اللزوم ويوقف الدفاع بانتهاء الاعتداء."
+  ],
+  "ref": "§ 32 StGB",
+  "level": 2
+ },
+ {
+  "id": "MO-ORA-037",
+  "section": "r04",
+  "situation": "Zwei Männer treten im Bahnhofsumfeld auf einen am Boden liegenden Jugendlichen ein. Ein Sicherheitsmitarbeiter, der nicht im Dienst ist, sieht es und zieht einen der Männer weg.",
+  "situationAr": "رجلان يركلان شابًا ملقى على الأرض قرب محطة القطار. يرى ذلك موظف أمن خارج الخدمة ويجذب أحد الرجلين بعيدًا.",
+  "question": "Darf er eingreifen, obwohl er nicht im Dienst ist?",
+  "questionAr": "هل يجوز له التدخل رغم أنه ليس في الخدمة؟",
+  "expected": [
+   "Nothilfe ist Hilfe für einen Dritten gegen einen gegenwärtigen rechtswidrigen Angriff.",
+   "Dieses Recht steht jedem zu, auch außerhalb des Dienstes und ohne Auftrag.",
+   "Erforderlich und angemessen: trennen, festhalten, Polizei rufen.",
+   "Eigenschutz beachten und nicht über das Nötige hinaus verteidigen.",
+   "Als Zeuge für die Strafverfolgung zur Verfügung stehen."
+  ],
+  "expectedAr": [
+   "المساعدة الواجبة هي نصرة شخص آخر ضد اعتداء حالٍ غير مشروع.",
+   "هذا الحق لكل شخص، حتى خارج الخدمة ودون تكليف.",
+   "اللازم والمناسب: الفصل والتوقيف واستدعاء الشرطة.",
+   "مراعاة سلامة النفس وعدم تجاوز القدر اللازم.",
+   "البقاء متاحًا كشاهد للتحقيق."
+  ],
+  "criteria": [
+   "Erkennt Nothilfe als Fall der Notwehr.",
+   "Nennt Grenzen der Erforderlichkeit und den Eigenschutz."
+  ],
+  "criteriaAr": [
+   "يدرك أن نصرة الغير صورة من الدفاع المشروع.",
+   "يذكر حدود اللزوم وسلامة النفس."
+  ],
+  "ref": "§ 32 StGB",
+  "level": 2
+ },
+ {
+  "id": "MO-ORA-038",
+  "section": "r04",
+  "situation": "Ein Ladendieb wird vom Detektiv festgehalten. Der Mann will gehen, weigert sich, seinen Namen zu nennen, und hält seine Umhängetasche fest verschlossen. Der Detektiv will die Tasche öffnen und den Ausweis selbst heraussuchen.",
+  "situationAr": "يوقف كاشف السرقات سارقًا. يريد الرجل المغادرة ويرفض ذكر اسمه ويضغط حقيبته المعلقة المغلقة. يريد الكاشف فتح الحقيبة والبحث عن الهوية بنفسه.",
+  "question": "Wie weit reicht das Festhalterecht?",
+  "questionAr": "إلى أي حد يمتد حق التوقيف؟",
+  "expected": [
+   "Vorläufige Festnahme ist zulässig, wenn die Person auf frischer Tat betroffen ist und Fluchtverdacht oder fehlende Identitätsfeststellung besteht.",
+   "Festhalten ja, aber nur bis die Polizei übernimmt; unverzüglich Polizei rufen.",
+   "Tasche öffnen und Ausweis selbst suchen: nein, das ist eine Durchsuchung, die nur die Polizei vornehmen darf.",
+   "Die Wegnahme erkennbaren Diebesguts ist als Sicherung zulässig, aber zu protokollieren.",
+   "Bei Eintreffen der Polizei sachlich berichten, die Übergabe dokumentieren und keine Gewalt über das Nötige hinaus anwenden."
+  ],
+  "expectedAr": [
+   "التوقيف المؤقت جائز إذا ضُبط الشخص في الفعل وكان هناك خطر هرب أو تعذّر تحديد هويته.",
+   "التوقيف جائز، لكن فقط حتى تتولى الشرطة الأمر، مع استدعائها فورًا.",
+   "فتح الحقيبة والبحث عن الهوية بنفسه غير جائز، فهذا تفتيش تملكه الشرطة وحدها.",
+   "أخذ المسروقات الظاهرة جائز كتأمين للأدلة، مع التوثيق.",
+   "عند وصول الشرطة يُبلَّغ الموضوعيًا ويُوثَّق التسليم، دون قوة تتجاوز اللازم."
+  ],
+  "criteria": [
+   "Kennt die Voraussetzungen der vorläufigen Festnahme.",
+   "Grenzt Festhalten und Durchsuchen klar ab."
+  ],
+  "criteriaAr": [
+   "يعرف شروط التوقيف المؤقت.",
+   "يفصل بوضوح بين التوقيف والتفتيش."
+  ],
+  "ref": "§ 127 Abs. 1 StPO",
+  "level": 2
+ },
+ {
+  "id": "MO-ORA-039",
+  "section": "r04",
+  "situation": "Ein Gast wird von einem anderen Gast mit einem Glas am Kopf verletzt. Der Täter flieht. Der Verletzte will Anzeige erstatten, hat aber Angst, weil er den Täter nicht kennt. Der Sicherheitsdienst hat den Vorfall auf Video.",
+  "situationAr": "يُصاب زائر بضربة زجاجة على رأسه من زائر آخر. يهرب الجاني. يريد المصاب تقديم شكوى لكنه خائف لأنه لا يعرف الجاني. والأمن يملك تسجيل الفيديو.",
+  "question": "Was veranlassen Sie, und welche Fristen gelten?",
+  "questionAr": "ماذا تفعل، وما المهل القانونية؟",
+  "expected": [
+   "Erste Hilfe leisten, Notruf, Täterbeschreibung notieren und das Video sichern.",
+   "Anzeige bei der Polizei; bei einfacher Körperverletzung ist ein Strafantrag nötig, Frist drei Monate.",
+   "Den Strafantrag stellt der Verletzte; der Sicherheitsdienst unterstützt als Zeuge.",
+   "Video und Protokoll nur an die Polizei herausgeben, nicht an den Verletzten zur Selbstjustiz.",
+   "Bei gefährlicher oder schwerer Körperverletzung ist es ein Offizialdelikt; dann wird von Amts wegen verfolgt."
+  ],
+  "expectedAr": [
+   "تقديم الإسعاف والاتصال بالطوارئ وتدوين أوصاف الجاني وتأمين الفيديو.",
+   "الشكوى لدى الشرطة، وفي الإيذاء البسيط يلزم طلب عقاب خلال ثلاثة أشهر.",
+   "المصاب هو من يقدم طلب العقاب، والأمن يدعمه كشاهد.",
+   "تسليم الفيديو والبروتوكول للشرطة فقط، لا للمصاب لأخذ حقه بنفسه.",
+   "في الإيذاء الجسيم تكون الجريمة من الجرائم التي تُتابع تلقائيًا."
+  ],
+  "criteria": [
+   "Nennt Strafantrag und Dreimonatsfrist.",
+   "Trennt Beweissicherung und Selbstjustiz."
+  ],
+  "criteriaAr": [
+   "يذكر طلب العقاب ومهلة الثلاثة أشهر.",
+   "يفرّق بين تأمين الأدلة والانتقام الشخصي."
+  ],
+  "ref": "§ 223, § 230 StGB; § 77b StGB",
+  "level": 2
+ },
+ {
+  "id": "MO-ORA-040",
+  "section": "r04",
+  "situation": "Ein Gast beschimpft den Sicherheitsmitarbeiter als „dreckigen Ausländer“ und „Schläger“. Der Mitarbeiter beschimpft ihn zurück. Beide wollen Anzeige erstatten.",
+  "situationAr": "يشتم زائر موظف الأمن بعبارات عنصرية ويصفه بالمعتدي. فيرد الموظف بالشتم. ويريد الطرفان تقديم شكوى.",
+  "question": "Wie ist die Rechtslage?",
+  "questionAr": "ما الوضع القانوني؟",
+  "expected": [
+   "Die Äußerungen sind Beleidigungen; verfolgt wird nur auf Strafantrag, Frist drei Monate.",
+   "Die Gegenbeleidigung rechtfertigt die erste Beleidigung nicht; beide können sich strafbar gemacht haben.",
+   "Bei Beleidigung auf der Stelle kann das Gericht beide für straflos erklären.",
+   "Richtig: ruhig bleiben, Zeugen notieren, Abstand halten, Anzeige über den Dienstweg.",
+   "Keine körperliche Reaktion; Deeskalation und Verhältnismäßigkeit."
+  ],
+  "expectedAr": [
+   "العبارات تُعدّ سبًا، ولا تُتابع إلا بطلب عقاب خلال ثلاثة أشهر.",
+   "السب المتبادل لا يبرر السب الأول، وقد يكون الطرفان ارتكبا جريمة.",
+   "في السب الفوري يمكن للمحكمة إعلان الطرفين غير مستحقين للعقاب.",
+   "الصواب: الهدوء وتدوين الشهود والحفاظ على المسافة وتقديم الشكوى عبر قنوات العمل.",
+   "لا رد فعل جسدي، مع التهدئة والتناسب."
+  ],
+  "criteria": [
+   "Kennt Strafantrag und Gegenbeleidigung.",
+   "Bewertet das Verhalten des Mitarbeiters kritisch."
+  ],
+  "criteriaAr": [
+   "يعرف طلب العقاب والسب المتبادل.",
+   "يقيّم تصرف الموظف نقديًا."
+  ],
+  "ref": "§ 185, § 199 StGB",
+  "level": 2
+ },
+ {
+  "id": "MO-ORA-041",
+  "section": "r04",
+  "situation": "Ein Sicherheitsmitarbeiter verlangt von einem Gast 50 Euro „Bearbeitungsgebühr“, weil dieser angeblich eine Absperrung beschädigt hat. Er sagt: „Zahlst du nicht, rufe ich die Polizei, und du kommst hier nie wieder rein.“",
+  "situationAr": "يطلب موظف أمن من زائر 50 يورو «رسوم معالجة» بحجة أنه أتلف حاجزًا. ويقول: «إن لم تدفع سأتصل بالشرطة ولن تدخل هنا أبدًا».",
+  "question": "Ist das Vorgehen zulässig?",
+  "questionAr": "هل الإجراء جائز؟",
+  "expected": [
+   "Die Forderung ist keine echte Gebühr; es fehlt eine Rechtsgrundlage für die Zahlung.",
+   "Geld mit Drohung zu erzwingen kann Nötigung sein; die Polizei-Ankündigung ist nur bei sachlicher Berechtigung zulässig.",
+   "Das Hausverbot darf der Betreiber aussprechen, aber nicht als Druckmittel für Geld.",
+   "Richtig: Schaden dokumentieren, Betreiber informieren, die Forderung zivilrechtlich prüfen lassen.",
+   "Keine Kasse und keine Barzahlung an Sicherheitspersonal."
+  ],
+  "expectedAr": [
+   "المبلغ ليس رسمًا حقيقيًا، ولا يوجد أساس قانوني لدفعه.",
+   "إجبار شخص على الدفع بالتهديد قد يكون إكراهًا، ولا يجوز الإعلان عن الشرطة إلا عند وجود مبرر موضوعي.",
+   "المشغّل هو من يصدر حظر الدخول، ولا يجوز استخدامه وسيلة ضغط مالية.",
+   "الصواب: توثيق الضرر وإبلاغ المشغّل وترك المطالبة للطريق المدني.",
+   "لا صندوق ولا دفع نقدي لموظفي الأمن."
+  ],
+  "criteria": [
+   "Erkennt die fehlende Rechtsgrundlage der Geldforderung.",
+   "Prüft die Drohung als Nötigungsmittel."
+  ],
+  "criteriaAr": [
+   "يدرك انعدام الأساس القانوني للمطالبة المالية.",
+   "يفحص التهديد كوسيلة إكراه."
+  ],
+  "ref": "§ 240 StGB",
+  "level": 3
+ },
+ {
+  "id": "MO-ORA-042",
+  "section": "r04",
+  "situation": "Bei der Einlasskontrolle findet ein Mitarbeiter in der Jackentasche eines Gastes ein Einhandmesser mit 9 cm Klinge. Der Gast sagt, er brauche es für die Arbeit und wolle es im Auto lassen.",
+  "situationAr": "أثناء فحص الدخول يجد موظف في جيب سترة زائر سكينًا بفتح بيد واحدة ونصل بطول 9 سم. يقول الزائر إنه يحتاجها للعمل ويريد تركها في السيارة.",
+  "question": "Wie ist die Rechtslage, und was tun Sie?",
+  "questionAr": "ما الوضع القانوني، وماذا تفعل؟",
+  "expected": [
+   "Einhandmesser dürfen nicht geführt werden; Ausnahmen gelten für den Transport im verschlossenen Behältnis.",
+   "Sicherheitspersonal hat kein Recht, das Messer dauerhaft wegzunehmen; Einlass verweigern oder Verwahrung anbieten.",
+   "Verwahrung nur mit Einverständnis und Quittung; sonst die Polizei hinzuziehen.",
+   "Keine körperliche Durchsuchung; die Fundstelle genau beschreiben.",
+   "Für die Arbeit ist der Transport im verschlossenen Behältnis die richtige Lösung, nicht das Tragen am Mann."
+  ],
+  "expectedAr": [
+   "لا يجوز حمل السكاكين التي تُفتح بيد واحدة، وتوجد استثناءات للنقل في وعاء مغلق.",
+   "لا يحق للأمن أخذ السكين نهائيًا، بل منع الدخول أو عرض حفظها.",
+   "الحفظ فقط بموافقة وإيصال، وإلا تُستدعى الشرطة.",
+   "لا تفتيش جسدي، مع وصف مكان العثور بدقة.",
+   "للعمل الحل الصحيح هو النقل في وعاء مغلق لا الحمل على الجسم."
+  ],
+  "criteria": [
+   "Kennt das Führungsverbot und die Transportausnahme.",
+   "Unterscheidet Hausrecht, Verwahrung und Wegnahme."
+  ],
+  "criteriaAr": [
+   "يعرف حظر الحمل واستثناء النقل.",
+   "يفرّق بين حق المنزل والحفظ والأخذ."
+  ],
+  "ref": "§ 42a Abs. 1, Abs. 2 WaffG",
+  "level": 2
+ },
+ {
+  "id": "MO-ORA-043",
+  "section": "r04",
+  "situation": "Ein Mitarbeiter führt ein Tierabwehrspray mit sich. Als ein Betrunkener ihn würgt, sprüht er ihm ins Gesicht. Der Mann erleidet Atemnot und Augenreizungen.",
+  "situationAr": "يحمل موظف بخاخًا للدفاع ضد الحيوانات. وعندما يحاول رجل مخمور خنقه يرشه في وجهه. فيصاب الرجل بضيق تنفس وتهيج في العينين.",
+  "question": "Wie bewerten Sie den Einsatz?",
+  "questionAr": "كيف تقيّم الاستخدام؟",
+  "expected": [
+   "Pfefferspray gegen Menschen ist grundsätzlich Körperverletzung und hier nur durch Notwehr gerechtfertigt.",
+   "Ein gegenwärtiger Angriff auf die körperliche Unversehrtheit liegt vor; Würgen ist gefährlich.",
+   "Erforderlich, wenn mildere Mittel nicht reichen; Dosierung, Abstand und Windrichtung beachten.",
+   "Nach dem Einsatz: Erste Hilfe, Notruf, Polizei und Dokumentation.",
+   "Die Rechtfertigung endet mit dem Angriff; Nachsprühen wäre strafbar."
+  ],
+  "expectedAr": [
+   "استخدام بخاخ الفلفل ضد البشر إيذاء جسدي من حيث المبدأ، ولا يبرره إلا الدفاع المشروع.",
+   "يوجد اعتداء حالٍ على السلامة الجسدية، والخنق خطر.",
+   "يكون لازمًا إذا لم تكفِ الوسائل الأخف، مع مراعاة الجرعة والمسافة واتجاه الريح.",
+   "بعد الاستخدام: إسعاف واتصال بالطوارئ والشرطة وتوثيق.",
+   "ينتهي التبرير بانتهاء الاعتداء، والاستمرار في الرش يعاقب عليه."
+  ],
+  "criteria": [
+   "Prüft Notwehr und Erforderlichkeit.",
+   "Nennt Folgemaßnahmen und die Grenze der Rechtfertigung."
+  ],
+  "criteriaAr": [
+   "يفحص الدفاع المشروع واللزوم.",
+   "يذكر الإجراءات اللاحقة وحد التبرير."
+  ],
+  "ref": "§ 32 StGB; § 223 StGB",
+  "level": 3
+ },
+ {
+  "id": "MO-ORA-044",
+  "section": "r04",
+  "situation": "Ein Mitarbeiter will seine Schreckschusspistole zum Büro bringen, um sie dort einzuschließen. Einen kleinen Waffenschein hat er nicht. Er steckt die Waffe geladen in den Rucksack und fährt mit der Straßenbahn.",
+  "situationAr": "يريد موظف نقل مسدس صوتي إلى المكتب ليقفله هناك، وهو لا يحمل الترخيص الصغير. يضع السلاح محشوًا في حقيبته ويركب الترام.",
+  "question": "Wie muss der Transport erfolgen?",
+  "questionAr": "كيف يجب أن يتم النقل؟",
+  "expected": [
+   "Für das Führen in der Öffentlichkeit braucht er den kleinen Waffenschein; ohne ihn darf er die Waffe nur transportieren.",
+   "Transport nur nicht schussbereit und nicht zugriffsbereit, etwa entladen im verschlossenen Behältnis.",
+   "Geladen im Rucksack in der Straßenbahn ist ein Verstoß gegen das Waffengesetz.",
+   "Munition getrennt und gesichert transportieren.",
+   "Im Dienst führt er die Waffe nur mit Erlaubnis des Arbeitgebers und behördlicher Zustimmung."
+  ],
+  "expectedAr": [
+   "لحمل السلاح في الأماكن العامة يحتاج الترخيص الصغير، ودونه لا يجوز إلا النقل.",
+   "النقل فقط غير جاهز للإطلاق وغير متاح الوصول إليه، مثلًا فارغًا في وعاء مغلق.",
+   "حمله محشوًا في الحقيبة داخل الترام مخالفة لقانون الأسلحة.",
+   "نقل الذخيرة منفصلة ومؤمّنة.",
+   "أثناء الخدمة لا يحمل السلاح إلا بإذن صاحب العمل وموافقة السلطة."
+  ],
+  "criteria": [
+   "Unterscheidet Führen und Transportieren.",
+   "Nennt den kleinen Waffenschein und die sichere Verpackung."
+  ],
+  "criteriaAr": [
+   "يفرّق بين الحمل والنقل.",
+   "يذكر الترخيص الصغير والتغليف الآمن."
+  ],
+  "ref": "§ 10 Abs. 4 S. 4, § 12 Abs. 3 Nr. 2 WaffG",
+  "level": 3
+ },
+ {
+  "id": "MO-ORA-045",
+  "section": "r04",
+  "situation": "Ein Auftraggeber will, dass seine Sicherheitsmitarbeiter im Nachtdienst mit einer Schusswaffe patrouillieren, weil es Einbrüche gab. Das Unternehmen hat eine Erlaubnis nach § 34a GewO, die Mitarbeiter haben keinen Waffenschein und keine behördliche Zustimmung.",
+  "situationAr": "يريد صاحب الطلب أن يقوم حراسه في الوردية الليلية بدوريات مسلحة بسلاح ناري بسبب السرقة. الشركة تملك ترخيصًا وفق المادة 34a، لكن الحراس لا يحملون رخصة سلاح ولا موافقة رسمية.",
+  "question": "Ist der bewaffnete Dienst erlaubt?",
+  "questionAr": "هل الخدمة المسلحة جائزة؟",
+  "expected": [
+   "Nein – Schusswaffen im Bewachungsdienst brauchen ein anerkanntes Bedürfnis, einen Waffenschein und die Zustimmung der Behörde für die einzelne Wachperson.",
+   "Die Erlaubnis nach § 34a GewO allein umfasst keine Waffen.",
+   "Der Unternehmer muss die Wachperson der Behörde benennen; die Überlassung ist erst nach Zustimmung zulässig.",
+   "Die Waffe darf nur bei der tatsächlichen Durchführung des konkreten Auftrags geführt werden.",
+   "Sonst drohen Bußgeld, Strafbarkeit und Versicherungsprobleme; Alternativen sind Deeskalation, Technik und Polizei."
+  ],
+  "expectedAr": [
+   "لا، فالأسلحة النارية في الحراسة تحتاج حاجة معترفًا بها ورخصة سلاح وموافقة السلطة لكل حارس.",
+   "ترخيص المادة 34a وحده لا يشمل الأسلحة.",
+   "على صاحب العمل تسمية الحارس لدى السلطة، ولا يجوز تسليم السلاح قبل الموافقة.",
+   "لا يُحمل السلاح إلا أثناء التنفيذ الفعلي للمهمة المحددة.",
+   "وإلا توجد غرامات ومسؤولية جنائية ومشاكل تأمين، والبديل التهدئة والتقنية والشرطة."
+  ],
+  "criteria": [
+   "Trennt Gewerbeerlaubnis und Waffenrecht.",
+   "Nennt Bedürfnis, Waffenschein und behördliche Zustimmung."
+  ],
+  "criteriaAr": [
+   "يفرّق بين ترخيص المهنة وقانون الأسلحة.",
+   "يذكر الحاجة والرخصة والموافقة الرسمية."
+  ],
+  "ref": "§ 28 WaffG",
+  "level": 3
+ },
+ {
+  "id": "MO-ORA-046",
+  "section": "r04",
+  "situation": "Ein Sicherheitsmitarbeiter hat vor einem Jahr einen Ladendiebstahl beobachtet. Nun lädt das Gericht ihn als Zeugen. Er will „nichts mehr sagen, weil er sich nicht mehr genau erinnert und keine Lust auf den Termin hat“.",
+  "situationAr": "شاهد موظف أمن قبل سنة سرقة في متجر. والآن تستدعيه المحكمة كشاهد. يقول إنه لا يريد «قول أي شيء» لأنه لا يتذكر بدقة ولا يرغب في الحضور.",
+  "question": "Darf er fernbleiben oder schweigen?",
+  "questionAr": "هل يجوز له التخلف أو الصمت؟",
+  "expected": [
+   "Zeugen sind verpflichtet zu erscheinen und auszusagen; die Ladung ist bindend.",
+   "Ein Aussageverweigerungsrecht steht insbesondere bestimmten Angehörigen zu, nicht dem Sicherheitsmitarbeiter.",
+   "Erinnerungslücken sind offen zu benennen; Protokoll und Video helfen.",
+   "Eine falsche Aussage ist strafbar; besser „weiß ich nicht“ als raten.",
+   "Unentschuldigtes Fernbleiben kann Ordnungsgeld und Vorführung nach sich ziehen."
+  ],
+  "expectedAr": [
+   "الشهود ملزمون بالحضور والإدلاء بالشهادة، والاستدعاء ملزم.",
+   "حق رفض الشهادة ممنوح خصوصًا لأقارب معينين، لا لموظف الأمن.",
+   "تُذكر ثغرات الذاكرة بصراحة، والبروتوكول والفيديو يساعدان.",
+   "الشهادة الكاذبة جريمة، والأفضل «لا أعرف» من التخمين.",
+   "التخلف دون عذر قد يؤدي إلى غرامة انتظامية وإحضار قسري."
+  ],
+  "criteria": [
+   "Kennt Zeugenpflicht und Ausnahmen.",
+   "Warnt vor falscher Aussage und nennt die Folgen des Fernbleibens."
+  ],
+  "criteriaAr": [
+   "يعرف واجب الشهادة والاستثناءات.",
+   "يحذر من الشهادة الكاذبة ويذكر عواقب التخلف."
+  ],
+  "ref": "§§ 48, 51, 52 StPO; § 153 StGB",
+  "level": 2
+ },
+ {
+  "id": "MO-ORA-047",
+  "section": "r04",
+  "situation": "Aus einem verschlossenen Lagerraum im bewachten Objekt dringt Rauch. Der Schlüssel ist nicht auffindbar, der Verantwortliche telefonisch nicht erreichbar. Der Mitarbeiter will die Tür aufbrechen.",
+  "situationAr": "يتصاعد دخان من غرفة تخزين مغلقة في المبنى المحروس. لا يوجد مفتاح، والمسؤول لا يُجاب هاتفيًا. يريد الموظف كسر الباب.",
+  "question": "Darf er die Tür aufbrechen?",
+  "questionAr": "هل يجوز له كسر الباب؟",
+  "expected": [
+   "Rechtfertigender Notstand: Gefahr für Leben, Gesundheit oder erhebliche Sachwerte kann das Aufbrechen rechtfertigen.",
+   "Erforderlich und angemessen: erst Feuerwehr oder Polizei rufen, dann wenn nötig die Tür öffnen.",
+   "Den Schaden möglichst gering halten, Eigentümer später informieren, Fotos und Zeugen sichern.",
+   "Keine unnötige Zerstörung und kein Betreten ohne Grund; nach dem Einsatz dokumentieren.",
+   "Bei nur geringem Sachwert ist die Zerstörung unverhältnismäßig."
+  ],
+  "expectedAr": [
+   "حالة الضرورة المبررة: خطر على الحياة أو الصحة أو أموال كبيرة قد يبرر كسر الباب.",
+   "اللازم والمناسب: استدعاء الإطفاء أو الشرطة أولًا، ثم فتح الباب عند الحاجة.",
+   "تقليل الضرر قدر الإمكان وإبلاغ المالك لاحقًا وتأمين الصور والشهود.",
+   "لا تدمير غير لازم ولا دخول بلا سبب، مع التوثيق بعد التدخل.",
+   "إذا كانت القيمة المادية بسيطة فالتدمير غير متناسب."
+  ],
+  "criteria": [
+   "Prüft Notstandslage, Erforderlichkeit und Angemessenheit.",
+   "Nennt Feuerwehr und Dokumentation als Begleitschritte."
+  ],
+  "criteriaAr": [
+   "يفحص حالة الضرورة واللزوم والتناسب.",
+   "يذكر الإطفاء والتوثيق كخطوات مرافقة."
+  ],
+  "ref": "§ 34 StGB; § 904 BGB",
+  "level": 2
+ }
+]

@@ -1,0 +1,163 @@
+# r04 - Strafrecht (StGB)
+@Grundprinzipien des Strafrechts|1|Art. 103 Abs. 2 GG
+Ein Bürger fragt, ob eine Tat rückwirkend bestraft werden kann. :: يسأل مواطن إن كان يمكن معاقبة فعل بأثر رجعي. :: Eine Tat kann nur bestraft werden, wenn die Strafbarkeit vor der Tat gesetzlich bestimmt war. :: لا يمكن معاقبة فعل إلا إذا كانت العقوبة محددة قانوناً قبل ارتكابه.
+@Grundprinzipien des Strafrechts|1|§ 1 StGB
+Ein Gericht soll eine neue Strafnorm anwenden. :: تريد محكمة تطبيق نص عقوبي جديد. :: Es gilt das Rückwirkungsverbot für Strafgesetze. :: يسري حظر الأثر الرجعي للقوانين العقابية.
+@Grundprinzipien des Strafrechts|2|§ 152 StPO
+Ein Polizist will eine Straftat nicht verfolgen. :: يريد شرطي عدم ملاحقة جريمة. :: Das Legalitätsprinzip verpflichtet die Strafverfolgungsbehörden, bei Verdacht einer Straftat einzuschreiten. :: مبدأ الشرعية يلزم جهات الملاحقة بالتدخل عند الاشتباه في جريمة.
+@Grundprinzipien des Strafrechts|2|§ 46 StGB
+Ein Gericht entscheidet über die Strafe. :: تقرر محكمة العقوبة. :: Die Strafe soll die Schuld des Täters ausgleichen und auf die Resozialisierung hinwirken. :: يجب أن توازن العقوبة ذنب الجاني وأن تسهم في إعادة تأهيله.
+@Grundprinzipien des Strafrechts|1|§ 15 StGB
+Ein Täter handelt ohne Wissen um die Tatbestandsmerkmale. :: يتصرف فاعل دون علم بعناصر الجريمة. :: Grundsätzlich ist nur vorsätzliches Handeln strafbar, soweit das Gesetz Fahrlässigkeit nicht ausdrücklich vorsieht. :: مبدئياً لا يعاقب إلا الفعل المقصود ما لم ينص القانون صراحة على الإهمال.
+@Grundprinzipien des Strafrechts|2|§ 16 StGB
+Ein Täter irrt über ein Tatbestandsmerkmal. :: يخطئ فاعل في أحد عناصر الجريمة. :: Beim Tatbestandsirrtum handelt der Täter ohne Vorsatz. :: في الغلط في عناصر الجريمة يتصرف الفاعل دون قصد.
+@Grundprinzipien des Strafrechts|2|§ 17 StGB
+Ein Täter hält sein Handeln für erlaubt. :: يعتقد فاعل أن فعله مسموح. :: Beim Verbotsirrtum ist der Täter nur strafbar, wenn er den Irrtum vermeiden konnte. :: في الغلط في حظر الفعل لا يعاقب الفاعل إلا إذا كان بإمكانه تجنب الغلط.
+@Grundprinzipien des Strafrechts|2|§ 20 StGB
+Ein Täter war bei der Tat erheblich beeinträchtigt. :: كان الفاعل متأثراً بشدة عند ارتكاب الفعل. :: Ohne Schuldfähigkeit handelt, wer wegen krankhafter Störung nicht fähig ist, das Unrecht einzusehen. :: ينعدم الذنب إذا كان الفاعل غير قادر على إدراك الظلم بسبب اضطراب مرضي.
+@Grundprinzipien des Strafrechts|2|§ 21 StGB
+Ein Täter hat eine verminderte Steuerungsfähigkeit. :: يعاني الفاعل من قدرة سيطرة مخفضة. :: Bei verminderter Schuldfähigkeit kann die Strafe gemildert werden. :: عند انخفاض القدرة على التحكم يمكن تخفيف العقوبة.
+@Grundprinzipien des Strafrechts|3|§ 15 StGB
+Ein Täter nimmt den Erfolg billigend in Kauf. :: يقبل الفاعل حدوث النتيجة. :: Bedingter Vorsatz bedeutet, dass der Täter den Erfolg ernsthaft für möglich hält und billigt. :: القصد الاحتمالي يعني أن الفاعل يعتبر النتيجة ممكنة جداً ويقبلها.
+@Grundprinzipien des Strafrechts|2|§ 13 StGB
+Ein Sicherheitsmitarbeiter sieht einen Brandherd und unternimmt nichts. :: يرى موظف أمن بؤرة حريق ولا يفعل شيئاً. :: Wer es unterlässt, einen Erfolg abzuwenden, ist strafbar, wenn er rechtlich dafür einzustehen hat und sein Unterlassen dem Handeln entspricht. :: من يمتنع عن دفع نتيجة يعاقب إذا كان ملزماً قانوناً ولم يكن امتناعه أقل من الفعل.
+@Grundprinzipien des Strafrechts|3|§ 323c StGB
+Ein Bewachungsmitarbeiter findet eine bewusstlose Person und geht weiter. :: يجد موظف أمن شخصاً فاقد الوعي ويتابع سيره. :: Bei Unglücksfällen ist zumutbare Hilfe zu leisten, sonst droht Strafe wegen unterlassener Hilfeleistung. :: في حوادث الطوارئ يجب تقديم المساعدة الممكنة وإلا يعاقب على عدم تقديم المساعدة.
+@Versuch und Teilnahme|1|§ 22 StGB
+Ein Täter beginnt eine geplante Tat, führt sie aber nicht zu Ende. :: يبدأ فاعل جريمة مخطط لها ولا يكملها. :: Der Versuch beginnt mit unmittelbarem Ansetzen zur Tatbestandsverwirklichung. :: يبدأ الشروع مباشرة بالشروع في تحقيق عناصر الجريمة.
+@Versuch und Teilnahme|2|§ 23 StGB
+Ein versuchter Diebstahl wird entdeckt. :: يُكتشف شروع في سرقة. :: Der Versuch ist beim Verbrechen stets, beim Vergehen nur dann strafbar, wenn das Gesetz es bestimmt. :: الشروع يعاقب عليه دائماً في الجناية وفي الجنحة فقط إذا نص القانون.
+@Versuch und Teilnahme|2|§ 24 StGB
+Ein Täter gibt die Tat freiwillig auf. :: يتخلى الفاعل عن الجريمة طوعاً. :: Bei freiwilligem Rücktritt vom Versuch wird der Täter nicht bestraft. :: عند العدول الطوعي عن الشروع لا يعاقب الفاعل.
+@Versuch und Teilnahme|3|§ 24 Abs. 1 StGB
+Ein Täter verhindert die Vollendung nicht, bemüht sich aber ernsthaft. :: لا يمنع الفاعل الإتمام لكنه يجتهد بجدية. :: Der Rücktritt setzt voraus, dass der Täter die Vollendung verhindert oder sich freiwillig und ernsthaft darum bemüht. :: يشترط العدول أن يمنع الفاعل الإتمام أو يجتهد طوعاً وبجدية في ذلك.
+@Versuch und Teilnahme|1|§ 25 BGB
+Zwei Täter begehen eine Tat gemeinsam. :: يرتكب فاعلان جريمة مشتركة. :: Mittäter sind Personen, die die Tat gemeinschaftlich begehen. :: الشركاء في الفعل هم من يرتكبون الجريمة بشكل مشترك.
+@Versuch und Teilnahme|2|§ 26 StGB
+Ein Täter wird von einem anderen zu einer Straftat bestimmt. :: يُحرض شخص آخر على جريمة. :: Der Anstifter wird wie der Täter bestraft. :: يُعاقب المحرض بعقوبة الفاعل.
+@Versuch und Teilnahme|2|§ 27 StGB
+Ein Dritter hilft einem Täter bei der Vorbereitung. :: يساعد طرف ثالث الفاعل في التحضير. :: Die Beihilfe kann im Vergleich zur Tat des Haupttäters milder bestraft werden. :: يمكن تخفيف عقوبة المساعدة مقارنة بفعل الفاعل الأصلي.
+@Versuch und Teilnahme|3|§ 30 StGB
+Zwei Personen verabreden eine schwere Straftat, ohne sie auszuführen. :: يتفق شخصان على جريمة خطيرة دون تنفيذها. :: Bereits die Verabredung bestimmter schwerer Straftaten kann strafbar sein. :: مجرد الاتفاق على جرائم خطيرة معينة يمكن أن يعاقب عليه.
+@Versuch und Teilnahme|2|§ 28 StGB
+Ein Teilnehmer kennt besondere persönliche Merkmale des Täters nicht. :: لا يعرف الشريك صفات شخصية خاصة للفاعل. :: Besondere persönliche Merkmale wirken in der Regel nur bei der Person, die sie erfüllt. :: الصفات الشخصية الخاصة تؤثر عادة في الشخص الذي يحملها فقط.
+@Rechtfertigungsgründe|1|§ 32 StGB
+Ein Bewacher wehrt einen Angriff auf eine Person ab. :: يصد حارس اعتداءً على شخص. :: Notwehr ist die Verteidigung gegen einen gegenwärtigen, rechtswidrigen Angriff. :: الدفاع الشرعي هو دفع اعتداء حاضر وغير مشروع.
+@Rechtfertigungsgründe|2|§ 32 StGB
+Die Abwehrmaßnahme übersteigt das notwendige Maß. :: يتجاوز إجراء الدفع الحد اللازم. :: Die Notwehrhandlungen müssen erforderlich und nicht offensichtlich unangemessen sein. :: يجب أن تكون أعمال الدفاع ضرورية وغير غير متناسبة بشكل واضح.
+@Rechtfertigungsgründe|2|§ 33 StGB
+Ein Angegriffener überschreitet aus Angst die Notwehrgrenze. :: يتجاوز المعتدى عليه حد الدفاع خوفاً. :: Überschreitet der Täter die Notwehr aus Verwirrung, Furcht oder Schrecken, wird er nicht bestraft. :: إذا تجاوز الفاعل حدود الدفاع بسبب الارتباك أو الخوف أو الذهول لا يعاقب.
+@Rechtfertigungsgründe|2|§ 34 StGB
+Gefahr für ein Rechtsgut kann nur durch Eingriff in ein anderes abgewendet werden. :: لا يمكن دفع خطر عن حق إلا بالتأثير على حق آخر. :: Rechtfertigender Notstand setzt gegenwärtige Gefahr und überwiegendes Interesse voraus. :: الضرورة المبررة تفترض خطراً حاضراً ومصلحة أرجح.
+@Rechtfertigungsgründe|3|§ 35 StGB
+Ein Täter stiehlt unter Todesdrohung gegen sich selbst. :: يسرق فاعل تحت تهديد بالموت عليه هو. :: Entschuldigender Notstand kann bei Gefahr für Leben eines Angehörigen die Schuld ausschließen. :: الضرورة المعفية يمكن أن تنفي الذنب عند خطر على حياة قريب.
+@Rechtfertigungsgründe|2|§ 228 BGB
+Ein Eigentümer wurde in eine Notlage gebracht. :: وُضع مالك في حالة ضرورة. :: Notwehr ist auch zivilrechtlich zulässig und schließt Schadensersatzansprüche aus. :: الدفاع الشرعي جائز مدنياً أيضاً ويسقط مطالبات التعويض.
+@Rechtfertigungsgründe|2|Einwilligung
+Ein Patient stimmt einer Heilbehandlung zu. :: يوافق مريض على علاج طبي. :: Eine wirksame Einwilligung setzt Einwilligungsfähigkeit und Aufklärung voraus. :: الموافقة النافذة تفترض الأهلية والإرشاد.
+@Rechtfertigungsgründe|3|§ 32 StGB
+Ein Provokateur wird angegriffen. :: يتعرض مستفز لاعتداء. :: Bei einer vorsätzlichen Provokation ist die Notwehr eingeschränkt; der Angreifer kann nicht in jedem Fall geschützt sein. :: عند الاستفزاز المتعمد يكون الدفاع الشرعي مقيداً وقد لا يكون المعتدي محمياً في كل الحالات.
+@Rechtfertigungsgründe|2|§ 32 StGB
+Ein Unbeteiligter wird von einem Angreifer bedroht. :: يُهدد شخص غير معني من معتدٍ. :: Nothilfe ist die Verteidigung eines anderen gegen einen rechtswidrigen Angriff. :: الدفاع عن الغير هو دفع اعتداء غير مشروع عن شخص آخر.
+@Rechtfertigungsgründe|3|§ 34 StGB
+Ein Wachmann zerstört eine Tür, um einen Brand zu löschen. :: يحطم حارس باباً لإخماد حريق. :: Der Eingriff ist gerechtfertigt, wenn das geschützte Interesse das beeinträchtigte wesentlich überwiegt. :: التدخل مبرر إذا كانت المصلحة المحمية تتفوق جوهرياً على المصلحة المتأثرة.
+@Straftaten gegen das Eigentum|1|§ 242 StGB
+Ein Kunde steckt Ware in die Tasche und verlässt den Laden. :: يضع عميل بضاعة في جيبه ويغادر المتجر. :: Diebstahl ist die Wegnahme einer fremden beweglichen Sache in Zueignungsabsicht. :: السرقة هي أخذ شيء منقول للغير بقصد التملك.
+@Straftaten gegen das Eigentum|2|§ 242 StGB
+Ein Ladendetektiv beobachtet einen Kunden beim Einstecken. :: يراقب محقق متجر عميلاً يضع البضاعة في جيبه. :: Der Diebstahl ist vollendet, wenn der Täter den Gewahrsam des Berechtigten gebrochen und neuen Gewahrsam begründet hat. :: تكتمل السرقة عندما يكسر الفاعل حيازة صاحب الحق ويؤسس حيازة جديدة.
+@Straftaten gegen das Eigentum|2|§ 243 StGB
+Ein Täter bricht in einen Laden ein. :: يقتحم فاعل متجراً. :: Ein besonders schwerer Fall des Diebstahls liegt bei Einbruch in ein Gebäude vor. :: الحالة الأشد للسرقة توجد عند اقتحام مبنى.
+@Straftaten gegen das Eigentum|2|§ 246 StGB
+Ein Täter verkauft eine ihm überlassene Sache. :: يبيع فاعل شيئاً معاراً إليه. :: Unterschlagung ist die rechtswidrige Zueignung einer fremden Sache ohne Wegnahme. :: الاستيلاء هو التملك غير المشروع لشيء للغير دون أخذ.
+@Straftaten gegen das Eigentum|1|§ 249 StGB
+Ein Täter entreißt einem Passanten mit Gewalt die Tasche. :: ينتزع فاعل حقيبة من مارة بالقوة. :: Raub ist ein Diebstahl unter Anwendung von Gewalt oder Drohung mit Gefahr für Leib oder Leben. :: السطو هو سرقة باستخدام القوة أو التهديد بخطر على الحياة أو السلامة.
+@Straftaten gegen das Eigentum|2|§ 253 StGB
+Ein Täter nötigt ein Opfer zur Zahlung. :: يجبر فاعل ضحية على الدفع. :: Erpressung setzt die Nötigung zu einer Vermögensverfügung mit Schädigungsabsicht voraus. :: الابتزاز يفترض إكراه المجني عليه على تصرف مالي بقصد الإضرار.
+@Straftaten gegen das Eigentum|2|§ 255 StGB
+Ein Täter droht mit einer Waffe und verlangt Geld. :: يهدد فاعل بسلاح ويطالب بالمال. :: Räuberische Erpressung verbindet Nötigung mit einer Bereicherungsabsicht. :: الابتزاز المسلح يجمع بين الإكراه وقصد الإثراء.
+@Straftaten gegen das Eigentum|2|§ 263 StGB
+Ein Täter täuscht einen Kunden über die Echtheit einer Uhr. :: يخدع فاعل عميلاً بشأن أصالة ساعة. :: Betrug setzt Täuschung, Irrtum, Vermögensverfügung und Schaden voraus. :: الاحتيال يفترض التضليل والغلط والتصرف المالي والضرر.
+@Straftaten gegen das Eigentum|3|§ 263 StGB
+Ein Täter verspricht eine Leistung, die er nie erbringen will. :: يعِد فاعل بأداء لا ينوي تنفيذه. :: Betrug liegt vor, wenn der Täter durch Täuschung einen Irrtum erregt und sich einen Vermögensvorteil verschafft. :: الاحتيال موجود إذا أثار الفاعل غلطاً بالتضليل وحصل على منفعة مالية.
+@Straftaten gegen das Eigentum|2|§ 266 StGB
+Ein Verwalter verwendet anvertrautes Geld für sich. :: يستخدم مدير أموالاً موضع ثقة لنفسه. :: Untreue ist die Verletzung der Vermögensbetreuungspflicht. :: خيانة الأمانة هي الإخلال بواجب رعاية الأموال.
+@Straftaten gegen das Eigentum|1|§ 303 StGB
+Ein Randalierer beschädigt ein Auto. :: يخرب مخرب سيارة. :: Sachbeschädigung ist die rechtswidrige Beschädigung oder Zerstörung einer fremden Sache. :: إتلاف الممتلكات هو الإضرار غير المشروع بممتلكات الغير أو تدميرها.
+@Straftaten gegen das Eigentum|2|§ 259 StGB
+Ein Täter kauft gestohlene Ware günstig auf. :: يشتري فاعل بضاعة مسروقة بسعر رخيص. :: Hehlerei setzt den Ankauf oder Absatz einer durch eine Straftat erlangten Sache voraus. :: ترويج المسروقات يفترض شراء أو بيع شيء حصل عليه بجريمة.
+@Straftaten gegen das Eigentum|3|§ 257 StGB
+Ein Täter hilft einem anderen, sich der Verfolgung zu entziehen. :: يساعد فاعل شخصاً آخر على الهروب من الملاحقة. :: Begünstigung ist die Hilfe zur Sicherung der Vorteile einer Straftat. :: الإعانة هي المساعدة في تأمين منافع الجريمة.
+@Straftaten gegen das Eigentum|2|§ 306 StGB
+Ein Täter setzt ein leerstehendes Gebäude in Brand. :: يشعل فاعل النار في مبنى خالٍ. :: Brandstiftung ist die Inbrandsetzung von Gebäuden, die der Wohnung oder dem Aufenthalt von Menschen dienen oder geeignet sind, Schaden zu verursachen. :: إحراق المبنى الذي يُستخدم للسكن أو الإقامة أو قد يسبب ضرراً جريمة حريق متعمد.
+@Straftaten gegen die Person|1|§ 223 StGB
+Ein Täter schlägt einen Besucher. :: يضرب فاعل زائراً. :: Körperverletzung ist die körperliche Misshandlung oder Gesundheitsschädigung eines anderen. :: الإيذاء الجسدي هو سوء المعاملة البدنية أو الإضرار بصحة الآخر.
+@Straftaten gegen die Person|2|§ 224 StGB
+Ein Täter verwendet eine Waffe bei der Körperverletzung. :: يستخدم فاعل سلاحاً في الإيذاء. :: Gefährliche Körperverletzung liegt bei Einsatz eines gefährlichen Werkzeugs vor. :: الإيذاء الخطير موجود عند استخدام أداة خطيرة.
+@Straftaten gegen die Person|2|§ 230 StGB
+Ein Opfer einer leichten Körperverletzung will keine Anzeige erstatten. :: ضحية إيذاء بسيط لا تريد تقديم بلاغ. :: Die einfache Körperverletzung wird nur auf Antrag verfolgt, sofern kein besonderes öffentliches Interesse besteht. :: الإيذاء البسيط لا يُلاحق إلا بطلب ما لم توجد مصلحة عامة خاصة.
+@Straftaten gegen die Person|1|§ 239 StGB
+Ein Sicherheitsmitarbeiter sperrt einen Besucher ein. :: يحبس موظف أمن زائراً. :: Freiheitsberaubung ist die rechtswidrige Einsperrung eines Menschen. :: سلب الحرية هو الحبس غير المشروع لإنسان.
+@Straftaten gegen die Person|2|§ 240 StGB
+Ein Täter zwingt ein Opfer mit Drohung zu einer Handlung. :: يجبر فاعل ضحية بتهديد على فعل. :: Nötigung setzt die Anwendung von Gewalt oder Drohung mit einem empfindlichen Übel voraus. :: الإكراه يفترض استخدام القوة أو التهديد بشر مستطير.
+@Straftaten gegen die Person|1|§ 241 StGB
+Ein Täter droht einem Zeugen mit Schlägen. :: يهدد فاعل شاهداً بالضرب. :: Bedrohung ist die Ankündigung eines Verbrechens gegen einen Menschen. :: التهديد هو الإعلان عن جناية ضد إنسان.
+@Straftaten gegen die Person|1|§ 185 StGB
+Ein Besucher beschimpft einen Wachmann. :: يسب زائر حارساً. :: Beleidigung ist die Kundgabe der Missachtung oder Nichtachtung. :: الإهانة هي إعلان الاحتقار أو عدم الاعتبار.
+@Straftaten gegen die Person|2|§ 238 StGB
+Ein Täter verfolgt ein Opfer über Wochen. :: يتبع فاعل ضحية أسابيع. :: Nachstellung ist die wiederholte unzumutbare Beeinträchtigung der Lebensführung eines anderen. :: المطاردة هي الإضرار المتكرر غير المحتمل بحياة الآخر.
+@Straftaten gegen die Person|3|§ 239b StGB
+Ein Täter hält ein Opfer fest und verlangt Lösegeld. :: يحتجز فاعل ضحية ويطلب فدية. :: Geiselnahme setzt die Bemächtigung und die Absicht der Nötigung eines Dritten voraus. :: أخذ الرهائن يفترض الاستيلاء بقصد إكراه طرف ثالث.
+@Straftaten gegen die Allgemeinheit|2|§ 123 StGB
+Ein Täter betritt trotz Hausverbot ein Geschäft. :: يدخل فاعل متجراً رغم منع الدخول. :: Hausfriedensbruch ist das widerrechtliche Eindringen in befriedigten Besitz. :: انتهاك حرمة المكان هو الدخول غير المشروع إلى حيازة مأمونة.
+@Straftaten gegen die Allgemeinheit|2|§ 267 StGB
+Ein Täter fälscht einen Dienstausweis. :: يزوّر فاعل بطاقة خدمة. :: Urkundenfälschung ist die Herstellung einer unechten oder die Verfälschung einer echten Urkunde zur Täuschung im Rechtsverkehr. :: تزوير الوثائق هو صنع وثيقة مزيفة أو تغيير وثيقة حقيقية بهدف التضليل في التعامل.
+@Straftaten gegen die Allgemeinheit|2|§ 132 StGB
+Ein Wachmann tritt gegenüber Bürgern als Polizist auf. :: يتصرف حارس أمام المواطنين كشرطي. :: Amtsanmaßung ist die unbefugte Ausübung öffentlicher Amtsgeschäfte. :: انتحال الصفة الرسمية هو ممارسة أعمال رسمية دون حق.
+@Straftaten gegen die Allgemeinheit|2|§ 132a StGB
+Ein Sicherheitsdienst nutzt einen geschützten Titel unzulässig. :: تستخدم خدمة أمن لقباً محمياً بشكل غير جائز. :: Der Missbrauch von Titeln oder Berufsbezeichnungen ist strafbar. :: إساءة استخدام الألقاب أو المسميات المهنية معاقب عليها.
+@Straftaten gegen die Allgemeinheit|2|§ 113 StGB
+Ein Täter leistet gewaltsam Widerstand gegen die Polizei. :: يقاوم فاعل الشرطة بالعنف. :: Widerstand gegen Vollstreckungsbeamte ist strafbar. :: مقاومة موظفي التنفيذ معاقب عليها.
+@Straftaten gegen die Allgemeinheit|3|§ 258 StGB
+Ein Täter versteckt einen gesuchten Straftäter. :: يخبئ فاعل مجرماً مطلوباً. :: Strafvereitelung ist die Vereitelung der Bestrafung eines anderen. :: إفلات المجرم من العقاب هو إفساد عقاب الآخر.
+@Straftaten gegen die Allgemeinheit|2|§ 145d StGB
+Ein Zeuge meldet fälschlich eine Straftat. :: يبلغ شاهد زور عن جريمة. :: Die Vortäuschung einer Straftat ist strafbar. :: الادعاء الكاذب بوقوع جريمة معاقب عليه.
+@Straftaten gegen die Allgemeinheit|2|§ 201 StGB
+Ein Täter verletzt die Vertraulichkeit des gesprochenen Wortes. :: ينتهك فاعل سرية الكلام المنطوق. :: Das unbefugte Abhören oder Aufnehmen nichtöffentlicher Gespräche ist strafbar. :: الاستماع أو التسجيل غير المصرح به للمحادثات غير العلنية معاقب عليه.
+@Straftaten gegen die Allgemeinheit|2|§ 202a StGB
+Ein Täter verschafft sich Zugang zu fremden Daten. :: يحصل فاعل على وصول إلى بيانات الغير. :: Das Ausspähen von Daten ist strafbar, wenn die Daten besonders gesichert sind. :: استطلاع البيانات معاقب عليه إذا كانت محمية بشكل خاص.
+@Straftaten gegen die Allgemeinheit|2|§ 269 StGB
+Ein Täter fälscht eine elektronische Erklärung. :: يزوّر فاعل تصريحاً إلكترونياً. :: Die Fälschung beweiserheblicher Daten ist strafbar. :: تزوير البيانات ذات الأهمية الإثباتية معاقب عليه.
+@Straftaten gegen die Allgemeinheit|3|§ 261 StGB
+Ein Täter wäscht Geld aus einer Straftat. :: يغسل فاعل أموالاً من جريمة. :: Geldwäsche ist die Einschleusung unrechtmäßig erlangter Vermögenswerte in den legalen Verkehr. :: غسل الأموال هو إدخال قيم غير مشروعة في التعامل القانوني.
+@Straftaten gegen die Allgemeinheit|2|§ 142 StGB
+Ein Fahrer entfernt sich nach einem Unfall. :: يغادر سائق بعد حادث. :: Unerlaubtes Entfernen vom Unfallort ist eine Straftat. :: مغادرة مكان الحادث دون إذن جريمة.
+@Straftaten gegen die Allgemeinheit|2|§ 316 StGB
+Ein Fahrer fährt betrunken. :: يقود سائق تحت تأثير الكحول. :: Trunkenheit im Verkehr ist strafbar, wenn die Fahruntüchtigkeit vorliegt. :: القيادة تحت تأثير الكحول معاقب عليها عند عدم القدرة على القيادة.
+@Straftaten gegen die Allgemeinheit|3|§ 315c StGB
+Ein Fahrer gefährdet andere durch grob verkehrswidriges Verhalten. :: يعرض سائق آخرين للخطر بسلوك مخالف للمرور بشكل جسيم. :: Die Gefährdung des Straßenverkehrs setzt eine konkrete Gefahr für andere voraus. :: تعريض المرور للخطر يفترض خطراً فعلياً على الآخرين.
+@Straftaten gegen die Allgemeinheit|2|§ 127 StPO
+Ein Bewachungsmitarbeiter beobachtet einen flüchtenden Ladendieb. :: يراقب موظف أمن سارق متجر هارباً. :: Jeder darf eine Person vorläufig festnehmen, die auf frischer Tat betroffen wird, wenn Fluchtverdacht besteht. :: لكل شخص أن يعتقل مؤقتاً من يُضبط في الجريمة إذا كان هناك اشتباه بالهروب.
+@Straftaten gegen die Allgemeinheit|2|§ 127 StPO
+Ein festgehaltener Täter wird belehrt. :: يُرشد فاعل محتجز. :: Der Festgenommene darf nur so lange festgehalten werden, wie es zur Feststellung der Identität oder zur Übergabe an die Polizei nötig ist. :: لا يجوز احتجاز المعتقل إلا بالقدر اللازم لتحديد هويته أو تسليمه للشرطة.
+@Straftaten gegen die Allgemeinheit|3|§ 127 StPO
+Ein Sicherheitsmitarbeiter will einen Täter für Stunden im Büro einsperren. :: يريد موظف أمن حبس فاعل ساعات في المكتب. :: Die vorläufige Festnahme ist unverzüglich der Polizei zu melden; eine eigene Haft ist unzulässig. :: يجب إبلاغ الشرطة فوراً بالاعتقال المؤقت ولا يجوز الحبس الذاتي.
+@Straftaten gegen die Allgemeinheit|2|§ 34 StGB
+Ein Wachmann öffnet eine verschlossene Tür bei einem Brand. :: يفتح حارس باباً مغلقاً عند حريق. :: Die Beschädigung ist gerechtfertigt, wenn sie zur Rettung von Menschenleben erforderlich ist. :: الإتلاف مبرر إذا كان لازماً لإنقاذ حياة.
+@Straftaten gegen die Allgemeinheit|3|§ 32 StGB
+Ein Angreifer ist bewaffnet und der Verteidiger greift zur Waffe. :: المعتدي مسلح والمدافع يستخدم سلاحاً. :: Die Notwehr kann den Gebrauch einer Waffe rechtfertigen, wenn der Angriff nicht anders abwehrbar ist. :: يمكن للدفاع الشرعي تبرير استخدام السلاح إذا تعذر دفع الاعتداء بغيره.
+@Straftaten gegen die Allgemeinheit|2|§ 35 StGB
+Ein Täter begeht eine Tat, um einen Angehörigen zu retten. :: يرتكب فاعل جريمة لإنقاذ قريب. :: Der entschuldigende Notstand setzt eine gegenwärtige Gefahr für Leben oder Gesundheit naher Angehöriger voraus. :: الضرورة المعفية تفترض خطراً حاضراً على حياة أو صحة الأقارب.
+@Straftaten gegen die Allgemeinheit|3|§ 17 StGB
+Ein Täter hätte die Rechtswidrigkeit leicht erkennen können. :: كان بإمكان الفاعل إدراك عدم المشروعية بسهولة. :: Ein vermeidbarer Verbotsirrtum beseitigt die Schuld nicht. :: الغلط القابل للتجنب في حظر الفعل لا يعفي من الذنب.
+@Straftaten gegen die Allgemeinheit|2|§ 25 StGB
+Ein Täter sorgt dafür, dass ein anderer die Tat ausführt. :: يضمن فاعل أن ينفذ شخص آخر الجريمة. :: Wer die Tat durch einen anderen begeht, wird als mittelbarer Täter bestraft. :: من يرتكب الجريمة بواسطة شخص آخر يعاقب كفاعل غير مباشر.
+@Straftaten gegen die Allgemeinheit|2|§ 27 StGB
+Ein Zeuge bestärkt den Täter vor der Tat. :: يشجع شاهد الفاعل قبل الجريمة. :: Psychische Beihilfe kann durch Bestärkung des Tatentschlusses geleistet werden. :: المساعدة النفسية يمكن تقديمها بتقوية قرار الجريمة.
+@Straftaten gegen die Allgemeinheit|3|§ 30 StGB
+Zwei Personen verabreden einen Einbruch. :: يتفق شخصان على اقتحام. :: Die Verabredung zu einem Verbrechen ist bereits strafbar. :: الاتفاق على جناية معاقب عليه بالفعل.
+@Straftaten gegen die Allgemeinheit|2|§ 164 StGB
+Ein Sicherheitsmitarbeiter beschuldigt einen Unschuldigen einer Straftat. :: يتهم موظف أمن بريئاً بجريمة. :: Die falsche Verdächtigung ist strafbar, wenn der Täter weiß, dass die Behauptung unwahr ist. :: الاتهام الكاذب معاقب عليه إذا علم الفاعل أن الادعاء غير صحيح.
+@Straftaten gegen die Allgemeinheit|2|§ 187 StGB
+Ein Täter verbreitet eine unwahre Tatsache über einen Kollegen. :: ينشر فاعل حقيقة غير صحيحة عن زميل. :: Verleumdung ist die Verbreitung einer unwahren Tatsache, die den Betroffenen verächtlich macht. :: الافتراء هو نشر حقيقة غير صحيحة تجعل الشخص موضع احتقار.
+@Straftaten gegen die Allgemeinheit|2|§ 303c StGB
+Ein Täter verändert fremde Daten. :: يغيّر فاعل بيانات الغير. :: Datenveränderung ist die rechtswidrige Löschung, Unterdrückung oder Veränderung von Daten. :: تغيير البيانات هو الحذف أو الكبت أو التعديل غير المشروع للبيانات.

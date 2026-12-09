@@ -1,0 +1,66 @@
+{
+  "name": "outletlite-sicherheitsakademie",
+  "private": true,
+  "version": "1.0.0",
+  "description": "OutletLite Sicherheitsakademie — §34a Unterrichtung und Sachkundeprüfung, Deutsch-Arabisch",
+  "author": "OutletLite",
+  "license": "UNLICENSED",
+  "type": "module",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "content": "node scripts/build-content.mjs",
+    "dev": "vite",
+    "build": "npm run content && vite build",
+    "preview": "vite preview",
+    "validate": "node scripts/validate-content.mjs",
+    "icon": "node scripts/make-icon.mjs",
+    "electron:dev": "npm run build && cross-env OLSA_DEV=1 electron .",
+    "dist:win": "npm run build && electron-builder --win nsis --x64",
+    "dist:linux": "npm run build && electron-builder --linux AppImage --x64"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@vitejs/plugin-react": "4.3.4",
+    "cross-env": "7.0.3",
+    "electron": "33.2.1",
+    "electron-builder": "25.1.8",
+    "typescript": "5.6.3",
+    "vite": "6.0.3"
+  },
+  "build": {
+    "appId": "com.outletlite.sicherheitsakademie",
+    "productName": "OutletLite Sicherheitsakademie",
+    "copyright": "Copyright © OutletLite",
+    "directories": { "output": "release", "buildResources": "build" },
+    "files": ["dist/**/*", "electron/**/*", "package.json"],
+    "asar": true,
+    "compression": "maximum",
+    "win": {
+      "target": [{ "target": "nsis", "arch": ["x64"] }],
+      "icon": "build/icon.ico",
+      "artifactName": "OutletLite-Sicherheitsakademie-${version}-Windows-x64.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "OutletLite Sicherheitsakademie",
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "deleteAppDataOnUninstall": false
+    },
+    "linux": {
+      "target": [{ "target": "AppImage", "arch": ["x64"] }],
+      "icon": "build/icons",
+      "category": "Education",
+      "artifactName": "OutletLite-Sicherheitsakademie-${version}-Linux-x86_64.${ext}"
+    }
+  }
+}

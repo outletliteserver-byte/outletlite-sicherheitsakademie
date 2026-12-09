@@ -1,0 +1,109 @@
+# r11 - Erste Hilfe
+@Rettungskette|1|Erste-Hilfe-Leitlinien
+Ein Besucher bricht plötzlich zusammen. :: ينهار زائر فجأة. :: Die Rettungskette beginnt mit Absichern, Notruf und Erster Hilfe. :: تبدأ سلسلة الإنقاذ بالتأمين ونداء الطوارئ والإسعافات الأولية.
+@Rettungskette|1|Erste-Hilfe-Leitlinien
+Ein Verletzter liegt auf der Fahrbahn. :: مصاب على الطريق. :: Zuerst muss die Unfallstelle abgesichert werden, um weitere Unfälle zu verhindern. :: يجب أولاً تأمين مكان الحادث لمنع حوادث أخرى.
+@Rettungskette|1|Erste-Hilfe-Leitlinien
+Ein Notfall ereignet sich im Betrieb. :: تحدث حالة طوارئ في المؤسسة. :: Der europaweite Notruf lautet 112. :: رقم الطوارئ الأوروبي هو 112.
+@Rettungskette|2|Erste-Hilfe-Leitlinien
+Ein Anrufer wählt den Notruf. :: يتصل شخص برقم الطوارئ. :: Bei der Meldung sind Ort, Situation, Zahl der Betroffenen und Rückfragen zu nennen. :: يجب ذكر المكان والوضع وعدد المصابين والاستفسارات.
+@Rettungskette|2|Erste-Hilfe-Leitlinien
+Der Notruf ist beendet. :: انتهى نداء الطوارئ. :: Der Anrufer darf erst auflegen, wenn die Leitstelle alle Angaben aufgenommen hat. :: لا يجوز إنهاء المكالمة إلا بعد تسجيل المركز كل البيانات.
+@Rettungskette|2|Erste-Hilfe-Leitlinien
+Ein Verletzter wird versorgt. :: يُسعف مصاب. :: Der Ersthelfer muss seine eigene Sicherheit beachten und Schutzhandschuhe tragen. :: يجب على المسعف مراعاة سلامته وارتداء قفازات الحماية.
+@Bewusstsein und Atmung|1|Erste-Hilfe-Leitlinien
+Eine Person liegt reglos am Boden. :: شخص ملقى بلا حركة. :: Zuerst wird die Bewusstseinslage geprüft durch Ansprechen und leichtes Rütteln. :: يُفحص الوعي أولاً بالكلام والهز الخفيف.
+@Bewusstsein und Atmung|1|Erste-Hilfe-Leitlinien
+Eine bewusstlose Person atmet nicht. :: شخص فاقد الوعي لا يتنفس. :: Bei fehlender Atmung ist sofort mit der Herz-Lungen-Wiederbelebung zu beginnen. :: عند غياب التنفس يجب البدء فوراً بالإنعاش القلبي الرئوي.
+@Bewusstsein und Atmung|2|Erste-Hilfe-Leitlinien
+Der Ersthelfer prüft die Atmung. :: يفحص المسعف التنفس. :: Die Atmung wird nach Freimachen der Atemwege höchstens zehn Sekunden geprüft. :: يُفحص التنفس بعد فتح المسالك لمدة لا تزيد عن عشر ثوانٍ.
+@Bewusstsein und Atmung|2|Erste-Hilfe-Leitlinien
+Eine bewusstlose Person atmet normal. :: شخص فاقد الوعي يتنفس بشكل طبيعي. :: Bei normaler Atmung wird die stabile Seitenlage angewendet. :: عند التنفس الطبيعي تُستخدم وضعية الاستلقاء الجانبي المستقرة.
+@Bewusstsein und Atmung|2|Erste-Hilfe-Leitlinien
+Eine bewusstlose Person liegt auf dem Rücken. :: شخص فاقد الوعي مستلقٍ على ظهره. :: Die stabile Seitenlage verhindert das Zurückfallen der Zunge und das Ersticken an Erbrochenem. :: وضعية الاستلقاء الجانبي تمنع سقوط اللسان والاختناق بالقيء.
+@Bewusstsein und Atmung|3|Erste-Hilfe-Leitlinien
+Eine bewusstlose Person atmet nur selten. :: شخص فاقد الوعي يتنفس ببطء شديد. :: Schnappatmung gilt als Atemstillstand und erfordert sofortige Wiederbelebung. :: اللهاث يُعد توقف تنفس ويستلزم إنعاشاً فورياً.
+@Herz-Lungen-Wiederbelebung|1|Erste-Hilfe-Leitlinien
+Ein Erwachsener hat keinen Puls und keine Atmung. :: شخص بالغ بلا نبض ولا تنفس. :: Bei der Wiederbelebung werden 30 Herzdruckmassagen und 2 Beatmungen im Wechsel durchgeführt. :: في الإنعاش تُنفذ 30 ضغطة صدرية و2 نفسين بالتناوب.
+@Herz-Lungen-Wiederbelebung|1|Erste-Hilfe-Leitlinien
+Die Herzdruckmassage wird durchgeführt. :: يُجرى الضغط الصدري. :: Die Druckfrequenz soll 100 bis 120 pro Minute betragen. :: يجب أن يكون معدل الضغط من 100 إلى 120 في الدقيقة.
+@Herz-Lungen-Wiederbelebung|2|Erste-Hilfe-Leitlinien
+Die Drucktiefe wird kontrolliert. :: يُفحص عمق الضغط. :: Die Drucktiefe beträgt bei Erwachsenen etwa fünf bis sechs Zentimeter. :: عمق الضغط عند البالغين نحو خمسة إلى ستة سنتيمترات.
+@Herz-Lungen-Wiederbelebung|2|Erste-Hilfe-Leitlinien
+Ein Ersthelfer kann keine Beatmung durchführen. :: لا يستطيع المسعف إجراء التنفس الاصطناعي. :: Eine reine Herzdruckmassage ist besser als keine Wiederbelebung. :: الضغط الصدري وحده أفضل من عدم الإنعاش.
+@Herz-Lungen-Wiederbelebung|3|Erste-Hilfe-Leitlinien
+Die Wiederbelebung wird unterbrochen. :: يُوقف الإنعاش. :: Unterbrechungen der Herzdruckmassage sind so kurz wie möglich zu halten. :: يجب تقصير فترات توقف الضغط الصدري قدر الإمكان.
+@Herz-Lungen-Wiederbelebung|2|Erste-Hilfe-Leitlinien
+Ein Defibrillator ist verfügbar. :: يتوفر جهاز صدمات. :: Ein AED soll so schnell wie möglich eingesetzt werden und ersetzt die Wiederbelebung nicht. :: يجب استخدام جهاز الصدمات بأسرع وقت ولا يغني عن الإنعاش.
+@Herz-Lungen-Wiederbelebung|2|Erste-Hilfe-Leitlinien
+Ein AED wird geöffnet. :: يُفتح جهاز الصدمات. :: Die Sprachanweisungen des Geräts sind zu befolgen. :: يجب اتباع تعليمات الجهاز الصوتية.
+@Herz-Lungen-Wiederbelebung|3|Erste-Hilfe-Leitlinien
+Der Rettungsdienst übernimmt. :: تتولى خدمة الإنقاذ. :: Bis zum Eintreffen des Rettungsdienstes wird die Wiederbelebung fortgesetzt. :: يُواصل الإنعاش حتى وصول خدمة الإنقاذ.
+@Blutungen und Wunden|1|Erste-Hilfe-Leitlinien
+Eine Wunde blutet stark. :: جرح ينزف بشدة. :: Starke Blutungen werden durch direkten Druck und einen Druckverband gestillt. :: تُوقف النزيف الشديد بالضغط المباشر وضمادة ضاغطة.
+@Blutungen und Wunden|2|Erste-Hilfe-Leitlinien
+Ein Druckverband wird angelegt. :: تُوضع ضمادة ضاغطة. :: Der Verband soll die Blutung stoppen, ohne die Durchblutung vollständig zu unterbrechen. :: يجب أن توقف الضمادة النزيف دون قطع الدورة الدموية كلياً.
+@Blutungen und Wunden|2|Erste-Hilfe-Leitlinien
+Eine stark blutende Wunde wird versorgt. :: يُسعف جرح ينزف بشدة. :: Die betroffene Gliedmaße kann hochgelagert werden, wenn keine Fraktur vorliegt. :: يمكن رفع الطرف المصاب إذا لم يكن هناك كسر.
+@Blutungen und Wunden|1|Erste-Hilfe-Leitlinien
+Eine Schürfwunde wird versorgt. :: يُسعف جرح سطحي. :: Wunden werden mit sterilem Material abgedeckt und nicht mit den Fingern berührt. :: تُغطى الجروح بمواد معقمة ولا تُلمس بالأصابع.
+@Blutungen und Wunden|2|Erste-Hilfe-Leitlinien
+Ein Fremdkörper steckt in einer Wunde. :: جسم غريب مغروس في جرح. :: Der Fremdkörper soll nicht entfernt, sondern polsternd umlegt und fixiert werden. :: لا يجوز إزالة الجسم الغريب بل يُحاط بحشوة ويُثبت.
+@Blutungen und Wunden|3|Erste-Hilfe-Leitlinien
+Eine lebensbedrohliche Blutung am Bein wird nicht beherrschbar. :: نزيف مهدد للحياة في الساق لا يمكن السيطرة عليه. :: Als letztes Mittel kann ein Abbinden oberhalb der Blutung erforderlich sein. :: كحل أخير قد يلزم ربط فوق النزيف.
+@Verbrennungen und Verbrühungen|1|Erste-Hilfe-Leitlinien
+Eine Hand wird verbrannt. :: تُحرق يد. :: Verbrennungen werden mit kühlem Wasser etwa zehn bis zwanzig Minuten gekühlt. :: تُبرد الحروق بماء فاتر نحو عشر إلى عشرين دقيقة.
+@Verbrennungen und Verbrühungen|2|Erste-Hilfe-Leitlinien
+Eine Verbrennung wird mit Eis gekühlt. :: يُبرد حرق بالثلج. :: Eis darf nicht auf Verbrennungen gelegt werden. :: لا يجوز وضع الثلج على الحروق.
+@Verbrennungen und Verbrühungen|2|Erste-Hilfe-Leitlinien
+Eine Brandwunde wird mit Salbe behandelt. :: يُعالج جرح حرق بمرهم. :: Verbrennungen sollen nicht mit Salben oder Hausmitteln behandelt werden. :: لا يجوز علاج الحروق بالمراهم أو الوسائل المنزلية.
+@Verbrennungen und Verbrühungen|1|Erste-Hilfe-Leitlinien
+Kleidung brennt am Körper. :: تحترق الملابس على الجسم. :: Brennende Kleidung wird gelöscht und nicht von der Haut gerissen. :: تُطفأ الملابس المحترقة ولا تُنزع عن الجلد.
+@Verbrennungen und Verbrühungen|2|Erste-Hilfe-Leitlinien
+Ein Kind verbrüht sich mit heißem Wasser. :: يصاب طفل بحروق بماء ساخن. :: Verbrühungen werden sofort mit Wasser gekühlt und die Kleidung nicht abgezogen. :: تُبرد الحروق فوراً بالماء ولا تُنزع الملابس.
+@Verbrennungen und Verbrühungen|3|Erste-Hilfe-Leitlinien
+Eine große Fläche ist verbrannt. :: مساحة كبيرة محروقة. :: Bei großen Verbrennungen ist der Rettungsdienst zu rufen und die Unterkühlung zu vermeiden. :: عند الحروق الكبيرة يجب استدعاء الإسعاف وتجنب انخفاض حرارة الجسم.
+@Knochen und Wirbelsäule|1|Erste-Hilfe-Leitlinien
+Ein Arm ist gebrochen. :: ذراع مكسورة. :: Brüche werden ruhiggestellt und nicht eingerenkt. :: تُثبت الكسور ولا تُرد.
+@Knochen und Wirbelsäule|2|Erste-Hilfe-Leitlinien
+Ein Verletzter hat Rückenschmerzen nach einem Sturz. :: مصاب يشكو ألم ظهر بعد سقوط. :: Bei Verdacht auf Wirbelsäulenverletzung darf die Person nicht bewegt werden. :: عند الاشتباه في إصابة العمود الفقري لا يجوز تحريك الشخص.
+@Knochen und Wirbelsäule|2|Erste-Hilfe-Leitlinien
+Ein Motorradfahrer liegt verletzt auf der Straße. :: سائق دراجة نارية مصاب على الطريق. :: Der Helm wird nur bei Atemproblemen abgenommen. :: لا تُنزع الخوذة إلا عند مشاكل التنفس.
+@Knochen und Wirbelsäule|3|Erste-Hilfe-Leitlinien
+Ein Knochenbruch blutet stark. :: كسر ينزف بشدة. :: Bei offenen Brüchen werden Blutung gestillt und die Wunde steril abgedeckt. :: في الكسور المفتوحة يُوقف النزيف وتُغطى الجروح بمواد معقمة.
+@Vergiftungen und Atemnot|1|Erste-Hilfe-Leitlinien
+Eine Person hat giftige Dämpfe eingeatmet. :: استنشق شخص أبخرة سامة. :: Die Person wird an die frische Luft gebracht und der Notruf gewählt. :: يُنقل الشخص إلى الهواء النقي ويُطلب رقم الطوارئ.
+@Vergiftungen und Atemnot|2|Erste-Hilfe-Leitlinien
+Eine Person hat Reinigungsmittel getrunken. :: شرب شخص منظفاً. :: Bei Vergiftungen soll keine Milch gegeben werden; Giftnotruf und Rettungsdienst sind zu rufen. :: في حالات التسمم لا يُعطى الحليب ويجب الاتصال بمركز السموم والإسعاف.
+@Vergiftungen und Atemnot|1|Erste-Hilfe-Leitlinien
+Eine Person verschluckt sich an einem Stück Brot. :: يختنق شخص بقطعة خبز. :: Bei vollständiger Atemwegverlegung werden fünf Rückenschläge und fünf Oberbauchstöße durchgeführt. :: عند انسداد المسالك الكامل تُنفذ خمس ضربات ظهر وخمس ضغطات بطنية.
+@Vergiftungen und Atemnot|2|Erste-Hilfe-Leitlinien
+Eine Person hat Rauch eingeatmet. :: استنشق شخص دخاناً. :: Bei Rauchgasvergiftung ist die Person aus dem Gefahrenbereich zu bringen und der Notruf zu wählen. :: في تسمم الدخان يجب إخراج الشخص من منطقة الخطر وطلب الطوارئ.
+@Vergiftungen und Atemnot|3|Erste-Hilfe-Leitlinien
+Ein Stromschlag trifft eine Person. :: تعرض شخص لصعقة كهربائية. :: Vor jeder Hilfe muss die Stromquelle abgeschaltet werden. :: قبل أي مساعدة يجب فصل مصدر الكهرباء.
+@Kreislauf und innere Notfälle|1|Erste-Hilfe-Leitlinien
+Eine Person hat einen Herzinfarkt. :: شخص مصاب بنوبة قلبية. :: Bei Herzinfarkt wird der Notruf gewählt, die Person beruhigt und nicht belastet. :: في النوبة القلبية يُطلب الطوارئ ويُهدأ الشخص ولا يُجهد.
+@Kreislauf und innere Notfälle|1|Erste-Hilfe-Leitlinien
+Eine Person zeigt Anzeichen eines Schlaganfalls. :: يظهر على شخص علامات جلطة دماغية. :: Bei Schlaganfall ist sofort der Rettungsdienst über 112 zu rufen. :: عند الجلطة الدماغية يجب استدعاء الإسعاف فوراً عبر 112.
+@Kreislauf und innere Notfälle|2|Erste-Hilfe-Leitlinien
+Ein Schockzustand tritt ein. :: تحدث حالة صدمة. :: Der Betroffene wird flach gelagert, warm gehalten und nicht allein gelassen. :: يُستلقى المصاب مسطحاً ويُدفأ ولا يُترك وحده.
+@Kreislauf und innere Notfälle|2|Erste-Hilfe-Leitlinien
+Ein Diabetiker wirkt verwirrt. :: يبدو مريض سكري مشوشاً. :: Bei Verdacht auf Unterzuckerung kann bei Bewusstsein Traubenzucker helfen. :: عند الاشتباه في نقص السكر مع الوعي يمكن أن يساعد سكر العنب.
+@Kreislauf und innere Notfälle|3|Erste-Hilfe-Leitlinien
+Eine Person hat einen Krampfanfall. :: يعاني شخص من نوبة صرع. :: Der Betroffene wird vor Verletzungen geschützt, nicht festgehalten und nach dem Anfall in die Seitenlage gebracht. :: يُحمى المصاب من الإصابات ولا يُقيد ويُوضع في الوضع الجانبي بعد النوبة.
+@Kreislauf und innere Notfälle|2|Erste-Hilfe-Leitlinien
+Eine Person friert stark. :: يعاني شخص من برد شديد. :: Unterkühlte Personen werden langsam erwärmt und nicht mit heißem Wasser übergossen. :: يُدفأ المصابون بانخفاض الحرارة ببطء ولا يُسكب عليهم ماء ساخن.
+@Kreislauf und innere Notfälle|3|Erste-Hilfe-Leitlinien
+Ein Arbeiter hat einen Hitzschlag. :: يعاني عامل من ضربة شمس. :: Die Person wird in den Schatten gebracht, gekühlt und der Rettungsdienst gerufen. :: يُنقل الشخص إلى الظل ويُبرد ويُستدعى الإسعاف.
+@Dokumentation und Nachsorge|2|Erste-Hilfe-Leitlinien
+Ein Ersthelfer dokumentiert einen Notfall. :: يوثق مسعف حالة طوارئ. :: Zeit, Ablauf, Maßnahmen und Betroffene werden dokumentiert. :: يُوثق الوقت والمجرى والإجراءات والمصابون.
+@Dokumentation und Nachsorge|2|Erste-Hilfe-Leitlinien
+Ein Unfall wird nicht gemeldet. :: لا يُبلغ عن حادث. :: Arbeitsunfälle sind dem Arbeitgeber zu melden und zu dokumentieren. :: يجب إبلاغ صاحب العمل بحوادث العمل وتوثيقها.
+@Dokumentation und Nachsorge|2|Erste-Hilfe-Leitlinien
+Ein Ersthelfer ist unsicher. :: المسعف غير واثق. :: Unsicherheit entbindet nicht von der Hilfeleistung; der Notruf kann Unterstützung geben. :: عدم الثقة لا يعفي من المساعدة ويمكن لرقم الطوارئ تقديم الدعم.
+@Dokumentation und Nachsorge|3|Erste-Hilfe-Leitlinien
+Ein Ersthelfer hat Angst vor Fehlern. :: يخاف مسعف من الأخطاء. :: Unterlassene Hilfeleistung ist strafbar, fehlerhafte Hilfe in guter Absicht wird nicht bestraft. :: الامتناع عن المساعدة معاقب عليه والمساعدة الخاطئة بحسن نية لا تعاقب.
+@Dokumentation und Nachsorge|2|Erste-Hilfe-Leitlinien
+Der Rettungsdienst trifft ein. :: تصل خدمة الإنقاذ. :: Der Ersthelfer übergibt die Informationen und bleibt für Rückfragen verfügbar. :: يسلّم المسعف المعلومات ويبقى متاحاً للاستفسارات.
+@Dokumentation und Nachsorge|2|Erste-Hilfe-Leitlinien
+Ein Ersthelfer ist selbst verletzt. :: المسعف نفسه مصاب. :: Eigenschutz geht vor; die Rettungskette kann auch durch andere Personen unterstützt werden. :: حماية النفس أولاً ويمكن أن تساعد سلسلة الإنقاذ أشخاصاً آخرين.

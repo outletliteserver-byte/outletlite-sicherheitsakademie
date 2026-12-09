@@ -1,0 +1,173 @@
+# r02 - BGB Allgemeiner Teil und Schuldrecht
+@Vertragsabschluss|1|§§ 145 ff. BGB
+Ein Kunde fragt, wie ein Kaufvertrag überhaupt entsteht. :: يسأل عميل كيف ينشأ عقد البيع أصلاً. :: Ein Vertrag entsteht durch zwei übereinstimmende Willenserklärungen, nämlich Angebot und Annahme. :: ينشأ العقد بتصريحين متطابقين بالإرادة هما العرض والقبول.
+@Vertragsabschluss|1|§ 145 BGB
+Ein Verkäufer möchte ein Angebot zurückziehen. :: يريد بائع سحب عرضه. :: Wer ein Angebot macht, ist daran gebunden, sofern er die Bindung nicht ausgeschlossen hat. :: من يقدم عرضاً يكون ملزماً به إلا إذا استبعد الالتزام.
+@Vertragsabschluss|1|§ 147 BGB
+Ein Kunde antwortet auf ein Angebot sofort. :: يرد عميل على عرض فوراً. :: Die Annahme eines präsenten Angebots muss sofort erfolgen. :: يجب قبول العرض المقدم حضورياً فوراً.
+@Vertragsabschluss|2|§ 149 BGB
+Eine Bestellung wird erst nach zwei Wochen bestätigt. :: يُؤكد طلب بعد أسبوعين فقط. :: Eine verspätete Annahme gilt als neues Angebot. :: القبول المتأخر يُعد عرضاً جديداً.
+@Vertragsabschluss|2|§ 151 BGB
+Ein Onlinehändler liefert Ware ohne Bestätigung. :: يسلّم متجر إلكتروني بضاعة دون تأكيد. :: Bei Geschäften, die eine sofortige Erledigung erwarten, kann die Annahme auch durch Handlung erfolgen. :: في الأعمال التي تتوقع تنفيذاً فورياً يجوز القبول بالفعل أيضاً.
+@Vertragsabschluss|2|§ 157 BGB
+Die Parteien streiten über den Inhalt einer Absprache. :: يتنازع الطرفان حول مضمون اتفاق. :: Verträge sind nach Treu und Glauben und nach der Verkehrssitte auszulegen. :: تُفسر العقود وفق الأمانة والثقة والعرف التجاري.
+@Vertragsabschluss|2|§ 133 BGB
+Ein Kunde erklärt etwas anderes als er will. :: يصرح عميل بشيء مختلف عما يريد. :: Bei der Auslegung ist der wirkliche Wille zu erforschen und nicht am Wortlaut zu haften. :: عند التفسير يجب البحث عن الإرادة الحقيقية وعدم التمسك باللفظ.
+@Vertragsabschluss|3|§ 311 Abs. 2 BGB
+Ein Interessent bricht Vertragsverhandlungen ohne Grund ab. :: يقطع مهتم مفاوضات العقد دون سبب. :: Bereits bei Vertragsverhandlungen bestehen Pflichten zur Rücksichtnahme; ein schuldhaftes Verhalten kann Schadensersatz auslösen. :: توجد أثناء المفاوضات واجبات مراعاة ويمكن للسلوك الخاطئ أن يثير تعويضاً.
+@Vertragsabschluss|1|§ 433 BGB
+Ein Kunde fragt nach den Pflichten des Verkäufers beim Kaufvertrag. :: يسأل عميل عن واجبات البائع في عقد البيع. :: Der Verkäufer muss die Sache übergeben und dem Käufer das Eigentum verschaffen. :: يجب على البائع تسليم الشيء ونقل الملكية إلى المشتري.
+@Vertragsabschluss|2|§ 433 BGB
+Ein Käufer fragt nach seinen Pflichten. :: يسأل مشترٍ عن واجباته. :: Der Käufer muss den vereinbarten Kaufpreis zahlen und die gekaufte Sache abnehmen. :: يجب على المشتري دفع الثمن المتفق عليه واستلام الشيء المشترى.
+@Willenserklärung und Zugang|1|§ 130 BGB
+Ein Kündigungsschreiben wird verschickt. :: تُرسل رسالة إنهاء. :: Eine empfangsbedürftige Willenserklärung wird wirksam, wenn sie dem Empfänger zugeht. :: التصريح بالإرادة المتجه إلى شخص آخر يصبح نافذاً عندما يصل إليه.
+@Willenserklärung und Zugang|2|§ 130 BGB
+Der Empfänger eines Briefes ist verreist. :: المسافر الذي يستلم الرسالة متغيب. :: Der Zugang ist in dem Zeitpunkt erfolgt, in dem der Brief unter normalen Umständen zur Kenntnis genommen werden kann. :: يتم الوصول في الوقت الذي يمكن فيه الاطلاع على الرسالة في الظروف العادية.
+@Willenserklärung und Zugang|2|§ 119 BGB
+Ein Bewachungsvertrag wird wegen unbemerkten Schreibfehlers geschlossen. :: يُبرم عقد حراسة بسبب خطأ كتابي غير ملحوظ. :: Auslegung geht dem Irrtum vor, wenn der Empfänger den wirklichen Willen erkennen konnte. :: يسبق التفسير الطعن بالغلط إذا كان المتلقي يستطيع إدراك الإرادة الحقيقية.
+@Willenserklärung und Zugang|2|§ 116 BGB
+Ein Scherz wird in einer Erklärung versteckt. :: يُخفى مزح في تصريح. :: Eine Erklärung, die im Bewusstsein der mangelnden Ernstlichkeit abgegeben wird, ist nichtig. :: التصريح الذي يُقدم مع الوعي بعدم الجدية باطل.
+@Willenserklärung und Zugang|3|§ 242 BGB
+Ein Vertragspartner beruft sich auf eine Formvorschrift, obwohl er selbst die Form vereitelt hat. :: يتمسك طرف بشكل معين بعد أن أفسده هو نفسه. :: Wer die Erfüllung einer ihm obliegenden Formvorschrift treuwidrig vereitelt, kann sich nach Treu und Glauben nicht darauf berufen. :: من يفسد وجوب الشكل الملقى على عاتقه خرقاً للأمانة لا يجوز له التمسك به.
+@Willenserklärung und Zugang|2|§ 133 BGB
+Eine E-Mail soll eine Willenserklärung enthalten. :: يُفترض أن بريداً إلكترونياً يحتوي تصريحاً بالإرادة. :: Auch eine E-Mail kann eine Willenserklärung wirksam übermitteln, wenn der Zugang gesichert ist. :: يمكن للبريد الإلكتروني أن ينقل تصريحاً بالإرادة بفعالية إذا كان الوصول مضموناً.
+@Geschäftsfähigkeit|1|§ 104 BGB
+Ein Kind ist sechs Jahre alt. :: طفل عمره ست سنوات. :: Kinder unter sieben Jahren sind geschäftsunfähig. :: الأطفال دون السابعة فاقدو الأهلية التجارية.
+@Geschäftsfähigkeit|1|§ 106 BGB
+Ein Jugendlicher ist fünfzehn Jahre alt. :: شاب عمره خمس عشرة سنة. :: Minderjährige ab sieben Jahren sind beschränkt geschäftsfähig. :: القاصرون من السابعة أهلية تجارية محدودة.
+@Geschäftsfähigkeit|1|§ 2 BGB
+Ein Bürger fragt, wann die Volljährigkeit beginnt. :: يسأل مواطن متى تبدأ سن الرشد. :: Die Volljährigkeit beginnt mit der Vollendung des achtzehnten Lebensjahres. :: يبدأ الرشد بإتمام السنة الثامنة عشرة.
+@Geschäftsfähigkeit|2|§ 107 BGB
+Ein Kind erhält ein Geschenk. :: يتلقى طفل هدية. :: Für einen lediglich rechtlich vorteilhaften Vertrag braucht der Minderjährige keine Einwilligung. :: للعقد المفيد قانوناً فقط لا يحتاج القاصر إلى موافقة.
+@Geschäftsfähigkeit|2|§ 108 BGB
+Ein Minderjähriger kauft ein Fahrrad ohne Zustimmung der Eltern. :: يشتري قاصر دراجة دون موافقة والديه. :: Der Vertrag ist schwebend unwirksam und wird wirksam, wenn der gesetzliche Vertreter genehmigt. :: العقد غير نافذ معلقاً ويصبح نافذاً إذا وافق الممثل القانوني.
+@Geschäftsfähigkeit|2|§ 110 BGB
+Ein Jugendlicher bezahlt ein Buch aus seinem Taschengeld. :: يدفع شاب ثمن كتاب من مصروفه. :: Der Taschengeldparagraf erlaubt Geschäfte, wenn der Minderjährige die Leistung aus Mitteln bewirkt, die ihm zur freien Verfügung stehen. :: بند المصروف يسمح بالتصرفات إذا أدى القاصر المقابل من أموال مخصصة له بحرية.
+@Geschäftsfähigkeit|3|§ 105 BGB
+Ein Geschäftsunfähiger erklärt einen Vertrag im klaren Zustand. :: يصرح فاقد الأهلية بعقد في حالة وعي. :: Eine Willenserklärung, die im Zustand der Geschäftsunfähigkeit abgegeben wird, ist nichtig. :: التصريح الذي يُقدم في حالة فقدان الأهلية باطل.
+@Geschäftsfähigkeit|2|§ 1629 BGB
+Ein Minderjähriger wird von seiner Mutter vertreten. :: يمثل والدة قاصراً. :: Die Eltern vertreten das Kind gemeinsam, soweit das Gesetz nichts anderes bestimmt. :: يمثل الوالدان الطفل معاً ما لم يحدد القانون خلاف ذلك.
+@Geschäftsfähigkeit|3|§ 107 BGB
+Ein Minderjähriger will einen Vertrag mit Verpflichtung schließen. :: يريد قاصر إبرام عقد بالتزام. :: Verpflichtungsgeschäfte bedürfen der Einwilligung des gesetzlichen Vertreters, wenn sie nicht lediglich vorteilhaft sind. :: التصرفات الملزمة تحتاج إلى موافقة الممثل القانوني إذا لم تكن مفيدة فقط.
+@Geschäftsfähigkeit|2|§ 1643 BGB
+Die Eltern wollen für ihr Kind ein Grundstück kaufen. :: يريد الوالدان شراء عقار لطفلهما. :: Für bestimmte Geschäfte benötigen die Eltern die Genehmigung des Familiengerichts. :: تحتاج الوالدان في تصرفات معينة إلى موافقة محكمة الأسرة.
+@Geschäftsfähigkeit|1|§ 104 BGB
+Ein Volljähriger leidet dauerhaft an einer krankhaften Störung der Geistestätigkeit. :: يعاني شخص راشد من اضطراب مرضي دائم في النشاط الذهني. :: Geschäftsunfähig ist auch, wer wegen einer krankhaften Störung die Willenserklärung nicht frei bilden kann. :: فاقد الأهلية أيضاً من لا يستطيع تكوين التصريح بحرية بسبب اضطراب مرضي.
+@Form der Rechtsgeschäfte|1|§ 126 BGB
+Ein Vertrag soll schriftlich geschlossen werden. :: يجب إبرام عقد كتابياً. :: Bei der Schriftform muss die Urkunde von den Parteien eigenhändig unterschrieben werden. :: في الشكل الكتابي يجب أن يوقّع الطرفان الوثيقة بخط اليد.
+@Form der Rechtsgeschäfte|1|§ 125 BGB
+Ein gesetzlich vorgeschriebenes Formerfordernis wird nicht eingehalten. :: لا يُراعى شرط الشكل المنصوص عليه قانوناً. :: Ein Rechtsgeschäft, das der gesetzlichen Form ermangelt, ist nichtig. :: التصرف القانوني الذي يفتقد الشكل القانوني باطل.
+@Form der Rechtsgeschäfte|2|§ 311b BGB
+Ein Grundstück soll verkauft werden. :: يجب بيع عقار. :: Ein Kaufvertrag über ein Grundstück bedarf der notariellen Beurkundung. :: عقد بيع العقار يحتاج إلى توثيق رسمي لدى كاتب العدل.
+@Form der Rechtsgeschäfte|2|§ 128 BGB
+Die Parteien wollen notarielle Beurkundung. :: يريد الطرفان توثيقاً رسمياً. :: Bei notarieller Beurkundung muss der Notar die Erklärungen beurkunden und die Beteiligten belehren. :: في التوثيق الرسمي يجب على كاتب العدل توثيق التصريحات وإرشاد المعنيين.
+@Form der Rechtsgeschäfte|2|§ 126a BGB
+Ein Vertrag wird elektronisch geschlossen. :: يُبرم عقد إلكترونياً. :: Die elektronische Form ersetzt die Schriftform nur, wenn dies gesetzlich zugelassen ist und die Erklärung qualifiziert signiert wird. :: الشكل الإلكتروني يحل محل الكتابي فقط إذا سمح القانون بذلك ووُقّع التصريح توقيعاً مؤهلاً.
+@Form der Rechtsgeschäfte|3|§ 125 BGB
+Die Parteien vereinbaren Schriftform, halten sie aber nicht ein. :: يتفق الطرفان على الشكل الكتابي ولا يراعيانه. :: Bei gewillkürter Schriftform kann der Formmangel durch Auslegung überwunden werden, wenn der Wille zur Bindung feststeht. :: في الشكل الاتفاقي يمكن تجاوز عيب الشكل بالتفسير إذا ثبتت إرادة الالتزام.
+@Anfechtung und Nichtigkeit|1|§ 119 BGB
+Ein Käufer hat sich über den Preis geirrt. :: أخطأ مشترٍ في الثمن. :: Bei einem Irrtum über den Inhalt der Erklärung kann der Erklärende anfechten. :: عند الغلط في مضمون التصريح يجوز للمصرح الطعن.
+@Anfechtung und Nichtigkeit|1|§ 123 BGB
+Ein Verkäufer wird zur Unterschrift gezwungen. :: يُجبر بائع على التوقيع. :: Wer durch widerrechtliche Drohung zur Erklärung bestimmt wurde, kann anfechten. :: من أُجبر على التصريح بتهديد غير مشروع يجوز له الطعن.
+@Anfechtung und Nichtigkeit|2|§ 121 BGB
+Ein Anfechtungsberechtigter wartet mehrere Monate. :: ينتظر من له حق الطعن عدة أشهر. :: Die Anfechtung wegen Irrtums muss unverzüglich nach Kenntnis erfolgen. :: يجب الطعن بسبب الغلط فوراً بعد العلم.
+@Anfechtung und Nichtigkeit|2|§ 124 BGB
+Ein Getäuschter erfährt erst ein Jahr später von der Täuschung. :: يعلم من خُدع بالتضليل بعد سنة. :: Die Anfechtungsfrist wegen Täuschung oder Drohung beträgt ein Jahr ab Kenntnis. :: مهلة الطعن بسبب التضليل أو التهديد سنة من العلم.
+@Anfechtung und Nichtigkeit|2|§ 142 BGB
+Eine angefochtene Erklärung wird rückwirkend betrachtet. :: يُنظر إلى تصريح مطعون فيه بأثر رجعي. :: Die angefochtene Willenserklärung gilt als von Anfang an nichtig. :: التصريح المطعون فيه يُعد باطلاً من البداية.
+@Anfechtung und Nichtigkeit|1|§ 134 BGB
+Ein Vertrag verstößt gegen ein gesetzliches Verbot. :: يخالف عقد حظراً قانونياً. :: Ein Rechtsgeschäft, das gegen ein gesetzliches Verbot verstößt, ist nichtig, wenn sich nichts anderes ergibt. :: التصرف المخالف لحظر قانوني باطل ما لم ينص القانون على غير ذلك.
+@Anfechtung und Nichtigkeit|2|§ 138 BGB
+Ein Vertrag verpflichtet zu einer sittenwidrigen Gegenleistung. :: يُلزم عقد بمقابل مخالف للآداب. :: Ein sittenwidriges Rechtsgeschäft ist nichtig. :: التصرف المخالف للآداب باطل.
+@Anfechtung und Nichtigkeit|3|§ 138 Abs. 2 BGB
+Ein Vertrag nutzt die Notlage eines anderen aus. :: يستغل عقد حالة اضطرار شخص آخر. :: Wucher ist nichtig, wenn ein auffälliges Missverhältnis zwischen Leistung und Gegenleistung ausgenutzt wird. :: الاستغلال الربوي باطل إذا استُغل تفاوت فاحش بين الأداء والمقابل.
+@Stellvertretung|1|§ 164 BGB
+Ein Mitarbeiter unterschreibt für das Unternehmen. :: يوقّع موظف باسم الشركة. :: Wer eine Willenserklärung im Namen eines anderen abgibt, muss dies offenlegen, damit sie für den Vertretenen wirkt. :: من يصرح باسم شخص آخر يجب أن يكشف ذلك ليعمل التصريح لصالح الممثل.
+@Stellvertretung|1|§ 167 BGB
+Ein Unternehmen erteilt einem Mitarbeiter Vollmacht. :: تمنح شركة توكيلاً لموظف. :: Die Vollmacht kann durch Erklärung gegenüber dem Bevollmächtigten oder dem Dritten erteilt werden. :: يمكن منح التوكيل بتصريح للموكل أو للطرف الثالث.
+@Stellvertretung|2|§ 168 BGB
+Ein Auftraggeber will die Vollmacht beenden. :: يريد عميل إنهاء التوكيل. :: Die Vollmacht erlischt, wenn das zugrunde liegende Rechtsverhältnis endet oder die Vollmacht widerrufen wird. :: ينتهي التوكيل بانتهاء العلاقة القانونية الأساسية أو بسحبه.
+@Stellvertretung|2|§ 179 BGB
+Ein Vertreter handelt ohne Vollmacht. :: يتصرف ممثل دون توكيل. :: Der Vertreter ohne Vertretungsmacht haftet dem Dritten nach dessen Wahl auf Erfüllung oder Schadensersatz. :: الممثل دون سلطة تمثيل يسأل تجاه الطرف الثالث حسب اختياره بالتنفيذ أو التعويض.
+@Stellvertretung|2|§ 166 BGB
+Ein Vertreter kennt einen Mangel, den der Vertretene nicht kennt. :: يعرف الممثل عيباً لا يعرفه الأصيل. :: Bei der Beurteilung von Kenntnis und Arglist kommt es auf den Vertreter an. :: في تقييم العلم وسوء النية يُعتد بالممثل.
+@Stellvertretung|3|§ 172 BGB
+Ein Vertreter legt eine Vollmachtsurkunde vor. :: يقدم ممثل وثيقة توكيل. :: Gegenüber dem Dritten gilt die Vollmacht als bestehend, wenn ihm eine Vollmachtsurkunde vorgelegt wird. :: تجاه الطرف الثالث يُعد التوكيل قائماً إذا قُدمت له وثيقة التوكيل.
+@Stellvertretung|3|§ 167 Abs. 2 BGB
+Ein Angestellter handelte über Jahre ohne schriftliche Vollmacht. :: تصرف موظف لسنوات دون توكيل كتابي. :: Eine Duldungsvollmacht kann entstehen, wenn der Vertretene das Handeln kennt und duldet. :: يمكن أن ينشأ توكيل ضمني إذا علم الأصيل بالتصرف وتحمله.
+@Stellvertretung|2|§ 181 BGB
+Ein Vertreter will mit sich selbst als Gegenpartei handeln. :: يريد ممثل التعاقد مع نفسه كطرف مقابل. :: Ein Insichgeschäft ist grundsätzlich unzulässig, sofern es nicht ausdrücklich gestattet ist. :: التصرف مع النفس غير جائز مبدئياً ما لم يُسمح به صراحة.
+@AGB und Verbraucherschutz|1|§ 305 BGB
+Ein Unternehmen verwendet vorformulierte Vertragsbedingungen. :: تستخدم شركة شروطاً تعاقدية معدّة مسبقاً. :: Allgemeine Geschäftsbedingungen werden nur wirksam in den Vertrag einbezogen, wenn sie wirksam vereinbart sind. :: الشروط العامة لا تصبح نافذة إلا إذا أُدرجت في العقد بشكل صحيح.
+@AGB und Verbraucherschutz|1|§ 305c BGB
+In AGB versteckt sich eine überraschende Klausel. :: يختفي في الشروط العامة بند مفاجئ. :: Überraschende und ungewöhnliche Klauseln werden nicht Vertragsbestandteil. :: البنود المفاجئة وغير العادية لا تصبح جزءاً من العقد.
+@AGB und Verbraucherschutz|2|§ 307 BGB
+Eine AGB-Klausel benachteiligt den Kunden unangemessen. :: بند في الشروط العامة يضر بالعميل بشكل غير مناسب. :: Eine unangemessene Benachteiligung führt zur Unwirksamkeit der Klausel. :: الإضرار غير المناسب يؤدي إلى بطلان البند.
+@AGB und Verbraucherschutz|1|§ 13 BGB
+Ein Privatkunde kauft Ware für den Haushalt. :: يشتري عميل خاص بضاعة للاستخدام المنزلي. :: Verbraucher ist jede natürliche Person, die zu Zwecken handelt, die überwiegend ihrer privaten Tätigkeit zuzurechnen sind. :: المستهلك هو كل شخص طبيعي يتصرف لأغراض تُنسب غالباً لنشاطه الخاص.
+@AGB und Verbraucherschutz|1|§ 14 BGB
+Ein Händler kauft Ware für seinen Betrieb. :: يشتري تاجر بضاعة لمؤسسته. :: Unternehmer ist, wer in Ausübung seiner gewerblichen oder selbständigen beruflichen Tätigkeit handelt. :: صاحب المشروع هو من يتصرف في إطار نشاطه التجاري أو المهني المستقل.
+@AGB und Verbraucherschutz|2|§ 355 BGB
+Ein Verbraucher bestellt online und will die Ware zurückgeben. :: يطلب مستهلك عبر الإنترنت ويريد إعادة البضاعة. :: Bei Fernabsatzverträgen besteht grundsätzlich ein Widerrufsrecht von vierzehn Tagen. :: في عقود البيع عن بُعد يوجد مبدئياً حق رجوع مدته أربعة عشر يوماً.
+@AGB und Verbraucherschutz|2|§ 312g BGB
+Ein Verbraucher kauft im Internet eine Dienstleistung. :: يشتري مستهلك خدمة عبر الإنترنت. :: Das Widerrufsrecht besteht bei Fernabsatzverträgen, soweit das Gesetz keine Ausnahme vorsieht. :: حق الرجوع قائم في عقود البيع عن بُعد ما لم ينص القانون على استثناء.
+@AGB und Verbraucherschutz|3|§ 312 BGB
+Ein Verbraucher wird an der Haustür zum Vertrag überredet. :: يُقنع مستهلك بعقد عند باب المنزل. :: Bei Haustürgeschäften besteht ein Widerrufsrecht, wenn die Voraussetzungen des Gesetzes vorliegen. :: في عقود الباب يوجد حق رجوع إذا توفرت شروط القانون.
+@Leistungsstörungen|1|§ 286 BGB
+Ein Schuldner zahlt nicht trotz Mahnung. :: لا يدفع المدين رغم الإنذار. :: Der Schuldner gerät in Verzug, wenn er nach Mahnung nicht leistet. :: يتأخر المدين إذا لم يؤدِّ بعد الإنذار.
+@Leistungsstörungen|2|§ 286 Abs. 2 BGB
+Eine Rechnung hat ein kalendermäßig bestimmtes Zahlungsdatum. :: لفاتورة تاريخ دفع محدد تقويمياً. :: Bei kalendermäßig bestimmter Leistungszeit tritt Verzug ohne Mahnung ein. :: عند تحديد وقت الأداء تقويمياً يبدأ التأخر دون إنذار.
+@Leistungsstörungen|2|§ 288 BGB
+Ein Schuldner zahlt nach Verzug. :: يدفع مدين بعد التأخر. :: Der Gläubiger kann Verzugszinsen verlangen. :: يمكن للدائن طلب فوائد التأخر.
+@Leistungsstörungen|1|§ 280 BGB
+Der Schuldner verursacht einen Schaden. :: يسبب المدين ضرراً. :: Schadensersatz wegen Pflichtverletzung setzt grundsätzlich Verschulden voraus. :: التعويض بسبب الإخلال بالواجب يفترض مبدئياً وجود خطأ.
+@Leistungsstörungen|2|§ 275 BGB
+Die geschuldete Ware ist unauffindbar. :: البضاعة المستحقة غير موجودة. :: Ist die Leistung für den Schuldner unmöglich, entfällt der Anspruch auf die Leistung. :: إذا أصبح الأداء مستحيلاً على المدين يسقط حق الأداء.
+@Leistungsstörungen|2|§ 323 BGB
+Der Verkäufer liefert nicht trotz angemessener Frist. :: لا يسلّم البائع رغم مهلة مناسبة. :: Der Käufer kann nach erfolgloser Fristsetzung vom Vertrag zurücktreten. :: يمكن للمشتري بعد انقضاء المهلة دون نتيجة العدول عن العقد.
+@Leistungsstörungen|3|§ 254 BGB
+Der Käufer hätte den Schaden verhindern können. :: كان بإمكان المشتري منع الضرر. :: Bei Mitverschulden des Geschädigten ist der Schadensersatz entsprechend zu kürzen. :: عند وجود خطأ مشترك من المتضرر يخفض التعويض بشكل مناسب.
+@Leistungsstörungen|2|§ 249 BGB
+Ein Geschädigter will den Zustand vor dem Schaden wiederherstellen. :: يريد متضرر إعادة الحالة قبل الضرر. :: Der Schadensersatz umfasst grundsätzlich die Wiederherstellung des früheren Zustands. :: يشمل التعويض مبدئياً إعادة الحالة السابقة.
+@Leistungsstörungen|3|§ 252 BGB
+Ein Geschäftsinhaber verliert durch einen Ausfall Gewinn. :: يفقد صاحب عمل ربحاً بسبب توقف. :: Auch entgangener Gewinn kann als Schaden ersetzt werden, wenn er wahrscheinlich angefallen wäre. :: يمكن التعويض عن الربح الفائت إذا كان سيحقق على الأرجح.
+@Leistungsstörungen|2|§ 387 BGB
+Ein Schuldner will mit einer Gegenforderung verrechnen. :: يريد مدين المقاصة بمطالبة مقابلة. :: Die Aufrechnung ist zulässig, wenn die Forderungen gleichartig und fällig sind. :: المقاصة جائزة إذا كانت المطالبتان من نوع واحد وحالتا الاستحقاق.
+@Kaufrecht|1|§ 434 BGB
+Ein Kunde erhält eine mangelhafte Ware. :: يستلم عميل بضاعة معيبة. :: Eine Sache ist mangelhaft, wenn sie nicht die vereinbarte Beschaffenheit aufweist. :: يُعد الشيء معيباً إذا لم يكن بالصفات المتفق عليها.
+@Kaufrecht|1|§ 437 BGB
+Ein Käufer fragt nach seinen Rechten bei einem Mangel. :: يسأل مشترٍ عن حقوقه عند وجود عيب. :: Bei einem Mangel kann der Käufer zunächst Nacherfüllung verlangen. :: عند العيب يمكن للمشتري طلب الإصلاح أو الاستبدال أولاً.
+@Kaufrecht|1|§ 439 BGB
+Ein Käufer verlangt ein mangelfreies Gerät. :: يطلب مشترٍ جهازاً خالياً من العيوب. :: Die Nacherfüllung umfasst nach Wahl des Käufers die Beseitigung des Mangels oder die Lieferung einer mangelfreien Sache. :: يشمل الإصلاح بحسب اختيار المشتري إزالة العيب أو تسليم شيء خالٍ من العيوب.
+@Kaufrecht|2|§ 438 BGB
+Ein Käufer will nach drei Jahren Mängel geltend machen. :: يريد مشترٍ المطالبة بعيوب بعد ثلاث سنوات. :: Bei Sachen gilt eine Verjährungsfrist von zwei Jahren ab Ablieferung, soweit nichts anderes bestimmt ist. :: الأشياء لها مدة تقادم سنتان من التسليم ما لم يُنص على غير ذلك.
+@Kaufrecht|2|§ 440 BGB
+Der Verkäufer verweigert die Nacherfüllung. :: يرفض البائع الإصلاح. :: Der Käufer kann nach erfolgloser Fristsetzung zurücktreten oder mindern. :: يمكن للمشتري بعد انقضاء المهلة دون نتيجة العدول أو تخفيض الثمن.
+@Kaufrecht|2|§ 442 BGB
+Der Käufer kannte den Mangel beim Kauf. :: عرف المشتري العيب عند الشراء. :: Der Käufer kann keine Mängelrechte geltend machen, wenn er den Mangel bei Vertragsschluss kennt. :: لا يجوز للمشتري المطالبة بحقوق العيب إذا كان يعرفه عند إبرام العقد.
+@Kaufrecht|3|§ 443 BGB
+Ein Hersteller gibt eine Haltbarkeitsgarantie. :: يمنح المُصنّع ضماناً للمتانة. :: Eine Garantie ist eine freiwillige Zusage und richtet sich nach ihrem Inhalt. :: الضمان تعهد اختياري ويُحدد وفق مضمونه.
+@Kaufrecht|2|§ 449 BGB
+Ein Verkäufer übergibt Ware unter Eigentumsvorbehalt. :: يسلّم بائع بضاعة مع تحفظ بالملكية. :: Der Eigentumsvorbehalt hindert die Übertragung des Eigentums bis zur vollständigen Zahlung. :: التحفظ بالملكية يمنع انتقال الملكية حتى الدفع الكامل.
+@Weitere Schuldverhältnisse|2|§ 611 BGB
+Ein Bewachungsunternehmen schließt einen Vertrag über Dauerbewachung. :: تبرم شركة حراسة عقداً لحراسة دائمة. :: Die Bewachung ist in der Regel ein Dienstvertrag über die Erbringung von Diensten. :: الحراسة عادةً عقد خدمات لتقديم أعمال.
+@Weitere Schuldverhältnisse|2|§ 631 BGB
+Ein Handwerker soll ein Tor einbauen. :: يجب على حرفي تركيب بوابة. :: Beim Werkvertrag schuldet der Unternehmer die Herstellung eines Werkes mit einem bestimmten Erfolg. :: في عقد المقاولة يلتزم المقاول بإنتاج عمل بنتيجة محددة.
+@Weitere Schuldverhältnisse|2|§ 662 BGB
+Ein Nachbar übernimmt unentgeltlich die Schlüsselverwahrung. :: يتولى جار حفظ المفاتيح دون مقابل. :: Der Auftrag verpflichtet zur unentgeltlichen Besorgung eines Geschäfts für den Auftraggeber. :: التوكيل يلزم بالقيام بعمل دون مقابل لحساب الموكِّل.
+@Weitere Schuldverhältnisse|2|§ 688 BGB
+Ein Kunde lagert Gegenstände unentgeltlich ein. :: يخزّن عميل أشياء دون مقابل. :: Der Verwahrer muss die verwahrte Sache aufbewahren und auf Verlangen zurückgeben. :: يجب على المودع عنده حفظ الشيء وإعادته عند الطلب.
+@Weitere Schuldverhältnisse|2|§ 765 BGB
+Ein Bürge sichert eine Forderung. :: يكفل كفيل مطالبة. :: Der Bürge haftet für die Erfüllung der Verbindlichkeit des Hauptschuldners. :: يضمن الكفيل تنفيذ التزام المدين الأصلي.
+@Weitere Schuldverhältnisse|3|§ 766 BGB
+Eine Bürgschaft soll mündlich geschlossen werden. :: يجب إبرام كفالة شفهياً. :: Die Bürgschaftserklärung bedarf der Schriftform. :: يحتاج تصريح الكفالة إلى الشكل الكتابي.
+@Weitere Schuldverhältnisse|2|§ 823 BGB
+Ein Sicherheitsmitarbeiter beschädigt fremdes Eigentum. :: يتلف موظف أمن ممتلكات الغير. :: Wer schuldhaft und widerrechtlich fremdes Eigentum verletzt, ist zum Ersatz des Schadens verpflichtet. :: من يضر عمداً أو بإهمال وبشكل غير مشروع بممتلكات الغير ملزم بالتعويض.
+@Weitere Schuldverhältnisse|2|§ 831 BGB
+Ein Angestellter verursacht im Dienst einen Schaden. :: يسبب موظف ضرراً أثناء الخدمة. :: Der Geschäftsherr haftet für den Schaden, den ein Verrichtungsgehilfe in Ausführung der Verrichtung zufügt. :: يسأل صاحب العمل عن الضرر الذي يسببه مساعده أثناء تنفيذ العمل.
+@Weitere Schuldverhältnisse|2|§ 812 BGB
+Ein Kunde erhält eine Überzahlung. :: يستلم عميل دفعة زائدة. :: Wer ohne Rechtsgrund etwas erlangt, muss es herausgeben. :: من يحصل على شيء دون أساس قانوني يجب عليه إعادته.
+@Weitere Schuldverhältnisse|3|§ 398 BGB
+Ein Gläubiger will seine Forderung abtreten. :: يريد دائن التنازل عن مطالبه. :: Durch die Abtretung geht die Forderung auf den neuen Gläubiger über. :: بالتنازل تنتقل المطالبة إلى الدائن الجديد.
+@Weitere Schuldverhältnisse|2|§ 195 BGB
+Ein Gläubiger wartet mit seiner Forderung mehrere Jahre. :: ينتظر دائن بمطالبته عدة سنوات. :: Die regelmäßige Verjährungsfrist beträgt drei Jahre. :: مدة التقادم العادية ثلاث سنوات.

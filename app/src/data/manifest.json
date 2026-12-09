@@ -1,0 +1,183 @@
+{
+ "generatedAt": "2026-12-09T19:08:44.022Z",
+ "total": 1140,
+ "oralTotal": 72,
+ "sections": [
+  {
+   "id": "r01",
+   "nameDe": "Recht & Gewerberecht",
+   "nameAr": "القانون والأمن العام",
+   "sg": 1,
+   "short": "Recht",
+   "icon": "scale",
+   "count": 114,
+   "levels": [
+    36,
+    62,
+    16
+   ]
+  },
+  {
+   "id": "r02",
+   "nameDe": "BGB – Allgemeiner Teil & Schuldrecht",
+   "nameAr": "القانون المدني – الجزء العام والالتزامات",
+   "sg": 3,
+   "short": "BGB",
+   "icon": "book",
+   "count": 129,
+   "levels": [
+    40,
+    66,
+    23
+   ]
+  },
+  {
+   "id": "r03",
+   "nameDe": "Sachenrecht",
+   "nameAr": "قانون الأشياء: الحيازة والملكية",
+   "sg": 3,
+   "short": "Sachen",
+   "icon": "key",
+   "count": 82,
+   "levels": [
+    12,
+    49,
+    21
+   ]
+  },
+  {
+   "id": "r04",
+   "nameDe": "Strafrecht",
+   "nameAr": "القانون الجنائي",
+   "sg": 4,
+   "short": "Straf",
+   "icon": "gavel",
+   "count": 121,
+   "levels": [
+    19,
+    79,
+    23
+   ]
+  },
+  {
+   "id": "r05",
+   "nameDe": "Strafverfahren & Waffen",
+   "nameAr": "الإجراءات الجنائية والأسلحة",
+   "sg": 4,
+   "short": "Verfahren",
+   "icon": "shield",
+   "count": 90,
+   "levels": [
+    20,
+    51,
+    19
+   ]
+  },
+  {
+   "id": "r06",
+   "nameDe": "Bewachungsverordnung",
+   "nameAr": "لائحة حراسة الأمن",
+   "sg": 1,
+   "short": "BewachV",
+   "icon": "badge",
+   "count": 100,
+   "levels": [
+    12,
+    66,
+    22
+   ]
+  },
+  {
+   "id": "r07",
+   "nameDe": "Datenschutz",
+   "nameAr": "حماية البيانات",
+   "sg": 2,
+   "short": "DSGVO",
+   "icon": "lock",
+   "count": 84,
+   "levels": [
+    25,
+    47,
+    12
+   ]
+  },
+  {
+   "id": "r08",
+   "nameDe": "Sicherheitstechnik",
+   "nameAr": "التقنيات الأمنية",
+   "sg": 7,
+   "short": "Technik",
+   "icon": "camera",
+   "count": 91,
+   "levels": [
+    26,
+    50,
+    15
+   ]
+  },
+  {
+   "id": "r09",
+   "nameDe": "Umgang mit Menschen",
+   "nameAr": "التعامل مع الناس",
+   "sg": 6,
+   "short": "Menschen",
+   "icon": "people",
+   "count": 97,
+   "levels": [
+    18,
+    56,
+    23
+   ]
+  },
+  {
+   "id": "r10",
+   "nameDe": "Arbeitsschutz & Brandschutz",
+   "nameAr": "السلامة المهنية والحماية من الحرائق",
+   "sg": 5,
+   "short": "UVV",
+   "icon": "helmet",
+   "count": 88,
+   "levels": [
+    27,
+    48,
+    13
+   ]
+  },
+  {
+   "id": "r11",
+   "nameDe": "Erste Hilfe & Notfall",
+   "nameAr": "الإسعافات الأولية والطوارئ",
+   "sg": 6,
+   "short": "Notfall",
+   "icon": "aid",
+   "count": 81,
+   "levels": [
+    26,
+    43,
+    12
+   ]
+  },
+  {
+   "id": "r12",
+   "nameDe": "Berufsbild & Praxis",
+   "nameAr": "المهنة والممارسة",
+   "sg": 1,
+   "short": "Praxis",
+   "icon": "briefcase",
+   "count": 63,
+   "levels": [
+    17,
+    33,
+    13
+   ]
+  }
+ ],
+ "oralFiles": [
+  "oral-a",
+  "oral-b"
+ ],
+ "oralCounts": {
+  "oral-a": 47,
+  "oral-b": 25
+ }
+}
