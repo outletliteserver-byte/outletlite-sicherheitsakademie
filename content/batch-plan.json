@@ -805,8 +805,8 @@
         "SK-R04-0049",
         "SK-R04-0050"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
+      "status": "MERGED",
+      "mergedSha256": "921517fa9d53f277be3a125f488fb5f33ac01c484040b5caa32052111de7d0f0",
       "note": ""
     },
     {
@@ -1042,8 +1042,8 @@
         "SK-R05-0049",
         "SK-R05-0050"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
+      "status": "MERGED",
+      "mergedSha256": "f750764569f4e8d842f9631d1c8c0446a2ca6580170a872c5a82b50cd95cfcc3",
       "note": ""
     },
     {
@@ -1214,8 +1214,8 @@
         "SK-R05-0185",
         "SK-R05-0186"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
+      "status": "MERGED",
+      "mergedSha256": "cd7705dc13406ce62673326109a43f98492d708230413e683cc3d15f3ff543be",
       "note": ""
     },
     {
@@ -1276,8 +1276,8 @@
         "SK-R06-0049",
         "SK-R06-0050"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
+      "status": "MERGED",
+      "mergedSha256": "d2051d2f055065086db8d0846b24937440d2190473086936d715234fdf5908fa",
       "note": ""
     },
     {
