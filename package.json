@@ -70,7 +70,7 @@
     "nsis": {
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
-      "artifactName": "OutletLite-Sicherheitsakademie--Windows-Setup-x64."
+      "artifactName": "OutletLite-Sicherheitsakademie-${version}-Windows-Setup-x64.${ext}"
     },
     "linux": {
       "target": [
