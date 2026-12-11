@@ -730,25 +730,25 @@
       "q": "Ein Bewerber fragt nach der Dauer der Unterrichtung. Was gilt in dieser Situation?",
       "options": [
         "Die Unterrichtung ersetzt die Sachkundeprüfung in jedem Fall vollständig.",
-        "Die Unterrichtung umfasst 40 Stunden und endet mit einer Prüfung vor der Industrie- und Handelskammer.",
+        "Die Unterrichtung umfasst mindestens 40 Unterrichtsstunden zu je 45 Minuten; die IHK stellt mündliche und schriftliche Verständnisfragen.",
         "Die Erlaubnis gilt ohne Einschränkung für alle Bewachungsarten.",
         "Der Gewerbetreibende muss keine Haftpflichtversicherung nachweisen."
       ],
       "correct": [
         1
       ],
-      "explanation": "Richtig ist: Die Unterrichtung umfasst 40 Stunden und endet mit einer Prüfung vor der Industrie- und Handelskammer. Rechtsgrundlage: § 34a Abs. 1a GewO.",
-      "ref": "§ 34a Abs. 1a GewO"
+      "explanation": "Die Unterrichtung dauert mindestens 40 Unterrichtsstunden zu je 45 Minuten. Die IHK überzeugt sich unter anderem durch mündliche und schriftliche Verständnisfragen nach jedem Sachgebiet von den erforderlichen Kenntnissen. Dies ist nicht die Sachkundeprüfung.",
+      "ref": "§ 6 Abs. 1 und 2 BewachV; § 34a Abs. 1a GewO"
     },
     "ar": {
       "q": "يسأل متقدم عن مدة التوعية. ما هو الصحيح في هذه الحالة؟",
       "options": [
         "التوعية تغني عن اختبار المعرفة الفنية في كل الحالات.",
-        "تشمل التوعية 40 ساعة وتنتهي باختبار أمام غرفة التجارة والصناعة.",
+        "تَشْمَلُ التَّعْلِيمَاتُ مَا لَا يَقِلُّ عَنْ 40 حِصَّةً دِرَاسِيَّةً، مُدَّةُ كُلٍّ مِنْهَا 45 دَقِيقَةً؛ وَتَطْرَحُ غُرْفَةُ الصِّنَاعَةِ وَالتِّجَارَةِ أَسْئِلَةَ فَهْمٍ شَفَهِيَّةً وَكِتَابِيَّةً.",
         "التصريح يسري دون قيود على جميع أنواع الحراسة.",
         "لا يلزم صاحب العمل بإثبات تأمين المسؤولية المدنية."
       ],
-      "explanation": "الصحيح: تشمل التوعية 40 ساعة وتنتهي باختبار أمام غرفة التجارة والصناعة. الأساس القانوني: § 34a Abs. 1a GewO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "explanation": "تَسْتَغْرِقُ التَّعْلِيمَاتُ 40 حِصَّةً دِرَاسِيَّةً عَلَى الْأَقَلِّ، مُدَّةُ كُلٍّ مِنْهَا 45 دَقِيقَةً. وَتَتَأَكَّدُ غُرْفَةُ الصِّنَاعَةِ وَالتِّجَارَةِ مِنَ الْمَعَارِفِ الْمَطْلُوبَةِ، مِنْ بَيْنِ وَسَائِلَ أُخْرَى، بِأَسْئِلَةِ فَهْمٍ شَفَهِيَّةٍ وَكِتَابِيَّةٍ بَعْدَ كُلِّ مَوْضُوعٍ. وَهَذَا لَيْسَ اخْتِبَارَ الْكِفَايَةِ الْمِهْنِيَّةِ.",
       "correct": [
         1
       ]
@@ -766,27 +766,27 @@
     "de": {
       "q": "Fall 1: Ein neuer Mitarbeiter soll im Objektschutz eingesetzt werden. Fall 2: Ein Bewerber fragt nach der Dauer der Unterrichtung. Welche zwei Feststellungen treffen zu?",
       "options": [
-        "Vor dem Einsatz muss die Unterrichtung nach § 34a GewO nachgewiesen werden.",
+        "Vor dem Einsatz muss grundsätzlich die Unterrichtung nachgewiesen werden, sofern kein anerkannter Ersatznachweis vorliegt.",
         "Die Industrie- und Handelskammer erteilt die Bewachungserlaubnis.",
-        "Die Unterrichtung umfasst 40 Stunden und endet mit einer Prüfung vor der Industrie- und Handelskammer.",
+        "Die Unterrichtung umfasst mindestens 40 Unterrichtsstunden zu je 45 Minuten; die IHK stellt mündliche und schriftliche Verständnisfragen.",
         "Die Erlaubnis ist unbefristet und kann nicht widerrufen werden."
       ],
       "correct": [
         0,
         2
       ],
-      "explanation": "Richtig sind zwei Aussagen: Vor dem Einsatz muss die Unterrichtung nach § 34a GewO nachgewiesen werden. Und: Die Unterrichtung umfasst 40 Stunden und endet mit einer Prüfung vor der Industrie- und Handelskammer. Rechtsgrundlage: § 34a Abs. 1a GewO.",
-      "ref": "§ 34a Abs. 1a GewO"
+      "explanation": "Für Bewachungspersonal ist grundsätzlich vor dem Einsatz die Unterrichtung nachzuweisen; § 8 BewachV erkennt bestimmte andere Nachweise an. Die Unterrichtung dauert mindestens 40 Unterrichtsstunden zu je 45 Minuten und umfasst mündliche und schriftliche Verständnisfragen nach jedem Sachgebiet; sie ist nicht die Sachkundeprüfung.",
+      "ref": "§ 34a Abs. 1a GewO; §§ 6, 8 BewachV"
     },
     "ar": {
       "q": "الحالة 1: سيُوظف موظف جديد في حراسة المنشآت. الحالة 2: يسأل متقدم عن مدة التوعية. أي استنتاجين من التالي ينطبقان؟",
       "options": [
-        "يجب إثبات التوعية وفق المادة 34a قبل بدء العمل.",
+        "يَجِبُ مِنْ حَيْثُ الْأَصْلِ إِثْبَاتُ التَّعْلِيمَاتِ قَبْلَ بَدْءِ الْعَمَلِ، مَا لَمْ يُوجَدْ إِثْبَاتٌ بَدِيلٌ مُعْتَرَفٌ بِهِ.",
         "غرفة التجارة والصناعة هي التي تمنح تصريح الحراسة.",
-        "تشمل التوعية 40 ساعة وتنتهي باختبار أمام غرفة التجارة والصناعة.",
+        "تَشْمَلُ التَّعْلِيمَاتُ مَا لَا يَقِلُّ عَنْ 40 حِصَّةً دِرَاسِيَّةً، مُدَّةُ كُلٍّ مِنْهَا 45 دَقِيقَةً؛ وَتَطْرَحُ غُرْفَةُ الصِّنَاعَةِ وَالتِّجَارَةِ أَسْئِلَةَ فَهْمٍ شَفَهِيَّةً وَكِتَابِيَّةً.",
         "التصريح غير محدد المدة ولا يمكن سحبه."
       ],
-      "explanation": "الصحيح عبارتان: يجب إثبات التوعية وفق المادة 34a قبل بدء العمل. وأيضاً: تشمل التوعية 40 ساعة وتنتهي باختبار أمام غرفة التجارة والصناعة. الأساس القانوني: § 34a Abs. 1a GewO.",
+      "explanation": "يَجِبُ مِنْ حَيْثُ الْأَصْلِ إِثْبَاتُ التَّعْلِيمَاتِ قَبْلَ بَدْءِ الْحِرَاسَةِ؛ وَتَعْتَرِفُ الْمَادَّةُ 8 مِنْ لَائِحَةِ الْحِرَاسَةِ بِبَعْضِ الْإِثْبَاتَاتِ الْأُخْرَى. وَتَسْتَغْرِقُ التَّعْلِيمَاتُ 40 حِصَّةً دِرَاسِيَّةً عَلَى الْأَقَلِّ، مُدَّةُ كُلٍّ مِنْهَا 45 دَقِيقَةً، وَتَشْمَلُ أَسْئِلَةَ فَهْمٍ شَفَهِيَّةً وَكِتَابِيَّةً بَعْدَ كُلِّ مَوْضُوعٍ، وَلَيْسَتْ هِيَ اخْتِبَارَ الْكِفَايَةِ.",
       "correct": [
         0,
         2

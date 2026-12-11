@@ -9,13 +9,18 @@
   pending independent review. Evidence: `docs/content-review-batch-r01-20261211.md`.
 - `u03-005` and `u04-005` have prior partial statutory checks and corrections:
   `docs/content-review-20261211.md`. All their full review dimensions remain pending.
+- `SK-R01-0001` through `SK-R01-0050` received a German legal triage, not a
+  complete review. Findings and corrections to `SK-R01-0020` and
+  `SK-R01-0021` are recorded in `docs/content-review-batch-r01-0001-0050.md`.
+  Their full review dimensions remain pending.
 - Every other item remains pending. No expert certification is recorded.
 
 ## Resume precisely
 
-1. Continue Sachkunde written `content/questions/r01.json`: finish the pending
-   `SK-R01-0001` through `SK-R01-0003`, then continue from `SK-R01-0005`;
-   use the subject and stable ID in each queue record.
+1. Continue Sachkunde written `content/questions/r01.json`: resolve the
+   findings in `docs/content-review-batch-r01-0001-0050.md` and complete the
+   still-pending full reviews for those items, then continue at `SK-R01-0051`.
+   Use the subject and stable ID in each queue record.
 2. Verify the legal proposition and distractors against authoritative sources.
    Document sources, findings, reviewer identity and date; record independent
    translation, vocalization and educational reviews separately.
@@ -27,7 +32,7 @@
 5. Continue to the next item and subject; separately complete Unterrichtung
    lessons, checks and oral material against BewachV § 7 and Anlage 2.
 
-The validator reported **439 missing-mark warnings** at this checkpoint. It
+The validator reported **438 missing-mark warnings** at this checkpoint. It
 tests for some marks, not complete or correct vocalization; the queue's pending
 Arabic reviews are not limited to those warnings.
 

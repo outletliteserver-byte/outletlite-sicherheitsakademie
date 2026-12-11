@@ -487,10 +487,12 @@
       "kind": "written",
       "section": "r01",
       "file": "content/questions/r01.json",
-      "contentSha256": "7e0f4d8e4a862bc2a59fe1ba1d2101aacd619dec0bb11917e28bc8c47caed303",
+      "contentSha256": "a1974a92218d85208f4a3541953c46957a22e780b1ddca5fc8fda824118d05c3",
       "legal": {
         "status": "PENDING",
-        "evidence": []
+        "evidence": [
+          "docs/content-review-batch-r01-0001-0050.md"
+        ]
       },
       "translation": {
         "status": "PENDING",
@@ -504,7 +506,7 @@
         "status": "PENDING",
         "evidence": []
       },
-      "correction": "NOT_ASSESSED"
+      "correction": "CORRECTED_PARTIAL_REVIEW"
     },
     {
       "id": "SK-R01-0021",
@@ -512,10 +514,12 @@
       "kind": "written",
       "section": "r01",
       "file": "content/questions/r01.json",
-      "contentSha256": "fade11cda5453758066d4dac4adcd1bd7290e7ffc59a907670a1b9ae7101d645",
+      "contentSha256": "f8b7c58fa14dd04d7c82ec1ca1439e4a2fd4da3869dcb7a3cda0810d724b0d18",
       "legal": {
         "status": "PENDING",
-        "evidence": []
+        "evidence": [
+          "docs/content-review-batch-r01-0001-0050.md"
+        ]
       },
       "translation": {
         "status": "PENDING",
@@ -529,7 +533,7 @@
         "status": "PENDING",
         "evidence": []
       },
-      "correction": "NOT_ASSESSED"
+      "correction": "CORRECTED_PARTIAL_REVIEW"
     },
     {
       "id": "SK-R01-0022",
