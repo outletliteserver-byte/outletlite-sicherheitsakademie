@@ -1168,7 +1168,7 @@
     "de": {
       "q": "Was beschreibt ein Diebstahl grundsätzlich?",
       "options": [
-        "Wegnahme einer fremden beweglichen Sache",
+        "Wegnahme einer fremden beweglichen Sache in der Absicht, sie sich oder einem Dritten rechtswidrig zuzueignen",
         "Ein erlaubter Kauf",
         "Ein freundliches Gespräch",
         "Eine Parkkontrolle"
@@ -1176,13 +1176,13 @@
       "correct": [
         0
       ],
-      "explanation": "Diebstahl ist die Wegnahme einer fremden beweglichen Sache. Die genaue rechtliche Bewertung hängt vom Einzelfall ab.",
+      "explanation": "Diebstahl setzt nach § 242 StGB die Wegnahme einer fremden beweglichen Sache in der Absicht voraus, sie sich oder einem Dritten rechtswidrig zuzueignen. Die Wegnahme allein genügt für diese Einordnung nicht.",
       "ref": "§ 242 StGB"
     },
     "ar": {
       "q": "مَاذَا يَصِفُ السَّرِقَةُ بِشَكْلٍ أَسَاسِيٍّ؟",
       "options": [
-        "أَخْذُ شَيْءٍ مَنْقُولٍ مَمْلُوكٍ لِلْغَيْرِ",
+        "أَخْذُ شَيْءٍ مَنْقُولٍ مَمْلُوكٍ لِلْغَيْرِ بِنِيَّةِ الِاسْتِيلَاءِ عَلَيْهِ لِلنَّفْسِ أَوْ لِشَخْصٍ ثَالِثٍ بِصُورَةٍ غَيْرِ مَشْرُوعَةٍ",
         "شِرَاءٌ مَسْمُوحٌ",
         "حِوَارٌ وِدِّيٌّ",
         "مُرَاقَبَةُ مَوْقِفِ سَيَّارَاتٍ"
@@ -1190,7 +1190,7 @@
       "correct": [
         0
       ],
-      "explanation": "السَّرِقَةُ هِيَ أَخْذُ شَيْءٍ مَنْقُولٍ مَمْلُوكٍ لِلْغَيْرِ. وَيَعْتَمِدُ التَّقْيِيمُ الْقَانُونِيُّ الدَّقِيقُ عَلَى الْحَالَةِ."
+      "explanation": "تَشْتَرِطُ السَّرِقَةُ وَفْقَ الْمَادَّةِ 242 مِنْ قَانُونِ الْعُقُوبَاتِ أَخْذَ شَيْءٍ مَنْقُولٍ مَمْلُوكٍ لِلْغَيْرِ بِنِيَّةِ الِاسْتِيلَاءِ عَلَيْهِ لِلنَّفْسِ أَوْ لِشَخْصٍ ثَالِثٍ بِصُورَةٍ غَيْرِ مَشْرُوعَةٍ. وَلَا يَكْفِي الْأَخْذُ وَحْدَهُ لِهَذَا التَّوْصِيفِ."
     }
   },
   {
@@ -1273,7 +1273,7 @@
     "de": {
       "q": "Was ist das Ziel erlaubter Selbsthilfe im BGB-Kontext?",
       "options": [
-        "Eine drohende Gefahr vorläufig abzuwehren, wenn obrigkeitliche Hilfe nicht rechtzeitig erreichbar ist",
+        "Einen Anspruch zu sichern, wenn staatliche Hilfe nicht rechtzeitig erreichbar ist und seine Verwirklichung ohne sofortiges Eingreifen gefährdet wäre",
         "Sich selbst zu rächen",
         "Andere grundlos zu verletzen",
         "Eigentum absichtlich zu zerstören"
@@ -1281,13 +1281,13 @@
       "correct": [
         0
       ],
-      "explanation": "Selbsthilfe ist nur unter engen Voraussetzungen erlaubt und dient der Sicherung eines Anspruchs, nicht der Rache.",
-      "ref": "§§ 227 ff. BGB"
+      "explanation": "Selbsthilfe nach § 229 BGB dient der Sicherung eines Anspruchs, nicht der Rache. Voraussetzung ist insbesondere, dass obrigkeitliche Hilfe nicht rechtzeitig zu erlangen ist und ohne sofortiges Eingreifen die Verwirklichung des Anspruchs vereitelt oder wesentlich erschwert würde. Die Grenzen des § 230 BGB sind zu beachten.",
+      "ref": "§§ 229, 230 BGB"
     },
     "ar": {
       "q": "مَا الْهَدَفُ مِنَ الْمُسَاعَدَةِ الذَّاتِيَّةِ الْمَسْمُوحَةِ فِي سِيَاقِ الْقَانُونِ الْمَدَنِيِّ؟",
       "options": [
-        "دَفْعُ خَطَرٍ وَشِيكٍ مُؤَقَّتًا عِنْدَمَا لَا يُمْكِنُ الْحُصُولُ عَلَى مَسَاعَدَةِ السُّلْطَةِ فِي الْوَقْتِ الْمُنَاسِبِ",
+        "حِمَايَةُ الْمُطَالَبَةِ بِحَقٍّ عِنْدَمَا لَا يُمْكِنُ الْحُصُولُ عَلَى مُسَاعَدَةِ السُّلْطَةِ فِي الْوَقْتِ الْمُنَاسِبِ وَيَكُونُ تَنْفِيذُ الْحَقِّ مُعَرَّضًا لِلْخَطَرِ دُونَ تَدَخُّلٍ فَوْرِيٍّ",
         "الِانْتِقَامُ لِلنَّفْسِ",
         "إِيذَاءُ الْآخَرِينَ دُونَ سَبَبٍ",
         "تَدْمِيرُ الْمُمْتَلَكَاتِ عَمْدًا"
@@ -1295,7 +1295,7 @@
       "correct": [
         0
       ],
-      "explanation": "لَا تُسْمَحُ الْمُسَاعَدَةُ الذَّاتِيَّةُ إِلَّا بِشُرُوطٍ ضَيِّقَةٍ وَهِيَ لِحِمَايَةِ حَقٍّ لَا لِلِانْتِقَامِ."
+      "explanation": "تَهْدِفُ الْمُسَاعَدَةُ الذَّاتِيَّةُ وَفْقَ الْمَادَّةِ 229 مِنَ الْقَانُونِ الْمَدَنِيِّ إِلَى حِمَايَةِ الْمُطَالَبَةِ بِحَقٍّ، لَا إِلَى الِانْتِقَامِ. وَيُشْتَرَطُ أَلَّا تَتَوَفَّرَ مُسَاعَدَةُ السُّلْطَةِ فِي الْوَقْتِ الْمُنَاسِبِ، وَأَنْ يُؤَدِّيَ عَدَمُ التَّدَخُّلِ الْفَوْرِيِّ إِلَى إِحْبَاطِ تَنْفِيذِ الْحَقِّ أَوْ تَعْسِيرِهِ تَعْسِيرًا جَوْهَرِيًّا. وَيَجِبُ مُرَاعَاةُ حُدُودِ الْمَادَّةِ 230."
     }
   },
   {
