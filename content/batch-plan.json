@@ -415,8 +415,8 @@
         "SK-R02-0099",
         "SK-R02-0100"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
+      "status": "MERGED",
+      "mergedSha256": "4c1dfb046130aa9880d56b096e45767f52c53766066d604403a1f64e9c4c316b",
       "note": "reverted: output contained mojibake (Arabic -> ?)"
     },
     {
@@ -477,8 +477,8 @@
         "SK-R02-0149",
         "SK-R02-0150"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
+      "status": "MERGED",
+      "mergedSha256": "20cc5edf281a2a3fd7f657084318a80e27e83ee9c4bf75c047079d7637b950cd",
       "note": ""
     },
     {
