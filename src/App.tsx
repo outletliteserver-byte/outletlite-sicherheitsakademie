@@ -229,6 +229,7 @@ const UNTERRICHTUNG_SECTIONS: SectionMeta[] = [
   { id: 'u06', nameDe: 'Umgang mit Menschen & Deeskalation', nameAr: 'التَّعَامُلُ مَعَ النَّاسِ وَخَفْضُ التَّصْعِيدِ', sg: 6, short: 'Menschen', icon: 'people', count: 0, levels: [0,0,0] },
   { id: 'u07', nameDe: 'Unfallverhütung & Arbeitsschutz', nameAr: 'الْوِقَايَةُ مِنَ الْحَوَادِثِ وَالسَّلَامَةُ الْمِهْنِيَّةُ', sg: 7, short: 'UVV', icon: 'helmet', count: 0, levels: [0,0,0] },
   { id: 'u08', nameDe: 'Erste Hilfe & Notfall', nameAr: 'الْإِسْعَافُ الْأَوَّلِيُّ وَالطَّوَارِئُ', sg: 8, short: 'Notfall', icon: 'aid', count: 0, levels: [0,0,0] },
+  { id: 'u09', nameDe: 'Sicherheitstechnik', nameAr: 'التَّقْنِيَّةُ الْأَمْنِيَّةُ', sg: 9, short: 'Technik', icon: 'camera', count: 0, levels: [0,0,0] },
 ];
 
 function isActive(routeName: string, navRoute: string) {

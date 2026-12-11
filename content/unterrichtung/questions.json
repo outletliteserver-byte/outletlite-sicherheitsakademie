@@ -1544,5 +1544,1090 @@
       ],
       "explanation": "تَحْمِي مُرَاقَبَةُ الدُّخُولِ الْمَنَاطِقَ مِنَ الدُّخُولِ غَيْرِ الْمُصَرَّحِ بِهِ وَتَتَطَلَّبُ إِجْرَاءَاتِ تَحَقُّقٍ وَإِبْلَاغٍ وَاضِحَةٍ."
     }
+  },
+  {
+    "id": "u03-007",
+    "section": "u03",
+    "topic": "Vorläufige Festnahme",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Wachmann beobachtet, wie eine Person einem Besucher die Tasche entreißt und flieht. Darf er die Person vorläufig festhalten?",
+      "options": [
+        "Ja, wenn die Person auf frischer Tat betroffen oder verfolgt wird und Fluchtverdacht besteht; die Polizei ist unverzüglich zu verständigen.",
+        "Nein, private Sicherheitskräfte dürfen niemals eine Person festhalten.",
+        "Ja, er darf die Person auch ohne Fluchtverdacht beliebig lange in einem Raum einsperren.",
+        "Nur die Polizei darf eine Person festhalten, auch wenn sie auf frischer Tat betroffen ist."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "§ 127 Abs. 1 StPO erlaubt jedermann die vorläufige Festnahme, wenn eine Person auf frischer Tat betroffen oder verfolgt wird und Fluchtverdacht besteht oder ihre Identität nicht sofort festgestellt werden kann. Die Person ist unverzüglich der Polizei zu übergeben; eine Freiheitsberaubung ist unzulässig.",
+      "ref": "§ 127 Abs. 1 StPO"
+    },
+    "ar": {
+      "q": "يُلَاحِظُ حَارِسٌ شَخْصًا يَخْطَفُ حَقِيبَةَ زَائِرٍ وَيَفِرُّ. هَلْ يَجُوزُ لَهُ احْتِجَازُ الشَّخْصِ مُؤَقَّتًا؟",
+      "options": [
+        "نَعَمْ، إِذَا ضُبِطَ الشَّخْصُ فِي الْجُرْمِ الْمُشَاهَدِ أَوْ كَانَ مُتَعَقَّبًا وَوُجِدَ خَوْفٌ مِنَ الْفِرَارِ؛ وَيَجِبُ إِبْلَاغُ الشُّرْطَةِ فَوْرًا.",
+        "لَا، لَا يَجُوزُ لِقُوَى الْأَمْنِ الْخَاصَّةِ احْتِجَازُ أَيِّ شَخْصٍ أَبَدًا.",
+        "نَعَمْ، وَيَجُوزُ لَهُ حَبْسُهُ فِي غُرْفَةٍ لِأَيِّ مُدَّةٍ دُونَ خَوْفٍ مِنَ الْفِرَارِ.",
+        "الشُّرْطَةُ وَحْدَهَا يَجُوزُ لَهَا احْتِجَازُ الشَّخْصِ حَتَّى إِذَا ضُبِطَ فِي الْجُرْمِ الْمُشَاهَدِ."
+      ],
+      "explanation": "تَسْمَحُ الْمَادَّةُ 127 الْفِقْرَةُ 1 مِنْ قَانُونِ الْإِجْرَاءَاتِ الْجِنَائِيَّةِ لِكُلِّ شَخْصٍ بِالِاحْتِجَازِ الْمُؤَقَّتِ إِذَا ضُبِطَ الشَّخْصُ فِي الْجُرْمِ الْمُشَاهَدِ أَوْ كَانَ مُتَعَقَّبًا وَوُجِدَ خَوْفٌ مِنَ الْفِرَارِ أَوْ لَمْ يُمْكِنْ إِثْبَاتُ هُوِيَّتِهِ فَوْرًا. وَيَجِبُ تَسْلِيمُهُ إِلَى الشُّرْطَةِ فَوْرًا؛ وَالْحَبْسُ غَيْرُ جَائِزٍ.",
+      "correct": [
+        0
+      ]
+    },
+    "track": "unterrichtung"
+  },
+  {
+    "id": "u03-008",
+    "section": "u03",
+    "topic": "Staatsanwaltschaft und Polizei",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Wer leitet das Ermittlungsverfahren bei einem Ladendiebstahl und wer nimmt die ersten Ermittlungen vor?",
+      "options": [
+        "Die Staatsanwaltschaft leitet das Ermittlungsverfahren; die Polizei nimmt die ersten Ermittlungen vor.",
+        "Das Ordnungsamt leitet das Ermittlungsverfahren; die IHK nimmt die ersten Ermittlungen vor.",
+        "Der Sicherheitsdienst leitet das Ermittlungsverfahren; die Staatsanwaltschaft nimmt die ersten Ermittlungen vor.",
+        "Das Gericht leitet das Ermittlungsverfahren; die Feuerwehr nimmt die ersten Ermittlungen vor."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "§ 152 StPO: Die Staatsanwaltschaft ist Herrin des Ermittlungsverfahrens und verpflichtet, bei Verdacht einer Straftat einzuschreiten (Legalitätsprinzip). § 163 StPO: Die Polizei hat Straftaten zu erforschen und die ersten Ermittlungen vorzunehmen.",
+      "ref": "§§ 152, 163 StPO"
+    },
+    "ar": {
+      "q": "مَنْ يَقُودُ إِجْرَاءَاتِ التَّحْقِيقِ فِي سَرِقَةٍ مِنْ مَتْجَرٍ، وَمَنْ يَقُومُ بِأَوَّلِ التَّحْقِيقَاتِ؟",
+      "options": [
+        "النِّيَابَةُ الْعَامَّةُ تَقُودُ إِجْرَاءَاتِ التَّحْقِيقِ؛ وَالشُّرْطَةُ تَقُومُ بِأَوَّلِ التَّحْقِيقَاتِ.",
+        "مَكْتَبُ النِّظَامِ يَقُودُ إِجْرَاءَاتِ التَّحْقِيقِ؛ وَغُرْفَةُ الصِّنَاعَةِ وَالتِّجَارَةِ تَقُومُ بِأَوَّلِ التَّحْقِيقَاتِ.",
+        "خِدْمَةُ الْأَمْنِ تَقُودُ إِجْرَاءَاتِ التَّحْقِيقِ؛ وَالنِّيَابَةُ الْعَامَّةُ تَقُومُ بِأَوَّلِ التَّحْقِيقَاتِ.",
+        "الْمَحْكَمَةُ تَقُودُ إِجْرَاءَاتِ التَّحْقِيقِ؛ وَالْإِطْفَاءُ يَقُومُ بِأَوَّلِ التَّحْقِيقَاتِ."
+      ],
+      "explanation": "تَنْصُّ الْمَادَّةُ 152 مِنْ قَانُونِ الْإِجْرَاءَاتِ الْجِنَائِيَّةِ عَلَى أَنَّ النِّيَابَةَ الْعَامَّةَ تَقُودُ إِجْرَاءَاتِ التَّحْقِيقِ وَتَلْتَزِمُ بِالتَّدَخُّلِ عِنْدَ الِاشْتِبَاهِ فِي جَرِيمَةٍ. وَتَنْصُّ الْمَادَّةُ 163 عَلَى أَنَّ الشُّرْطَةَ تَبْحَثُ عَنِ الْجَرَائِمِ وَتَقُومُ بِأَوَّلِ التَّحْقِيقَاتِ.",
+      "correct": [
+        0
+      ]
+    },
+    "track": "unterrichtung"
+  },
+  {
+    "id": "u03-009",
+    "section": "u03",
+    "topic": "Beleidigung",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Besucher beschimpft einen Wachmann als „Idiot“. Welche strafrechtliche Einordnung ist richtig?",
+      "options": [
+        "Die Äußerung kann eine Beleidigung nach § 185 StGB sein; die Entscheidung trifft die Staatsanwaltschaft bzw. das Gericht.",
+        "Beleidigungen sind strafrechtlich bedeutungslos.",
+        "Der Wachmann darf den Besucher deshalb sofort schlagen.",
+        "Nur die Polizei darf eine Beleidigung anzeigen."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "§ 185 StGB schützt die Ehre. Eine ehrverletzende Äußerung kann eine Beleidigung sein; ob sie strafbar ist, beurteilen Staatsanwaltschaft und Gericht. Körperliche Vergeltung ist keine zulässige Reaktion.",
+      "ref": "§ 185 StGB"
+    },
+    "ar": {
+      "q": "يَشْتُمُ زَائِرٌ حَارِسًا وَيُسَمِّيهِ «أَحْمَقَ». أَيُّ تَقْيِيمٍ جِنَائِيٍّ صَحِيحٌ؟",
+      "options": [
+        "قَدْ يَكُونُ التَّعْبِيرُ سَبًّا وَفْقَ الْمَادَّةِ 185 مِنْ قَانُونِ الْعُقُوبَاتِ؛ وَالنِّيَابَةُ الْعَامَّةُ أَوِ الْمَحْكَمَةُ هِيَ الَّتِي تَقَرِّرُ ذَلِكَ.",
+        "السَّبُّ لَا أَهَمِّيَّةَ لَهُ جِنَائِيًّا.",
+        "يَجُوزُ لِلْحَارِسِ أَنْ يَضْرِبَ الزَّائِرَ فَوْرًا لِذَلِكَ.",
+        "الشُّرْطَةُ وَحْدَهَا يَجُوزُ لَهَا الْإِبْلَاغُ عَنِ السَّبِّ."
+      ],
+      "explanation": "تَحْمِي الْمَادَّةُ 185 مِنْ قَانُونِ الْعُقُوبَاتِ الشَّرَفَ. وَقَدْ يَكُونُ التَّعْبِيرُ الْمُهِينُ سَبًّا؛ وَتَنْظُرُ النِّيَابَةُ الْعَامَّةُ وَالْمَحْكَمَةُ فِي عِقَابِيِّتِهِ. وَلَيْسَ الِانْتِقَامُ الْجَسَدِيُّ رَدًّا جَائِزًا.",
+      "correct": [
+        0
+      ]
+    },
+    "track": "unterrichtung"
+  },
+  {
+    "id": "u03-010",
+    "section": "u03",
+    "topic": "Freiheitsberaubung",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Sicherheitsmitarbeiter sperrt einen Ladendieb zur Abschreckung für zwei Stunden in einen Lagerraum. Wie ist das zu bewerten?",
+      "options": [
+        "Das ist Freiheitsberaubung nach § 239 StGB; die Person ist unverzüglich der Polizei zu übergeben.",
+        "Das ist zulässig, solange der Ladendieb nicht verletzt wird.",
+        "Das ist nur eine Ordnungswidrigkeit.",
+        "Das ist zulässig, weil der Sicherheitsdienst das Hausrecht hat."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "§ 239 StGB schützt die persönliche Freiheit. Auch ein festgehaltener Ladendieb darf nicht länger als zur Übergabe an die Polizei erforderlich festgehalten werden. Das Hausrecht rechtfertigt keine Freiheitsberaubung.",
+      "ref": "§ 239 StGB"
+    },
+    "ar": {
+      "q": "يَحْبِسُ مُوَظَّفُ أَمْنٍ سَارِقًا مِنْ مَتْجَرٍ فِي غُرْفَةِ تَخْزِينٍ لِمُدَّةِ سَاعَتَيْنِ بِهَدَفِ الرَّدْعِ. كَيْفَ يُقَيَّمُ ذَلِكَ؟",
+      "options": [
+        "هَذَا حِرْمَانٌ لِلْحُرِّيَّةِ وَفْقَ الْمَادَّةِ 239 مِنْ قَانُونِ الْعُقُوبَاتِ؛ وَيَجِبُ تَسْلِيمُ الشَّخْصِ إِلَى الشُّرْطَةِ فَوْرًا.",
+        "هَذَا جَائِزٌ مَا دَامَ السَّارِقُ لَمْ يُصَبْ.",
+        "هَذِهِ مُخَالَفَةٌ إِدَارِيَّةٌ فَقَطْ.",
+        "هَذَا جَائِزٌ لِأَنَّ خِدْمَةَ الْأَمْنِ تَمْلِكُ حَقَّ الْبَيْتِ."
+      ],
+      "explanation": "تَحْمِي الْمَادَّةُ 239 مِنْ قَانُونِ الْعُقُوبَاتِ الْحُرِّيَّةَ الشَّخْصِيَّةَ. وَلَا يَجُوزُ احْتِجَازُ السَّارِقِ أَكْثَرَ مِنَ الْمُدَّةِ اللَّازِمَةِ لِتَسْلِيمِهِ إِلَى الشُّرْطَةِ. وَحَقُّ الْبَيْتِ لَا يُبَرِّرُ حِرْمَانَ الْحُرِّيَّةِ.",
+      "correct": [
+        0
+      ]
+    },
+    "track": "unterrichtung"
+  },
+  {
+    "id": "u03-011",
+    "section": "u03",
+    "topic": "Nötigung",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Türsteher sagt einem Gast: „Wenn du nicht sofort gehst, breche ich dir die Nase.“ Wie ist das rechtlich einzuordnen?",
+      "options": [
+        "Die Drohung mit Gewalt kann eine Nötigung nach § 240 StGB sein.",
+        "Das ist erlaubte Deeskalation.",
+        "Das ist nur eine Beleidigung.",
+        "Das ist zulässig, weil der Türsteher für Ordnung sorgen soll."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "§ 240 StGB erfasst das Nötigen eines Menschen zu einer Handlung, Duldung oder Unterlassung mit Gewalt oder Drohung mit einem empfindlichen Übel. Die Androhung von Gewalt ist kein zulässiges Mittel der Deeskalation.",
+      "ref": "§ 240 StGB"
+    },
+    "ar": {
+      "q": "يَقُولُ حَارِسُ بَابٍ لِزَائِرٍ: «إِنْ لَمْ تَخْرُجْ فَوْرًا فَسَأَكْسِرُ أَنْفَكَ». كَيْفَ يُقَيَّمُ ذَلِكَ قَانُونِيًّا؟",
+      "options": [
+        "التَّهْدِيدُ بِالْعُنْفِ قَدْ يَكُونُ إِكْرَاهًا وَفْقَ الْمَادَّةِ 240 مِنْ قَانُونِ الْعُقُوبَاتِ.",
+        "هَذَا تَخْفِيفُ تَصْعِيدٍ جَائِزٌ.",
+        "هَذَا سَبٌّ فَقَطْ.",
+        "هَذَا جَائِزٌ لِأَنَّ حَارِسَ الْبَابِ مَسْؤُولٌ عَنِ النِّظَامِ."
+      ],
+      "explanation": "تَشْمَلُ الْمَادَّةُ 240 مِنْ قَانُونِ الْعُقُوبَاتِ إِكْرَاهَ الْإِنْسَانِ عَلَى فِعْلٍ أَوْ تَحَمُّلٍ أَوِ امْتِنَاعٍ بِالْعُنْفِ أَوِ التَّهْدِيدِ بِشَرٍّ جَسِيمٍ. وَالتَّهْدِيدُ بِالْعُنْفِ لَيْسَ وَسِيلَةً جَائِزَةً لِتَخْفِيفِ التَّصْعِيدِ.",
+      "correct": [
+        0
+      ]
+    },
+    "track": "unterrichtung"
+  },
+  {
+    "id": "u03-012",
+    "section": "u03",
+    "topic": "Diebstahl mit Waffen",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Täter stiehlt Waren und führt dabei einen Schlagstock bei sich. Welcher Straftatbestand kann neben dem Diebstahl erfüllt sein?",
+      "options": [
+        "Diebstahl mit Waffen nach § 244 Abs. 1 Nr. 1 StGB.",
+        "Nur eine Ordnungswidrigkeit.",
+        "Notwehr nach § 32 StGB.",
+        "Sachbeschädigung nach § 303 StGB."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "§ 244 Abs. 1 Nr. 1 StGB erhöht die Strafdrohung beim Diebstahl, wenn der Täter eine Waffe oder ein anderes gefährliches Werkzeug bei sich führt. Ob ein Schlagstock diese Voraussetzung erfüllt, prüft das Gericht im Einzelfall.",
+      "ref": "§ 244 Abs. 1 Nr. 1 StGB"
+    },
+    "ar": {
+      "q": "يَسْرِقُ جَانٍ بَضَائِعَ وَيَحْمِلُ مَعَهُ هَرَاوَةً. أَيُّ جَرِيمَةٍ قَدْ تَتَحَقَّقُ إِلَى جَانِبِ السَّرِقَةِ؟",
+      "options": [
+        "السَّرِقَةُ مَعَ حَمْلِ سِلَاحٍ وَفْقَ الْمَادَّةِ 244 الْفِقْرَةِ 1 رَقْمِ 1 مِنْ قَانُونِ الْعُقُوبَاتِ.",
+        "مُخَالَفَةٌ إِدَارِيَّةٌ فَقَطْ.",
+        "دِفَاعٌ شَرْعِيٌّ وَفْقَ الْمَادَّةِ 32 مِنْ قَانُونِ الْعُقُوبَاتِ.",
+        "إِتْلَافُ مُمْتَلَكَاتٍ وَفْقَ الْمَادَّةِ 303 مِنْ قَانُونِ الْعُقُوبَاتِ."
+      ],
+      "explanation": "تُشَدِّدُ الْمَادَّةُ 244 الْفِقْرَةُ 1 رَقْمُ 1 مِنْ قَانُونِ الْعُقُوبَاتِ الْعُقُوبَةَ فِي السَّرِقَةِ إِذَا كَانَ الْجَانِي يَحْمِلُ سِلَاحًا أَوْ أَدَاةً خَطِرَةً أُخْرَى. وَتُقَدِّرُ الْمَحْكَمَةُ فِي كُلِّ حَالَةٍ مَا إِذَا كَانَتِ الْهَرَاوَةُ تُحَقِّقُ هَذَا الشَّرْطَ.",
+      "correct": [
+        0
+      ]
+    },
+    "track": "unterrichtung"
+  },
+  {
+    "id": "u03-013",
+    "section": "u03",
+    "topic": "Reizstoffsprühgerät",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Wachmann will ein Reizstoffsprühgerät im Dienst einsetzen. Was ist zu beachten?",
+      "options": [
+        "Der Einsatz ist nur in gesetzlich gerechtfertigten Situationen zulässig; Dienstanweisung und Verhältnismäßigkeit sind zu beachten.",
+        "Reizstoff darf jederzeit ohne Anlass gegen Besucher eingesetzt werden.",
+        "Nach dem Einsatz muss nichts gemeldet werden.",
+        "Reizstoff ist kein Sicherheitsmittel und darf nie verwendet werden."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Der Einsatz eines Reizstoffsprühgeräts kann eine Körperverletzung sein und ist nur in gerechtfertigten Situationen wie Notwehr oder Notstand und nach der Dienstanweisung zulässig. Für Waffen im Sinne des Waffengesetzes gilt zusätzlich die Anzeigepflicht nach § 20 BewachV.",
+      "ref": "§ 32 StGB; § 17, § 20 BewachV"
+    },
+    "ar": {
+      "q": "يُرِيدُ حَارِسٌ اسْتِخْدَامَ جِهَازِ رَشِّ الْمُهَيِّجَاتِ فِي الْخِدْمَةِ. مَا الَّذِي يَجِبُ مُرَاعَاتُهُ؟",
+      "options": [
+        "الِاسْتِخْدَامُ جَائِزٌ فَقَطْ فِي الْحَالَاتِ الْمُبَرَّرَةِ قَانُونِيًّا؛ وَيَجِبُ مُرَاعَاةُ تَعْلِيمَاتِ الْخِدْمَةِ وَالتَّنَاسُبِ.",
+        "يَجُوزُ اسْتِخْدَامُ الْمُهَيِّجِ فِي أَيِّ وَقْتٍ وَدُونَ سَبَبٍ ضِدَّ الزُّوَّارِ.",
+        "لَا يَلْزَمُ الْإِبْلَاغُ عَنِ الِاسْتِخْدَامِ.",
+        "الْمُهَيِّجُ لَيْسَ وَسِيلَةَ أَمْنٍ وَلَا يَجُوزُ اسْتِخْدَامُهُ أَبَدًا."
+      ],
+      "explanation": "قَدْ يَكُونُ اسْتِخْدَامُ جِهَازِ رَشِّ الْمُهَيِّجَاتِ إِصَابَةً جَسَدِيَّةً، وَلَا يَجُوزُ إِلَّا فِي حَالَاتٍ مُبَرَّرَةٍ كَالدِّفَاعِ الشَّرْعِيِّ أَوِ الضَّرُورَةِ وَوَفْقَ تَعْلِيمَاتِ الْخِدْمَةِ. وَفِيمَا يَتَعَلَّقُ بِالْأَسْلِحَةِ بِمَعْنَى قَانُونِ الْأَسْلِحَةِ يَسْرِي أَيْضًا وَاجِبُ الْإِبْلَاغِ وَفْقَ الْمَادَّةِ 20 مِنْ لَائِحَةِ الْحِرَاسَةِ.",
+      "correct": [
+        0
+      ]
+    },
+    "track": "unterrichtung"
+  },
+  {
+    "id": "u03-014",
+    "section": "u03",
+    "topic": "Schlagstock",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Darf ein Sicherheitsmitarbeiter ohne besondere Erlaubnis einen Schlagstock im Dienst führen und einsetzen?",
+      "options": [
+        "Der Umgang mit Waffen ist gesetzlich geregelt; ohne Erlaubnis und Dienstanweisung darf ein Schlagstock nicht geführt oder eingesetzt werden.",
+        "Jeder Wachmann darf einen Schlagstock frei führen.",
+        "Ein Schlagstock ist kein Gegenstand, der rechtlichen Regeln unterliegt.",
+        "Der Schlagstock darf immer zuerst eingesetzt werden."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Der Umgang mit Waffen und gefährlichen Gegenständen unterliegt dem Waffengesetz und der Dienstanweisung des Arbeitgebers. Der Einsatz muss verhältnismäßig und gesetzlich gerechtfertigt sein; ein generelles Recht zum Führen oder zum Ersteinsatz besteht nicht.",
+      "ref": "WaffG; § 17 BewachV"
+    },
+    "ar": {
+      "q": "هَلْ يَجُوزُ لِمُوَظَّفِ أَمْنٍ حَمْلُ هَرَاوَةٍ فِي الْخِدْمَةِ وَاسْتِخْدَامُهَا دُونَ تَرْخِيصٍ خَاصٍّ؟",
+      "options": [
+        "التَّعَامُلُ مَعَ الْأَسْلِحَةِ مُنَظَّمٌ قَانُونِيًّا؛ وَلَا يَجُوزُ حَمْلُ الْهَرَاوَةِ أَوِ اسْتِخْدَامُهَا دُونَ تَرْخِيصٍ وَتَعْلِيمَاتِ خِدْمَةٍ.",
+        "لِكُلِّ حَارِسٍ أَنْ يَحْمِلَ هَرَاوَةً بِحُرِّيَّةٍ.",
+        "الْهَرَاوَةُ لَيْسَتْ مِنَ الْأَشْيَاءِ الْخَاضِعَةِ لِقَوَاعِدَ قَانُونِيَّةٍ.",
+        "يَجُوزُ اسْتِخْدَامُ الْهَرَاوَةِ أَوَّلًا دَائِمًا."
+      ],
+      "explanation": "يَخْضَعُ التَّعَامُلُ مَعَ الْأَسْلِحَةِ وَالْأَشْيَاءِ الْخَطِرَةِ لِقَانُونِ الْأَسْلِحَةِ وَلِتَعْلِيمَاتِ خِدْمَةِ صَاحِبِ الْعَمَلِ. وَيَجِبُ أَنْ يَكُونَ الِاسْتِخْدَامُ مُتَنَاسِبًا وَمُبَرَّرًا قَانُونِيًّا؛ وَلَا يُوجَدُ حَقٌّ عَامٌّ فِي الْحَمْلِ أَوِ الِاسْتِخْدَامِ الْأَوَّلِ.",
+      "correct": [
+        0
+      ]
+    },
+    "track": "unterrichtung"
+  },
+  {
+    "id": "u04-006",
+    "section": "u04",
+    "topic": "Notwehr BGB",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Sicherheitsmitarbeiter wehrt einen unmittelbaren Angriff auf einen Besucher ab. Auf welcher zivilrechtlichen Grundlage kann die Abwehr gerechtfertigt sein?",
+      "options": [
+        "Notwehr nach § 227 BGB.",
+        "Schikaneverbot nach § 226 BGB.",
+        "Selbsthilfe nach § 229 BGB.",
+        "Bereicherungsrecht nach § 812 BGB."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "§ 227 BGB rechtfertigt die zur Abwehr eines gegenwärtigen rechtswidrigen Angriffs erforderliche Verteidigungshandlung. Die Abwehr muss erforderlich und verhältnismäßig bleiben.",
+      "ref": "§ 227 BGB"
+    },
+    "ar": {
+      "q": "يَدْفَعُ مُوَظَّفُ أَمْنٍ هُجُومًا مُبَاشِرًا عَلَى زَائِرٍ. عَلَى أَيِّ أَسَاسٍ مَدَنِيٍّ قَدْ يَكُونُ الدِّفَاعُ مُبَرَّرًا؟",
+      "options": [
+        "الدِّفَاعُ الشَّرْعِيُّ وَفْقَ الْمَادَّةِ 227 مِنَ الْقَانُونِ الْمَدَنِيِّ.",
+        "حَظْرُ التَّعَسُّفِ وَفْقَ الْمَادَّةِ 226 مِنَ الْقَانُونِ الْمَدَنِيِّ.",
+        "الِاسْتِعَانَةُ بِالنَّفْسِ وَفْقَ الْمَادَّةِ 229 مِنَ الْقَانُونِ الْمَدَنِيِّ.",
+        "قَانُونُ الْإِثْرَاءِ دُونَ سَبَبٍ وَفْقَ الْمَادَّةِ 812 مِنَ الْقَانُونِ الْمَدَنِيِّ."
+      ],
+      "explanation": "تُبَرِّرُ الْمَادَّةُ 227 مِنَ الْقَانُونِ الْمَدَنِيِّ فِعْلَ الدِّفَاعِ اللَّازِمَ لِرَدِّ هُجُومٍ حَالِيٍّ غَيْرَ قَانُونِيٍّ. وَيَجِبُ أَنْ يَبْقَى الدِّفَاعُ لَازِمًا وَمُتَنَاسِبًا.",
+      "correct": [
+        0
+      ]
+    },
+    "track": "unterrichtung"
+  },
+  {
+    "id": "u04-007",
+    "section": "u04",
+    "topic": "Notstand BGB",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein brennender Mülleimer steht an einer Hauswand. Der Wachmann zerbricht eine Fensterscheibe, um den Feuerlöscher zu erreichen. Welche Regelung kann den Eingriff rechtfertigen?",
+      "options": [
+        "Notstand nach § 904 BGB, wenn der Schaden gegenüber der Gefahr nicht außer Verhältnis steht.",
+        "Notwehr nach § 227 BGB, weil das Fenster angegriffen hat.",
+        "Schikaneverbot nach § 226 BGB.",
+        "Keine Regelung, weil fremdes Eigentum niemals beschädigt werden darf."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "§ 904 BGB erlaubt den Eingriff in fremdes Eigentum, wenn dies zur Abwendung einer gegenwärtigen Gefahr notwendig ist und der drohende Schaden gegenüber dem Schaden am Eigentum nicht außer Verhältnis steht. Der Eigentümer kann Ersatz verlangen.",
+      "ref": "§ 904 BGB"
+    },
+    "ar": {
+      "q": "تَنْشَبُ حَرِيقٌ فِي سَلَّةِ قُمَامَةٍ بِجِوَارِ جِدَارِ مَنْزِلٍ. يُحَطِّمُ الْحَارِسُ زُجَاجَ نَافِذَةٍ لِلْوُصُولِ إِلَى طَفَّايَةِ الْحَرِيقِ. أَيُّ حُكْمٍ قَدْ يُبَرِّرُ التَّدَخُّلَ؟",
+      "options": [
+        "الضَّرُورَةُ وَفْقَ الْمَادَّةِ 904 مِنَ الْقَانُونِ الْمَدَنِيِّ إِذَا لَمْ يَكُنِ الضَّرَرُ غَيْرَ مُتَنَاسِبٍ مَعَ الْخَطَرِ.",
+        "الدِّفَاعُ الشَّرْعِيُّ وَفْقَ الْمَادَّةِ 227 لِأَنَّ النَّافِذَةَ هَجَمَتْ.",
+        "حَظْرُ التَّعَسُّفِ وَفْقَ الْمَادَّةِ 226.",
+        "لَا يُوجَدُ حُكْمٌ، لِأَنَّ مِلْكَ الْغَيْرِ لَا يَجُوزُ إِتْلَافُهُ أَبَدًا."
+      ],
+      "explanation": "تَسْمَحُ الْمَادَّةُ 904 مِنَ الْقَانُونِ الْمَدَنِيِّ بِالتَّدَخُّلِ فِي مِلْكِ الْغَيْرِ إِذَا كَانَ ذَلِكَ لَازِمًا لِدَرْءِ خَطَرٍ حَالِيٍّ وَلَمْ يَكُنِ الضَّرَرُ الْمُتَوَقَّعُ غَيْرَ مُتَنَاسِبٍ مَعَ الضَّرَرِ الْوَاقِعِ عَلَى الْمِلْكِ. وَيُمْكِنُ لِلْمَالِكِ الْمُطَالَبَةُ بِالتَّعْوِيضِ.",
+      "correct": [
+        0
+      ]
+    },
+    "track": "unterrichtung"
+  },
+  {
+    "id": "u04-008",
+    "section": "u04",
+    "topic": "Grenzen der Selbsthilfe",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Gast verlässt ein Restaurant ohne zu zahlen. Der Kellner will ihm die Jacke wegnehmen und ihn festhalten. Welche Aussage ist richtig?",
+      "options": [
+        "Selbsthilfe nach § 229 BGB ist nur unter engen Voraussetzungen zulässig; wenn staatliche Hilfe rechtzeitig erreichbar ist, darf nicht eigenmächtig gehandelt werden.",
+        "Der Kellner darf den Gast beliebig lange festhalten.",
+        "Selbsthilfe ist immer zulässig, wenn Geld geschuldet wird.",
+        "Der Kellner darf die Jacke ohne Weiteres behalten."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "§ 229 BGB erlaubt Selbsthilfe nur, wenn obrigkeitliche Hilfe nicht rechtzeitig zu erlangen ist und ohne sofortiges Eingreifen die Verwirklichung des Anspruchs vereitelt oder wesentlich erschwert würde. § 230 BGB zieht Grenzen; eigenmächtige Pfändung oder Freiheitsberaubung sind unzulässig.",
+      "ref": "§§ 229, 230 BGB"
+    },
+    "ar": {
+      "q": "يَغَادِرُ زَائِرٌ مَطْعَمًا دُونَ دَفْعٍ. يُرِيدُ النَّادِلُ أَخْذَ سُتْرَتِهِ وَاحْتِجَازَهُ. أَيُّ عِبَارَةٍ صَحِيحَةٌ؟",
+      "options": [
+        "الِاسْتِعَانَةُ بِالنَّفْسِ وَفْقَ الْمَادَّةِ 229 مِنَ الْقَانُونِ الْمَدَنِيِّ جَائِزَةٌ فَقَطْ فِي شُرُوطٍ ضَيِّقَةٍ؛ وَإِذَا أَمْكَنَ الْحُصُولُ عَلَى مُسَاعَدَةٍ حُكُومِيَّةٍ فِي الْوَقْتِ الْمُنَاسِبِ فَلَا يَجُوزُ التَّصَرُّفُ بِشَكْلٍ مُسْتَقِلٍّ.",
+        "يَجُوزُ لِلنَّادِلِ احْتِجَازُ الزَّائِرِ لِأَيِّ مُدَّةٍ.",
+        "الِاسْتِعَانَةُ بِالنَّفْسِ جَائِزَةٌ دَائِمًا إِذَا كَانَ هُنَاكَ دَيْنٌ مَالِيٌّ.",
+        "يَجُوزُ لِلنَّادِلِ الِاحْتِفَاظُ بِالسُّتْرَةِ دُونَ أَيِّ شُرُوطٍ."
+      ],
+      "explanation": "تَسْمَحُ الْمَادَّةُ 229 مِنَ الْقَانُونِ الْمَدَنِيِّ بِالِاسْتِعَانَةِ بِالنَّفْسِ فَقَطْ إِذَا لَمْ يُمْكِنِ الْحُصُولُ عَلَى مُسَاعَدَةٍ حُكُومِيَّةٍ فِي الْوَقْتِ الْمُنَاسِبِ، وَإِذَا كَانَ عَدَمُ التَّدَخُّلِ الْفَوْرِيِّ سَيُحْبِطُ تَحْقِيقَ الْحَقِّ أَوْ يُصَعِّبُهُ جِدًّا. وَتَضَعُ الْمَادَّةُ 230 حُدُودًا؛ فَالْحَجْزُ أَوْ حِرْمَانُ الْحُرِّيَّةِ بِشَكْلٍ مُسْتَقِلٍّ غَيْرُ جَائِزٍ.",
+      "correct": [
+        0
+      ]
+    },
+    "track": "unterrichtung"
+  },
+  {
+    "id": "u04-009",
+    "section": "u04",
+    "topic": "Besitzschutz",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Besucher nimmt einem anderen die Tasche aus der Hand. Der Sicherheitsmitarbeiter will dem Besucher die Tasche wieder abnehmen. Welche Regelung ist für den Besitz relevant?",
+      "options": [
+        "Verbotene Eigenmacht und Besitzwehr nach §§ 858, 859 BGB.",
+        "Nur das Schikaneverbot nach § 226 BGB.",
+        "Nur das Bereicherungsrecht nach § 812 BGB.",
+        "Nur das Pfandrecht nach § 1204 BGB."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "§ 858 BGB verbietet eigenmächtige Besitzstörung. § 859 BGB erlaubt dem Besitzer, sich durch Besitzwehr gegen verbotene Eigenmacht zu wehren. Die Reaktion muss unmittelbar und erforderlich sein.",
+      "ref": "§§ 858, 859 BGB"
+    },
+    "ar": {
+      "q": "يَأْخُذُ زَائِرٌ حَقِيبَةً مِنْ يَدِ زَائِرٍ آخَرَ. يُرِيدُ مُوَظَّفُ الْأَمْنِ اسْتِرْجَاعَ الْحَقِيبَةِ. أَيُّ حُكْمٍ يَتَعَلَّقُ بِالْحِيَازَةِ؟",
+      "options": [
+        "التَّعَسُّفُ الْمَحْظُورُ وَدِفَاعُ الْحِيَازَةِ وَفْقَ الْمَادَّتَيْنِ 858 وَ859 مِنَ الْقَانُونِ الْمَدَنِيِّ.",
+        "حَظْرُ التَّعَسُّفِ وَفْقَ الْمَادَّةِ 226 فَقَطْ.",
+        "قَانُونُ الْإِثْرَاءِ دُونَ سَبَبٍ وَفْقَ الْمَادَّةِ 812 فَقَطْ.",
+        "حَقُّ الرَّهْنِ وَفْقَ الْمَادَّةِ 1204 فَقَطْ."
+      ],
+      "explanation": "تَحْظُرُ الْمَادَّةُ 858 مِنَ الْقَانُونِ الْمَدَنِيِّ التَّعَسُّفَ فِي الْحِيَازَةِ. وَتَسْمَحُ الْمَادَّةُ 859 لِلْحَائِزِ بِالدِّفَاعِ عَنْ حِيَازَتِهِ ضِدَّ التَّعَسُّفِ الْمَحْظُورِ. وَيَجِبُ أَنْ يَكُونَ الرَّدُّ فَوْرِيًّا وَلَازِمًا.",
+      "correct": [
+        0
+      ]
+    },
+    "track": "unterrichtung"
+  },
+  {
+    "id": "u04-010",
+    "section": "u04",
+    "topic": "Schadensersatz",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Sicherheitsmitarbeiter beschädigt fahrlässig die Brille eines Gastes. Welche zivilrechtliche Folge kann eintreten?",
+      "options": [
+        "Schadensersatz nach § 823 Abs. 1 BGB, wenn die Pflichtverletzung und der Schaden zurechenbar sind.",
+        "Nur eine strafrechtliche Geldstrafe, kein Schadensersatz.",
+        "Keine Folge, weil Sicherheitsmitarbeiter immer haftungsfrei sind.",
+        "Nur eine Ordnungswidrigkeit."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "§ 823 Abs. 1 BGB verpflichtet zum Ersatz des Schadens, wenn jemand vorsätzlich oder fahrlässig ein geschütztes Recht wie Eigentum oder Gesundheit verletzt. Daneben können arbeitsrechtliche und strafrechtliche Folgen stehen.",
+      "ref": "§ 823 Abs. 1 BGB"
+    },
+    "ar": {
+      "q": "يُتْلِفُ مُوَظَّفُ أَمْنٍ نَظَّارَةَ زَائِرٍ بِإِهْمَالٍ. أَيُّ نَتِيجَةٍ مَدَنِيَّةٍ قَدْ تَتَرَتَّبُ؟",
+      "options": [
+        "التَّعْوِيضُ وَفْقَ الْمَادَّةِ 823 الْفِقْرَةِ 1 مِنَ الْقَانُونِ الْمَدَنِيِّ إِذَا كَانَتْ مُخَالَفَةُ الْوَاجِبِ وَالضَّرَرُ قَابِلَيْنِ لِلنِّسْبَةِ إِلَى الْفَاعِلِ.",
+        "عُقُوبَةٌ جِنَائِيَّةٌ مَالِيَّةٌ فَقَطْ، وَلَا تَعْوِيضَ.",
+        "لَا تَتَرَتَّبُ نَتِيجَةٌ، لِأَنَّ مُوَظَّفِي الْأَمْنِ مَعْفِيُّونَ دَائِمًا مِنَ الْمَسْؤُولِيَّةِ.",
+        "مُخَالَفَةٌ إِدَارِيَّةٌ فَقَطْ."
+      ],
+      "explanation": "تُلْزِمُ الْمَادَّةُ 823 الْفِقْرَةُ 1 مِنَ الْقَانُونِ الْمَدَنِيِّ بِتَعْوِيضِ الضَّرَرِ إِذَا أَضَرَّ شَخْصٌ عَمْدًا أَوْ بِإِهْمَالٍ بِحَقٍّ مَحْمِيٍّ كَالْمِلْكِيَّةِ أَوِ الصِّحَّةِ. وَقَدْ تَتَرَتَّبُ إِلَى جَانِبِ ذَلِكَ نَتَائِجُ عُمَالِيَّةٌ وَجِنَائِيَّةٌ.",
+      "correct": [
+        0
+      ]
+    },
+    "track": "unterrichtung"
+  },
+  {
+    "id": "u04-011",
+    "section": "u04",
+    "topic": "Schikaneverbot",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Hausbesitzer verbietet einem Besucher aus reiner Schikane den Zugang zu einer Toilette, obwohl kein sachlicher Grund besteht. Welche Norm kann relevant sein?",
+      "options": [
+        "Das Schikaneverbot nach § 226 BGB.",
+        "Die Notwehr nach § 227 BGB.",
+        "Die Selbsthilfe nach § 229 BGB.",
+        "Der gutgläubige Erwerb nach § 932 BGB."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "§ 226 BGB verbietet die Ausübung eines Rechts, wenn sie nur den Zweck haben kann, einem anderen Schaden zuzufügen. Ob im Einzelfall ein sachlicher Grund fehlt, ist tatrichterlich zu prüfen.",
+      "ref": "§ 226 BGB"
+    },
+    "ar": {
+      "q": "يَمْنَعُ مَالِكُ مَنْزِلٍ زَائِرًا مِنَ الْوُصُولِ إِلَى دَوْرَةِ الْمِيَاهِ بِمُجَرَّدِ التَّعَسُّفِ دُونَ سَبَبٍ مَوْضُوعِيٍّ. أَيُّ حُكْمٍ قَدْ يَكُونُ ذَا صِلَةٍ؟",
+      "options": [
+        "حَظْرُ التَّعَسُّفِ وَفْقَ الْمَادَّةِ 226 مِنَ الْقَانُونِ الْمَدَنِيِّ.",
+        "الدِّفَاعُ الشَّرْعِيُّ وَفْقَ الْمَادَّةِ 227.",
+        "الِاسْتِعَانَةُ بِالنَّفْسِ وَفْقَ الْمَادَّةِ 229.",
+        "الْحِيَازَةُ بِحُسْنِ النِّيَّةِ وَفْقَ الْمَادَّةِ 932."
+      ],
+      "explanation": "تَحْظُرُ الْمَادَّةُ 226 مِنَ الْقَانُونِ الْمَدَنِيِّ اسْتِخْدَامَ حَقٍّ إِذَا كَانَ هَدَفُهُ الْوَحِيدُ إِلْحَاقَ الضَّرَرِ بِالْغَيْرِ. وَيَجِبُ فَحْصُ مَا إِذَا كَانَ السَّبَبُ الْمَوْضُوعِيُّ غَائِبًا فِي الْحَالَةِ الْمُعَيَّنَةِ.",
+      "correct": [
+        0
+      ]
+    },
+    "track": "unterrichtung"
+  },
+  {
+    "id": "u04-012",
+    "section": "u04",
+    "topic": "Herausgabeanspruch",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Besucher findet im Objekt eine fremde Tasche und will sie behalten. Welcher Anspruch kann den Eigentümer schützen?",
+      "options": [
+        "Der Herausgabeanspruch nach § 985 BGB.",
+        "Das Schikaneverbot nach § 226 BGB.",
+        "Die Notwehr nach § 227 BGB.",
+        "Der gutgläubige Erwerb nach § 932 BGB."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "§ 985 BGB: Der Eigentümer kann vom Besitzer die Herausgabe der Sache verlangen. Für Fundsachen gelten zusätzlich die §§ 965 ff. BGB.",
+      "ref": "§ 985 BGB"
+    },
+    "ar": {
+      "q": "يَجِدُ زَائِرٌ حَقِيبَةً لِغَيْرِهِ فِي الْمَرْفَقِ وَيُرِيدُ الِاحْتِفَاظَ بِهَا. أَيُّ مُطَالَبَةٍ قَدْ تَحْمِي الْمَالِكَ؟",
+      "options": [
+        "مُطَالَبَةُ التَّسْلِيمِ وَفْقَ الْمَادَّةِ 985 مِنَ الْقَانُونِ الْمَدَنِيِّ.",
+        "حَظْرُ التَّعَسُّفِ وَفْقَ الْمَادَّةِ 226.",
+        "الدِّفَاعُ الشَّرْعِيُّ وَفْقَ الْمَادَّةِ 227.",
+        "الْحِيَازَةُ بِحُسْنِ النِّيَّةِ وَفْقَ الْمَادَّةِ 932."
+      ],
+      "explanation": "وَفْقَ الْمَادَّةِ 985 مِنَ الْقَانُونِ الْمَدَنِيِّ يُمْكِنُ لِلْمَالِكِ مُطَالَبَةُ الْحَائِزِ بِتَسْلِيمِ الشَّيْءِ. وَفِيمَا يَتَعَلَّقُ بِالْأَشْيَاءِ الْمَوْجُودَةِ تَسْرِي أَيْضًا الْمَوَادُّ 965 وَمَا بَعْدَهَا مِنَ الْقَانُونِ الْمَدَنِيِّ.",
+      "correct": [
+        0
+      ]
+    },
+    "track": "unterrichtung"
+  },
+  {
+    "id": "u05-006",
+    "track": "unterrichtung",
+    "section": "u05",
+    "topic": "Datenschutzgrundsätze",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Sicherheitsmitarbeiter erhebt bei einer Zutrittskontrolle den Namen eines Besuchers. Welche datenschutzrechtliche Grundregel gilt?",
+      "options": [
+        "Personenbezogene Daten dürfen nur für festgelegte, eindeutige und rechtmäßige Zwecke und nur im erforderlichen Umfang verarbeitet werden.",
+        "Besucherdaten dürfen ohne Zweck beliebig lange gespeichert werden.",
+        "Namen sind keine personenbezogenen Daten und fallen nicht unter den Datenschutz.",
+        "Eine Erhebung ist ohne Rechtsgrundlage immer zulässig, wenn sie der Sicherheit dient."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Art. 5 Abs. 1 DSGVO verlangt Zweckbindung, Datenminimierung und Speicherbegrenzung. Zusätzlich braucht die Verarbeitung eine Rechtsgrundlage, etwa Art. 6 Abs. 1 DSGVO oder eine bereichsspezifische Regelung.",
+      "ref": "Art. 5 Abs. 1, Art. 6 Abs. 1 DSGVO"
+    },
+    "ar": {
+      "q": "يَجْمَعُ مُوَظَّفُ أَمْنٍ عِنْدَ مُرَاقَبَةِ الدُّخُولِ اسْمَ زَائِرٍ. أَيُّ قَاعِدَةٍ أَسَاسِيَّةٍ فِي حِمَايَةِ الْبَيَانَاتِ تَسْرِي؟",
+      "options": [
+        "لَا يَجُوزُ مُعَالَجَةُ الْبَيَانَاتِ الشَّخْصِيَّةِ إِلَّا لِأَغْرَاضٍ مُحَدَّدَةٍ وَوَاضِحَةٍ وَقَانُونِيَّةٍ وَفِي الْحَدِّ اللَّازِمِ فَقَطْ.",
+        "يَجُوزُ تَخْزِينُ بَيَانَاتِ الزُّوَّارِ دُونَ غَرَضٍ وَلِأَيِّ مُدَّةٍ.",
+        "الْأَسْمَاءُ لَيْسَتْ بَيَانَاتٍ شَخْصِيَّةً وَلَا تَخْضَعُ لِحِمَايَةِ الْبَيَانَاتِ.",
+        "الْجَمْعُ دُونَ أَسَاسٍ قَانُونِيٍّ جَائِزٌ دَائِمًا إِذَا خَدَمَ الْأَمْنَ."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "تَنْصُّ الْمَادَّةُ 5 الْفِقْرَةُ 1 مِنَ اللَّائِحَةِ الْعَامَّةِ لِحِمَايَةِ الْبَيَانَاتِ عَلَى تَقْيِيدِ الْغَرَضِ وَتَقْلِيلِ الْبَيَانَاتِ وَتَحْدِيدِ مُدَّةِ التَّخْزِينِ. وَيَلْزَمُ أَيْضًا أَسَاسٌ قَانُونِيٌّ، كَالْمَادَّةِ 6 الْفِقْرَةِ 1 مِنَ اللَّائِحَةِ الْعَامَّةِ أَوْ حُكْمٍ خَاصٍّ."
+    }
+  },
+  {
+    "id": "u05-007",
+    "track": "unterrichtung",
+    "section": "u05",
+    "topic": "Betroffenenrechte",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Ein Besucher verlangt Auskunft über die zu seiner Person gespeicherten Videoaufnahmen. Wie ist die Rechtslage?",
+      "options": [
+        "Betroffene haben nach Art. 15 DSGVO grundsätzlich ein Auskunftsrecht; Aufnahmen dürfen zudem nicht länger als erforderlich gespeichert werden.",
+        "Videoaufnahmen dürfen unbegrenzt gespeichert werden, Auskunftsrechte bestehen nicht.",
+        "Auskunft darf nur die Polizei verlangen.",
+        "Der Sicherheitsdienst darf die Auskunft verweigern, weil er privatrechtlich handelt."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Art. 15 DSGVO gewährt Betroffenen ein Auskunftsrecht. Art. 5 Abs. 1 Buchst. e DSGVO verlangt, personenbezogene Daten nur so lange zu speichern, wie es für den Zweck erforderlich ist. Bei Videoüberwachung öffentlich zugänglicher Räume ist zusätzlich § 4 BDSG zu beachten.",
+      "ref": "Art. 5 Abs. 1, Art. 15 DSGVO; § 4 BDSG"
+    },
+    "ar": {
+      "q": "يَطْلُبُ زَائِرٌ مَعْلُومَاتٍ عَنْ تَسْجِيلَاتِ الْفِيدْيُو الْمُخَزَّنَةِ عَنْ شَخْصِهِ. كَيْفَ هِيَ الْوَضْعِيَّةُ الْقَانُونِيَّةُ؟",
+      "options": [
+        "لِلْمَعْنِيِّينَ مِنْ حَيْثُ الْأَصْلِ حَقُّ الْحُصُولِ عَلَى الْمَعْلُومَاتِ وَفْقَ الْمَادَّةِ 15 مِنَ اللَّائِحَةِ الْعَامَّةِ؛ وَلَا يَجُوزُ تَخْزِينُ التَّسْجِيلَاتِ أَكْثَرَ مِنَ اللَّازِمِ.",
+        "يَجُوزُ تَخْزِينُ تَسْجِيلَاتِ الْفِيدْيُو دُونَ حَدٍّ، وَلَا تُوجَدُ حُقُوقُ مَعْلُومَاتٍ.",
+        "الشُّرْطَةُ وَحْدَهَا يَجُوزُ لَهَا طَلَبُ الْمَعْلُومَاتِ.",
+        "يَجُوزُ لِخِدْمَةِ الْأَمْنِ رَفْضُ الْمَعْلُومَاتِ لِأَنَّهَا تَعْمَلُ فِي إِطَارٍ خَاصٍّ."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "تَنُصُّ الْمَادَّةُ 15 مِنَ اللَّائِحَةِ الْعَامَّةِ عَلَى حَقِّ الْحُصُولِ عَلَى الْمَعْلُومَاتِ، وَتَنُصُّ الْمَادَّةُ 5 الْفِقْرَةُ 1 الْحَرْفُ e عَلَى تَحْدِيدِ مُدَّةِ التَّخْزِينِ. وَفِيمَا يَتَعَلَّقُ بِمُرَاقَبَةِ الْأَمَاكِنِ الْمُتِيحَةِ لِلْعَامَّةِ يُرَاعَى أَيْضًا الْمَادَّةُ 4 مِنْ قَانُونِ حِمَايَةِ الْبَيَانَاتِ الِاتِّحَادِيِّ."
+    }
+  },
+  {
+    "id": "u06-006",
+    "track": "unterrichtung",
+    "section": "u06",
+    "topic": "Körpersprache",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Eine aufgebrachte Person steht sehr nah vor Ihnen und schreit. Welches Verhalten wirkt deeskalierend?",
+      "options": [
+        "Ruhig sprechen, offene Hände zeigen und seitlich versetzt einen angemessenen Abstand halten.",
+        "Zurückbrüllen, um Stärke zu zeigen.",
+        "Die Person sofort körperlich festhalten.",
+        "Der Person den Rücken zuwenden und weggehen."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Eine ruhige Stimme, offene Körperhaltung, seitliche Position und ausreichender Abstand senken das Bedrohungsempfinden. Zurückbrüllen und körperliche Übergriffe eskalieren die Lage.",
+      "ref": "Deeskalation"
+    },
+    "ar": {
+      "q": "يَقِفُ شَخْصٌ غَاضِبٌ قَرِيبًا جِدًّا مِنْكَ وَيَصْرُخُ. أَيُّ سُلُوكٍ يَخْفِضُ التَّصْعِيدَ؟",
+      "options": [
+        "التَّحَدُّثُ بِهُدُوءٍ وَإِظْهَارُ الْكَفَّيْنِ مَفْتُوحَتَيْنِ وَالْوُقُوفُ جَانِبِيًّا مَعَ الْحِفَاظِ عَلَى مَسَافَةٍ مُنَاسِبَةٍ.",
+        "الصِّيَاحُ الْمُضَادُّ لِإِظْهَارِ الْقُوَّةِ.",
+        "احْتِجَازُ الشَّخْصِ جَسَدِيًّا فَوْرًا.",
+        "إِدَارَةُ الظَّهْرِ لِلشَّخْصِ وَالْمُغَادَرَةُ."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "الصَّوْتُ الْهَادِئُ وَالْجِسْمُ الْمَفْتُوحُ وَالْوُقُوفُ الْجَانِبِيُّ وَالْمَسَافَةُ تُقَلِّلُ الشُّعُورَ بِالتَّهْدِيدِ. أَمَّا الصِّيَاحُ الْمُضَادُّ وَالتَّعَامُلُ الْجَسَدِيُّ فَيَزِيدَانِ التَّصْعِيدَ."
+    }
+  },
+  {
+    "id": "u06-007",
+    "track": "unterrichtung",
+    "section": "u06",
+    "topic": "Aktives Zuhören",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Was gehört zum aktiven Zuhören in einem Konfliktgespräch?",
+      "options": [
+        "Nachfragen, das Gehörte in eigenen Worten zusammenfassen und aufmerksam bleiben.",
+        "Die Person möglichst oft unterbrechen.",
+        "Nur die eigene Position wiederholen.",
+        "Das Gespräch vermeiden und schweigen."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Aktives Zuhören zeigt Verständnis, klärt Missverständnisse und senkt die Spannung. Nachfragen und Zusammenfassen sind zentrale Techniken.",
+      "ref": "Kommunikation"
+    },
+    "ar": {
+      "q": "مَا الَّذِي يَنْتَمِي إِلَى الْإِنْصَاتِ النَّشِطِ فِي حِوَارِ نِزَاعٍ؟",
+      "options": [
+        "طَرْحُ أَسْئِلَةٍ وَتَلْخِيصُ الْمَسْمُوعِ بِكَلِمَاتِكَ وَالْحِفَاظُ عَلَى الِانْتِبَاهِ.",
+        "مُقَاطَعَةُ الشَّخْصِ بِأَكْبَرِ قَدْرٍ مُمْكِنٍ.",
+        "تَكْرَارُ مَوْقِفِكَ الْخَاصِّ فَقَطْ.",
+        "تَجَنُّبُ الْحِوَارِ وَالصَّمْتُ."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "يُظْهِرُ الْإِنْصَاتُ النَّشِطُ التَّفَهُّمَ وَيُوضِحُ سُوءَ الْفَهْمِ وَيُخَفِّضُ التَّوَتُّرَ. وَطَرْحُ الْأَسْئِلَةِ وَتَلْخِيصُ الْمَسْمُوعِ مِنْ أَهَمِّ تِقْنِيَّاتِهِ."
+    }
+  },
+  {
+    "id": "u06-008",
+    "track": "unterrichtung",
+    "section": "u06",
+    "topic": "Grenzen der Deeskalation",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Trotz ruhiger Ansprache wird eine Person handgreiflich. Was ist richtig?",
+      "options": [
+        "Eigensicherung und Abstand wahren, Unterstützung anfordern und die Polizei verständigen; keine riskanten Alleingänge.",
+        "Allein und ohne Hilfe die Person überwältigen.",
+        "Die Person mit Provokationen weiter reizen.",
+        "Wegsehen und den Vorfall nicht melden."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Bei körperlicher Gewalt stehen Eigensicherung, Verhältnismäßigkeit und das Hinzuziehen von Polizei oder Unterstützung im Vordergrund. Alleingänge und Provokationen erhöhen das Verletzungsrisiko.",
+      "ref": "Eigensicherung"
+    },
+    "ar": {
+      "q": "رَغْمَ الْحَدِيثِ الْهَادِئِ يَصِيرُ شَخْصٌ عَنِيفًا جَسَدِيًّا. مَا هُوَ الصَّحِيحُ؟",
+      "options": [
+        "الْحِفَاظُ عَلَى السَّلَامَةِ الذَّاتِيَّةِ وَالْمَسَافَةِ وَطَلَبُ الدَّعْمِ وَإِبْلَاغُ الشُّرْطَةِ؛ وَلَا مُبَادَرَاتٌ فَرْدِيَّةٌ خَطِرَةٌ.",
+        "الْإِطَاحَةُ بِالشَّخْصِ وَحْدَكَ وَدُونَ مُسَاعَدَةٍ.",
+        "الِاسْتِمْرَارُ فِي اسْتِفْزَازِ الشَّخْصِ.",
+        "التَّجَاهُلُ وَعَدَمُ الْإِبْلَاغِ عَنِ الْحَادِثِ."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "عِنْدَ الْعُنْفِ الْجَسَدِيِّ تَتَقَدَّمُ السَّلَامَةُ الذَّاتِيَّةُ وَالتَّنَاسُبُ وَالِاسْتِعَانَةُ بِالشُّرْطَةِ أَوِ الدَّعْمِ. وَالْمُبَادَرَاتُ الْفَرْدِيَّةُ وَالِاسْتِفْزَازُ يَزِيدَانِ خَطَرَ الْإِصَابَةِ."
+    }
+  },
+  {
+    "id": "u06-009",
+    "track": "unterrichtung",
+    "section": "u06",
+    "topic": "Sprachbarriere",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Besucher versteht Ihre Hinweise kaum, weil er kaum Deutsch spricht. Wie handeln Sie professionell?",
+      "options": [
+        "Langsam und in einfacher Sprache sprechen, Gesten nutzen und bei Bedarf eine Sprachmittlung organisieren.",
+        "Lauter schreien, damit die Person gehorcht.",
+        "Die Person sofort des Platzes verweisen.",
+        "Die Person wegen der Sprache abwerten."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Einfache Sprache, Geduld, Gesten und Sprachmittlung ermöglichen Verständigung. Schreien, Abwertung und vorschnelle Sanktionen sind unprofessionell und eskalationsfördernd.",
+      "ref": "Kommunikation"
+    },
+    "ar": {
+      "q": "يَكَادُ زَائِرٌ لَا يَفْهَمُ إِرْشَادَاتِكَ لِأَنَّهُ بِالْكَادِ يَتَحَدَّثُ الْأَلْمَانِيَّةَ. كَيْفَ تَتَصَرَّفُ بِشَكْلٍ مِهْنِيٍّ؟",
+      "options": [
+        "التَّحَدُّثُ بِبُطْءٍ وَبِلُغَةٍ بَسِيطَةٍ وَاسْتِخْدَامُ الْإِشَارَاتِ وَتَنْظِيمُ تَرْجَمَةٍ عِنْدَ الْحَاجَةِ.",
+        "رَفْعُ الصَّوْتِ بِالصِّيَاحِ حَتَّى يُطِيعَ الشَّخْصُ.",
+        "إِخْرَاجُ الشَّخْصِ فَوْرًا.",
+        "الِاسْتِهَانَةُ بِالشَّخْصِ بِسَبَبِ لُغَتِهِ."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "اللُّغَةُ الْبَسِيطَةُ وَالصَّبْرُ وَالْإِشَارَاتُ وَالتَّرْجَمَةُ تُمَكِّنُ مِنَ التَّفَاهُمِ. أَمَّا الصِّيَاحُ وَالِاسْتِهَانَةُ وَالْعُقُوبَاتُ الْمُتَسَرِّعَةُ فَغَيْرُ مِهْنِيَّةٍ وَتُزِيدُ التَّصْعِيدَ."
+    }
+  },
+  {
+    "id": "u06-010",
+    "track": "unterrichtung",
+    "section": "u06",
+    "topic": "Selbstregulation",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Sie werden im Dienst selbst wütend. Welche Reaktion ist professionell?",
+      "options": [
+        "Ruhig durchatmen, sachlich bleiben und die Situation bei Bedarf an eine Kollegin oder einen Kollegen übergeben.",
+        "Die eigene Wut ungefiltert an der Person auslassen.",
+        "Die Person beleidigen, weil sie Sie provoziert hat.",
+        "Den Dienst ohne Meldung verlassen."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Professionelle Distanz und Selbstregulation schützen vor Eskalation und Fehlern. Die Übergabe an eine nicht beteiligte Person kann sinnvoll sein; ungefilterte Wut und Beleidigungen sind unzulässig.",
+      "ref": "Deeskalation"
+    },
+    "ar": {
+      "q": "تَغْضَبُ أَنْتَ نَفْسُكَ فِي الْخِدْمَةِ. أَيُّ رَدِّ فِعْلٍ مِهْنِيٌّ؟",
+      "options": [
+        "التَّنَفُّسُ بِهُدُوءٍ وَالْبَقَاءُ مَوْضُوعِيًّا وَتَسْلِيمُ الْمَوْقِفِ عِنْدَ الْحَاجَةِ إِلَى زَمِيلٍ أَوْ زَمِيلَةٍ.",
+        "تَفْرِيغُ الْغَضَبِ عَلَى الشَّخْصِ دُونَ فِلْتَرٍ.",
+        "سَبُّ الشَّخْصِ لِأَنَّهُ اسْتَفَزَّكَ.",
+        "مُغَادَرَةُ الْخِدْمَةِ دُونَ إِبْلَاغٍ."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "الْمَسَافَةُ الْمِهْنِيَّةُ وَضَبْطُ الذَّاتِ يَحْمِيَانِ مِنَ التَّصْعِيدِ وَالْأَخْطَاءِ. وَقَدْ يَكُونُ تَسْلِيمُ الْمَوْقِفِ لِشَخْصٍ لَمْ يَكُنْ طَرَفًا فِيهِ مُفِيدًا؛ وَالْغَضَبُ غَيْرُ الْمُنْضَبِطِ وَالسَّبُّ غَيْرُ جَائِزَيْنِ."
+    }
+  },
+  {
+    "id": "u07-006",
+    "track": "unterrichtung",
+    "section": "u07",
+    "topic": "DGUV Vorschrift 23",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Welche Unfallverhütungsvorschrift gilt speziell für Wach- und Sicherungsdienste?",
+      "options": [
+        "DGUV Vorschrift 23 (Wach- und Sicherungsdienste).",
+        "DGUV Vorschrift 1 gilt nur für Büroarbeit.",
+        "Die BewachV enthält alle Arbeitsschutzvorgaben.",
+        "Es gibt keine besondere Vorschrift für Sicherheitsdienste."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Die DGUV Vorschrift 23 (früher BGV C7) enthält besondere Bestimmungen für Wach- und Sicherungsdienste. Ergänzend gelten die allgemeinen Arbeitsschutzregeln, insbesondere das ArbSchG und die DGUV Vorschrift 1.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    "ar": {
+      "q": "أَيُّ لَائِحَةٍ لِلْوِقَايَةِ مِنَ الْحَوَادِثِ تَنْطَبِقُ خُصُوصًا عَلَى خِدْمَاتِ الْحِرَاسَةِ وَالتَّأْمِينِ؟",
+      "options": [
+        "لَائِحَةُ DGUV رَقْمُ 23 (خِدْمَاتُ الْحِرَاسَةِ وَالتَّأْمِينِ).",
+        "لَائِحَةُ DGUV رَقْمُ 1 تَنْطَبِقُ عَلَى أَعْمَالِ الْمَكْتَبِ فَقَطْ.",
+        "لَائِحَةُ الْحِرَاسَةِ تَحْتَوِي عَلَى جَمِيعِ مُتَطَلَّبَاتِ حِمَايَةِ الْعَمَلِ.",
+        "لَا تُوجَدُ لَائِحَةٌ خَاصَّةٌ لِخِدْمَاتِ الْأَمْنِ."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "تَحْتَوِي لَائِحَةُ DGUV رَقْمُ 23 (سَابِقًا BGV C7) عَلَى أَحْكَامٍ خَاصَّةٍ بِخِدْمَاتِ الْحِرَاسَةِ وَالتَّأْمِينِ. وَتَسْرِي إِلَى جَانِبِهَا قَوَاعِدُ حِمَايَةِ الْعَمَلِ الْعَامَّةُ، وَخَاصَّةً قَانُونُ حِمَايَةِ الْعَمَلِ وَلَائِحَةُ DGUV رَقْمُ 1."
+    }
+  },
+  {
+    "id": "u07-007",
+    "track": "unterrichtung",
+    "section": "u07",
+    "topic": "Arbeitsunfall",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Kollege verletzt sich im Dienst. Was ist nach der Ersten Hilfe zu veranlassen?",
+      "options": [
+        "Den Vorfall dem Vorgesetzten melden und die vorgeschriebene Unfallanzeige an den Unfallversicherungsträger veranlassen.",
+        "Den Unfall verschweigen, um Ärger zu vermeiden.",
+        "Nur dann melden, wenn eine Operation nötig ist.",
+        "Den Unfall ausschließlich privat versichern."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Arbeitsunfälle sind zu melden und je nach Schwere als Unfallanzeige an den zuständigen Unfallversicherungsträger zu erstatten (§ 193 SGB VII). Daneben gelten die betrieblichen Meldewege.",
+      "ref": "§ 193 SGB VII; DGUV Vorschrift 1"
+    },
+    "ar": {
+      "q": "يُصَابُ زَمِيلٌ فِي الْخِدْمَةِ. مَا الَّذِي يَجِبُ فِعْلُهُ بَعْدَ الْإِسْعَافِ الْأَوَّلِيِّ؟",
+      "options": [
+        "إِبْلَاغُ الْحَادِثِ لِلْمُسْتَوْدَعِ وَتَقْدِيمُ إِشْعَارِ الْحَادِثِ الْمُقَرَّرِ إِلَى مُؤَسَّسَةِ التَّأْمِينِ ضِدَّ الْحَوَادِثِ.",
+        "إِخْفَاءُ الْحَادِثِ لِتَجَنُّبِ الْمَشَاكِلِ.",
+        "الْإِبْلَاغُ فَقَطْ إِذَا لَزِمَتْ عَمَلِيَّةٌ جِرَاحِيَّةٌ.",
+        "التَّأْمِينُ الْخَاصُّ فَقَطْ."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "يَجِبُ الْإِبْلَاغُ عَنْ حَوَادِثِ الْعَمَلِ، وَحَسَبَ خُطُورَتِهَا يُقَدَّمُ إِشْعَارُ الْحَادِثِ إِلَى مُؤَسَّسَةِ التَّأْمِينِ الْمُخْتَصَّةِ وَفْقَ الْمَادَّةِ 193 مِنَ الْقَانُونِ الِاجْتِمَاعِيِّ السَّابِعِ. وَتَسْرِي أَيْضًا مَسَارَاتُ الْإِبْلَاغِ الدَّاخِلِيَّةُ."
+    }
+  },
+  {
+    "id": "u08-006",
+    "track": "unterrichtung",
+    "section": "u08",
+    "topic": "Unterlassene Hilfeleistung",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Ein Gast bricht bewusstlos zusammen. Ein Mitarbeiter geht weiter, ohne zu helfen. Welche Folge kann eintreten?",
+      "options": [
+        "Strafbarkeit wegen unterlassener Hilfeleistung nach § 323c StGB, wenn zumutbare Hilfe nicht geleistet wird.",
+        "Keine Folge, weil nur Ärzte helfen müssen.",
+        "Nur ein arbeitsrechtlicher Verweis.",
+        "Keine Folge, weil der Mitarbeiter nicht zuständig ist."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "§ 323c StGB verpflichtet jedermann, bei Unglücksfällen zumutbare Hilfe zu leisten, insbesondere den Notruf abzusetzen. Das Unterlassen kann strafbar sein.",
+      "ref": "§ 323c StGB"
+    },
+    "ar": {
+      "q": "يَسْقُطُ زَائِرٌ فَاقِدًا لِلْوَعْيِ. يَمُرُّ مُوَظَّفٌ دُونَ مُسَاعَدَةٍ. أَيُّ نَتِيجَةٍ قَدْ تَتَرَتَّبُ؟",
+      "options": [
+        "الْعِقَابُ لِتَرْكِ الْمُسَاعَدَةِ وَفْقَ الْمَادَّةِ 323c مِنْ قَانُونِ الْعُقُوبَاتِ إِذَا لَمْ تُقَدَّمِ الْمُسَاعَدَةُ الْمُمْكِنَةُ.",
+        "لَا نَتِيجَةَ، لِأَنَّ الْأَطِبَّاءَ وَحْدَهُمْ عَلَيْهِمُ الْمُسَاعَدَةُ.",
+        "إِنْذَارٌ عُمَالِيٌّ فَقَطْ.",
+        "لَا نَتِيجَةَ، لِأَنَّ الْمُوَظَّفَ غَيْرُ مُخْتَصٍّ."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "تُلْزِمُ الْمَادَّةُ 323c مِنْ قَانُونِ الْعُقُوبَاتِ كُلَّ شَخْصٍ بِتَقْدِيمِ الْمُسَاعَدَةِ الْمُمْكِنَةِ عِنْدَ حَوَادِثِ الْإِصَابَةِ، وَخَاصَّةً إِطْلَاقَ نِدَاءِ الطَّوَارِئِ. وَالتَّقْصِيرُ قَدْ يَكُونُ مُعَاقَبًا عَلَيْهِ."
+    }
+  },
+  {
+    "id": "u08-007",
+    "track": "unterrichtung",
+    "section": "u08",
+    "topic": "Stabile Seitenlage",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Wann ist die stabile Seitenlage anzuwenden?",
+      "options": [
+        "Bei einer bewusstlosen Person, die normal atmet.",
+        "Bei einer Person, die nicht atmet.",
+        "Bei jeder Person mit Rückenschmerzen.",
+        "Bei einer ansprechbaren Person mit leichten Kopfschmerzen."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Die stabile Seitenlage schützt bei Bewusstlosigkeit mit normaler Atmung vor dem Ersticken durch Zurückfallen der Zunge oder Erbrechen. Fehlt die Atmung, ist sofort mit der Wiederbelebung zu beginnen und der Notruf abzusetzen.",
+      "ref": "Erste Hilfe"
+    },
+    "ar": {
+      "q": "مَتَى تُسْتَخْدَمُ وَضْعِيَّةُ الِاسْتِلْقَاءِ الْجَانِبِيِّ الْمُسْتَقِرَّةُ؟",
+      "options": [
+        "عِنْدَ شَخْصٍ فَاقِدِ الْوَعْيِ يَتَنَفَّسُ بِشَكْلٍ طَبِيعِيٍّ.",
+        "عِنْدَ شَخْصٍ لَا يَتَنَفَّسُ.",
+        "عِنْدَ كُلِّ شَخْصٍ يَشْعُرُ بِأَلَمٍ فِي الظَّهْرِ.",
+        "عِنْدَ شَخْصٍ وَاعٍ يَشْعُرُ بِصُدَاعٍ خَفِيفٍ."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "تَحْمِي وَضْعِيَّةُ الِاسْتِلْقَاءِ الْجَانِبِيِّ الْمُسْتَقِرَّةُ عِنْدَ فُقْدَانِ الْوَعْيِ مَعَ التَّنَفُّسِ الطَّبِيعِيِّ مِنَ الِاخْتِنَاقِ بِسَبَبِ ارْتِدَادِ اللِّسَانِ أَوِ الْقَيْءِ. وَإِذَا غَابَ التَّنَفُّسُ يَجِبُ الْبَدْءُ فَوْرًا فِي الْإِنْعَاشِ وَإِطْلَاقُ نِدَاءِ الطَّوَارِئِ."
+    }
+  },
+  {
+    "id": "u09-001",
+    "track": "unterrichtung",
+    "section": "u09",
+    "topic": "Mechanische Sicherung",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Was gehört zur mechanischen Sicherungstechnik?",
+      "options": [
+        "Schlösser, Sicherheitstüren, Gitter und Zäune.",
+        "Nur Videokameras und Bewegungsmelder.",
+        "Nur die Dienstkleidung der Wachperson.",
+        "Nur die Dienstanweisung des Auftraggebers."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Mechanische Sicherungen erschweren den Zutritt und die Wegnahme von Gegenständen. Elektronische Anlagen wie Einbruchmeldeanlagen ergänzen sie, ersetzen sie aber nicht.",
+      "ref": "Sicherheitstechnik"
+    },
+    "ar": {
+      "q": "مَا الَّذِي يَنْتَمِي إِلَى التَّقْنِيَّةِ الْمِيكَانِيكِيَّةِ لِلتَّأْمِينِ؟",
+      "options": [
+        "الْأَقْفَالُ وَالْأَبْوَابُ الْأَمْنِيَّةُ وَالشَّبَاكُ الْحَدِيدِيَّةُ وَالْأَسْيَاجُ.",
+        "كَامِيرَاتُ الْمُرَاقَبَةِ وَحَسَّاسَاتُ الْحَرَكَةِ فَقَطْ.",
+        "زِيُّ الْحَارِسِ فَقَطْ.",
+        "تَعْلِيمَاتُ الْخِدْمَةِ فَقَطْ."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "تُصَعِّبُ التَّأْمِينَاتُ الْمِيكَانِيكِيَّةُ الدُّخُولَ وَأَخْذَ الْأَشْيَاءِ. وَتُكَمِّلُهَا الْأَنْظِمَةُ الْإِلِكْتُرُونِيَّةُ كَأَنْظِمَةِ إِنْذَارِ السَّرِقَةِ، وَلَكِنَّهَا لَا تَحُلُّ مَحَلَّهَا."
+    }
+  },
+  {
+    "id": "u09-002",
+    "track": "unterrichtung",
+    "section": "u09",
+    "topic": "Einbruchmeldeanlage",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Wozu dient eine Einbruchmeldeanlage (EMA)?",
+      "options": [
+        "Sie erkennt unbefugtes Eindringen und löst eine Meldung aus.",
+        "Sie ersetzt die Wachperson vollständig.",
+        "Sie löscht Brände automatisch.",
+        "Sie speichert Personaldaten der Mitarbeiter."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Einbruchmeldeanlagen überwachen gesicherte Bereiche und melden unbefugtes Eindringen. Sie ergänzen organisatorische und personelle Maßnahmen, ersetzen sie aber nicht.",
+      "ref": "Sicherheitstechnik"
+    },
+    "ar": {
+      "q": "مَا الْغَرَضُ مِنْ نِظَامِ إِنْذَارِ السَّرِقَةِ (EMA)؟",
+      "options": [
+        "يَكْتَشِفُ الدُّخُولَ غَيْرَ الْمَصْرُوحِ بِهِ وَيُطْلِقُ إِنْذَارًا.",
+        "يَحُلُّ مَحَلَّ الْحَارِسِ تَمَامًا.",
+        "يُطْفِئُ الْحَرَائِقَ تِلْقَائِيًّا.",
+        "يَخْزِنُ بَيَانَاتِ الْمُوَظَّفِينَ."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "تُرَاقِبُ أَنْظِمَةُ إِنْذَارِ السَّرِقَةِ الْمَنَاطِقَ الْمُؤَمَّنَةَ وَتُبْلِغُ عَنِ الدُّخُولِ غَيْرِ الْمَصْرُوحِ بِهِ. وَهِيَ تُكَمِّلُ التَّدَابِيرَ التَّنْظِيمِيَّةَ وَالشَّخْصِيَّةَ وَلَا تَحُلُّ مَحَلَّهَا."
+    }
+  },
+  {
+    "id": "u09-003",
+    "track": "unterrichtung",
+    "section": "u09",
+    "topic": "Zutrittskontrolle",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Was ist das Ziel der Zutrittskontrolle?",
+      "options": [
+        "Nur berechtigte Personen und Fahrzeuge in einen Bereich gelangen zu lassen.",
+        "Alle Besucher ohne Prüfung einzulassen.",
+        "Die Fluchtwege zu versperren.",
+        "Die Videoüberwachung abzuschalten."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Zutrittskontrolle prüft und steuert den Zugang zu Objekten und Bereichen. Sie dient dem Schutz von Personen, Sachen und Informationen; Fluchtwege dürfen dabei nicht versperrt werden.",
+      "ref": "Sicherheitstechnik"
+    },
+    "ar": {
+      "q": "مَا هَدَفُ مُرَاقَبَةِ الدُّخُولِ؟",
+      "options": [
+        "الْإِذْنُ بِدُخُولِ الْأَشْخَاصِ وَالْمَرْكَبَاتِ الْمُخَوَّلِينَ فَقَطْ إِلَى مَنْطِقَةٍ مَا.",
+        "إِدْخَالُ جَمِيعِ الزُّوَّارِ دُونَ فَحْصٍ.",
+        "سَدُّ مَسَارَاتِ الْهَرَبِ.",
+        "إِيقَافُ الْمُرَاقَبَةِ بِالْفِيدْيُو."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "تَفْحَصُ مُرَاقَبَةُ الدُّخُولِ الْوُصُولَ إِلَى الْمَرَافِقِ وَالْمَنَاطِقِ وَتَنْظِمُهُ. وَهِيَ تَخْدِمُ حِمَايَةَ الْأَشْخَاصِ وَالْأَشْيَاءِ وَالْمَعْلُومَاتِ؛ وَلَا يَجُوزُ سَدُّ مَسَارَاتِ الْهَرَبِ."
+    }
+  },
+  {
+    "id": "u09-004",
+    "track": "unterrichtung",
+    "section": "u09",
+    "topic": "Brandmeldeanlage",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Wozu dient eine Brandmeldeanlage?",
+      "options": [
+        "Sie erkennt Brände frühzeitig und löst einen Alarm aus.",
+        "Sie verhindert jeden Brand von selbst.",
+        "Sie ersetzt die Feuerwehr.",
+        "Sie dient nur der Zutrittskontrolle."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Brandmeldeanlagen erkennen Rauch oder Wärme frühzeitig und alarmieren Personen und gegebenenfalls die Feuerwehr. Sie ergänzen organisatorischen Brandschutz wie Fluchtwege und Feuerlöscher.",
+      "ref": "Sicherheitstechnik"
+    },
+    "ar": {
+      "q": "مَا الْغَرَضُ مِنْ نِظَامِ إِنْذَارِ الْحَرِيقِ؟",
+      "options": [
+        "يَكْتَشِفُ الْحَرَائِقَ مُبَكِّرًا وَيُطْلِقُ إِنْذَارًا.",
+        "يَمْنَعُ كُلَّ حَرِيقٍ بِذَاتِهِ.",
+        "يَحُلُّ مَحَلَّ الْإِطْفَاءِ.",
+        "يَخْدِمُ مُرَاقَبَةَ الدُّخُولِ فَقَطْ."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "تَكْتَشِفُ أَنْظِمَةُ إِنْذَارِ الْحَرِيقِ الدُّخَانَ أَوِ الْحَرَارَةَ مُبَكِّرًا وَتُنْذِرُ الْأَشْخَاصَ وَرُبَّمَا الْإِطْفَاءَ. وَهِيَ تُكَمِّلُ الْحِمَايَةَ التَّنْظِيمِيَّةَ مِنَ الْحَرِيقِ كَمَسَارَاتِ الْهَرَبِ وَطَفَّايَاتِ الْحَرِيقِ."
+    }
+  },
+  {
+    "id": "u09-005",
+    "track": "unterrichtung",
+    "section": "u09",
+    "topic": "Perimeterschutz",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Was versteht man unter Perimeterschutz?",
+      "options": [
+        "Den Schutz der äußeren Begrenzung eines Objekts, zum Beispiel durch Zäune, Beleuchtung und Sensoren.",
+        "Nur den Schutz der Innenräume.",
+        "Nur die Kontrolle der Mitarbeiterausweise.",
+        "Nur die Brandbekämpfung."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Der Perimeterschutz sichert die Außengrenze eines Geländes oder Gebäudes. Mechanische, elektronische und organisatorische Maßnahmen greifen dabei zusammen.",
+      "ref": "Sicherheitstechnik"
+    },
+    "ar": {
+      "q": "مَا الْمَقْصُودُ بِحِمَايَةِ الْمُحِيطِ (Perimeterschutz)؟",
+      "options": [
+        "حِمَايَةُ الْحُدُودِ الْخَارِجِيَّةِ لِمَرْفَقٍ، مَثَلًا بِالْأَسْيَاجِ وَالْإِضَاءَةِ وَالْحَسَّاسَاتِ.",
+        "حِمَايَةُ الْغُرَفِ الدَّاخِلِيَّةِ فَقَطْ.",
+        "مُرَاقَبَةُ بِطَاقَاتِ الْمُوَظَّفِينَ فَقَطْ.",
+        "مُكَافَحَةُ الْحَرِيقِ فَقَطْ."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "تُؤَمِّنُ حِمَايَةُ الْمُحِيطِ الْحُدُودَ الْخَارِجِيَّةَ لِمَوْقِعٍ أَوْ مَبْنًى. وَتَتَكَامَلُ فِيهَا التَّدَابِيرُ الْمِيكَانِيكِيَّةُ وَالْإِلِكْتُرُونِيَّةُ وَالتَّنْظِيمِيَّةُ."
+    }
   }
 ]
