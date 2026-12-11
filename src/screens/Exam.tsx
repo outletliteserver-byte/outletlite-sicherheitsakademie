@@ -143,7 +143,7 @@ export function Exam({ ctx }: { ctx: PageCtx }) {
           </ul>
           <p className="muted small" style={{ marginTop: 12 }}>
             {track === 'sachkunde'
-              ? 'Simulation zur Lernkontrolle. Teilpunkte (versioniert): Aufgabenpunkte × max(0, richtige − falsche Markierungen) / richtige Antworten; Minimum 0. Offizielle IHK-Regeln können je Prüfungsordnung variieren; Konfiguration versioniert.'
+              ? 'Simulation zur Lernkontrolle. Dies ist eine vorläufige, nicht offiziell verifizierte Punktewertung; Ergebnis und Aufgabenverteilung können von der IHK-Prüfung abweichen. Teilpunkte: Aufgabenpunkte × max(0, richtige − falsche Markierungen) / richtige Antworten; Minimum 0.'
               : 'Interne Wissenskontrolle zur Lernunterstützung. Keine offizielle Unterrichtung, keine Bescheinigung, kein Ersatz für die IHK-Unterrichtung nach §34a GewO.'}
           </p>
           {!canStart && <p className="muted small" style={{ marginTop: 12, color: '#ffb3b3' }}>Nicht genügend eindeutige Fragen im aktiven Track ({ctx.questions.length}/{cfg.totalQuestions}).</p>}

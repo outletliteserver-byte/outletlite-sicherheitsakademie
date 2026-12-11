@@ -5,9 +5,9 @@ export const EXAM_CONFIG = {
     labelDe: 'Sachkundeprüfung (schriftlich) – Übungssimulation',
     labelAr: 'امتحان الكفاءة المهنية (كتابي) – محاكاة تدريبية',
     // Verified public parameters: 82 Aufgaben, 120 Minuten, 120 Punkte, Bestehen ab 60 Punkten (IHK/DIHK).
-    // Partial-credit model (versioned, 2025): per task points = taskMax * max(0, correctSelected - wrongSelected) / correctCount.
+    // Provisional practice model; the official partial-credit formula is not verified.
     // Minimum 0 per task. No negative total. Wrong additional selections reduce task points.
-    // Task weighting is explicit/configurable: 44 single-choice (1 pt) + 38 multiple-choice (2 pts) = 82 tasks / 120 points.
+    // Provisional composition: 44 single-choice (1 pt) + 38 multiple-choice (2 pts) = 82 tasks / 120 points.
     // If official DIHK publishes different per-task weights, update this config and tests only.
     minutes: 120,
     totalQuestions: 82,

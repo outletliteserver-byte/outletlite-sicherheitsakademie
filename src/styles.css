@@ -891,4 +891,9 @@ button.history-row:hover { background: var(--surface-2); border-radius: 8px; }
 .pill.bad, .bad { color: #ff9b9b; }
 .hide-mobile { display: inline-flex; }
 @media (max-width: 860px) { .hide-mobile { display: none; } .header { gap: 8px; padding: 0 12px; } .brand-sub{display:none;} }
+@media (max-width: 600px) {
+  .header .brand-name, .header .streak-chip { display: none; }
+  .header-actions { gap: 4px; min-width: 0; }
+  .header .seg-btn { padding-inline: 8px; }
+}
 @media (min-width: 1400px) { .main { padding: 28px 40px 40px; } .page { max-width: 1360px; margin: 0 auto; } }

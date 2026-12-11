@@ -119,7 +119,7 @@ export function taskMaxPoints(question: Question, cfg?: Pick<ExamConfig,'singleP
 }
 
 /**
- * Partial-credit scoring (2025 model, versioned):
+ * Provisional practice scoring, not verified as the official IHK formula:
  * points = taskMax * max(0, correctSelected - wrongSelected) / correctCount
  * - correctSelected: selected options that are correct
  * - wrongSelected: selected options that are NOT correct (wrongly marked)

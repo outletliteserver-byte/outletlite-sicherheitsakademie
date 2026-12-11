@@ -109,10 +109,16 @@ export function subscribe(fn: () => void) {
 
 export type AppView = AppState & TrackState & { activeTrack: Track };
 
+let viewSource: AppState | undefined;
+let cachedView: AppView;
+
 export function asView(s: AppState): AppView {
+  if (s === viewSource) return cachedView;
   const track = activeTrack(s);
   const ts = getTrackState(s, track);
-  return { ...s, ...ts, activeTrack: track };
+  viewSource = s;
+  cachedView = { ...s, ...ts, activeTrack: track };
+  return cachedView;
 }
 
 export function useAppState(): AppView {
