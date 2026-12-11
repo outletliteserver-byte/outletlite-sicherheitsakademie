@@ -18,6 +18,27 @@ import { Bookmarks } from './screens/Bookmarks';
 import { SettingsScreen } from './screens/Settings';
 import { About } from './screens/About';
 
+
+const ACCESS_KEY = 'olsa_private_access_ok';
+const ACCESS_CODE = 'OLSA-TEST-2026';
+
+function AccessGate({ onOk }: { onOk: () => void }) {
+  const [code, setCode] = useState('');
+  const [err, setErr] = useState(false);
+  return (
+    <div style={{minHeight:'100vh',display:'flex',alignItems:'center',justifyContent:'center',padding:24,background:'#f6f7fb',fontFamily:'system-ui,sans-serif'}}>
+      <div style={{maxWidth:420,width:'100%',background:'#fff',border:'1px solid #d9deea',borderRadius:16,padding:24,boxShadow:'0 8px 24px rgba(0,0,0,.06)'}}>
+        <h1 style={{margin:0,fontSize:22,color:'#0f1f3d'}}>OutletLite Sicherheitsakademie</h1>
+        <p style={{color:'#4b5565',lineHeight:1.5}}>Privater Testzugang / Private test access</p>
+        <label style={{display:'block',fontSize:14,color:'#24324a',marginBottom:6}}>Zugangscode</label>
+        <input value={code} onChange={e=>{setCode(e.target.value);setErr(false);}} type="password" style={{width:'100%',padding:'12px 14px',borderRadius:10,border:'1px solid #cfd7e6',fontSize:16}} />
+        {err && <p style={{color:'#b42318',fontSize:13,marginTop:8}}>Ungültiger Code.</p>}
+        <button onClick={()=>{ if(code.trim()===ACCESS_CODE){ try{sessionStorage.setItem(ACCESS_KEY,'1');}catch{} onOk(); } else setErr(true); }} style={{marginTop:16,width:'100%',padding:'12px 14px',borderRadius:10,border:0,background:'#0f5bd6',color:'#fff',fontSize:16,fontWeight:700,cursor:'pointer'}}>Öffnen</button>
+        <p style={{marginTop:14,fontSize:12,color:'#6b7280'}}>Nur für autorisierte Eigentümer-Tests. Nicht öffentlich freigegeben.</p>
+      </div>
+    </div>
+  );
+}
 export type PageCtx = {
   questions: Question[];
   bySection: Map<string, Question[]>;
@@ -27,6 +48,7 @@ export type PageCtx = {
 };
 
 export function App() {
+  const [allowed, setAllowed] = useState(() => { try { return sessionStorage.getItem(ACCESS_KEY) === '1'; } catch { return false; } });
   const state = useAppState();
   const route = useRoute();
   const { t, dir, langAttr } = useLang();
