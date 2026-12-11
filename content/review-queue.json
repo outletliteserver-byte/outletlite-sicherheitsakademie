@@ -5401,7 +5401,7 @@
       "kind": "written",
       "section": "r02",
       "file": "content/questions/r02.json",
-      "contentSha256": "2a9d43bee46b041f5be465dffacbcc2f5850904232c4deef22b5ac6fc5ea8c07",
+      "contentSha256": "740dc2c351faa1c4ea8c5794f788423edb24bc83b1705a4da14f0db05338278e",
       "legal": {
         "status": "PENDING",
         "evidence": []
@@ -5411,8 +5411,11 @@
         "evidence": []
       },
       "diacritics": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-diacritics-20261211.md"
+        ],
+        "reviewer": "assistant vocalization with text-identity guard, not linguistic certification"
       },
       "education": {
         "status": "PENDING",
@@ -6601,7 +6604,7 @@
       "kind": "written",
       "section": "r02",
       "file": "content/questions/r02.json",
-      "contentSha256": "b26d39a08ae410d9435f6b46bb224a9156083aef32cb0cfccfc683664ebe2dd4",
+      "contentSha256": "8f61e361823a46eb55bb36e2d121819ca665069fd28ba3f87ab1609282588e2b",
       "legal": {
         "status": "PENDING",
         "evidence": []
@@ -6611,8 +6614,11 @@
         "evidence": []
       },
       "diacritics": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-diacritics-20261211.md"
+        ],
+        "reviewer": "assistant vocalization with text-identity guard, not linguistic certification"
       },
       "education": {
         "status": "PENDING",
@@ -6751,7 +6757,7 @@
       "kind": "written",
       "section": "r02",
       "file": "content/questions/r02.json",
-      "contentSha256": "57053a000048982308e7838124cdb55965b650d20b33ac6a03f1a71f2bb36b27",
+      "contentSha256": "baa3b19a7d25619530c0b0d90c5f7e4f773c9b4f60f5c505b1cdca83b6749ddf",
       "legal": {
         "status": "PENDING",
         "evidence": []
@@ -6761,8 +6767,11 @@
         "evidence": []
       },
       "diacritics": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-diacritics-20261211.md"
+        ],
+        "reviewer": "assistant vocalization with text-identity guard, not linguistic certification"
       },
       "education": {
         "status": "PENDING",
@@ -6901,7 +6910,7 @@
       "kind": "written",
       "section": "r02",
       "file": "content/questions/r02.json",
-      "contentSha256": "0277a5d79bbae129cbc6b865e34ae806f1a5b9fe3866e27a8ad618696788d15e",
+      "contentSha256": "7541593446154dc797b2fee72efd9508b440bdeed8b6e7dde362ca506b42b393",
       "legal": {
         "status": "PENDING",
         "evidence": []
@@ -6911,8 +6920,11 @@
         "evidence": []
       },
       "diacritics": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-diacritics-20261211.md"
+        ],
+        "reviewer": "assistant vocalization with text-identity guard, not linguistic certification"
       },
       "education": {
         "status": "PENDING",
@@ -7201,7 +7213,7 @@
       "kind": "written",
       "section": "r02",
       "file": "content/questions/r02.json",
-      "contentSha256": "4c2a93e447dadcb0fb23378fa5cbf287b32b06ce89b637d4fdac2116d709a95f",
+      "contentSha256": "31525bd5dd9f3260ec9a7ce0c65aaedd82b0ea3b891c428e5709579684fd04b9",
       "legal": {
         "status": "PENDING",
         "evidence": []
@@ -7211,8 +7223,11 @@
         "evidence": []
       },
       "diacritics": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-diacritics-20261211.md"
+        ],
+        "reviewer": "assistant vocalization with text-identity guard, not linguistic certification"
       },
       "education": {
         "status": "PENDING",
@@ -7351,7 +7366,7 @@
       "kind": "written",
       "section": "r02",
       "file": "content/questions/r02.json",
-      "contentSha256": "e504e22164fc428e24e75cb798710a8f8586ebf290236d299c6691030e0d2175",
+      "contentSha256": "c72430a5c1b1d10dc9b88122389404d3acc7382b9df509a0ef14c21c08578d66",
       "legal": {
         "status": "PENDING",
         "evidence": []
@@ -7361,8 +7376,11 @@
         "evidence": []
       },
       "diacritics": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-diacritics-20261211.md"
+        ],
+        "reviewer": "assistant vocalization with text-identity guard, not linguistic certification"
       },
       "education": {
         "status": "PENDING",
@@ -7651,7 +7669,7 @@
       "kind": "written",
       "section": "r02",
       "file": "content/questions/r02.json",
-      "contentSha256": "1deef10988c4d55ca6a11780740b5f828dc50b886f3385dc6ef465afffb5c957",
+      "contentSha256": "19841f52fd60910f3ed80125ddf0844a5ac75bc7cab883b976b5f530a8ff3278",
       "legal": {
         "status": "PENDING",
         "evidence": []
@@ -7661,8 +7679,11 @@
         "evidence": []
       },
       "diacritics": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-diacritics-20261211.md"
+        ],
+        "reviewer": "assistant vocalization with text-identity guard, not linguistic certification"
       },
       "education": {
         "status": "PENDING",
@@ -7951,7 +7972,7 @@
       "kind": "written",
       "section": "r02",
       "file": "content/questions/r02.json",
-      "contentSha256": "e915510af0146a67c6fe1c0e4466227af2dc013b1dd52b9b497789c71e14ac8b",
+      "contentSha256": "622f0bf1d916a7be0327f5cd0a1a884c4a6a118d8d5712d29aa13d8c02bdf972",
       "legal": {
         "status": "PENDING",
         "evidence": []
@@ -7961,8 +7982,11 @@
         "evidence": []
       },
       "diacritics": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-diacritics-20261211.md"
+        ],
+        "reviewer": "assistant vocalization with text-identity guard, not linguistic certification"
       },
       "education": {
         "status": "PENDING",
@@ -8101,7 +8125,7 @@
       "kind": "written",
       "section": "r02",
       "file": "content/questions/r02.json",
-      "contentSha256": "44cb5e6e04b9d66a3939b1057e09bb202f26c82cd85e0f46135269894bb14b88",
+      "contentSha256": "7b7cd5fd128fb4565fd1be44616480e2bdd1c5c513b327e7a76251e4d08a93c3",
       "legal": {
         "status": "PENDING",
         "evidence": []
@@ -8111,8 +8135,11 @@
         "evidence": []
       },
       "diacritics": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-diacritics-20261211.md"
+        ],
+        "reviewer": "assistant vocalization with text-identity guard, not linguistic certification"
       },
       "education": {
         "status": "PENDING",
@@ -9301,7 +9328,7 @@
       "kind": "written",
       "section": "r02",
       "file": "content/questions/r02.json",
-      "contentSha256": "78235389a4b3e10b30efb0c2dada46c5d1335519ad5a2cff8a1c5cf614d2a9e1",
+      "contentSha256": "cb30e8abe4951015931dfc0fb37ab37b2c3f7da14cab270098b00e6395035322",
       "legal": {
         "status": "PENDING",
         "evidence": []
@@ -9311,8 +9338,11 @@
         "evidence": []
       },
       "diacritics": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-diacritics-20261211.md"
+        ],
+        "reviewer": "assistant vocalization with text-identity guard, not linguistic certification"
       },
       "education": {
         "status": "PENDING",
@@ -9451,7 +9481,7 @@
       "kind": "written",
       "section": "r02",
       "file": "content/questions/r02.json",
-      "contentSha256": "5f7f63b1331f05f5d19a50b699b099c896d634fca4f92676e40bf44a9967450d",
+      "contentSha256": "01d279595af1f3a5461dcd7568dda2a4cb89b78a42cb231c59e3b867b1471cd3",
       "legal": {
         "status": "PENDING",
         "evidence": []
@@ -9461,8 +9491,11 @@
         "evidence": []
       },
       "diacritics": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-diacritics-20261211.md"
+        ],
+        "reviewer": "assistant vocalization with text-identity guard, not linguistic certification"
       },
       "education": {
         "status": "PENDING",
@@ -9601,7 +9634,7 @@
       "kind": "written",
       "section": "r02",
       "file": "content/questions/r02.json",
-      "contentSha256": "b08202ae2c1b6c666d1339456bb0df11ec71e11b15ae5bf1a2c567cbd888322c",
+      "contentSha256": "f5aad290340578f4affe577220fab59c4132f9916090443e7281212d35eaff31",
       "legal": {
         "status": "PENDING",
         "evidence": []
@@ -9611,8 +9644,11 @@
         "evidence": []
       },
       "diacritics": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-diacritics-20261211.md"
+        ],
+        "reviewer": "assistant vocalization with text-identity guard, not linguistic certification"
       },
       "education": {
         "status": "PENDING",
@@ -9751,7 +9787,7 @@
       "kind": "written",
       "section": "r02",
       "file": "content/questions/r02.json",
-      "contentSha256": "163cf9547baae8c42ab0fca5724a7694bf234292e1691ab69ffea6ab4fc94953",
+      "contentSha256": "f9a4afe059d0fb9977125e44fa6ab65c6cc12b6437911b3a974b13c937b90c50",
       "legal": {
         "status": "PENDING",
         "evidence": []
@@ -9761,8 +9797,11 @@
         "evidence": []
       },
       "diacritics": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-diacritics-20261211.md"
+        ],
+        "reviewer": "assistant vocalization with text-identity guard, not linguistic certification"
       },
       "education": {
         "status": "PENDING",
