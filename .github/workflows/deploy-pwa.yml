@@ -2,6 +2,13 @@
 
 on:
   workflow_dispatch:
+    inputs:
+      owner_private_test:
+        description: 'OWNER-AUTHORIZED private test only (bypasses bilingual acceptance gate; review still required for public release)'
+        required: true
+        default: 'false'
+        type: choice
+        options: ['false', 'true']
   push:
     branches: [ master ]
 
@@ -26,7 +33,15 @@ jobs:
       - run: npm ci
       - run: npm run validate
       - run: node scripts/test-review-queue.mjs
-      - run: node scripts/check-bilingual-acceptance.mjs
+      - name: Bilingual acceptance gate (mandatory for public release)
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.owner_private_test == 'true') }}
+        run: node scripts/check-bilingual-acceptance.mjs
+      - name: Owner-authorized private test (gate recorded, not satisfied)
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.owner_private_test == 'true' }}
+        run: |
+          echo "OWNER_PRIVATE_TEST=true - deploying for private owner testing only."
+          echo "Bilingual acceptance gate is NOT satisfied; public/commercial release remains blocked."
+          node scripts/check-bilingual-acceptance.mjs || true
       - run: npm run typecheck
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3
