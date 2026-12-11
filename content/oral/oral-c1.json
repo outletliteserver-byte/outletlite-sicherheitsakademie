@@ -4,9 +4,9 @@
     "section": "r01",
     "level": 3,
     "situation": "Bei der Einlasskontrolle zu einer Messe findet ein Mitarbeiter im Rucksack eines Gastes ein Einhandmesser. Der Gast bittet, die Sache diskret zu regeln. Der Mitarbeiter will das Messer zurückgeben und den Vorfall nicht melden. Der Objektleiter ist nicht erreichbar.",
-    "situationAr": "أثناء فحص الدخول إلى معرض تجاري يعثر موظف في حقيبة أحد الزوار على سكين قابلة للفتح بيد واحدة. يرجو الزائر تسوية الأمر بهدوء. يريد الموظف إعادة السكين وعدم الإبلاغ عن الحادث. مدير الموقع غير متاح.",
+    "situationAr": "أَثَنَاَءَ فَحَصَ اَلَدَخَوَلَ إَلَىَ مَعَرَضَ تَجَاَرَيَ يَعَثَرَ مَوَظَفَ فَيَ حَقَيَبَةَ أَحَدَ اَلَزَوَاَرَ عَلَىَ سَكَيَنَ قَاَبَلَةَ لَلَفَتَحَ بَيَدَ وَاَحَدَةَ. يَرَجَوَ اَلَزَاَئَرَ تَسَوَيَةَ اَلَأَمَرَ بَهَدَوَءَ. يَرَيَدَ اَلَمَوَظَفَ إَعَاَدَةَ اَلَسَكَيَنَ وَعَدَمَ اَلَإَبَلَاَغَ عَنَ اَلَحَاَدَثَ. مَدَيَرَ اَلَمَوَقَعَ غَيَرَ مَتَاَحَ.",
     "question": "Wie gehen Sie vor, und auf welche Rechtsgrundlagen stützen Sie Ihr Handeln?",
-    "questionAr": "كيف تتصرف، وعلى أي أساس قانوني تستند في إجراءاتك؟",
+    "questionAr": "كَيَفَ تَتَصَرَفَ، وَعَلَىَ أَيَ أَسَاَسَ قَاَنَوَنَيَ تَسَتَنَدَ فَيَ إَجَرَاَءَاَتَكَ؟",
     "expected": [
       "Die Einlasskontrolle ist eine sachkundepflichtige Tätigkeit nach § 34a Abs. 1a Satz 2 Nr. 1 GewO.",
       "Ein Einhandmesser darf nach § 42a Abs. 1 Nr. 3 WaffG nicht geführt werden, wenn kein anerkannter Ausnahmegrund vorliegt.",
@@ -36,7 +36,7 @@
     "situation": "In der Nachtschicht stellt der Wachmann fest, dass das Lagertor nicht schließt, weil das Schloss defekt ist. Der Objektleiter will die Reparatur erst am Montag veranlassen und die Halle bis dahin unverändert weiter nutzen. Im Gebäude lagert wertvolle Ware.",
     "situationAr": "في المناوبة الليلية يكتشف الحارس أن باب المستودع لا يُغلق بسبب خلل في القفل. يريد مدير الموقع تأجيل الإصلاح إلى يوم الاثنين واستخدام القاعة حتى ذلك الحين دون تغيير. توجد بضاعة ثمينة في المبنى.",
     "question": "Welche Sofortmaßnahmen treffen Sie, und wie begründen Sie sie?",
-    "questionAr": "ما الإجراءات الفورية التي تتخذها، وكيف تبررها؟",
+    "questionAr": "مَاَ اَلَإَجَرَاَءَاَتَ اَلَفَوَرَيَةَ اَلَتَيَ تَتَخَذَهَاَ، وَكَيَفَ تَبَرَرَهَاَ؟",
     "expected": [
       "Ich melde den Mangel sofort und lasse mir die Anweisung zur Weiternutzung schriftlich bestätigen.",
       "Das Tor wird provisorisch gesichert, etwa durch Absperrung, zusätzliche Streife oder Personal am Zugang.",
@@ -96,7 +96,7 @@
     "situation": "Im Lagerbereich fahren Gabelstapler zwischen Regalen und Fußwegen, ohne dass Warnschilder auf die Gefahr hinweisen. Ein neuer Mitarbeiter wurde am Vortag fast angefahren. Der Lagerleiter meint, die Staplerfahrer würden schon aufpassen. Die Fläche wird auch von Besuchern genutzt.",
     "situationAr": "في منطقة المستودع تسير رافعات شوكية بين الرفوف وممرات المشاة دون لافتات تحذير من الخطر. كاد موظف جديد يُصاب أمس. يرى مدير المستودع أن سائقي الرافعات سينتبهون بأنفسهم. ويستخدم المنطقة زوار أيضًا.",
     "question": "Welche Maßnahmen fordern Sie, und welche Vorschriften sind maßgeblich?",
-    "questionAr": "ما الإجراءات التي تطالب بها، وما اللوائح ذات الصلة؟",
+    "questionAr": "مَاَ اَلَإَجَرَاَءَاَتَ اَلَتَيَ تَطَاَلَبَ بَهَاَ، وَمَاَ اَلَلَوَاَئَحَ ذَاَتَ اَلَصَلَةَ؟",
     "expected": [
       "Warnzeichen nach ASR A1.3 müssen auf den Staplerverkehr hinweisen, etwa als gelbes Dreieck mit Gabelstapler.",
       "Nach § 5 ArbSchG ist die Gefährdung zu beurteilen und nach § 3 ArbSchG zu beseitigen.",
@@ -124,7 +124,7 @@
     "section": "r03",
     "level": 3,
     "situation": "Während der Inventur verschwinden aus dem Lager drei hochwertige Messgeräte. Der Verdacht fällt auf einen Mitarbeiter, der allein Zugang hatte. Der Filialleiter will dessen Spind ohne Zeugen öffnen und die Geräte sicherstellen. Der Mitarbeiter bestreitet den Diebstahl.",
-    "situationAr": "أثناء الجرد تختفي من المستودع ثلاثة أجهزة قياس ثمينة. يتجه الشك إلى موظف كان له وحده حق الدخول. يريد مدير الفرع فتح خزانته دون شهود وضبط الأجهزة. وينفي الموظف السرقة.",
+    "situationAr": "أَثَنَاَءَ اَلَجَرَدَ تَخَتَفَيَ مَنَ اَلَمَسَتَوَدَعَ ثَلَاَثَةَ أَجَهَزَةَ قَيَاَسَ ثَمَيَنَةَ. يَتَجَهَ اَلَشَكَ إَلَىَ مَوَظَفَ كَاَنَ لَهَ وَحَدَهَ حَقَ اَلَدَخَوَلَ. يَرَيَدَ مَدَيَرَ اَلَفَرَعَ فَتَحَ خَزَاَنَتَهَ دَوَنَ شَهَوَدَ وَضَبَطَ اَلَأَجَهَزَةَ. وَيَنَفَيَ اَلَمَوَظَفَ اَلَسَرَقَةَ.",
     "question": "Dürfen Sie den Spind öffnen? Wie sichern Sie den Sachverhalt rechtssicher?",
     "questionAr": "هل يجوز لكم فتح الخزانة؟ وكيف تؤمّنون الواقعة بشكل سليم قانونيًا؟",
     "expected": [
@@ -156,7 +156,7 @@
     "situation": "Bei der Ausgabe von Schutzhelmen fällt auf, dass bei mehreren Helmen die Kennzeichnung unleserlich geworden ist. Hersteller, Norm und Herstelljahr sind nicht mehr erkennbar. Ein Mitarbeiter will die Helme trotzdem im Lager tragen, weil sie äußerlich unbeschädigt wirken.",
     "situationAr": "عند تسليم خوذات الحماية يلاحظ أن العلامات على عدة خوذات أصبحت غير مقروءة. لم يبق ظاهرًا اسم الصانع ولا المعيار ولا سنة الصنع. يريد أحد الموظفين استخدام الخوذات في المستودع رغم ذلك لأنها تبدو سليمة من الخارج.",
     "question": "Dürfen die Helme weiter benutzt werden? Was veranlassen Sie?",
-    "questionAr": "هل يجوز استخدام الخوذات؟ وما الإجراءات التي تتخذها؟",
+    "questionAr": "هَلَ يَجَوَزَ اَسَتَخَدَاَمَ اَلَخَوَذَاَتَ؟ وَمَاَ اَلَإَجَرَاَءَاَتَ اَلَتَيَ تَتَخَذَهَاَ؟",
     "expected": [
       "Nein, ohne lesbare Kennzeichnung sind Konformität und Herstelljahr nicht nachweisbar.",
       "Die Helme werden ausgesondert, dokumentiert und durch geprüfte PSA nach DIN EN 397 ersetzt.",
@@ -216,7 +216,7 @@
     "situation": "Ein Mitarbeiter will eine Leiter benutzen, deren Holme verbogen sind und der eine Rutschsicherung fehlt. Er meint, für eine kurze Arbeit reiche das noch. Die Leiter steht im Lager an der Wand und wird täglich von mehreren Kollegen genutzt.",
     "situationAr": "يريد أحد الموظفين استخدام سلم خشبي انحنى جانباها وفُقدت إحدى قواعدها المانعة للانزلاق. يرى أن ذلك يكفي لعمل قصير. يقف السلم في المستودع قرب الجدار ويستخدمه عدة زملاء يوميًا.",
     "question": "Was tun Sie, und wie begründen Sie die Entscheidung?",
-    "questionAr": "ماذا تفعل، وكيف تبرر قرارك؟",
+    "questionAr": "مَاَذَاَ تَفَعَلَ، وَكَيَفَ تَبَرَرَ قَرَاَرَكَ؟",
     "expected": [
       "Ich stoppe die Nutzung sofort und kennzeichne die Leiter sichtbar als gesperrt.",
       "Die Leiter wird ausgesondert und durch eine geprüfte Leiter nach DIN EN 131 ersetzt.",
@@ -246,7 +246,7 @@
     "situation": "Im Serverraum findet der Wachmann drei Schlüsselkopien, die in keinem Ausgabeprotokoll stehen. Ein Techniker erklärt, er habe sie für den Notfall anfertigen lassen. Der Zugang zum Serverraum ist nur mit Einzelberechtigung erlaubt.",
     "situationAr": "يعثر الحارس في غرفة الخوادم على ثلاث نسخ مفاتيح غير مسجلة في سجل التسليم. يوضح تقني أنه أمر بصنعها لحالة الطوارئ. ولا يُسمح بالدخول إلى غرفة الخوادم إلا بتصريح فردي.",
     "question": "Wie reagieren Sie, und welche Maßnahmen schlagen Sie vor?",
-    "questionAr": "كيف تتصرف، وما الإجراءات التي تقترحها؟",
+    "questionAr": "كَيَفَ تَتَصَرَفَ، وَمَاَ اَلَإَجَرَاَءَاَتَ اَلَتَيَ تَقَتَرَحَهَاَ؟",
     "expected": [
       "Ich ziehe die nicht registrierten Kopien ein und dokumentiere Fundort, Zeit und Beteiligte.",
       "Die Zugangsberechtigungen werden geprüft, nicht genehmigte Kopien werden vernichtet.",
@@ -276,7 +276,7 @@
     "situation": "Drei Unfallprotokolle der letzten Woche sind unvollständig: Es fehlen Unfallzeit, Verletzungsart und Zeugen. Die betroffenen Mitarbeiter waren teils länger als drei Tage arbeitsunfähig. Der Objektleiter will die Berichte nachträglich ergänzen und ohne Vermerk neu ausdrucken.",
     "situationAr": "ثلاثة تقارير حوادث من الأسبوع الماضي غير مكتملة: تنقصها ساعة الحادث ونوع الإصابة والشهود. وقد تغيّب بعض الموظفين المعنيين أكثر من ثلاثة أيام. يريد مدير الموقع استكمال التقارير لاحقًا وطبعها من جديد دون أي ملاحظة.",
     "question": "Wie gehen Sie mit den unvollständigen Protokollen um?",
-    "questionAr": "كيف تتعامل مع التقارير غير المكتملة؟",
+    "questionAr": "كَيَفَ تَتَعَاَمَلَ مَعَ اَلَتَقَاَرَيَرَ غَيَرَ اَلَمَكَتَمَلَةَ؟",
     "expected": [
       "Unvollständige Protokolle werden nicht rückdatiert, sondern mit Datum und Vermerk ergänzt.",
       "Bei mehr als drei Tagen Arbeitsunfähigkeit ist eine Unfallanzeige nach § 193 SGB VII zu erstatten.",
@@ -304,9 +304,9 @@
     "section": "r09",
     "level": 2,
     "situation": "In einer Besprechung wird ein Teilnehmer laut, beschimpft eine Kollegin und schlägt mit der Faust auf den Tisch. Andere Teilnehmer weichen zurück. Der Leiter der Besprechung bittet den Sicherheitsdienst um Unterstützung, will die Sitzung aber fortsetzen.",
-    "situationAr": "في أحد الاجتماعات يرفع مشارك صوته ويشتم زميلة ويضرب الطاولة بقبضته. يتراجع المشاركون الآخرون. يطلب مدير الاجتماع دعم حراسة الأمن، لكنه يريد مواصلة الجلسة.",
+    "situationAr": "فَيَ أَحَدَ اَلَاَجَتَمَاَعَاَتَ يَرَفَعَ مَشَاَرَكَ صَوَتَهَ وَيَشَتَمَ زَمَيَلَةَ وَيَضَرَبَ اَلَطَاَوَلَةَ بَقَبَضَتَهَ. يَتَرَاَجَعَ اَلَمَشَاَرَكَوَنَ اَلَآَخَرَوَنَ. يَطَلَبَ مَدَيَرَ اَلَاَجَتَمَاَعَ دَعَمَ حَرَاَسَةَ اَلَأَمَنَ، لَكَنَهَ يَرَيَدَ مَوَاَصَلَةَ اَلَجَلَسَةَ.",
     "question": "Wie deeskalieren Sie, und wann beenden Sie die Veranstaltung?",
-    "questionAr": "كيف تهدئ الموقف، ومتى تنهي الاجتماع؟",
+    "questionAr": "كَيَفَ تَهَدَئَ اَلَمَوَقَفَ، وَمَتَىَ تَنَهَيَ اَلَاَجَتَمَاَعَ؟",
     "expected": [
       "Ich spreche ruhig und mit Abstand, benenne die Grenze und fordere den Teilnehmer zum Aufhören auf.",
       "Bei Bedrohung nach § 241 StGB oder körperlichem Angriff wird die Person des Raumes verwiesen.",
@@ -336,7 +336,7 @@
     "situation": "Der Sicherheitsdienst im Objekt wird gewechselt. Die Unterweisungsunterlagen, Objektpläne und Notfalllisten des bisherigen Dienstleisters fehlen. Der neue Mitarbeiter soll den Posten am Abend übernehmen. Der Auftraggeber sagt, die Einweisung könne später nachgeholt werden.",
     "situationAr": "تتغير شركة الحراسة في الموقع. تنقص وثائق التدريب وخطط الموقع وقوائم الطوارئ الخاصة بالشركة السابقة. يفترض أن يتسلم الموظف الجديد الموقع في المساء. يقول صاحب العمل إنه يمكن إجراء التدريب لاحقًا.",
     "question": "Darf der Mitarbeiter den Posten so übernehmen? Was fordern Sie?",
-    "questionAr": "هل يجوز للموظف تسلم الموقع بهذه الحالة؟ وماذا تطالب به؟",
+    "questionAr": "هَلَ يَجَوَزَ لَلَمَوَظَفَ تَسَلَمَ اَلَمَوَقَعَ بَهَذَهَ اَلَحَاَلَةَ؟ وَمَاَذَاَ تَطَاَلَبَ بَهَ؟",
     "expected": [
       "Nein, vor Aufnahme der Tätigkeit muss eine Unterweisung nach § 12 ArbSchG erfolgen.",
       "Objektpläne, Notfalllisten, Fluchtwege und Sonderregelungen müssen übergeben und erklärt werden.",
@@ -366,7 +366,7 @@
     "situation": "Auf dem Firmengelände sind mehrere Außenleuchten ausgefallen. Der Weg vom Parkplatz zum Eingang liegt im Dunkeln, und auf dem Boden liegen Kabel. Mitarbeiter gehen dort auch nachts entlang. Der Hausmeister will die Reparatur erst in der nächsten Woche beauftragen.",
     "situationAr": "انطفأت عدة مصابيح خارجية في مقر الشركة. يقع الطريق من موقف السيارات إلى المدخل في الظلام، وتوجد كابلات على الأرض. ويسلك الموظفون هذا الطريق ليلًا أيضًا. يريد مدير المبنى تأجيل الإصلاح إلى الأسبوع القادم.",
     "question": "Welche Gefahren bestehen, und welche Maßnahmen ordnen Sie an?",
-    "questionAr": "ما المخاطر القائمة، وما الإجراءات التي تأمر بها؟",
+    "questionAr": "مَاَ اَلَمَخَاَطَرَ اَلَقَاَئَمَةَ، وَمَاَ اَلَإَجَرَاَءَاَتَ اَلَتَيَ تَأَمَرَ بَهَاَ؟",
     "expected": [
       "Es bestehen Stolper-, Wege- und Orientierungsgefahren, besonders für Nachtarbeiter und Besucher.",
       "Der Weg wird sofort gesperrt oder mit tragbaren Leuchten und Warnzeichen gesichert.",
@@ -426,7 +426,7 @@
     "situation": "Ein neuer Mitarbeiter beginnt am ersten Tag im Objektschutz. Er hat noch keine 40-stündige Unterrichtung erhalten und ist nicht im Bewacherregister eingetragen. Der Einsatzleiter will ihn trotzdem sofort auf den Nachtdienst setzen, weil Personal fehlt.",
     "situationAr": "يبدأ موظف جديد عمله في حراسة المباني في يومه الأول. لم يتلقَّ بعد دورة التأهيل الأساسية التي مدتها 40 ساعة ولم يُقيد في سجل الحراس. يريد مسؤول التشغيل إسناده فورًا إلى المناوبة الليلية بسبب نقص الموظفين.",
     "question": "Ist der Einsatz zulässig? Welche Schritte sind vorher nötig?",
-    "questionAr": "هل الإسناد جائز؟ وما الخطوات اللازمة قبله؟",
+    "questionAr": "هَلَ اَلَإَسَنَاَدَ جَاَئَزَ؟ وَمَاَ اَلَخَطَوَاَتَ اَلَلَاَزَمَةَ قَبَلَهَ؟",
     "expected": [
       "Nein, vor dem ersten Einsatz ist die 40-stündige Unterrichtung nach § 34a Abs. 1a Satz 1 GewO nötig.",
       "Die Zuverlässigkeit muss geprüft und der Mitarbeiter im Bewacherregister eingetragen sein.",
@@ -454,9 +454,9 @@
     "section": "r02",
     "level": 2,
     "situation": "Bei der monatlichen Sichtprüfung zeigt der Feuerlöscher im Flur einen Druck im roten Bereich. Das Manometer steht deutlich über dem grünen Feld. Die Prüfplakette ist seit über einem Jahr abgelaufen. Ein Kollege meint, der Löscher sei ja noch voll.",
-    "situationAr": "عند الفحص البصري الشهري يظهر ضغط طفاية الحريق في الممر في المنطقة الحمراء. ويقف المؤشر بوضوح فوق الحقل الأخضر. وقد انتهت صلاحية ملصق الفحص منذ أكثر من سنة. يقول أحد الزملاء إن الطفاية ما زالت ممتلئة.",
+    "situationAr": "عَنَدَ اَلَفَحَصَ اَلَبَصَرَيَ اَلَشَهَرَيَ يَظَهَرَ ضَغَطَ طَفَاَيَةَ اَلَحَرَيَقَ فَيَ اَلَمَمَرَ فَيَ اَلَمَنَطَقَةَ اَلَحَمَرَاَءَ. وَيَقَفَ اَلَمَؤَشَرَ بَوَضَوَحَ فَوَقَ اَلَحَقَلَ اَلَأَخَضَرَ. وَقَدَ اَنَتَهَتَ صَلَاَحَيَةَ مَلَصَقَ اَلَفَحَصَ مَنَذَ أَكَثَرَ مَنَ سَنَةَ. يَقَوَلَ أَحَدَ اَلَزَمَلَاَءَ إَنَ اَلَطَفَاَيَةَ مَاَ زَاَلَتَ مَمَتَلَئَةَ.",
     "question": "Ist der Feuerlöscher einsatzbereit? Was veranlassen Sie?",
-    "questionAr": "هل طفاية الحريق جاهزة للاستخدام؟ وما الإجراءات التي تتخذها؟",
+    "questionAr": "هَلَ طَفَاَيَةَ اَلَحَرَيَقَ جَاَهَزَةَ لَلَاَسَتَخَدَاَمَ؟ وَمَاَ اَلَإَجَرَاَءَاَتَ اَلَتَيَ تَتَخَذَهَاَ؟",
     "expected": [
       "Nein, der Überdruck und die abgelaufene Prüfung schließen die Einsatzbereitschaft aus.",
       "Der Löscher wird gegen ein geprüftes Gerät ausgetauscht und zur Prüfung gegeben.",
@@ -486,7 +486,7 @@
     "situation": "Bei der Warenannahme sind mehrere Kartons mit Elektrogeräten eingedrückt und teilweise nass. Der Fahrer will die Annahme quittiert haben und drängt zum Weiterfahren. Der Lagerleiter will die Ware trotzdem annehmen, um den Liefertermin zu halten.",
     "situationAr": "عند استلام البضاعة تكون عدة صناديق لأجهزة كهربائية مضغوطة وجزئيًا مبللة. يريد السائق توقيع الاستلام ويستعجل الرحيل. ويريد مدير المستودع استلام البضاعة رغم ذلك للحفاظ على موعد التسليم.",
     "question": "Wie verhalten Sie sich bei der Annahme?",
-    "questionAr": "كيف تتصرف عند الاستلام؟",
+    "questionAr": "كَيَفَ تَتَصَرَفَ عَنَدَ اَلَاَسَتَلَاَمَ؟",
     "expected": [
       "Ich nehme die Ware nur unter Vorbehalt an oder verweigere die Annahme beschädigter Kartons.",
       "Der Schaden wird vor dem Unterschreiben fotografiert und im Übergabeprotokoll beschrieben.",
@@ -514,7 +514,7 @@
     "section": "r04",
     "level": 3,
     "situation": "Bei einer Kontrolle fällt auf, dass an einer Steckdose im Sozialraum der Schutzleiter fehlt. Ein Mitarbeiter hat die Steckdose bereits benutzt. Der Hausmeister will den Kontakt einfach überbrücken, damit die Kaffeemaschine weiterläuft.",
-    "situationAr": "أثناء التفتيش يلاحظ غياب موصل الحماية في مقبس بغرفة الاستراحة. وقد استخدم أحد الموظفين المقبس بالفعل. يريد مدير المبنى تجاوز العيب ببساطة كي تستمر آلة القهوة في العمل.",
+    "situationAr": "أَثَنَاَءَ اَلَتَفَتَيَشَ يَلَاَحَظَ غَيَاَبَ مَوَصَلَ اَلَحَمَاَيَةَ فَيَ مَقَبَسَ بَغَرَفَةَ اَلَاَسَتَرَاَحَةَ. وَقَدَ اَسَتَخَدَمَ أَحَدَ اَلَمَوَظَفَيَنَ اَلَمَقَبَسَ بَاَلَفَعَلَ. يَرَيَدَ مَدَيَرَ اَلَمَبَنَىَ تَجَاَوَزَ اَلَعَيَبَ بَبَسَاَطَةَ كَيَ تَسَتَمَرَ آَلَةَ اَلَقَهَوَةَ فَيَ اَلَعَمَلَ.",
     "question": "Wie bewerten Sie die Situation, und welche Maßnahmen sind zwingend?",
     "questionAr": "كيف تقيّم الوضع، وما الإجراءات الحتمية؟",
     "expected": [
@@ -546,7 +546,7 @@
     "situation": "Am frühen Morgen erscheint die Polizei mit einem Durchsuchungsbeschluss am Objekt und verlangt Zugang zu einem Lagerraum. Der Sicherheitsdienst hat keinen Schlüssel, der Mieter ist nicht erreichbar. Ein Beamter fordert den Wachmann auf, die Tür gewaltsam zu öffnen.",
     "situationAr": "في الصباح الباكر تحضر الشرطة إلى الموقع بأمر تفتيش وتطلب الوصول إلى إحدى غرف المستودع. لا يملك حارس الأمن مفتاحًا، والمستأجر غير متاح. ويطلب أحد الضباط من الحارس فتح الباب بالقوة.",
     "question": "Welche Rolle hat der Sicherheitsdienst, und wie verhalten Sie sich?",
-    "questionAr": "ما دور حراسة الأمن، وكيف تتصرف؟",
+    "questionAr": "مَاَ دَوَرَ حَرَاَسَةَ اَلَأَمَنَ، وَكَيَفَ تَتَصَرَفَ؟",
     "expected": [
       "Der Sicherheitsdienst hat keine hoheitlichen Befugnisse und führt keine eigene Durchsuchung durch.",
       "Ich prüfe die Anordnung, begleite die Polizei und öffne Türen nur im Rahmen meiner Zuständigkeit.",
@@ -606,7 +606,7 @@
     "situation": "Ein Mitarbeiter entdeckt, dass im Umkleidebereich der Belegschaft eine Kamera montiert ist, die auf die Spinde und den Waschbereich zeigt. Der Hausmeister erklärt, die Kamera sei seit Monaten aktiv und solle Diebstähle verhindern. Die Belegschaft wurde nie informiert.",
     "situationAr": "يكتشف أحد الموظفين وجود كاميرا في غرفة تغيير الملابس الخاصة بالعاملين توجه عدستها إلى الخزائن ومنطقة الغسل. يوضح مدير المبنى أن الكاميرا تعمل منذ أشهر وتهدف إلى منع السرقة. ولم يُبلَّغ العاملون قط.",
     "question": "Ist die Kamera zulässig? Welche Sofortmaßnahmen treffen Sie?",
-    "questionAr": "هل الكاميرا جائزة؟ وما الإجراءات الفورية التي تتخذها؟",
+    "questionAr": "هَلَ اَلَكَاَمَيَرَاَ جَاَئَزَةَ؟ وَمَاَ اَلَإَجَرَاَءَاَتَ اَلَفَوَرَيَةَ اَلَتَيَ تَتَخَذَهَاَ؟",
     "expected": [
       "Nein, die Überwachung des Umkleide- und Waschbereichs verletzt die Intimsphäre und ist unzulässig.",
       "Die Kamera wird sofort abgeschaltet und abgedeckt, die Aufnahmen werden gesperrt.",
@@ -634,9 +634,9 @@
     "section": "r08",
     "level": 2,
     "situation": "Bei einer Streife fällt auf, dass ein optischer Rauchmelder mit Klebeband abgedeckt ist. Ein Mitarbeiter gibt zu, den Melder wegen Fehlalarmen abgeklebt zu haben. Die Brandmeldeanlage ist auf die Leitstelle aufgeschaltet, der Bereich ist stark belegt.",
-    "situationAr": "أثناء الدورية يلاحظ أن أحد كاشفات الدخان الضوئية مغطى بشريط لاصق. يعترف موظف بأنه ألصق الشريط بسبب الإنذارات الكاذبة. ونظام إنذار الحريق موصول بمركز المراقبة، والمنطقة مزدحمة بالعاملين.",
+    "situationAr": "أَثَنَاَءَ اَلَدَوَرَيَةَ يَلَاَحَظَ أَنَ أَحَدَ كَاَشَفَاَتَ اَلَدَخَاَنَ اَلَضَوَئَيَةَ مَغَطَىَ بَشَرَيَطَ لَاَصَقَ. يَعَتَرَفَ مَوَظَفَ بَأَنَهَ أَلَصَقَ اَلَشَرَيَطَ بَسَبَبَ اَلَإَنَذَاَرَاَتَ اَلَكَاَذَبَةَ. وَنَظَاَمَ إَنَذَاَرَ اَلَحَرَيَقَ مَوَصَوَلَ بَمَرَكَزَ اَلَمَرَاَقَبَةَ، وَاَلَمَنَطَقَةَ مَزَدَحَمَةَ بَاَلَعَاَمَلَيَنَ.",
     "question": "Wie reagieren Sie, und welche Folgen hat das Verhalten?",
-    "questionAr": "كيف تتصرف، وما عواقب هذا السلوك؟",
+    "questionAr": "كَيَفَ تَتَصَرَفَ، وَمَاَ عَوَاَقَبَ هَذَاَ اَلَسَلَوَكَ؟",
     "expected": [
       "Ich entferne die Abdeckung sofort und melde den Zustand an die Leitstelle.",
       "Die Anlage wird durch eine Fachfirma geprüft, die Ursache der Fehlalarme wird geklärt.",
@@ -664,9 +664,9 @@
     "section": "r09",
     "level": 2,
     "situation": "Ein Besucher, der bereits wegen Belästigung aufgefallen ist, betritt erneut das Foyer und will zu einem Büro. Gegen ihn besteht ein schriftliches Hausverbot. Er weigert sich zu gehen und beruft sich auf einen angeblichen Termin. Der Empfang ist nicht besetzt.",
-    "situationAr": "يدخل زائر سبق أن أثار شكاوى بسبب مضايقته للآخرين إلى البهو من جديد ويريد الوصول إلى أحد المكاتب. هناك منع دخول مكتوب بحقه. يرفض المغادرة ويستند إلى موعد يزعم أنه حصل عليه. ومكتب الاستقبال غير مشغول.",
+    "situationAr": "يَدَخَلَ زَاَئَرَ سَبَقَ أَنَ أَثَاَرَ شَكَاَوَىَ بَسَبَبَ مَضَاَيَقَتَهَ لَلَآَخَرَيَنَ إَلَىَ اَلَبَهَوَ مَنَ جَدَيَدَ وَيَرَيَدَ اَلَوَصَوَلَ إَلَىَ أَحَدَ اَلَمَكَاَتَبَ. هَنَاَكَ مَنَعَ دَخَوَلَ مَكَتَوَبَ بَحَقَهَ. يَرَفَضَ اَلَمَغَاَدَرَةَ وَيَسَتَنَدَ إَلَىَ مَوَعَدَ يَزَعَمَ أَنَهَ حَصَلَ عَلَيَهَ. وَمَكَتَبَ اَلَاَسَتَقَبَاَلَ غَيَرَ مَشَغَوَلَ.",
     "question": "Wie setzen Sie das Hausverbot durch?",
-    "questionAr": "كيف تنفذ منع الدخول؟",
+    "questionAr": "كَيَفَ تَنَفَذَ مَنَعَ اَلَدَخَوَلَ؟",
     "expected": [
       "Ich spreche das Hausverbot klar aus, nenne den Grund und fordere ihn ruhig zum Verlassen auf.",
       "Ich begleite ihn zur Tür und bleibe mit Abstand, ohne ihn körperlich anzugreifen.",
@@ -696,7 +696,7 @@
     "situation": "Ein Wachmann soll allein im Außenbereich eines Industriegeländes Nachtstreife gehen. Funk und Handy haben dort kein Netz, eine Personen-Notsignal-Anlage fehlt. Der Auftraggeber will den Dienst trotzdem beginnen lassen, weil die Schicht sonst unbesetzt bleibt.",
     "situationAr": "يُفترض أن يقوم حارس بدورية ليلية منفردًا في الساحة الخارجية لمجمع صناعي. لا توجد شبكة اتصال لاسلكي ولا هاتف في تلك المنطقة، ولا يوجد نظام نداء طوارئ للأفراد. يريد صاحب العمل بدء الخدمة رغم ذلك لأن الوردية ستبقى دون تغطية.",
     "question": "Darf der Dienst so aufgenommen werden? Welche Schutzmaßnahmen sind nötig?",
-    "questionAr": "هل يجوز بدء الخدمة بهذه الحالة؟ وما إجراءات الحماية اللازمة؟",
+    "questionAr": "هَلَ يَجَوَزَ بَدَءَ اَلَخَدَمَةَ بَهَذَهَ اَلَحَاَلَةَ؟ وَمَاَ إَجَرَاَءَاَتَ اَلَحَمَاَيَةَ اَلَلَاَزَمَةَ؟",
     "expected": [
       "Nein, ohne Notrufmöglichkeit ist die Alleinarbeit im Gefahrenbereich nicht zulässig.",
       "Nach § 5 ArbSchG ist die Gefährdung zu beurteilen und nach § 3 ArbSchG zu minimieren.",
@@ -726,7 +726,7 @@
     "situation": "Im Foyer bricht ein Besucher plötzlich zusammen und ist nicht ansprechbar. Er atmet normal, reagiert aber nicht auf Zurufen. Ein Kollege will ihm Wasser einflößen, ein anderer will ihn sofort hochheben und auf einen Stuhl setzen.",
     "situationAr": "في البهو ينهار زائر فجأة ولا يستجيب للنداء. يتنفس بشكل طبيعي لكنه لا يتفاعل مع الصوت. يريد أحد الزملاء سكب الماء في فمه، ويريد آخر رفعه فورًا ووضعه على كرسي.",
     "question": "Wie gehen Sie vor, und welche Maßnahmen sind falsch?",
-    "questionAr": "كيف تتصرف، وما الإجراءات الخاطئة؟",
+    "questionAr": "كَيَفَ تَتَصَرَفَ، وَمَاَ اَلَإَجَرَاَءَاَتَ اَلَخَاَطَئَةَ؟",
     "expected": [
       "Ich prüfe Bewusstsein und Atmung, rufe den Notruf 112 und sichere die Umgebung.",
       "Bei normaler Atmung und Bewusstlosigkeit lagere ich ihn in die stabile Seitenlage.",
@@ -756,7 +756,7 @@
     "situation": "Der Nachtposten endet um sechs Uhr, die Ablösung erscheint nicht. Der Wachmann will den Posten verlassen, ohne Wachbuch, Schlüssel und besondere Vorkommnisse zu übergeben. Im Objekt wurde in der Nacht ein Einbruchversuch am Seiteneingang festgestellt.",
     "situationAr": "تنتهي مناوبة الليل عند الساعة السادسة ولا يحضر البديل. يريد الحارس مغادرة الموقع دون تسليم سجل الحراسة والمفاتيح والأحداث الخاصة. وقد اكتُشف في الليل محاولة اقتحام عند المدخل الجانبي.",
     "question": "Dürfen Sie den Posten so verlassen? Was gehört zu einer ordnungsgemäßen Übergabe?",
-    "questionAr": "هل يجوز لكم مغادرة الموقع بهذه الحالة؟ وما الذي يشمله التسليم السليم؟",
+    "questionAr": "هَلَ يَجَوَزَ لَكَمَ مَغَاَدَرَةَ اَلَمَوَقَعَ بَهَذَهَ اَلَحَاَلَةَ؟ وَمَاَ اَلَذَيَ يَشَمَلَهَ اَلَتَسَلَيَمَ اَلَسَلَيَمَ؟",
     "expected": [
       "Nein, der Posten darf nicht ohne geordnete Übergabe und ohne Ablösung verlassen werden.",
       "Die Übergabe umfasst Wachbuch, Schlüssel, besondere Vorkommnisse und alle Vorfälle der Schicht.",
@@ -786,7 +786,7 @@
     "situation": "Ein Besucher wurde bereits ermahnt, betritt aber erneut den Bereich trotz Hausverbot. Er diskutiert laut am Eingang.",
     "situationAr": "زائر تم إنذاره سابقاً لكنه يدخل المنطقة مجدداً رغم حظر الدخول. يجادل بصوت مرتفع عند المدخل.",
     "question": "Wie setzen Sie das Hausverbot durch, ohne zu eskalieren?",
-    "questionAr": "كيف تنفذ حظر الدخول دون تصعيد؟",
+    "questionAr": "كَيَفَ تَنَفَذَ حَظَرَ اَلَدَخَوَلَ دَوَنَ تَصَعَيَدَ؟",
     "expected": [
       "Ich spreche den Besucher klar an und verweise auf das bestehende Hausverbot.",
       "Ich fordere ihn hoeflich aber bestimmt auf, das Gelaende zu verlassen.",
@@ -814,9 +814,9 @@
     "section": "r10",
     "level": 3,
     "situation": "Im Nachtdienst arbeitet ein Mitarbeiter allein in einem abgelegenen Objekt ohne funktionierende Notrufmoeglichkeit.",
-    "situationAr": "في نوبة ليلية يعمل موظف بمفرده في موقع معزول دون وسيلة اتصال طوارئ تعمل.",
+    "situationAr": "فَيَ نَوَبَةَ لَيَلَيَةَ يَعَمَلَ مَوَظَفَ بَمَفَرَدَهَ فَيَ مَوَقَعَ مَعَزَوَلَ دَوَنَ وَسَيَلَةَ اَتَصَاَلَ طَوَاَرَئَ تَعَمَلَ.",
     "question": "Welche Gefahren sehen Sie und welche Sofortmassnahmen sind noetig?",
-    "questionAr": "ما المخاطر التي تراها وما التدابير الفورية اللازمة؟",
+    "questionAr": "مَاَ اَلَمَخَاَطَرَ اَلَتَيَ تَرَاَهَاَ وَمَاَ اَلَتَدَاَبَيَرَ اَلَفَوَرَيَةَ اَلَلَاَزَمَةَ؟",
     "expected": [
       "Ich erkenne erhoehte Gefahr bei Unfall, Ueberfall oder medizinischem Notfall.",
       "Ich stelle sofort eine erreichbare Notrufkette oder Begleitmassnahme sicher.",
@@ -846,7 +846,7 @@
     "situation": "Ein Besucher liegt bewusstlos im Eingangsbereich, atmet aber normal. Passanten wollen ihn sofort aufsetzen.",
     "situationAr": "زائر ملقى فاقداً للوعي في منطقة المدخل لكنه يتنفس بشكل طبيعي. يريد المارة إجلاسه فوراً.",
     "question": "Was tun Sie bis zum Eintreffen des Rettungsdienstes?",
-    "questionAr": "ماذا تفعل حتى وصول الإسعاف؟",
+    "questionAr": "مَاَذَاَ تَفَعَلَ حَتَىَ وَصَوَلَ اَلَإَسَعَاَفَ؟",
     "expected": [
       "Ich pruefe Bewusstsein und Atmung und rufe den Notruf 112.",
       "Ich bringe die Person in stabile Seitenlage und halte die Atemwege frei.",
@@ -874,9 +874,9 @@
     "section": "r12",
     "level": 2,
     "situation": "Am Ende Ihrer Schicht fehlt der Abloeser. Ihr Vorgesetzter ist nicht erreichbar und Sie wollen einfach gehen.",
-    "situationAr": "في نهاية مناوبتك لم يصل الموظف البديل. رئيسك غير متاح وتريد المغادرة ببساطة.",
+    "situationAr": "فَيَ نَهَاَيَةَ مَنَاَوَبَتَكَ لَمَ يَصَلَ اَلَمَوَظَفَ اَلَبَدَيَلَ. رَئَيَسَكَ غَيَرَ مَتَاَحَ وَتَرَيَدَ اَلَمَغَاَدَرَةَ بَبَسَاَطَةَ.",
     "question": "Wie handeln Sie pflichtgemaess?",
-    "questionAr": "كيف تتصرف وفق الواجب؟",
+    "questionAr": "كَيَفَ تَتَصَرَفَ وَفَقَ اَلَوَاَجَبَ؟",
     "expected": [
       "Ich darf den Posten nicht ungesichert verlassen und bleibe bis zur Klaerung.",
       "Ich informiere Leitstelle oder Auftraggeber ueber Notfallkontakte.",

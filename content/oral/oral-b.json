@@ -3,7 +3,7 @@
     "id": "MO-ORA-048",
     "section": "r10",
     "situation": "Bei der Kontrolle der persönlichen Schutzausrüstung stellt der Sicherheitsmitarbeiter fest, dass mehrere Mitarbeiter ihre Schutzbrillen nicht tragen. Der Arbeitgeber soll nachbessern.",
-    "situationAr": "أثناء فحص معدات الوقاية الشخصية يلاحظ موظف الأمن أن عدة موظفين لا يرتدون نظارات الحماية. ويجب على صاحب العمل تصحيح ذلك.",
+    "situationAr": "أَثَنَاَءَ فَحَصَ مَعَدَاَتَ اَلَوَقَاَيَةَ اَلَشَخَصَيَةَ يَلَاَحَظَ مَوَظَفَ اَلَأَمَنَ أَنَ عَدَةَ مَوَظَفَيَنَ لَاَ يَرَتَدَوَنَ نَظَاَرَاَتَ اَلَحَمَاَيَةَ. وَيَجَبَ عَلَىَ صَاَحَبَ اَلَعَمَلَ تَصَحَيَحَ ذَلَكَ.",
     "question": "Ist die Pflicht zur PSA-Einhaltung gesetzlich geregelt, und welche Sanktionen drohen?",
     "questionAr": "هل واجب الالتزام بمعدات الوقاية الشخصية منظم قانوناً, وما هي العقوبات المهددة؟",
     "expected": [
@@ -35,7 +35,7 @@
     "situation": "Bei der Kontrolle der UVV stellt der Sicherheitsmitarbeiter fest, dass die regelmäßige Prüfung der Hebebühne seit sechs Monaten nicht dokumentiert wurde. Er soll den Mangel melden.",
     "situationAr": "أثناء فحص لائحة الوقاية من الحوادث يلاحظ موظف الأمن أن الفحص المنتظم لمنصة الرفع لم يُوثق منذ ستة أشهر. وعليه الإبلاغ عن العيب.",
     "question": "Welche Folgen hat die unterlassene UVV-Prüfung und welche Maßnahmen sind erforderlich?",
-    "questionAr": "ما هي نتائج إهمال فحص الوقاية من الحوادث وما الإجراءات اللازمة؟",
+    "questionAr": "مَاَ هَيَ نَتَاَئَجَ إَهَمَاَلَ فَحَصَ اَلَوَقَاَيَةَ مَنَ اَلَحَوَاَدَثَ وَمَاَ اَلَإَجَرَاَءَاَتَ اَلَلَاَزَمَةَ؟",
     "expected": [
       "Die unterlassene Prüfung gemäß Betriebssicherheitsverordnung ist eine Pflichtverletzung und kann zu Bußgeldern führen.",
       "Der Mangel ist umgehend zu dokumentieren und der nächste Prüftermin einzuhalten.",
@@ -65,7 +65,7 @@
     "situation": "Ein Mitarbeiter schneidet sich bei der Arbeit leicht am Finger und meldet es nicht, um Zeit zu sparen. Der Sicherheitsmitarbeiter soll ihn zur Meldung bewegen.",
     "situationAr": "يجرح موظف إصبعه قليلاً أثناء العمل ولا يبلغ عن ذلك لتوفير الوقت. ويجب على موظف الأمن إقناعه بالإبلاغ.",
     "question": "Welche Folgen hat die unterlassene Unfallmeldung und wie ist zu intervenieren?",
-    "questionAr": "ما نتائج عدم الإبلاغ عن الحادث وكيف يجب التدخل؟",
+    "questionAr": "مَاَ نَتَاَئَجَ عَدَمَ اَلَإَبَلَاَغَ عَنَ اَلَحَاَدَثَ وَكَيَفَ يَجَبَ اَلَتَدَخَلَ؟",
     "expected": [
       "Die unterlassene Unfallmeldung ist eine Pflichtverletzung und kann den Versicherungsschutz gefährden.",
       "Der Sicherheitsmitarbeiter muss den Mitarbeiter auf die rechtlichen und versicherungstechnischen Folgen hinweisen.",
@@ -95,7 +95,7 @@
     "situation": "Nach einem Sturz im Betrieb wird ein Mitarbeiter bewusstlos gefunden. Der Sicherheitsmitarbeiter soll Erste Hilfe leisten und den Notruf wählen.",
     "situationAr": "بعد سقوط في المؤسسة يُعثر على موظف فاقد الوعي. ويجب على موظف الأمن تقديم الإسعافات الأولية وطلب رقم الطوارئ.",
     "question": "Wie ist das Vorgehen bei Bewusstlosigkeit und welcher Notruf ist zu wählen?",
-    "questionAr": "كيف يكون التصرف عند فقدان الوعي وأي رقم طوارئ يجب اختياره؟",
+    "questionAr": "كَيَفَ يَكَوَنَ اَلَتَصَرَفَ عَنَدَ فَقَدَاَنَ اَلَوَعَيَ وَأَيَ رَقَمَ طَوَاَرَئَ يَجَبَ اَخَتَيَاَرَهَ؟",
     "expected": [
       "Bewusstlosigkeit ist ein Notfall; sofort den Notruf 112 wählen und Erste-Hilfe-Maßnahmen einleiten.",
       "Atemwege freihalten, Atmung und Kreislauf überwachen, bis der Rettungsdienst eintrifft.",
@@ -125,7 +125,7 @@
     "situation": "Bei einem Brandalarm im Gebäude muss der Sicherheitsmitarbeiter die Besucher evakuieren. Ein Besucher sitzt im Rollstuhl und kann die Treppe nicht benutzen.",
     "situationAr": "عند إنذار حريق في المبنى يجب على موظف الأمن إخلاء الزوار. أحد الزوار يستخدم كرسياً متحركاً ولا يستطيع استخدام السلّم.",
     "question": "Wie ist die Evakuierung von Menschen mit Einschränkungen zu organisieren?",
-    "questionAr": "كيف يجب تنظيم إخلاء الأشخاص ذوي الإعاقة؟",
+    "questionAr": "كَيَفَ يَجَبَ تَنَظَيَمَ إَخَلَاَءَ اَلَأَشَخَاَصَ ذَوَيَ اَلَإَعَاَقَةَ؟",
     "expected": [
       "Ein Evakuierungskonzept muss Menschen mit eingeschränkter Mobilität berücksichtigen.",
       "Der Rollstuhlfahrer ist in einen sicheren Bereich zu bringen oder dort zu belassen, bis die Feuerwehr eintrifft.",
@@ -155,7 +155,7 @@
     "situation": "Ein Kunde kollabiert an der Kasse, er ist kurzatmig und hat starke Brustschmerzen. Der Sicherheitsmitarbeiter soll Erste Hilfe leisten und den Notruf wählen.",
     "situationAr": "ينهار عميل عند الصندوق ويعاني ضيقاً في التنفس وألماً شديداً في الصدر. ويجب على موظف الأمن تقديم الإسعافات الأولية وطلب الطوارئ.",
     "question": "Wie ist das Vorgehen bei verdächtigem Herz-Kreislauf-Versagen?",
-    "questionAr": "كيف يكون التصرف عند الاشتباه في فشل قلبي وعائي؟",
+    "questionAr": "كَيَفَ يَكَوَنَ اَلَتَصَرَفَ عَنَدَ اَلَاَشَتَبَاَهَ فَيَ فَشَلَ قَلَبَيَ وَعَاَئَيَ؟",
     "expected": [
       "Sofort den Notruf 112 wählen und die Person beruhigen.",
       "Atmung und Kreislauf kontrollieren, bei Atemstillstand mit der Herz-Lungen-Wiederbelebung beginnen.",
@@ -213,7 +213,7 @@
     "id": "MO-ORA-055",
     "section": "r11",
     "situation": "Bei der Kontrolle des Arbeitsschutzes stellt der Sicherheitsmitarbeiter fest, dass in einem Bereich des Lagers keine Warnschutzwesten getragen werden. Der Arbeitgeber soll nachbessern.",
-    "situationAr": "أثناء فحص السلامة المهنية يلاحظ موظف الأمن أن أحد أقسام المخزن لا يرتدي فيه العاملون سترات تحذيرية. ويجب على صاحب العمل تصحيح ذلك.",
+    "situationAr": "أَثَنَاَءَ فَحَصَ اَلَسَلَاَمَةَ اَلَمَهَنَيَةَ يَلَاَحَظَ مَوَظَفَ اَلَأَمَنَ أَنَ أَحَدَ أَقَسَاَمَ اَلَمَخَزَنَ لَاَ يَرَتَدَيَ فَيَهَ اَلَعَاَمَلَوَنَ سَتَرَاَتَ تَحَذَيَرَيَةَ. وَيَجَبَ عَلَىَ صَاَحَبَ اَلَعَمَلَ تَصَحَيَحَ ذَلَكَ.",
     "question": "Ist die Pflicht zum Tragen von Warnschutzwesten gesetzlich geregelt?",
     "questionAr": "هل واجب ارتداء السترات التحذيرية منظم قانوناً؟",
     "expected": [
@@ -243,9 +243,9 @@
     "id": "MO-ORA-056",
     "section": "r12",
     "situation": "Bei einer internen Qualitätsprüfung stellt der Sicherheitsmitarbeiter fest, dass die Dokumentation der Qualitätskontrollen unvollständig ist. Der Arbeitgeber soll nachbessern.",
-    "situationAr": "أثناء فحص جودة داخلي يلاحظ موظف الأمن أن توثيق فحوص الجودة غير مكتمل. ويجب على صاحب العمل تصحيح ذلك.",
+    "situationAr": "أَثَنَاَءَ فَحَصَ جَوَدَةَ دَاَخَلَيَ يَلَاَحَظَ مَوَظَفَ اَلَأَمَنَ أَنَ تَوَثَيَقَ فَحَوَصَ اَلَجَوَدَةَ غَيَرَ مَكَتَمَلَ. وَيَجَبَ عَلَىَ صَاَحَبَ اَلَعَمَلَ تَصَحَيَحَ ذَلَكَ.",
     "question": "Welche Maßnahmen sind zu ergreifen, wenn die Qualitätsdokumentation fehlt?",
-    "questionAr": "ما الإجراءات اللازمة عند غياب توثيق الجودة؟",
+    "questionAr": "مَاَ اَلَإَجَرَاَءَاَتَ اَلَلَاَزَمَةَ عَنَدَ غَيَاَبَ تَوَثَيَقَ اَلَجَوَدَةَ؟",
     "expected": [
       "Die Qualitätsdokumentation ist vollständig und zeitnah zu führen.",
       "Der Mangel ist umgehend zu beheben und nachzuholende Einträge sind nachzutragen.",
@@ -333,9 +333,9 @@
     "id": "MO-ORA-059",
     "section": "r12",
     "situation": "Ein Kunde beschwert sich über die unsachgemäße Handhabung seiner Daten durch den Sicherheitsdienst und verlangt Löschung. Der Sicherheitsmitarbeiter soll den Vorgang datenschutzgerecht bearbeiten.",
-    "situationAr": "يشكو عميل من تعامل خدمة الأمن مع بياناته بشكل غير سليم ويطالب بالحذف. ويجب على موظف الأمن معالجة الأمر وفق حماية البيانات.",
+    "situationAr": "يَشَكَوَ عَمَيَلَ مَنَ تَعَاَمَلَ خَدَمَةَ اَلَأَمَنَ مَعَ بَيَاَنَاَتَهَ بَشَكَلَ غَيَرَ سَلَيَمَ وَيَطَاَلَبَ بَاَلَحَذَفَ. وَيَجَبَ عَلَىَ مَوَظَفَ اَلَأَمَنَ مَعَاَلَجَةَ اَلَأَمَرَ وَفَقَ حَمَاَيَةَ اَلَبَيَاَنَاَتَ.",
     "question": "Wie ist nach der DSGVO vorzugehen?",
-    "questionAr": "كيف يجب التصرف وفق اللائحة العامة لحماية البيانات؟",
+    "questionAr": "كَيَفَ يَجَبَ اَلَتَصَرَفَ وَفَقَ اَلَلَاَئَحَةَ اَلَعَاَمَةَ لَحَمَاَيَةَ اَلَبَيَاَنَاَتَ؟",
     "expected": [
       "Der Verantwortliche ist für die Bearbeitung des Löschersuchens zuständig.",
       "Das Ersuchen ist umgehend zu bearbeiten und der Betroffene spätestens innerhalb eines Monats zu informieren.",
@@ -365,7 +365,7 @@
     "situation": "Bei einem Brand im Lager beobachtet der Sicherheitsmitarbeiter, wie ein Arbeiter einen Feuerlöscher benutzt, dessen Bedienung er nicht kennt. Er soll eingreifen und warnen.",
     "situationAr": "عند حريق في المخزن يلاحظ موظف الأمن عاملاً يستخدم طفاية حريق لا يعرف تشغيلها. وعليه التدخل والتحذير.",
     "question": "Wie ist das Vorgehen bei unsachgemäßem Umgang mit Feuerlöschern?",
-    "questionAr": "كيف يكون التصرف عند الاستخدام غير السليم لطفايات الحريق؟",
+    "questionAr": "كَيَفَ يَكَوَنَ اَلَتَصَرَفَ عَنَدَ اَلَاَسَتَخَدَاَمَ غَيَرَ اَلَسَلَيَمَ لَطَفَاَيَاَتَ اَلَحَرَيَقَ؟",
     "expected": [
       "Feuerlöscher dürfen nur von unterwiesenem Personal bedient werden.",
       "Der Sicherheitsmitarbeiter soll den Arbeiter anleiten und vor falscher Anwendung warnen.",
@@ -393,9 +393,9 @@
     "id": "MO-ORA-061",
     "section": "r01",
     "situation": "Bei der Nachtschicht in einem Bürogebäude bemerkt der Sicherheitsmitarbeiter, dass die Tür zu einem Lagerraum defekt ist. Er soll den Mangel dokumentieren und den Objektleiter informieren.",
-    "situationAr": "في الوردية الليلية بمبنى إداري يلاحظ موظف الأمن أن باب غرفة تخزين معيب. وعليه توثيق العيب وإبلاغ مدير المنشأة.",
+    "situationAr": "فَيَ اَلَوَرَدَيَةَ اَلَلَيَلَيَةَ بَمَبَنَىَ إَدَاَرَيَ يَلَاَحَظَ مَوَظَفَ اَلَأَمَنَ أَنَ بَاَبَ غَرَفَةَ تَخَزَيَنَ مَعَيَبَ. وَعَلَيَهَ تَوَثَيَقَ اَلَعَيَبَ وَإَبَلَاَغَ مَدَيَرَ اَلَمَنَشَأَةَ.",
     "question": "Ist die Weiternutzung des Lagerraums bei defekter Tür zulässig und welche Maßnahmen sind zu ergreifen?",
-    "questionAr": "هل يجوز مواصلة استخدام غرفة التخزين مع باب معيب وما الإجراءات اللازمة؟",
+    "questionAr": "هَلَ يَجَوَزَ مَوَاَصَلَةَ اَسَتَخَدَاَمَ غَرَفَةَ اَلَتَخَزَيَنَ مَعَ بَاَبَ مَعَيَبَ وَمَاَ اَلَإَجَرَاَءَاَتَ اَلَلَاَزَمَةَ؟",
     "expected": [
       "Eine defekte Tür verletzt die Sorgfaltspflicht und muss umgehend repariert oder gesichert werden.",
       "Der Lagerraum darf nicht weitergenutzt werden, bis die Tür fachgerecht instand gesetzt ist.",
@@ -423,9 +423,9 @@
     "id": "MO-ORA-062",
     "section": "r01",
     "situation": "Ein Bewachungsunternehmen führt die jährliche Unterrichtung nach § 34a GewO durch. Der Sicherheitsmitarbeiter soll sicherstellen, dass alle Beschäftigten teilnehmen und die Teilnahme dokumentiert wird.",
-    "situationAr": "تنفذ شركة حراسة التوعية السنوية وفق المادة 34a من قانون تنظيم الحرف. ويجب على موظف الأمن ضمان مشاركة كل العاملين وتوثيق المشاركة.",
+    "situationAr": "تَنَفَذَ شَرَكَةَ حَرَاَسَةَ اَلَتَوَعَيَةَ اَلَسَنَوَيَةَ وَفَقَ اَلَمَاَدَةَ 34a مَنَ قَاَنَوَنَ تَنَظَيَمَ اَلَحَرَفَ. وَيَجَبَ عَلَىَ مَوَظَفَ اَلَأَمَنَ ضَمَاَنَ مَشَاَرَكَةَ كَلَ اَلَعَاَمَلَيَنَ وَتَوَثَيَقَ اَلَمَشَاَرَكَةَ.",
     "question": "Welche Folgen haben Nichtteilnahme und unterlassene Dokumentation?",
-    "questionAr": "ما نتائج عدم المشاركة وإهمال التوثيق؟",
+    "questionAr": "مَاَ نَتَاَئَجَ عَدَمَ اَلَمَشَاَرَكَةَ وَإَهَمَاَلَ اَلَتَوَثَيَقَ؟",
     "expected": [
       "Die Unterrichtung ist gesetzlich vorgeschrieben und darf nicht ausfallen.",
       "Fehlende Teilnahme kann als Ordnungswidrigkeit geahndet werden.",
@@ -455,7 +455,7 @@
     "situation": "Bei der Überwachung der Videoaufzeichnungen im Kassenbereich stellt der Sicherheitsmitarbeiter fest, dass die Kameras seit drei Monaten nicht getestet wurden. Er soll den Mangel dokumentieren.",
     "situationAr": "أثناء مراقبة تسجيلات الفيديو في منطقة الصندوق يلاحظ موظف الأمن أن الكاميرات لم تُفحص منذ ثلاثة أشهر. وعليه توثيق العيب.",
     "question": "Ist die Unterlassung des Testens eine Ordnungswidrigkeit und welche Schritte sind erforderlich?",
-    "questionAr": "هل إهمال الفحص مخالفة إدارية وما الخطوات اللازمة؟",
+    "questionAr": "هَلَ إَهَمَاَلَ اَلَفَحَصَ مَخَاَلَفَةَ إَدَاَرَيَةَ وَمَاَ اَلَخَطَوَاَتَ اَلَلَاَزَمَةَ؟",
     "expected": [
       "Die regelmäßige Prüfung der Videoanlage ist Teil der Betreiberpflichten.",
       "Die Unterlassung ist als Verstoß gegen die Sorgfaltspflicht zu dokumentieren.",
@@ -483,7 +483,7 @@
     "id": "MO-ORA-064",
     "section": "r02",
     "situation": "Bei einer Kontrolle im Lagerbereich stellt der Sicherheitsmitarbeiter fest, dass Warnschilder für Gabelstaplerfahrten fehlen. Er soll nachbessern.",
-    "situationAr": "أثناء فحص في المخزن يلاحظ موظف الأمن غياب لافتات تحذيرية لحركة الرافعات الشوكية. وعليه تصحيح ذلك.",
+    "situationAr": "أَثَنَاَءَ فَحَصَ فَيَ اَلَمَخَزَنَ يَلَاَحَظَ مَوَظَفَ اَلَأَمَنَ غَيَاَبَ لَاَفَتَاَتَ تَحَذَيَرَيَةَ لَحَرَكَةَ اَلَرَاَفَعَاَتَ اَلَشَوَكَيَةَ. وَعَلَيَهَ تَصَحَيَحَ ذَلَكَ.",
     "question": "Sind die Warnschilder gesetzlich vorgeschrieben und welche Konsequenzen drohen bei Nichtbefolgung?",
     "questionAr": "هل اللافتات التحذيرية منصوص عليها قانوناً وما التبعات عند عدم الالتزام؟",
     "expected": [
@@ -515,7 +515,7 @@
     "situation": "Während der Inventur wird festgestellt, dass mehrere hochwertige elektronische Geräte verschwunden sind. Der Sicherheitsmitarbeiter soll den Vorfall dokumentieren und die Polizei benachrichtigen.",
     "situationAr": "أثناء الجرد يُلاحظ اختفاء عدة أجهزة إلكترونية ثمينة. ويجب على موظف الأمن توثيق الحادث وإبلاغ الشرطة.",
     "question": "Welche Schritte sind bei einem Diebstahl während der Inventur zu unternehmen?",
-    "questionAr": "ما الخطوات اللازمة عند سرقة أثناء الجرد؟",
+    "questionAr": "مَاَ اَلَخَطَوَاَتَ اَلَلَاَزَمَةَ عَنَدَ سَرَقَةَ أَثَنَاَءَ اَلَجَرَدَ؟",
     "expected": [
       "Der Vorfall ist umgehend zu dokumentieren und der Polizei zu melden.",
       "Es ist eine genaue Bestandsaufnahme durchzuführen und der Verlust festzuhalten.",
@@ -543,7 +543,7 @@
     "id": "MO-ORA-066",
     "section": "r04",
     "situation": "Bei der Kontrolle der PSA stellt der Sicherheitsmitarbeiter fest, dass die Kennzeichnungen mehrerer Schutzhelme unleserlich geworden sind. Er soll den Mangel melden.",
-    "situationAr": "أثناء فحص معدات الوقاية يلاحظ موظف الأمن أن علامات عدة خوذات حماية أصبحت غير مقروءة. وعليه الإبلاغ عن العيب.",
+    "situationAr": "أَثَنَاَءَ فَحَصَ مَعَدَاَتَ اَلَوَقَاَيَةَ يَلَاَحَظَ مَوَظَفَ اَلَأَمَنَ أَنَ عَلَاَمَاَتَ عَدَةَ خَوَذَاَتَ حَمَاَيَةَ أَصَبَحَتَ غَيَرَ مَقَرَوَءَةَ. وَعَلَيَهَ اَلَإَبَلَاَغَ عَنَ اَلَعَيَبَ.",
     "question": "Sind gekennzeichnete PSA-Träger gesetzlich vorgeschrieben und wie ist bei Unleserlichkeit zu verfahren?",
     "questionAr": "هل تعليم معدات الوقاية منصوص عليه قانوناً وكيف يُتصرف عند عدم القراءة؟",
     "expected": [
@@ -573,9 +573,9 @@
     "id": "MO-ORA-067",
     "section": "r05",
     "situation": "Nach einem Diebstahl von Sensordaten bittet die Polizei den Sicherheitsdienst um Übersendung der Zugriffsprotokolle der letzten 24 Stunden. Der Sicherheitsmitarbeiter soll die Daten übermitteln.",
-    "situationAr": "بعد سرقة بيانات مستشعرات تطلب الشرطة من خدمة الأمن إرسال سجلات الوصول لآخر 24 ساعة. ويجب على موظف الأمن تسليم البيانات.",
+    "situationAr": "بَعَدَ سَرَقَةَ بَيَاَنَاَتَ مَسَتَشَعَرَاَتَ تَطَلَبَ اَلَشَرَطَةَ مَنَ خَدَمَةَ اَلَأَمَنَ إَرَسَاَلَ سَجَلَاَتَ اَلَوَصَوَلَ لَآَخَرَ 24 سَاَعَةَ. وَيَجَبَ عَلَىَ مَوَظَفَ اَلَأَمَنَ تَسَلَيَمَ اَلَبَيَاَنَاَتَ.",
     "question": "Dürfen die Zugriffsprotokolle an die Polizei übermittelt werden und unter welchen Voraussetzungen?",
-    "questionAr": "هل يجوز تسليم سجلات الوصول إلى الشرطة وتحت أي شروط؟",
+    "questionAr": "هَلَ يَجَوَزَ تَسَلَيَمَ سَجَلَاَتَ اَلَوَصَوَلَ إَلَىَ اَلَشَرَطَةَ وَتَحَتَ أَيَ شَرَوَطَ؟",
     "expected": [
       "Zugriffsprotokolle sind personenbezogene Daten; eine Übermittlung ist nur mit Rechtsgrundlage oder Anordnung zulässig.",
       "Die Polizei kann auf Grundlage der Strafprozessordnung zur Herausgabe auffordern.",
@@ -633,9 +633,9 @@
     "id": "MO-ORA-069",
     "section": "r07",
     "situation": "Bei der Kontrolle des Zugangs zu Serverräumen stellt der Sicherheitsmitarbeiter fest, dass Schlüsselkopien nicht registriert sind. Er soll den Mangel dokumentieren und nachbessern.",
-    "situationAr": "أثناء فحص الدخول إلى غرف الخوادم يلاحظ موظف الأمن أن نسخ المفاتيح غير مسجلة. وعليه توثيق العيب وتصحيحه.",
+    "situationAr": "أَثَنَاَءَ فَحَصَ اَلَدَخَوَلَ إَلَىَ غَرَفَ اَلَخَوَاَدَمَ يَلَاَحَظَ مَوَظَفَ اَلَأَمَنَ أَنَ نَسَخَ اَلَمَفَاَتَيَحَ غَيَرَ مَسَجَلَةَ. وَعَلَيَهَ تَوَثَيَقَ اَلَعَيَبَ وَتَصَحَيَحَهَ.",
     "question": "Sind Schlüsselkopien registrierungspflichtig und welche Risiken bestehen bei Unterlassung?",
-    "questionAr": "هل يجب تسجيل نسخ المفاتيح وما المخاطر عند الإهمال؟",
+    "questionAr": "هَلَ يَجَبَ تَسَجَيَلَ نَسَخَ اَلَمَفَاَتَيَحَ وَمَاَ اَلَمَخَاَطَرَ عَنَدَ اَلَإَهَمَاَلَ؟",
     "expected": [
       "Die Registrierung von Schlüsselkopien ist nach den betrieblichen Vorgaben und Sicherheitsrichtlinien erforderlich.",
       "Nicht registrierte Schlüssel erhöhen das Risiko des unbefugten Zugriffs.",
@@ -663,9 +663,9 @@
     "id": "MO-ORA-070",
     "section": "r08",
     "situation": "Bei der Kontrolle der Dokumentation von Arbeitsunfällen stellt der Sicherheitsmitarbeiter fest, dass Verletzungsprotokolle unvollständig sind. Er soll den Mangel beheben.",
-    "situationAr": "أثناء فحص توثيق حوادث العمل يلاحظ موظف الأمن أن محاضر الإصابات غير مكتملة. وعليه إصلاح العيب.",
+    "situationAr": "أَثَنَاَءَ فَحَصَ تَوَثَيَقَ حَوَاَدَثَ اَلَعَمَلَ يَلَاَحَظَ مَوَظَفَ اَلَأَمَنَ أَنَ مَحَاَضَرَ اَلَإَصَاَبَاَتَ غَيَرَ مَكَتَمَلَةَ. وَعَلَيَهَ إَصَلَاَحَ اَلَعَيَبَ.",
     "question": "Welche Maßnahmen sind zu ergreifen, wenn die Unfalldokumentation fehlt?",
-    "questionAr": "ما الإجراءات اللازمة عند غياب توثيق الحوادث؟",
+    "questionAr": "مَاَ اَلَإَجَرَاَءَاَتَ اَلَلَاَزَمَةَ عَنَدَ غَيَاَبَ تَوَثَيَقَ اَلَحَوَاَدَثَ؟",
     "expected": [
       "Unfallprotokolle sind vollständig und zeitnah zu führen.",
       "Fehlende Einträge sind umgehend nachzutragen und Lücken zu dokumentieren.",
@@ -695,7 +695,7 @@
     "situation": "Während einer Besprechung wird ein Teilnehmer aggressiv und bedroht andere Teilnehmer. Der Sicherheitsmitarbeiter soll das Gespräch deeskalieren und den Teilnehmer bei Bedarf den Raum verlassen lassen.",
     "situationAr": "أثناء اجتماع يصبح أحد المشاركين عدوانياً ويهدد الآخرين. ويجب على موظف الأمن خفض التصعيد ومطالبته بمغادرة القاعة عند الحاجة.",
     "question": "Wie ist bei aggressiven Teilnehmern in Besprechungen vorzugehen?",
-    "questionAr": "كيف يجب التصرف مع المشاركين العدوانيين في الاجتماعات؟",
+    "questionAr": "كَيَفَ يَجَبَ اَلَتَصَرَفَ مَعَ اَلَمَشَاَرَكَيَنَ اَلَعَدَوَاَنَيَيَنَ فَيَ اَلَاَجَتَمَاَعَاَتَ؟",
     "expected": [
       "Aggressive Störungen sind zuerst höflich zu unterbinden und auf Ruhe hinzuweisen.",
       "Bei fortgesetztem Verhalten ist der Teilnehmer zu bitten, den Raum zu verlassen.",
