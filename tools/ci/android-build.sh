@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+﻿#!/usr/bin/env bash
 # Runs inside the olsa-android-builder image. Expects /app = project copy,
 # /out = host-mounted release directory.
 set -euo pipefail
@@ -17,7 +17,8 @@ npm run build
 
 echo "== capacitor android =="
 npm install --no-save --no-audit --no-fund @capacitor/core@6 @capacitor/cli@6 @capacitor/android@6
-if [ ! -d android ]; then
+if [ ! -f android/gradlew ]; then
+  rm -rf android
   npx cap add android
 fi
 npx cap sync android

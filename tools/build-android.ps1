@@ -1,4 +1,4 @@
-#Requires -Version 5.1
+﻿#Requires -Version 5.1
 # Builds the signed Android APK inside Docker so the host needs no JDK/SDK.
 $ErrorActionPreference = 'Stop'
 $proj = (Get-Location).Path -replace '\\', '/'
@@ -25,7 +25,8 @@ docker run --rm `
   -v "${proj}:/src:ro" `
   -v "${release}:/out" `
   olsa-android-builder `
-  bash -c "cp -a /src /app && rm -rf /app/node_modules /app/release && bash /app/tools/ci/android-build.sh"
+  bash -c "cp -a /src/. /app/ && rm -rf /app/node_modules /app/release && bash /app/tools/ci/android-build.sh"
 
 if ($LASTEXITCODE -ne 0) { throw "Android build failed with exit code $LASTEXITCODE" }
 Get-ChildItem "$release/android" -Filter *.apk | Select-Object Name, Length
+
