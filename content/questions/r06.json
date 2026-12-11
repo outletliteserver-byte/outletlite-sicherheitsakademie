@@ -1753,28 +1753,28 @@
     "level": 2,
     "type": "single",
     "de": {
-      "q": "Ein Sicherheitsdienst übernimmt die Bewachung einer Flüchtlingsunterkunft. Wie ist die Rechtslage?",
+      "q": "Ein Sicherheitsdienst übernimmt in leitender Funktion die Bewachung einer Flüchtlingsunterkunft. Wie ist die Rechtslage?",
       "options": [
         "Ein Waffengebrauch ist ohne vorherige Prüfung immer zulässig.",
         "Die Bewachungsverordnung gilt nicht für den Einzelhandel.",
         "Dienstausweise müssen nicht mitgeführt werden.",
-        "Die Bewachung von Flüchtlingsunterkünften erfordert die Sachkundeprüfung."
+        "Die Bewachung in leitender Funktion erfordert die Sachkundeprüfung."
       ],
       "correct": [
         3
       ],
-      "explanation": "Richtig ist: Die Bewachung von Flüchtlingsunterkünften erfordert die Sachkundeprüfung. Rechtsgrundlage: BewachV.",
-      "ref": "BewachV"
+      "explanation": "§ 34a Abs. 1a Satz 2 Nr. 4 GewO: Die Bewachung von Flüchtlingsunterkünften ist in leitender Funktion sachkundepflichtig. Nicht leitende Kräfte benötigen die Unterrichtung und werden nach Satz 5 zuverlässigkeitsüberprüft. Nach § 18 Abs. 3 BewachV müssen sie zudem sichtbar ein Kennzeichen tragen.",
+      "ref": "§ 34a Abs. 1a Satz 2 Nr. 4 GewO; § 18 Abs. 3 BewachV"
     },
     "ar": {
-      "q": "تتولى خدمة أمن حراسة مأوى للاجئين. كيف هي الوضعية القانونية؟",
+      "q": "يَتَوَلَّى خِدْمَةُ أَمْنٍ بِصِفَةٍ قِيَادِيَّةٍ حِرَاسَةَ مَأْوًى لِلَّاجِئِينَ. كَيْفَ هِيَ الْوَضْعِيَّةُ الْقَانُونِيَّةُ؟",
       "options": [
-        "استخدام السلاح جائز دائماً دون فحص مسبق.",
-        "لائحة الحراسة لا تسري على تجارة التجزئة.",
-        "بطاقات الخدمة لا يلزم حملها.",
-        "حراسة مآوي اللاجئين تتطلب اختبار المعرفة الفنية."
+        "اسْتِخْدَامُ السِّلَاحِ جَائِزٌ دَائِمًا دُونَ فَحْصٍ مُسْبَقٍ.",
+        "لَائِحَةُ الْحِرَاسَةِ لَا تَنْطَبِقُ عَلَى تِجَارَةِ التَّجْزِئَةِ.",
+        "لَا يَلْزَمُ حَمْلُ بِطَاقَاتِ الْخِدْمَةِ.",
+        "الْحِرَاسَةُ بِصِفَةٍ قِيَادِيَّةٍ تَتَطَلَّبُ اخْتِبَارَ الْكِفَايَةِ الْمِهْنِيَّةِ."
       ],
-      "explanation": "الصحيح: حراسة مآوي اللاجئين تتطلب اختبار المعرفة الفنية. الأساس القانوني: BewachV. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "explanation": "تَنْصُّ الْمَادَّةُ 34a الْفِقْرَةُ 1a الْجُمْلَةُ 2 رَقْمُ 4 مِنْ نِظَامِ الْمِهَنِ عَلَى أَنَّ حِرَاسَةَ مَآوِي اللَّاجِئِينَ تَتَطَلَّبُ اخْتِبَارَ الْكِفَايَةِ الْمِهْنِيَّةِ بِصِفَةٍ قِيَادِيَّةٍ. وَيَحْتَاجُ غَيْرُ الْقِيَادِيِّينَ إِلَى التَّعْلِيمَاتِ وَيَجْرِي التَّحَقُّقُ مِنْ مُوثُوقِيَّتِهِمْ وَفْقَ الْجُمْلَةِ 5. وَعَلَيْهِمْ أَيْضًا حَمْلُ عَلَامَةٍ مُمَيِّزَةٍ ظَاهِرَةٍ وَفْقَ الْمَادَّةِ 18 الْفِقْرَةِ 3 مِنْ لَائِحَةِ الْحِرَاسَةِ.",
       "correct": [
         3
       ]
@@ -1790,9 +1790,9 @@
     "level": 2,
     "type": "multiple",
     "de": {
-      "q": "Fall 1: Ein Unternehmen bewacht eine Großveranstaltung mit vielen Besuchern. Fall 2: Ein Sicherheitsdienst übernimmt die Bewachung einer Flüchtlingsunterkunft. Welche zwei Aussagen sind richtig?",
+      "q": "Fall 1: Ein Unternehmen bewacht eine Großveranstaltung mit vielen Besuchern. Fall 2: Ein Sicherheitsdienst übernimmt in leitender Funktion die Bewachung einer Flüchtlingsunterkunft. Welche zwei Aussagen sind richtig?",
       "options": [
-        "Die Bewachung von Flüchtlingsunterkünften erfordert die Sachkundeprüfung.",
+        "Die Bewachung der Flüchtlingsunterkunft erfordert in leitender Funktion die Sachkundeprüfung.",
         "Der Auftraggeber darf jede Bewachung ohne Vertrag anordnen.",
         "Für Großveranstaltungen gelten erhöhte Anforderungen an Personal und Organisation.",
         "Die Kennzeichnung der Wachkräfte ist freiwillig."
@@ -1801,18 +1801,18 @@
         0,
         2
       ],
-      "explanation": "Richtig sind zwei Aussagen: Für Großveranstaltungen gelten erhöhte Anforderungen an Personal und Organisation. Und: Die Bewachung von Flüchtlingsunterkünften erfordert die Sachkundeprüfung. Rechtsgrundlage: BewachV.",
-      "ref": "BewachV"
+      "explanation": "Die Bewachung von Flüchtlingsunterkünften ist in leitender Funktion sachkundepflichtig (§ 34a Abs. 1a Satz 2 Nr. 4 GewO). Bei Großveranstaltungen steigen die Anforderungen an Personal und Organisation mit dem Gefährdungspotenzial. Die Kennzeichnung der Wachkräfte ist nach § 18 Abs. 3 BewachV nicht freiwillig.",
+      "ref": "§ 34a Abs. 1a Satz 2 Nr. 4 GewO; § 18 Abs. 3 BewachV"
     },
     "ar": {
-      "q": "الحالة 1: تحرس شركة فعالية كبرى بعدد كبير من الزوار. الحالة 2: تتولى خدمة أمن حراسة مأوى للاجئين. أي عبارتين من التالي صحيحتان؟",
+      "q": "الْحَالَةُ 1: تَحْرُسُ شَرِكَةٌ فَعَالِيَّةً كُبْرَى بِعَدَدٍ كَبِيرٍ مِنَ الزُّوَّارِ. الْحَالَةُ 2: يَتَوَلَّى خِدْمَةُ أَمْنٍ بِصِفَةٍ قِيَادِيَّةٍ حِرَاسَةَ مَأْوًى لِلَّاجِئِينَ. أَيُّ عِبَارَتَيْنِ صَحِيحَتَانِ؟",
       "options": [
-        "حراسة مآوي اللاجئين تتطلب اختبار المعرفة الفنية.",
-        "يجوز للعميل أن يأمر بأي حراسة دون عقد.",
-        "للفعاليات الكبرى متطلبات أعلى من حيث الموظفين والتنظيم.",
-        "تمييز حراس الأمن اختياري."
+        "حِرَاسَةُ مَأْوَى اللَّاجِئِينَ تَتَطَلَّبُ بِصِفَةٍ قِيَادِيَّةٍ اخْتِبَارَ الْكِفَايَةِ الْمِهْنِيَّةِ.",
+        "يَجُوزُ لِلْعَمِيلِ أَنْ يَأْمُرَ بِأَيِّ حِرَاسَةٍ دُونَ عَقْدٍ.",
+        "تَسْرِي عَلَى الْفَعَالِيَّاتِ الْكُبْرَى مُتَطَلَّبَاتٌ مُتَزَايِدَةٌ لِلْأَفْرَادِ وَالتَّنْظِيمِ.",
+        "عَلَامَةُ الْحُرَّاسِ الْمُمَيِّزَةُ اخْتِيَارِيَّةٌ."
       ],
-      "explanation": "الصحيح عبارتان: للفعاليات الكبرى متطلبات أعلى من حيث الموظفين والتنظيم. وأيضاً: حراسة مآوي اللاجئين تتطلب اختبار المعرفة الفنية. الأساس القانوني: BewachV.",
+      "explanation": "حِرَاسَةُ مَآوِي اللَّاجِئِينَ تَتَطَلَّبُ بِصِفَةٍ قِيَادِيَّةٍ اخْتِبَارَ الْكِفَايَةِ الْمِهْنِيَّةِ وَفْقَ الْمَادَّةِ 34a الْفِقْرَةِ 1a الْجُمْلَةِ 2 رَقْمِ 4 مِنْ نِظَامِ الْمِهَنِ. وَتَزِيدُ مُتَطَلَّبَاتُ الْأَفْرَادِ وَالتَّنْظِيمِ فِي الْفَعَالِيَّاتِ الْكُبْرَى مَعَ حَجْمِ الْمَخَاطِرِ. وَالْعَلَامَةُ الْمُمَيِّزَةُ لِلْحُرَّاسِ لَيْسَتْ اخْتِيَارِيَّةً وَفْقَ الْمَادَّةِ 18 الْفِقْرَةِ 3 مِنْ لَائِحَةِ الْحِرَاسَةِ.",
       "correct": [
         0,
         2

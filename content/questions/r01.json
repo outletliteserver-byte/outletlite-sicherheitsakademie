@@ -464,26 +464,26 @@
     "de": {
       "q": "Ein Unternehmen will nur einen einzigen Auftrag pro Jahr übernehmen. Welche Aussage ist richtig?",
       "options": [
-        "Die Erlaubnispflicht besteht unabhängig vom Umfang der Bewachungstätigkeit.",
-        "Die Bewachungserlaubnis ist nur für bewaffnete Tätigkeiten erforderlich.",
-        "Die Zuverlässigkeitsprüfung führt ausschließlich das Finanzamt durch.",
-        "Jede Bewachungstätigkeit darf ohne Anmeldung bei der Behörde ausgeübt werden."
+        "Auch bei nur einem Auftrag pro Jahr kann die Tätigkeit gewerbsmäßig und damit erlaubnispflichtig sein.",
+        "Die Erlaubnis ist nur für bewaffnete Bewachungstätigkeiten erforderlich.",
+        "Eine einmalige Bewachung ist stets von der Erlaubnispflicht ausgenommen.",
+        "Für die Erlaubnis genügt die Gewerbeanmeldung."
       ],
       "correct": [
         0
       ],
-      "explanation": "Richtig ist: Die Erlaubnispflicht besteht unabhängig vom Umfang der Bewachungstätigkeit. Rechtsgrundlage: § 34a Abs. 1 GewO.",
+      "explanation": "Gewerbsmäßig handelt, wer die Bewachung selbstständig, planmäßig und auf Gewinnerzielung ausgerichtet betreibt. Auch ein einzelner Auftrag pro Jahr kann diese Voraussetzungen erfüllen; dann besteht die Erlaubnispflicht nach § 34a Abs. 1 GewO.",
       "ref": "§ 34a Abs. 1 GewO"
     },
     "ar": {
-      "q": "تريد شركة تنفيذ مهمة واحدة فقط في السنة. أي من العبارات التالية صحيحة؟",
+      "q": "تُرِيدُ شَرِكَةٌ تَنْفِيذَ مُهِمَّةٍ وَاحِدَةٍ فَقَطْ فِي السَّنَةِ. أَيُّ الْعِبَارَاتِ التَّالِيَةِ صَحِيحَةٌ؟",
       "options": [
-        "واجب التصريح قائم بغض النظر عن حجم نشاط الحراسة.",
-        "تصريح الحراسة مطلوب فقط للأنشطة المسلحة.",
-        "فحص الموثوقية تجريه دائرة الضرائب فقط.",
-        "يجوز ممارسة أي نشاط حراسة دون إبلاغ الجهة المختصة."
+        "حَتَّى مَعَ مُهِمَّةٍ وَاحِدَةٍ فِي السَّنَةِ يُمْكِنُ أَنْ يَكُونَ النَّشَاطُ تِجَارِيًّا وَبِالتَّالِي يَتَطَلَّبُ تَرْخِيصًا.",
+        "التَّرْخِيصُ مَطْلُوبٌ فَقَطْ لِأَنْشِطَةِ الْحِرَاسَةِ الْمُسَلَّحَةِ.",
+        "الْحِرَاسَةُ الْمَرَّةُ الْوَاحِدَةُ مُعْفَاةٌ دَائِمًا مِنْ وَاجِبِ التَّرْخِيصِ.",
+        "إِشْعَارُ مُزَاوَلَةِ النَّشَاطِ يَكْفِي لِلْحُصُولِ عَلَى التَّرْخِيصِ."
       ],
-      "explanation": "الصحيح: واجب التصريح قائم بغض النظر عن حجم نشاط الحراسة. الأساس القانوني: § 34a Abs. 1 GewO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "explanation": "يُعَدُّ النَّشَاطُ تِجَارِيًّا إِذَا مَارَسَ الشَّخْصُ الْحِرَاسَةَ بِاسْتِقْلَالٍ وَبِشَكْلٍ مُنَظَّمٍ وَبِهَدَفِ تَحْقِيقِ الرِّبْحِ. وَحَتَّى الْمُهِمَّةُ الْوَاحِدَةُ فِي السَّنَةِ قَدْ تَسْتَوْفِي هَذِهِ الشُّرُوطَ، فَيَتَرَتَّبُ حِينَئِذٍ وَاجِبُ التَّرْخِيصِ وَفْقَ الْمَادَّةِ 34a الْفِقْرَةِ 1 مِنْ نِظَامِ الْمِهَنِ.",
       "correct": [
         0
       ]
@@ -540,25 +540,25 @@
       "options": [
         "Die Erlaubnis wird auch juristischen Personen erteilt, wenn die gesetzlichen Voraussetzungen erfüllt sind.",
         "Die Industrie- und Handelskammer erteilt die Bewachungserlaubnis.",
-        "Die Erlaubnispflicht besteht unabhängig vom Umfang der Bewachungstätigkeit.",
+        "Auch ein einzelner Auftrag pro Jahr kann die Erlaubnispflicht auslösen, wenn die Tätigkeit gewerbsmäßig ausgeübt wird.",
         "Die Erlaubnis ist unbefristet und kann nicht widerrufen werden."
       ],
       "correct": [
         0,
         2
       ],
-      "explanation": "Richtig sind zwei Aussagen: Die Erlaubnispflicht besteht unabhängig vom Umfang der Bewachungstätigkeit. Und: Die Erlaubnis wird auch juristischen Personen erteilt, wenn die gesetzlichen Voraussetzungen erfüllt sind. Rechtsgrundlage: § 34a Abs. 1 GewO.",
+      "explanation": "Die Erlaubnis nach § 34a Abs. 1 GewO wird auch juristischen Personen wie einer GmbH erteilt, wenn die Voraussetzungen vorliegen. Ob ein einzelner Auftrag pro Jahr genügt, hängt davon ab, ob die Tätigkeit gewerbsmäßig ausgeübt wird. Die IHK erteilt nicht die Erlaubnis, und die Erlaubnis kann widerrufen werden.",
       "ref": "§ 34a Abs. 1 GewO"
     },
     "ar": {
-      "q": "الحالة 1: تريد شركة تنفيذ مهمة واحدة فقط في السنة. الحالة 2: ترغب شركة ذات مسؤولية محدودة في ممارسة نشاط الحراسة. أي استنتاجين من التالي ينطبقان؟",
+      "q": "الْحَالَةُ 1: تُرِيدُ شَرِكَةٌ تَنْفِيذَ مُهِمَّةٍ وَاحِدَةٍ فَقَطْ فِي السَّنَةِ. الْحَالَةُ 2: تَرْغَبُ شَرِكَةٌ ذَاتُ مَسْؤُولِيَّةٍ مَحْدُودَةٍ فِي مُزَاوَلَةِ نَشَاطِ الْحِرَاسَةِ. أَيُّ اسْتِنْتَاجَيْنِ مِمَّا يَلِي يَنْطَبِقَانِ؟",
       "options": [
-        "يُمنح التصريح أيضاً للأشخاص الاعتباريين إذا توفرت الشروط القانونية.",
-        "غرفة التجارة والصناعة هي التي تمنح تصريح الحراسة.",
-        "واجب التصريح قائم بغض النظر عن حجم نشاط الحراسة.",
-        "التصريح غير محدد المدة ولا يمكن سحبه."
+        "يُمْنَحُ التَّرْخِيصُ أَيْضًا لِلْأَشْخَاصِ الِاعْتِبَارِيِّينَ إِذَا تَوَافَرَتِ الشُّرُوطُ الْقَانُونِيَّةُ.",
+        "غُرْفَةُ الصِّنَاعَةِ وَالتِّجَارَةِ هِيَ الَّتِي تَمْنَحُ تَرْخِيصَ الْحِرَاسَةِ.",
+        "حَتَّى الْمُهِمَّةُ الْوَاحِدَةُ فِي السَّنَةِ قَدْ تُوجِبُ التَّرْخِيصَ إِذَا مُورِسَ النَّشَاطُ تِجَارِيًّا.",
+        "التَّرْخِيصُ غَيْرُ مُحَدَّدِ الْمُدَّةِ وَلَا يُمْكِنُ سَحْبُهُ."
       ],
-      "explanation": "الصحيح عبارتان: واجب التصريح قائم بغض النظر عن حجم نشاط الحراسة. وأيضاً: يُمنح التصريح أيضاً للأشخاص الاعتباريين إذا توفرت الشروط القانونية. الأساس القانوني: § 34a Abs. 1 GewO.",
+      "explanation": "يُمْنَحُ التَّرْخِيصُ وَفْقَ الْمَادَّةِ 34a الْفِقْرَةِ 1 مِنْ نِظَامِ الْمِهَنِ أَيْضًا لِلْأَشْخَاصِ الِاعْتِبَارِيِّينَ كَشَرِكَةٍ ذَاتِ مَسْؤُولِيَّةٍ مَحْدُودَةٍ إِذَا تَوَافَرَتِ الشُّرُوطُ. وَيَتَوَقَّفُ كَوْنُ مُهِمَّةٍ وَاحِدَةٍ فِي السَّنَةِ كَافِيَةً عَلَى مَا إِذَا كَانَ النَّشَاطُ يُمَارَسُ تِجَارِيًّا. وَغُرْفَةُ الصِّنَاعَةِ وَالتِّجَارَةِ لَا تَمْنَحُ التَّرْخِيصَ، وَيُمْكِنُ سَحْبُ التَّرْخِيصِ.",
       "correct": [
         0,
         2
@@ -692,26 +692,26 @@
     "de": {
       "q": "Ein neuer Mitarbeiter soll im Objektschutz eingesetzt werden. Welche Aussage ist richtig?",
       "options": [
-        "Die Bewachungserlaubnis ist nur für bewaffnete Tätigkeiten erforderlich.",
-        "Die Zuverlässigkeitsprüfung führt ausschließlich das Finanzamt durch.",
-        "Vor dem Einsatz muss die Unterrichtung nach § 34a GewO nachgewiesen werden.",
-        "Jede Bewachungstätigkeit darf ohne Anmeldung bei der Behörde ausgeübt werden."
+        "Die Unterrichtung ersetzt stets die Sachkundeprüfung.",
+        "Die Sachkundeprüfung wird von der Polizei abgenommen.",
+        "Vor dem Einsatz benötigt er grundsätzlich eine Bescheinigung über die Unterrichtung; § 8 BewachV nennt Ausnahmen.",
+        "Für Objektschutz ist weder eine Erlaubnis noch eine Unterrichtung erforderlich."
       ],
       "correct": [
         2
       ],
-      "explanation": "Richtig ist: Vor dem Einsatz muss die Unterrichtung nach § 34a GewO nachgewiesen werden. Rechtsgrundlage: § 34a Abs. 1a GewO.",
-      "ref": "§ 34a Abs. 1a GewO"
+      "explanation": "Wachpersonen dürfen grundsätzlich nur beschäftigt werden, wenn sie zuverlässig sind und eine IHK-Bescheinigung über die Unterrichtung nachweisen. § 8 BewachV erkennt bestimmte andere Nachweise an, etwa eine abgeschlossene Ausbildung als Fachkraft für Schutz und Sicherheit.",
+      "ref": "§ 34a Abs. 1a GewO; § 6 Abs. 2, § 8 BewachV"
     },
     "ar": {
-      "q": "سيُوظف موظف جديد في حراسة المنشآت. أي من العبارات التالية صحيحة؟",
+      "q": "سَيُوَظَّفُ مُوَظَّفٌ جَدِيدٌ فِي حِرَاسَةِ الْمَرَافِقِ. أَيُّ الْعِبَارَاتِ التَّالِيَةِ صَحِيحَةٌ؟",
       "options": [
-        "تصريح الحراسة مطلوب فقط للأنشطة المسلحة.",
-        "فحص الموثوقية تجريه دائرة الضرائب فقط.",
-        "يجب إثبات التوعية وفق المادة 34a قبل بدء العمل.",
-        "يجوز ممارسة أي نشاط حراسة دون إبلاغ الجهة المختصة."
+        "التَّعْلِيمَاتُ تُغْنِي دَائِمًا عَنِ اخْتِبَارِ الْكِفَايَةِ الْمِهْنِيَّةِ.",
+        "تُجْرِي الشُّرْطَةُ اخْتِبَارَ الْكِفَايَةِ الْمِهْنِيَّةِ.",
+        "يَحْتَاجُ قَبْلَ بَدْءِ الْعَمَلِ مِنْ حَيْثُ الْأَصْلِ إِلَى شَهَادَةٍ بِالتَّعْلِيمَاتِ، وَتَنْصُ الْمَادَّةُ 8 مِنْ لَائِحَةِ الْحِرَاسَةِ عَلَى اسْتِثْنَاءَاتٍ.",
+        "حِرَاسَةُ الْمَرَافِقِ لَا تَتَطَلَّبُ تَرْخِيصًا وَلَا تَعْلِيمَاتٍ."
       ],
-      "explanation": "الصحيح: يجب إثبات التوعية وفق المادة 34a قبل بدء العمل. الأساس القانوني: § 34a Abs. 1a GewO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "explanation": "لَا يَجُوزُ مِنْ حَيْثُ الْأَصْلِ تَشْغِيلُ حُرَّاسٍ إِلَّا إِذَا كَانُوا مَوْثُوقِينَ وَحَائِزِينَ عَلَى شَهَادَةٍ مِنْ غُرْفَةِ الصِّنَاعَةِ وَالتِّجَارَةِ بِالتَّعْلِيمَاتِ. وَتَعْتَرِفُ الْمَادَّةُ 8 مِنْ لَائِحَةِ الْحِرَاسَةِ بِبَعْضِ الْإِثْبَاتَاتِ الْأُخْرَى، مِثْلِ إِتْمَامِ التَّدْرِيبِ كَفَنِّيٍّ فِي الْحِمَايَةِ وَالْأَمْنِ.",
       "correct": [
         2
       ]
@@ -809,23 +809,23 @@
         "Für Bewachungen im Objektschutz ist keine Erlaubnis notwendig.",
         "Die Sachkundeprüfung wird von der Polizei abgenommen.",
         "Ein Bewachungsunternehmen braucht nur eine Gewerbeanmeldung.",
-        "Vermittelt werden Rechtskunde, Umgang mit Menschen, Sicherheitstechnik und Erste Hilfe."
+        "Die Unterrichtung umfasst die in Anlage 2 BewachV genannten Sachgebiete, darunter Recht, Datenschutz, BGB, Straf- und Verfahrensrecht, Unfallverhütung, Umgang mit Menschen und Sicherheitstechnik."
       ],
       "correct": [
         3
       ],
-      "explanation": "Richtig ist: Vermittelt werden Rechtskunde, Umgang mit Menschen, Sicherheitstechnik und Erste Hilfe. Rechtsgrundlage: § 34a Abs. 1a GewO.",
-      "ref": "§ 34a Abs. 1a GewO"
+      "explanation": "§ 7 BewachV verweist für den Inhalt der Unterrichtung auf Anlage 2. Dort sind sieben Sachgebiete genannt: Recht der öffentlichen Sicherheit und Ordnung einschließlich Gewerberecht, Datenschutzrecht, BGB, Straf- und Verfahrensrecht einschließlich Umgang mit Waffen, Unfallverhütung, Umgang mit Menschen sowie Grundzüge der Sicherheitstechnik.",
+      "ref": "§ 7, Anlage 2 BewachV"
     },
     "ar": {
-      "q": "يريد مشارك معرفة المحتوى الذي تقدمه التوعية. كيف هي الوضعية القانونية؟",
+      "q": "يُرِيدُ مُشَارِكٌ مَعْرِفَةَ الْمَضْمُونِ الَّذِي تُقَدِّمُهُ التَّعْلِيمَاتُ. كَيْفَ هِيَ الْوَضْعِيَّةُ الْقَانُونِيَّةُ؟",
       "options": [
-        "حراسة المنشآت لا تحتاج إلى تصريح.",
-        "اختبار المعرفة الفنية تجريه الشرطة.",
-        "شركة الحراسة تحتاج فقط إلى إشعار بمزاولة النشاط.",
-        "تُقدَّم المعرفة القانونية والتعامل مع الناس وتقنية الأمن والإسعافات الأولية."
+        "حِرَاسَةُ الْمَرَافِقِ لَا تَحْتَاجُ إِلَى تَرْخِيصٍ.",
+        "تُجْرِي الشُّرْطَةُ اخْتِبَارَ الْكِفَايَةِ الْمِهْنِيَّةِ.",
+        "تَحْتَاجُ شَرِكَةُ الْحِرَاسَةِ إِلَى إِشْعَارٍ بِمُزَاوَلَةِ النَّشَاطِ فَقَطْ.",
+        "تَشْمَلُ التَّعْلِيمَاتُ الْمَجَالَاتِ الْمَذْكُورَةَ فِي الْمَلَائِحَةِ 2 مِنْ لَائِحَةِ الْحِرَاسَةِ، وَمِنْهَا الْقَانُونُ وَحِمَايَةُ الْبَيَانَاتِ وَالْقَانُونُ الْمَدَنِيُّ وَالْقَانُونُ الْجِنَائِيُّ وَالْإِجْرَاءَاتُ وَالْوِقَايَةُ مِنَ الْحَوَادِثِ وَالتَّعَامُلُ مَعَ النَّاسِ وَالتَّقْنِيَّةُ الْأَمْنِيَّةُ."
       ],
-      "explanation": "الصحيح: تُقدَّم المعرفة القانونية والتعامل مع الناس وتقنية الأمن والإسعافات الأولية. الأساس القانوني: § 34a Abs. 1a GewO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "explanation": "تُحِيلُ الْمَادَّةُ 7 مِنْ لَائِحَةِ الْحِرَاسَةِ بِشَأْنِ مَضْمُونِ التَّعْلِيمَاتِ إِلَى الْمَلَائِحَةِ 2، وَهِيَ تَذْكُرُ سَبْعَةَ مَجَالَاتٍ: الْقَانُونُ الْعَامُّ وَالْأَمْنُ وَالنِّظَامُ بِمَا فِي ذَلِكَ قَانُونُ الْمِهَنِ، وَحِمَايَةُ الْبَيَانَاتِ، وَالْقَانُونُ الْمَدَنِيُّ، وَالْقَانُونُ الْجِنَائِيُّ وَالْإِجْرَاءَاتُ بِمَا فِي ذَلِكَ التَّعَامُلُ مَعَ الْأَسْلِحَةِ، وَالْوِقَايَةُ مِنَ الْحَوَادِثِ، وَالتَّعَامُلُ مَعَ النَّاسِ، وَأَسَاسِيَّاتُ التَّقْنِيَّةِ الْأَمْنِيَّةِ.",
       "correct": [
         3
       ]
@@ -845,24 +845,24 @@
       "options": [
         "Die Erlaubnisbehörde prüft nur die fachliche Qualifikation.",
         "Bewachungstätigkeiten gelten rechtlich als reine Nebentätigkeit.",
-        "Die Unterrichtung ist für alle Beschäftigten verbindlich, die Bewachungsaufgaben wahrnehmen.",
+        "Die Unterrichtung ist grundsätzlich für alle Beschäftigten verbindlich, die Bewachungsaufgaben wahrnehmen; § 8 BewachV nennt Ausnahmen.",
         "Die Unterrichtung dauert mindestens sechs Monate."
       ],
       "correct": [
         2
       ],
-      "explanation": "Richtig ist: Die Unterrichtung ist für alle Beschäftigten verbindlich, die Bewachungsaufgaben wahrnehmen. Rechtsgrundlage: § 34a Abs. 1a GewO.",
-      "ref": "§ 34a Abs. 1a GewO"
+      "explanation": "Wer Bewachungsaufgaben wahrnimmt, benötigt grundsätzlich die Bescheinigung über die Unterrichtung. § 8 BewachV befreit nur Personen mit bestimmten anerkannten Abschlüssen, etwa einer Ausbildung als Fachkraft für Schutz und Sicherheit.",
+      "ref": "§ 34a Abs. 1a GewO; §§ 6, 8 BewachV"
     },
     "ar": {
-      "q": "يدعي حارس أن التوعية اختيارية بالنسبة له. أي من العبارات التالية ينطبق؟",
+      "q": "يَدَّعِي حَارِسٌ أَنَّ التَّعْلِيمَاتِ اخْتِيَارِيَّةٌ بِالنِّسْبَةِ لَهُ. أَيُّ الْعِبَارَاتِ التَّالِيَةِ يَنْطَبِقُ؟",
       "options": [
-        "جهة التصريح تفحص المؤهل الفني فقط.",
-        "أنشطة الحراسة تُعد قانوناً نشاطاً ثانوياً محضاً.",
-        "التوعية إلزامية لكل العاملين الذين يؤدون مهام الحراسة.",
-        "مدة التوعية ستة أشهر على الأقل."
+        "تَفْحَصُ جِهَةُ التَّرْخِيصِ الْمُؤَهِّلَ الْفَنِّيَّ فَقَطْ.",
+        "تُعَدُّ أَنْشِطَةُ الْحِرَاسَةِ قَانُونًا نَشَاطًا ثَانَوِيًّا مَحْضًا.",
+        "التَّعْلِيمَاتُ إِلْزَامِيَّةٌ مِنْ حَيْثُ الْأَصْلِ لِجَمِيعِ الْعَامِلِينَ الَّذِينَ يُؤَدُّونَ مَهَامَّ الْحِرَاسَةِ، وَتَنْصُ الْمَادَّةُ 8 مِنْ لَائِحَةِ الْحِرَاسَةِ عَلَى اسْتِثْنَاءَاتٍ.",
+        "تَسْتَغْرِقُ التَّعْلِيمَاتُ سِتَّةَ أَشْهُرٍ عَلَى الْأَقَلِّ."
       ],
-      "explanation": "الصحيح: التوعية إلزامية لكل العاملين الذين يؤدون مهام الحراسة. الأساس القانوني: § 34a Abs. 1a GewO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "explanation": "مَنْ يُؤَدِّي مَهَامَّ الْحِرَاسَةِ يَحْتَاجُ مِنْ حَيْثُ الْأَصْلِ إِلَى شَهَادَةِ التَّعْلِيمَاتِ. وَلَا تُعْفِي الْمَادَّةُ 8 مِنْ لَائِحَةِ الْحِرَاسَةِ إِلَّا الْأَشْخَاصَ الْحَائِزِينَ عَلَى مُؤَهِّلَاتٍ مُعْتَرَفٍ بِهَا، مِثْلِ التَّدْرِيبِ كَفَنِّيٍّ فِي الْحِمَايَةِ وَالْأَمْنِ.",
       "correct": [
         2
       ]
@@ -881,26 +881,26 @@
       "q": "Fall 1: Ein Teilnehmer will wissen, welche Inhalte die Unterrichtung vermittelt. Fall 2: Ein Bewacher behauptet, die Unterrichtung sei für ihn freiwillig. Welche zwei Aussagen entsprechen der Rechtslage?",
       "options": [
         "Die Erlaubnis kann auf eine andere Person übertragen werden.",
-        "Vermittelt werden Rechtskunde, Umgang mit Menschen, Sicherheitstechnik und Erste Hilfe.",
-        "Ordnungswidrigkeiten im Bewachungsgewerbe verjähren nach einem Monat.",
-        "Die Unterrichtung ist für alle Beschäftigten verbindlich, die Bewachungsaufgaben wahrnehmen."
+        "Die Unterrichtung umfasst unter anderem Recht, Datenschutz, BGB, Straf- und Verfahrensrecht, Unfallverhütung, Umgang mit Menschen und Sicherheitstechnik.",
+        "Fehlzeiten können durch eine Abschlussprüfung ausgeglichen werden.",
+        "Die Unterrichtungspflicht gilt grundsätzlich für alle Beschäftigten, die Bewachungsaufgaben wahrnehmen."
       ],
       "correct": [
         1,
         3
       ],
-      "explanation": "Richtig sind zwei Aussagen: Vermittelt werden Rechtskunde, Umgang mit Menschen, Sicherheitstechnik und Erste Hilfe. Und: Die Unterrichtung ist für alle Beschäftigten verbindlich, die Bewachungsaufgaben wahrnehmen. Rechtsgrundlage: § 34a Abs. 1a GewO.",
-      "ref": "§ 34a Abs. 1a GewO"
+      "explanation": "Anlage 2 BewachV nennt sieben Sachgebiete: Recht der öffentlichen Sicherheit und Ordnung einschließlich Gewerberecht, Datenschutzrecht, BGB, Straf- und Verfahrensrecht einschließlich Umgang mit Waffen, Unfallverhütung, Umgang mit Menschen sowie Grundzüge der Sicherheitstechnik. Die Unterrichtungspflicht trifft grundsätzlich alle Wachpersonen; § 8 BewachV nennt Ausnahmen. Eine Abschlussprüfung ist nicht vorgesehen.",
+      "ref": "§ 7, Anlage 2 BewachV; § 34a Abs. 1a GewO"
     },
     "ar": {
-      "q": "الحالة 1: يريد مشارك معرفة المحتوى الذي تقدمه التوعية. الحالة 2: يدعي حارس أن التوعية اختيارية بالنسبة له. أي عبارتين تطابقان الوضع القانوني؟",
+      "q": "الْحَالَةُ 1: يُرِيدُ مُشَارِكٌ مَعْرِفَةَ الْمَضْمُونِ الَّذِي تُقَدِّمُهُ التَّعْلِيمَاتُ. الْحَالَةُ 2: يَدَّعِي حَارِسٌ أَنَّ التَّعْلِيمَاتِ اخْتِيَارِيَّةٌ بِالنِّسْبَةِ لَهُ. أَيُّ عِبَارَتَيْنِ تُطَابِقَانِ الْوَضْعَ الْقَانُونِيَّ؟",
       "options": [
-        "يمكن نقل التصريح إلى شخص آخر.",
-        "تُقدَّم المعرفة القانونية والتعامل مع الناس وتقنية الأمن والإسعافات الأولية.",
-        "مخالفات قانون الحراسة تسقط بالتقادم بعد شهر واحد.",
-        "التوعية إلزامية لكل العاملين الذين يؤدون مهام الحراسة."
+        "يُمْكِنُ نَقْلُ التَّرْخِيصِ إِلَى شَخْصٍ آخَرَ.",
+        "تَشْمَلُ التَّعْلِيمَاتُ مِنْ بَيْنِ مَا تَشْمَلُ الْقَانُونَ وَحِمَايَةَ الْبَيَانَاتِ وَالْقَانُونَ الْمَدَنِيَّ وَالْقَانُونَ الْجِنَائِيَّ وَالْإِجْرَاءَاتِ وَالْوِقَايَةَ مِنَ الْحَوَادِثِ وَالتَّعَامُلَ مَعَ النَّاسِ وَأَسَاسِيَّاتِ التَّقْنِيَّةِ الْأَمْنِيَّةِ.",
+        "يُمْكِنُ تَعْوِيضُ الْغِيَابِ عَنْ طَرِيقِ اخْتِبَارٍ نِهَائِيٍّ.",
+        "وَاجِبُ التَّعْلِيمَاتِ يَسْرِي مِنْ حَيْثُ الْأَصْلِ عَلَى جَمِيعِ الْعَامِلِينَ الَّذِينَ يُؤَدُّونَ مَهَامَّ الْحِرَاسَةِ."
       ],
-      "explanation": "الصحيح عبارتان: تُقدَّم المعرفة القانونية والتعامل مع الناس وتقنية الأمن والإسعافات الأولية. وأيضاً: التوعية إلزامية لكل العاملين الذين يؤدون مهام الحراسة. الأساس القانوني: § 34a Abs. 1a GewO.",
+      "explanation": "تَنْصُّ الْمَلَائِحَةُ 2 مِنْ لَائِحَةِ الْحِرَاسَةِ عَلَى سَبْعَةِ مَجَالَاتٍ: الْقَانُونُ الْعَامُّ وَالْأَمْنُ وَالنِّظَامُ بِمَا فِي ذَلِكَ قَانُونُ الْمِهَنِ، وَحِمَايَةُ الْبَيَانَاتِ، وَالْقَانُونُ الْمَدَنِيُّ، وَالْقَانُونُ الْجِنَائِيُّ وَالْإِجْرَاءَاتُ بِمَا فِي ذَلِكَ التَّعَامُلُ مَعَ الْأَسْلِحَةِ، وَالْوِقَايَةُ مِنَ الْحَوَادِثِ، وَالتَّعَامُلُ مَعَ النَّاسِ، وَأَسَاسِيَّاتُ التَّقْنِيَّةِ الْأَمْنِيَّةِ. وَيَسْرِي وَاجِبُ التَّعْلِيمَاتِ مِنْ حَيْثُ الْأَصْلِ عَلَى جَمِيعِ الْحُرَّاسِ، وَتَنْصُ الْمَادَّةُ 8 عَلَى اسْتِثْنَاءَاتٍ. وَلَا يُوجَدُ اخْتِبَارٌ نِهَائِيٌّ.",
       "correct": [
         1,
         3
@@ -920,26 +920,26 @@
     "de": {
       "q": "Ein Mitarbeiter möchte die Unterrichtung erst nach einem Jahr nachholen. Welche Aussage ist richtig?",
       "options": [
-        "Die Unterrichtung muss vor Aufnahme der Bewachungstätigkeit abgeschlossen sein.",
-        "Die Bewachungserlaubnis ist nur für bewaffnete Tätigkeiten erforderlich.",
+        "Die Unterrichtung muss grundsätzlich vor Aufnahme der Bewachungstätigkeit abgeschlossen sein; § 8 BewachV nennt Ausnahmen.",
+        "Die Unterrichtung kann jederzeit innerhalb des ersten Jahres nachgeholt werden.",
         "Die Zuverlässigkeitsprüfung führt ausschließlich das Finanzamt durch.",
         "Jede Bewachungstätigkeit darf ohne Anmeldung bei der Behörde ausgeübt werden."
       ],
       "correct": [
         0
       ],
-      "explanation": "Richtig ist: Die Unterrichtung muss vor Aufnahme der Bewachungstätigkeit abgeschlossen sein. Rechtsgrundlage: § 34a Abs. 1a GewO.",
-      "ref": "§ 34a Abs. 1a GewO"
+      "explanation": "Die Bescheinigung über die Unterrichtung ist grundsätzlich Voraussetzung für die Beschäftigung als Wachperson. Wer einen anerkannten Nachweis nach § 8 BewachV besitzt, benötigt keine Unterrichtung.",
+      "ref": "§ 34a Abs. 1a GewO; § 6 Abs. 2, § 8 BewachV"
     },
     "ar": {
-      "q": "يريد موظف إتمام التوعية بعد سنة فقط. أي من العبارات التالية صحيحة؟",
+      "q": "يُرِيدُ مُوَظَّفٌ إِتْمَامَ التَّعْلِيمَاتِ بَعْدَ سَنَةٍ فَقَطْ. أَيُّ الْعِبَارَاتِ التَّالِيَةِ صَحِيحَةٌ؟",
       "options": [
-        "يجب إتمام التوعية قبل بدء نشاط الحراسة.",
-        "تصريح الحراسة مطلوب فقط للأنشطة المسلحة.",
-        "فحص الموثوقية تجريه دائرة الضرائب فقط.",
-        "يجوز ممارسة أي نشاط حراسة دون إبلاغ الجهة المختصة."
+        "يَجِبُ مِنْ حَيْثُ الْأَصْلِ إِتْمَامُ التَّعْلِيمَاتِ قَبْلَ بَدْءِ نَشَاطِ الْحِرَاسَةِ، وَتَنْصُ الْمَادَّةُ 8 مِنْ لَائِحَةِ الْحِرَاسَةِ عَلَى اسْتِثْنَاءَاتٍ.",
+        "يُمْكِنُ إِتْمَامُ التَّعْلِيمَاتِ فِي أَيِّ وَقْتٍ خِلَالَ السَّنَةِ الْأُولَى.",
+        "تَفْحَصُ دَائِرَةُ الضَّرَائِبِ فَقَطْ مُوثُوقِيَّةَ الشَّخْصِ.",
+        "يَجُوزُ مُزَاوَلَةُ أَيِّ نَشَاطِ حِرَاسَةٍ دُونَ إِبْلَاغِ الْجِهَةِ الْمُخْتَصَّةِ."
       ],
-      "explanation": "الصحيح: يجب إتمام التوعية قبل بدء نشاط الحراسة. الأساس القانوني: § 34a Abs. 1a GewO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "explanation": "شَهَادَةُ التَّعْلِيمَاتِ شَرْطٌ أَسَاسِيٌّ لِتَشْغِيلِ الْحُرَّاسِ. وَمَنْ يَحْمِلُ إِثْبَاتًا مُعْتَرَفًا بِهِ وَفْقَ الْمَادَّةِ 8 مِنْ لَائِحَةِ الْحِرَاسَةِ لَا يَحْتَاجُ إِلَى التَّعْلِيمَاتِ.",
       "correct": [
         0
       ]
@@ -960,23 +960,23 @@
         "Die Unterrichtung ersetzt die Sachkundeprüfung in jedem Fall vollständig.",
         "Die Erlaubnis gilt ohne Einschränkung für alle Bewachungsarten.",
         "Der Gewerbetreibende muss keine Haftpflichtversicherung nachweisen.",
-        "Die Industrie- und Handelskammer stellt ein Zertifikat über die erfolgreiche Unterrichtung aus."
+        "Die IHK stellt eine Bescheinigung nach Anlage 1 BewachV aus, wenn die Person ohne Fehlzeiten teilgenommen hat und die IHK sich von ihren Kenntnissen überzeugt hat."
       ],
       "correct": [
         3
       ],
-      "explanation": "Richtig ist: Die Industrie- und Handelskammer stellt ein Zertifikat über die erfolgreiche Unterrichtung aus. Rechtsgrundlage: § 34a Abs. 1a GewO.",
-      "ref": "§ 34a Abs. 1a GewO"
+      "explanation": "§ 6 Abs. 2 BewachV: Die IHK stellt die Bescheinigung nach Anlage 1 aus, wenn die Person ohne Fehlzeiten am Unterricht teilgenommen hat und die IHK sich durch geeignete Maßnahmen, insbesondere mündliche und schriftliche Verständnisfragen nach jedem Sachgebiet, von den erforderlichen Kenntnissen überzeugt hat.",
+      "ref": "§ 6 Abs. 2 BewachV; Anlage 1 BewachV"
     },
     "ar": {
-      "q": "يسأل متخرج عن إثباته. ما هو الصحيح في هذه الحالة؟",
+      "q": "يَسْأَلُ مُتَخَرِّجٌ عَنْ إِثْبَاتِهِ. مَا هُوَ الصَّحِيحُ فِي هَذِهِ الْحَالَةِ؟",
       "options": [
-        "التوعية تغني عن اختبار المعرفة الفنية في كل الحالات.",
-        "التصريح يسري دون قيود على جميع أنواع الحراسة.",
-        "لا يلزم صاحب العمل بإثبات تأمين المسؤولية المدنية.",
-        "تصدر غرفة التجارة والصناعة شهادة بإتمام التوعية بنجاح."
+        "التَّعْلِيمَاتُ تُغْنِي فِي كُلِّ الْحَالَاتِ عَنِ اخْتِبَارِ الْكِفَايَةِ الْمِهْنِيَّةِ.",
+        "التَّرْخِيصُ يَسْرِي دُونَ قُيُودٍ عَلَى جَمِيعِ أَنْوَاعِ الْحِرَاسَةِ.",
+        "لَا يَلْزَمُ صَاحِبُ الْعَمَلِ بِإِثْبَاتِ تَأْمِينِ الْمَسْؤُولِيَّةِ الْمَدَنِيَّةِ.",
+        "تَمْنَحُ غُرْفَةُ الصِّنَاعَةِ وَالتِّجَارَةِ شَهَادَةً وَفْقَ الْمَلَائِحَةِ 1 مِنْ لَائِحَةِ الْحِرَاسَةِ إِذَا حَضَرَ الشَّخْصُ دُونَ غِيَابٍ وَاقْتَنَعَتِ الْغُرْفَةُ بِمَعَارِفِهِ."
       ],
-      "explanation": "الصحيح: تصدر غرفة التجارة والصناعة شهادة بإتمام التوعية بنجاح. الأساس القانوني: § 34a Abs. 1a GewO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "explanation": "وَفْقَ الْمَادَّةِ 6 الْفِقْرَةِ 2 مِنْ لَائِحَةِ الْحِرَاسَةِ تَمْنَحُ غُرْفَةُ الصِّنَاعَةِ وَالتِّجَارَةِ الشَّهَادَةَ الْمُنَظَّمَةَ فِي الْمَلَائِحَةِ 1 إِذَا حَضَرَ الشَّخْصُ التَّعْلِيمَاتِ دُونَ غِيَابٍ وَاقْتَنَعَتِ الْغُرْفَةُ بِالْوَسَائِلِ الْمُنَاسِبَةِ، وَمِنْهَا أَسْئِلَةُ الْفَهْمِ الشَّفَهِيَّةُ وَالْكِتَابِيَّةُ بَعْدَ كُلِّ مَجَالٍ، بِالْمَعَارِفِ الْمَطْلُوبَةِ.",
       "correct": [
         3
       ]
@@ -994,27 +994,27 @@
     "de": {
       "q": "Fall 1: Ein Mitarbeiter möchte die Unterrichtung erst nach einem Jahr nachholen. Fall 2: Ein Absolvent fragt nach seinem Nachweis. Welche zwei Feststellungen treffen zu?",
       "options": [
-        "Die Industrie- und Handelskammer stellt ein Zertifikat über die erfolgreiche Unterrichtung aus.",
-        "Die Industrie- und Handelskammer erteilt die Bewachungserlaubnis.",
-        "Die Unterrichtung muss vor Aufnahme der Bewachungstätigkeit abgeschlossen sein.",
+        "Die IHK stellt eine Bescheinigung nach Anlage 1 BewachV aus, wenn die Teilnahme ohne Fehlzeiten erfolgt ist und die Kenntnisse geprüft wurden.",
+        "Die IHK erteilt die Bewachungserlaubnis.",
+        "Die Unterrichtung muss grundsätzlich vor Aufnahme der Bewachungstätigkeit abgeschlossen sein; § 8 BewachV nennt Ausnahmen.",
         "Die Erlaubnis ist unbefristet und kann nicht widerrufen werden."
       ],
       "correct": [
         0,
         2
       ],
-      "explanation": "Richtig sind zwei Aussagen: Die Unterrichtung muss vor Aufnahme der Bewachungstätigkeit abgeschlossen sein. Und: Die Industrie- und Handelskammer stellt ein Zertifikat über die erfolgreiche Unterrichtung aus. Rechtsgrundlage: § 34a Abs. 1a GewO.",
-      "ref": "§ 34a Abs. 1a GewO"
+      "explanation": "Die Bescheinigung nach § 6 Abs. 2 BewachV setzt eine Teilnahme ohne Fehlzeiten und die Überzeugung der IHK von den Kenntnissen voraus. Die Unterrichtung ist grundsätzlich vor Aufnahme der Tätigkeit nachzuweisen; § 8 BewachV nennt anerkannte Ersatznachweise. Die IHK erteilt nicht die Bewachungserlaubnis.",
+      "ref": "§ 34a Abs. 1a GewO; § 6 Abs. 2, § 8 BewachV"
     },
     "ar": {
-      "q": "الحالة 1: يريد موظف إتمام التوعية بعد سنة فقط. الحالة 2: يسأل متخرج عن إثباته. أي استنتاجين من التالي ينطبقان؟",
+      "q": "الْحَالَةُ 1: يُرِيدُ مُوَظَّفٌ إِتْمَامَ التَّعْلِيمَاتِ بَعْدَ سَنَةٍ فَقَطْ. الْحَالَةُ 2: يَسْأَلُ مُتَخَرِّجٌ عَنْ إِثْبَاتِهِ. أَيُّ اسْتِنْتَاجَيْنِ مِمَّا يَلِي يَنْطَبِقَانِ؟",
       "options": [
-        "تصدر غرفة التجارة والصناعة شهادة بإتمام التوعية بنجاح.",
-        "غرفة التجارة والصناعة هي التي تمنح تصريح الحراسة.",
-        "يجب إتمام التوعية قبل بدء نشاط الحراسة.",
-        "التصريح غير محدد المدة ولا يمكن سحبه."
+        "تَمْنَحُ غُرْفَةُ الصِّنَاعَةِ وَالتِّجَارَةِ شَهَادَةً وَفْقَ الْمَلَائِحَةِ 1 مِنْ لَائِحَةِ الْحِرَاسَةِ إِذَا تَمَّتِ الْمُشَارَكَةُ دُونَ غِيَابٍ وَتَمَّ التَّحَقُّقُ مِنَ الْمَعَارِفِ.",
+        "غُرْفَةُ الصِّنَاعَةِ وَالتِّجَارَةِ تَمْنَحُ تَرْخِيصَ الْحِرَاسَةِ.",
+        "يَجِبُ مِنْ حَيْثُ الْأَصْلِ إِتْمَامُ التَّعْلِيمَاتِ قَبْلَ بَدْءِ نَشَاطِ الْحِرَاسَةِ، وَتَنْصُ الْمَادَّةُ 8 مِنْ لَائِحَةِ الْحِرَاسَةِ عَلَى اسْتِثْنَاءَاتٍ.",
+        "التَّرْخِيصُ غَيْرُ مُحَدَّدِ الْمُدَّةِ وَلَا يُمْكِنُ سَحْبُهُ."
       ],
-      "explanation": "الصحيح عبارتان: يجب إتمام التوعية قبل بدء نشاط الحراسة. وأيضاً: تصدر غرفة التجارة والصناعة شهادة بإتمام التوعية بنجاح. الأساس القانوني: § 34a Abs. 1a GewO.",
+      "explanation": "وَفْقَ الْمَادَّةِ 6 الْفِقْرَةِ 2 مِنْ لَائِحَةِ الْحِرَاسَةِ لَا تُمْنَحُ الشَّهَادَةُ إِلَّا عِنْدَ الْمُشَارَكَةِ دُونَ غِيَابٍ وَبَعْدَ اقْتِنَاعِ الْغُرْفَةِ بِالْمَعَارِفِ. وَيَجِبُ مِنْ حَيْثُ الْأَصْلِ إِتْمَامُ التَّعْلِيمَاتِ قَبْلَ بَدْءِ الْعَمَلِ، مَعَ مَا تَنْصُ عَلَيْهِ الْمَادَّةُ 8 مِنِ اسْتِثْنَاءَاتٍ.",
       "correct": [
         0,
         2
@@ -1035,25 +1035,25 @@
       "q": "Ein Bewacher wurde bisher nur als Aushilfe eingesetzt. Wie ist die Rechtslage?",
       "options": [
         "Für Bewachungen im Objektschutz ist keine Erlaubnis notwendig.",
-        "Die Unterrichtungspflicht gilt auch für Aushilfen und Teilzeitkräfte.",
+        "Die Unterrichtungspflicht gilt auch für Aushilfen und Teilzeitkräfte, wenn sie Bewachungsaufgaben wahrnehmen.",
         "Die Sachkundeprüfung wird von der Polizei abgenommen.",
         "Ein Bewachungsunternehmen braucht nur eine Gewerbeanmeldung."
       ],
       "correct": [
         1
       ],
-      "explanation": "Richtig ist: Die Unterrichtungspflicht gilt auch für Aushilfen und Teilzeitkräfte. Rechtsgrundlage: § 34a Abs. 1a GewO.",
-      "ref": "§ 34a Abs. 1a GewO"
+      "explanation": "Entscheidend ist, ob die Person Bewachungsaufgaben wahrnimmt, nicht ob sie als Aushilfe oder Teilzeitkraft beschäftigt ist. Auch sie benötigt grundsätzlich die Bescheinigung über die Unterrichtung; § 8 BewachV nennt Ausnahmen.",
+      "ref": "§ 34a Abs. 1a GewO; §§ 6, 8 BewachV"
     },
     "ar": {
-      "q": "عمل حارس حتى الآن كمساعد فقط. كيف هي الوضعية القانونية؟",
+      "q": "عَمِلَ حَارِسٌ حَتَّى الْآنَ كَمُسَاعِدٍ فَقَطْ. كَيْفَ هِيَ الْوَضْعِيَّةُ الْقَانُونِيَّةُ؟",
       "options": [
-        "حراسة المنشآت لا تحتاج إلى تصريح.",
-        "واجب التوعية يسري أيضاً على المساعدين والعاملين بدوام جزئي.",
-        "اختبار المعرفة الفنية تجريه الشرطة.",
-        "شركة الحراسة تحتاج فقط إلى إشعار بمزاولة النشاط."
+        "حِرَاسَةُ الْمَرَافِقِ لَا تَحْتَاجُ إِلَى تَرْخِيصٍ.",
+        "يَسْرِي وَاجِبُ التَّعْلِيمَاتِ أَيْضًا عَلَى الْمُسَاعِدِينَ وَالْعَامِلِينَ بِدَوَامٍ جُزْئِيٍّ إِذَا أَدَّوْا مَهَامَّ الْحِرَاسَةِ.",
+        "تُجْرِي الشُّرْطَةُ اخْتِبَارَ الْكِفَايَةِ الْمِهْنِيَّةِ.",
+        "تَحْتَاجُ شَرِكَةُ الْحِرَاسَةِ إِلَى إِشْعَارٍ بِمُزَاوَلَةِ النَّشَاطِ فَقَطْ."
       ],
-      "explanation": "الصحيح: واجب التوعية يسري أيضاً على المساعدين والعاملين بدوام جزئي. الأساس القانوني: § 34a Abs. 1a GewO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "explanation": "الْعِبْرَةُ فِي مَا إِذَا كَانَ الشَّخْصُ يُؤَدِّي مَهَامَّ حِرَاسَةٍ، لَا فِي كَوْنِهِ مُسَاعِدًا أَوْ عَامِلًا بِدَوَامٍ جُزْئِيٍّ. وَهُوَ يَحْتَاجُ أَيْضًا مِنْ حَيْثُ الْأَصْلِ إِلَى شَهَادَةِ التَّعْلِيمَاتِ، وَتَنْصُ الْمَادَّةُ 8 مِنْ لَائِحَةِ الْحِرَاسَةِ عَلَى اسْتِثْنَاءَاتٍ.",
       "correct": [
         1
       ]
@@ -1109,26 +1109,26 @@
       "q": "Fall 1: Ein Bewacher wurde bisher nur als Aushilfe eingesetzt. Fall 2: Ein Bewachungsunternehmen wechselt den Auftraggeber. Welche zwei Aussagen entsprechen der Rechtslage?",
       "options": [
         "Die Erlaubnis kann auf eine andere Person übertragen werden.",
-        "Die einmal erworbene Unterrichtung bleibt gültig und muss nicht wiederholt werden.",
+        "Die Bescheinigung über die Unterrichtung ist nicht befristet und muss nicht routinemäßig wiederholt werden.",
         "Ordnungswidrigkeiten im Bewachungsgewerbe verjähren nach einem Monat.",
-        "Die Unterrichtungspflicht gilt auch für Aushilfen und Teilzeitkräfte."
+        "Die Unterrichtungspflicht gilt auch für Aushilfen und Teilzeitkräfte, wenn sie Bewachungsaufgaben wahrnehmen."
       ],
       "correct": [
         1,
         3
       ],
-      "explanation": "Richtig sind zwei Aussagen: Die Unterrichtungspflicht gilt auch für Aushilfen und Teilzeitkräfte. Und: Die einmal erworbene Unterrichtung bleibt gültig und muss nicht wiederholt werden. Rechtsgrundlage: § 34a Abs. 1a GewO.",
-      "ref": "§ 34a Abs. 1a GewO"
+      "explanation": "Die BewachV sieht für die Bescheinigung nach § 6 Abs. 2 keine Befristung oder routinemäßige Wiederholung vor. Aushilfen und Teilzeitkräfte sind erfasst, wenn sie Bewachungsaufgaben wahrnehmen.",
+      "ref": "§ 34a Abs. 1a GewO; § 6 Abs. 2 BewachV"
     },
     "ar": {
-      "q": "الحالة 1: عمل حارس حتى الآن كمساعد فقط. الحالة 2: تغير شركة الحراسة العميل. أي عبارتين تطابقان الوضع القانوني؟",
+      "q": "الْحَالَةُ 1: عَمِلَ حَارِسٌ حَتَّى الْآنَ كَمُسَاعِدٍ فَقَطْ. الْحَالَةُ 2: تُغَيِّرُ شَرِكَةُ الْحِرَاسَةِ الْعَمِيلَ. أَيُّ عِبَارَتَيْنِ تُطَابِقَانِ الْوَضْعَ الْقَانُونِيَّ؟",
       "options": [
-        "يمكن نقل التصريح إلى شخص آخر.",
-        "التوعية التي تم الحصول عليها تبقى صالحة ولا يلزم تكرارها.",
-        "مخالفات قانون الحراسة تسقط بالتقادم بعد شهر واحد.",
-        "واجب التوعية يسري أيضاً على المساعدين والعاملين بدوام جزئي."
+        "يُمْكِنُ نَقْلُ التَّرْخِيصِ إِلَى شَخْصٍ آخَرَ.",
+        "شَهَادَةُ التَّعْلِيمَاتِ غَيْرُ مُحَدَّدَةِ الْمُدَّةِ وَلَا يَلْزَمُ تَكْرَارُهَا بِشَكْلٍ دَوْرِيٍّ.",
+        "مُخَالَفَاتُ قَانُونِ الْحِرَاسَةِ تَسْقُطُ بِالتَّقَادُمِ بَعْدَ شَهْرٍ وَاحِدٍ.",
+        "يَسْرِي وَاجِبُ التَّعْلِيمَاتِ أَيْضًا عَلَى الْمُسَاعِدِينَ وَالْعَامِلِينَ بِدَوَامٍ جُزْئِيٍّ إِذَا أَدَّوْا مَهَامَّ الْحِرَاسَةِ."
       ],
-      "explanation": "الصحيح عبارتان: واجب التوعية يسري أيضاً على المساعدين والعاملين بدوام جزئي. وأيضاً: التوعية التي تم الحصول عليها تبقى صالحة ولا يلزم تكرارها. الأساس القانوني: § 34a Abs. 1a GewO.",
+      "explanation": "لَا تَنْصُّ لَائِحَةُ الْحِرَاسَةِ عَلَى مُدَّةٍ لِلشَّهَادَةِ وَفْقَ الْمَادَّةِ 6 الْفِقْرَةِ 2 وَلَا عَلَى تَكْرَارٍ دَوْرِيٍّ. وَيَشْمَلُ الْوَاجِبُ الْمُسَاعِدِينَ وَالْعَامِلِينَ بِدَوَامٍ جُزْئِيٍّ إِذَا أَدَّوْا مَهَامَّ حِرَاسَةٍ.",
       "correct": [
         1,
         3
@@ -1146,28 +1146,28 @@
     "level": 3,
     "type": "single",
     "de": {
-      "q": "Ein Teilnehmer besteht die Abschlussprüfung der Unterrichtung nicht. Welche Aussage ist richtig?",
+      "q": "Ein Teilnehmer fehlt bei mehreren Unterrichtsstunden. Welche Aussage ist richtig?",
       "options": [
-        "Die Bewachungserlaubnis ist nur für bewaffnete Tätigkeiten erforderlich.",
-        "Die Zuverlässigkeitsprüfung führt ausschließlich das Finanzamt durch.",
-        "Die Prüfung kann bei der Industrie- und Handelskammer wiederholt werden.",
-        "Jede Bewachungstätigkeit darf ohne Anmeldung bei der Behörde ausgeübt werden."
+        "Die Unterrichtung gilt trotz der Fehlzeiten als erfolgreich abgeschlossen.",
+        "Die Fehlzeiten können durch eine schriftliche Abschlussprüfung ausgeglichen werden.",
+        "Die IHK stellt die Bescheinigung nur bei Teilnahme ohne Fehlzeiten aus.",
+        "Die IHK erteilt die Bewachungserlaubnis."
       ],
       "correct": [
         2
       ],
-      "explanation": "Richtig ist: Die Prüfung kann bei der Industrie- und Handelskammer wiederholt werden. Rechtsgrundlage: § 34a Abs. 1a GewO.",
-      "ref": "§ 34a Abs. 1a GewO"
+      "explanation": "Nach § 6 Abs. 2 BewachV stellt die IHK die Bescheinigung nur aus, wenn die Person ohne Fehlzeiten am Unterricht teilgenommen hat. Eine Abschlussprüfung der Unterrichtung ist nicht vorgesehen.",
+      "ref": "§ 6 Abs. 2 BewachV"
     },
     "ar": {
-      "q": "لا ينجح مشارك في اختبار التوعية النهائي. أي من العبارات التالية صحيحة؟",
+      "q": "يَغِيبُ مُشَارِكٌ عَنْ عِدَّةِ حِصَصٍ دِرَاسِيَّةٍ. أَيُّ الْعِبَارَاتِ التَّالِيَةِ صَحِيحَةٌ؟",
       "options": [
-        "تصريح الحراسة مطلوب فقط للأنشطة المسلحة.",
-        "فحص الموثوقية تجريه دائرة الضرائب فقط.",
-        "يمكن إعادة الاختبار لدى غرفة التجارة والصناعة.",
-        "يجوز ممارسة أي نشاط حراسة دون إبلاغ الجهة المختصة."
+        "تُعَدُّ التَّعْلِيمَاتُ مَعَ الْغِيَابِ مُكْتَمِلَةً بِنَجَاحٍ.",
+        "يُمْكِنُ تَعْوِيضُ الْغِيَابِ عَنْ طَرِيقِ اخْتِبَارٍ كِتَابِيٍّ نِهَائِيٍّ.",
+        "تَمْنَحُ غُرْفَةُ الصِّنَاعَةِ وَالتِّجَارَةِ الشَّهَادَةَ فَقَطْ عِنْدَ الْمُشَارَكَةِ دُونَ غِيَابٍ.",
+        "تَمْنَحُ غُرْفَةُ الصِّنَاعَةِ وَالتِّجَارَةِ تَرْخِيصَ الْحِرَاسَةِ."
       ],
-      "explanation": "الصحيح: يمكن إعادة الاختبار لدى غرفة التجارة والصناعة. الأساس القانوني: § 34a Abs. 1a GewO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "explanation": "وَفْقَ الْمَادَّةِ 6 الْفِقْرَةِ 2 مِنْ لَائِحَةِ الْحِرَاسَةِ تُمْنَحُ الشَّهَادَةُ فَقَطْ إِذَا شَارَكَ الشَّخْصُ دُونَ غِيَابٍ. وَلَا تَنْصُّ لَائِحَةُ الْحِرَاسَةِ عَلَى اخْتِبَارٍ نِهَائِيٍّ لِلتَّعْلِيمَاتِ.",
       "correct": [
         2
       ]
@@ -1220,29 +1220,29 @@
     "level": 3,
     "type": "multiple",
     "de": {
-      "q": "Fall 1: Ein Teilnehmer besteht die Abschlussprüfung der Unterrichtung nicht. Fall 2: Ein Bewacher will die Unterrichtung im Ausland absolvieren. Welche zwei Feststellungen treffen zu?",
+      "q": "Fall 1: Ein Teilnehmer fehlt bei mehreren Unterrichtsstunden. Fall 2: Ein Bewacher ist ausgebildete Fachkraft für Schutz und Sicherheit. Welche zwei Feststellungen treffen zu?",
       "options": [
-        "Die Prüfung kann bei der Industrie- und Handelskammer wiederholt werden.",
-        "Die Industrie- und Handelskammer erteilt die Bewachungserlaubnis.",
-        "Die Unterrichtung muss bei einer inländischen Industrie- und Handelskammer nachgewiesen werden.",
+        "Die Bescheinigung über die Unterrichtung wird nur bei Teilnahme ohne Fehlzeiten ausgestellt.",
+        "Die IHK erteilt die Bewachungserlaubnis.",
+        "Für eine ausgebildete Fachkraft für Schutz und Sicherheit ist der Nachweis einer Unterrichtung nach § 8 BewachV nicht erforderlich.",
         "Die Erlaubnis ist unbefristet und kann nicht widerrufen werden."
       ],
       "correct": [
         0,
         2
       ],
-      "explanation": "Richtig sind zwei Aussagen: Die Prüfung kann bei der Industrie- und Handelskammer wiederholt werden. Und: Die Unterrichtung muss bei einer inländischen Industrie- und Handelskammer nachgewiesen werden. Rechtsgrundlage: § 34a Abs. 1a GewO.",
-      "ref": "§ 34a Abs. 1a GewO"
+      "explanation": "§ 6 Abs. 2 BewachV verlangt für die Bescheinigung eine Teilnahme ohne Fehlzeiten. § 8 Nr. 1 Buchst. d BewachV erkennt die Abschlussprüfung als Fachkraft für Schutz und Sicherheit als Ersatz für den Unterrichtungsnachweis an.",
+      "ref": "§ 6 Abs. 2, § 8 Nr. 1 Buchst. d BewachV"
     },
     "ar": {
-      "q": "الحالة 1: لا ينجح مشارك في اختبار التوعية النهائي. الحالة 2: يريد حارس إتمام التوعية في الخارج. أي استنتاجين من التالي ينطبقان؟",
+      "q": "الْحَالَةُ 1: يَغِيبُ مُشَارِكٌ عَنْ عِدَّةِ حِصَصٍ دِرَاسِيَّةٍ. الْحَالَةُ 2: حَارِسٌ حَاصِلٌ عَلَى تَدْرِيبٍ كَفَنِّيٍّ فِي الْحِمَايَةِ وَالْأَمْنِ. أَيُّ اسْتِنْتَاجَيْنِ يَنْطَبِقَانِ؟",
       "options": [
-        "يمكن إعادة الاختبار لدى غرفة التجارة والصناعة.",
-        "غرفة التجارة والصناعة هي التي تمنح تصريح الحراسة.",
-        "يجب إثبات التوعية أمام غرفة تجارة وصناعة داخل البلاد.",
-        "التصريح غير محدد المدة ولا يمكن سحبه."
+        "لَا تُمْنَحُ شَهَادَةُ التَّعْلِيمَاتِ إِلَّا عِنْدَ الْمُشَارَكَةِ دُونَ غِيَابٍ.",
+        "غُرْفَةُ الصِّنَاعَةِ وَالتِّجَارَةِ تَمْنَحُ تَرْخِيصَ الْحِرَاسَةِ.",
+        "الْفَنِّيُّ فِي الْحِمَايَةِ وَالْأَمْنِ لَا يَحْتَاجُ إِلَى إِثْبَاتِ التَّعْلِيمَاتِ وَفْقَ الْمَادَّةِ 8 مِنْ لَائِحَةِ الْحِرَاسَةِ.",
+        "التَّرْخِيصُ غَيْرُ مُحَدَّدِ الْمُدَّةِ وَلَا يُمْكِنُ سَحْبُهُ."
       ],
-      "explanation": "الصحيح عبارتان: يمكن إعادة الاختبار لدى غرفة التجارة والصناعة. وأيضاً: يجب إثبات التوعية أمام غرفة تجارة وصناعة داخل البلاد. الأساس القانوني: § 34a Abs. 1a GewO.",
+      "explanation": "تَشْتَرِطُ الْمَادَّةُ 6 الْفِقْرَةُ 2 الْمُشَارَكَةَ دُونَ غِيَابٍ لِمَنْحِ الشَّهَادَةِ. وَتَعْتَرِفُ الْمَادَّةُ 8 رَقْمُ 1 حَرْفُ d بِاجْتِيَازِ اخْتِبَارِ الْفَنِّيِّ فِي الْحِمَايَةِ وَالْأَمْنِ كَبَدِيلٍ عَنْ إِثْبَاتِ التَّعْلِيمَاتِ.",
       "correct": [
         0,
         2
@@ -1297,28 +1297,28 @@
     "level": 1,
     "type": "single",
     "de": {
-      "q": "Ein Auftraggeber sucht einen Personenschützer für eine Veranstaltung. Welche Feststellung ist korrekt?",
+      "q": "Ein Auftraggeber sucht Personal für Kontrollgänge im öffentlichen Verkehrsraum. Welche Feststellung ist korrekt?",
       "options": [
         "Die Erlaubnisbehörde prüft nur die fachliche Qualifikation.",
         "Bewachungstätigkeiten gelten rechtlich als reine Nebentätigkeit.",
-        "Der Schutz von Personen gehört zu den Tätigkeiten, die die Sachkundeprüfung voraussetzen.",
+        "Für Kontrollgänge im öffentlichen Verkehrsraum ist zusätzlich die Sachkundeprüfung erforderlich.",
         "Die Unterrichtung dauert mindestens sechs Monate."
       ],
       "correct": [
         2
       ],
-      "explanation": "Richtig ist: Der Schutz von Personen gehört zu den Tätigkeiten, die die Sachkundeprüfung voraussetzen. Rechtsgrundlage: § 34a Abs. 1a GewO.",
-      "ref": "§ 34a Abs. 1a GewO"
+      "explanation": "§ 34a Abs. 1a Satz 2 Nr. 1 GewO verlangt für Kontrollgänge im öffentlichen Verkehrsraum zusätzlich zur Zuverlässigkeit den Nachweis der Sachkundeprüfung. Die Unterrichtung allein genügt dafür nicht.",
+      "ref": "§ 34a Abs. 1a Satz 2 Nr. 1 GewO"
     },
     "ar": {
-      "q": "يبحث عميل عن حارس شخصي لفعالية. أي من العبارات التالية ينطبق؟",
+      "q": "يَبْحَثُ عَمِيلٌ عَنْ أَشْخَاصٍ لِجَوْلَاتِ الْمُرَاقَبَةِ فِي الْفَضَاءِ الْعَامِّ لِلْمُرُورِ. أَيُّ الْعِبَارَاتِ التَّالِيَةِ يَنْطَبِقُ؟",
       "options": [
-        "جهة التصريح تفحص المؤهل الفني فقط.",
-        "أنشطة الحراسة تُعد قانوناً نشاطاً ثانوياً محضاً.",
-        "حماية الأشخاص من الأنشطة التي تفترض اختبار المعرفة الفنية.",
-        "مدة التوعية ستة أشهر على الأقل."
+        "تَفْحَصُ جِهَةُ التَّرْخِيصِ الْمُؤَهِّلَ الْفَنِّيَّ فَقَطْ.",
+        "تُعَدُّ أَنْشِطَةُ الْحِرَاسَةِ قَانُونًا نَشَاطًا ثَانَوِيًّا مَحْضًا.",
+        "جَوْلَاتُ الْمُرَاقَبَةِ فِي الْفَضَاءِ الْعَامِّ لِلْمُرُورِ تَتَطَلَّبُ إِضَافَةً اخْتِبَارَ الْكِفَايَةِ الْمِهْنِيَّةِ.",
+        "تَسْتَغْرِقُ التَّعْلِيمَاتُ سِتَّةَ أَشْهُرٍ عَلَى الْأَقَلِّ."
       ],
-      "explanation": "الصحيح: حماية الأشخاص من الأنشطة التي تفترض اختبار المعرفة الفنية. الأساس القانوني: § 34a Abs. 1a GewO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "explanation": "تَنْصُّ الْمَادَّةُ 34a الْفِقْرَةُ 1a الْجُمْلَةُ 2 رَقْمُ 1 مِنْ نِظَامِ الْمِهَنِ عَلَى أَنَّ جَوْلَاتِ الْمُرَاقَبَةِ فِي الْفَضَاءِ الْعَامِّ لِلْمُرُورِ تَتَطَلَّبُ إِضَافَةً إِلَى الْمُوثُوقِيَّةِ إِثْبَاتَ اخْتِبَارِ الْكِفَايَةِ الْمِهْنِيَّةِ. وَلَا تَكْفِي التَّعْلِيمَاتُ وَحْدَهَا لِذَلِكَ.",
       "correct": [
         2
       ]
@@ -1334,29 +1334,29 @@
     "level": 1,
     "type": "multiple",
     "de": {
-      "q": "Fall 1: Ein Bewacher soll regelmäßig Kontrollgänge im öffentlichen Verkehrsraum durchführen. Fall 2: Ein Auftraggeber sucht einen Personenschützer für eine Veranstaltung. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "q": "Fall 1: Ein Bewacher soll regelmäßig Kontrollgänge im öffentlichen Verkehrsraum durchführen. Fall 2: Ein Kaufhaus möchte einen Ladendetektiv beschäftigen. Welche zwei Aussagen entsprechen der Rechtslage?",
       "options": [
         "Die Erlaubnis kann auf eine andere Person übertragen werden.",
         "Für Kontrollgänge im öffentlichen Verkehrsraum ist die Sachkundeprüfung erforderlich.",
         "Ordnungswidrigkeiten im Bewachungsgewerbe verjähren nach einem Monat.",
-        "Der Schutz von Personen gehört zu den Tätigkeiten, die die Sachkundeprüfung voraussetzen."
+        "Der Schutz vor Ladendieben setzt die Sachkundeprüfung voraus."
       ],
       "correct": [
         1,
         3
       ],
-      "explanation": "Richtig sind zwei Aussagen: Für Kontrollgänge im öffentlichen Verkehrsraum ist die Sachkundeprüfung erforderlich. Und: Der Schutz von Personen gehört zu den Tätigkeiten, die die Sachkundeprüfung voraussetzen. Rechtsgrundlage: § 34a Abs. 1a GewO.",
-      "ref": "§ 34a Abs. 1a GewO"
+      "explanation": "§ 34a Abs. 1a Satz 2 Nr. 1 und Nr. 2 GewO: Kontrollgänge im öffentlichen Verkehrsraum und der Schutz vor Ladendieben gehören zu den Tätigkeiten, für die zusätzlich die Sachkundeprüfung erforderlich ist.",
+      "ref": "§ 34a Abs. 1a Satz 2 Nr. 1 und 2 GewO"
     },
     "ar": {
-      "q": "الحالة 1: سيقوم حارس بجولات مراقبة في الفضاء العام للمرور. الحالة 2: يبحث عميل عن حارس شخصي لفعالية. أي عبارتين تطابقان الوضع القانوني؟",
+      "q": "الْحَالَةُ 1: سَيَقُومُ حَارِسٌ بِجَوْلَاتِ مُرَاقَبَةٍ مُنْتَظِمَةٍ فِي الْفَضَاءِ الْعَامِّ لِلْمُرُورِ. الْحَالَةُ 2: يُرِيدُ مَتْجَرٌ كَبِيرٌ تَوْظِيفَ مُحَقِّقِ مَتْجَرٍ. أَيُّ عِبَارَتَيْنِ تُطَابِقَانِ الْوَضْعَ الْقَانُونِيَّ؟",
       "options": [
-        "يمكن نقل التصريح إلى شخص آخر.",
-        "جولات المراقبة في الفضاء العام للمرور تتطلب اختبار المعرفة الفنية.",
-        "مخالفات قانون الحراسة تسقط بالتقادم بعد شهر واحد.",
-        "حماية الأشخاص من الأنشطة التي تفترض اختبار المعرفة الفنية."
+        "يُمْكِنُ نَقْلُ التَّرْخِيصِ إِلَى شَخْصٍ آخَرَ.",
+        "جَوْلَاتُ الْمُرَاقَبَةِ فِي الْفَضَاءِ الْعَامِّ لِلْمُرُورِ تَتَطَلَّبُ اخْتِبَارَ الْكِفَايَةِ الْمِهْنِيَّةِ.",
+        "مُخَالَفَاتُ قَانُونِ الْحِرَاسَةِ تَسْقُطُ بِالتَّقَادُمِ بَعْدَ شَهْرٍ وَاحِدٍ.",
+        "الْحِمَايَةُ مِنْ سَارِقِي الْمَتَاجِرِ تَتَطَلَّبُ اخْتِبَارَ الْكِفَايَةِ الْمِهْنِيَّةِ."
       ],
-      "explanation": "الصحيح عبارتان: جولات المراقبة في الفضاء العام للمرور تتطلب اختبار المعرفة الفنية. وأيضاً: حماية الأشخاص من الأنشطة التي تفترض اختبار المعرفة الفنية. الأساس القانوني: § 34a Abs. 1a GewO.",
+      "explanation": "تَنْصُّ الْمَادَّةُ 34a الْفِقْرَةُ 1a الْجُمْلَةُ 2 رَقْمُ 1 وَرَقْمُ 2 مِنْ نِظَامِ الْمِهَنِ عَلَى أَنَّ جَوْلَاتِ الْمُرَاقَبَةِ فِي الْفَضَاءِ الْعَامِّ لِلْمُرُورِ وَالْحِمَايَةَ مِنْ سَارِقِي الْمَتَاجِرِ مِنَ الْأَنْشِطَةِ الَّتِي تَتَطَلَّبُ إِضَافَةً اخْتِبَارَ الْكِفَايَةِ الْمِهْنِيَّةِ.",
       "correct": [
         1,
         3
@@ -1411,28 +1411,28 @@
     "level": 1,
     "type": "single",
     "de": {
-      "q": "Ein Veranstalter braucht Personal für die Einlasskontrolle. Was gilt in dieser Situation?",
+      "q": "Ein Discothekenbetreiber braucht Personal für die Einlasskontrolle. Was gilt in dieser Situation?",
       "options": [
         "Die Unterrichtung ersetzt die Sachkundeprüfung in jedem Fall vollständig.",
         "Die Erlaubnis gilt ohne Einschränkung für alle Bewachungsarten.",
         "Der Gewerbetreibende muss keine Haftpflichtversicherung nachweisen.",
-        "Die Einlasskontrolle bei Veranstaltungen setzt die Sachkundeprüfung voraus."
+        "Die Bewachung im Einlassbereich einer gastgewerblichen Diskothek setzt die Sachkundeprüfung voraus."
       ],
       "correct": [
         3
       ],
-      "explanation": "Richtig ist: Die Einlasskontrolle bei Veranstaltungen setzt die Sachkundeprüfung voraus. Rechtsgrundlage: § 34a Abs. 1a GewO.",
-      "ref": "§ 34a Abs. 1a GewO"
+      "explanation": "§ 34a Abs. 1a Satz 2 Nr. 3 GewO verlangt die Sachkundeprüfung für Bewachungen im Einlassbereich von gastgewerblichen Diskotheken. Eine allgemeine Einlasskontrolle bei anderen Veranstaltungen ist nicht automatisch sachkundepflichtig.",
+      "ref": "§ 34a Abs. 1a Satz 2 Nr. 3 GewO"
     },
     "ar": {
-      "q": "يحتاج منظم فعالية إلى موظفين لمراقبة الدخول. ما هو الصحيح في هذه الحالة؟",
+      "q": "يَحْتَاجُ مُدِيرُ مَلْهًى لَيْلِيٍّ إِلَى مُوَظَّفِينَ لِمُرَاقَبَةِ الدُّخُولِ. مَا هُوَ الصَّحِيحُ فِي هَذِهِ الْحَالَةِ؟",
       "options": [
-        "التوعية تغني عن اختبار المعرفة الفنية في كل الحالات.",
-        "التصريح يسري دون قيود على جميع أنواع الحراسة.",
-        "لا يلزم صاحب العمل بإثبات تأمين المسؤولية المدنية.",
-        "مراقبة الدخول في الفعاليات تفترض اختبار المعرفة الفنية."
+        "التَّعْلِيمَاتُ تُغْنِي فِي كُلِّ الْحَالَاتِ عَنِ اخْتِبَارِ الْكِفَايَةِ الْمِهْنِيَّةِ.",
+        "التَّرْخِيصُ يَسْرِي دُونَ قُيُودٍ عَلَى جَمِيعِ أَنْوَاعِ الْحِرَاسَةِ.",
+        "لَا يَلْزَمُ صَاحِبُ الْعَمَلِ بِإِثْبَاتِ تَأْمِينِ الْمَسْؤُولِيَّةِ الْمَدَنِيَّةِ.",
+        "الْحِرَاسَةُ فِي مَنْطِقَةِ الدُّخُولِ لِمَلْهًى لَيْلِيٍّ تِجَارِيٍّ تَتَطَلَّبُ اخْتِبَارَ الْكِفَايَةِ الْمِهْنِيَّةِ."
       ],
-      "explanation": "الصحيح: مراقبة الدخول في الفعاليات تفترض اختبار المعرفة الفنية. الأساس القانوني: § 34a Abs. 1a GewO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "explanation": "تَنْصُّ الْمَادَّةُ 34a الْفِقْرَةُ 1a الْجُمْلَةُ 2 رَقْمُ 3 مِنْ نِظَامِ الْمِهَنِ عَلَى اخْتِبَارِ الْكِفَايَةِ الْمِهْنِيَّةِ لِلْحِرَاسَةِ فِي مَنْطِقَةِ الدُّخُولِ لِلْمَلَاهِي اللَّيْلِيَّةِ التِّجَارِيَّةِ. وَلَيْسَتْ مُرَاقَبَةُ الدُّخُولِ فِي الْفَعَالِيَّاتِ الْأُخْرَى مُوجِبَةً لِاخْتِبَارِ الْكِفَايَةِ تِلْقَائِيًّا.",
       "correct": [
         3
       ]
@@ -1448,10 +1448,10 @@
     "level": 1,
     "type": "multiple",
     "de": {
-      "q": "Fall 1: Ein Kaufhaus möchte einen Ladendetektiv beschäftigen. Fall 2: Ein Veranstalter braucht Personal für die Einlasskontrolle. Welche zwei Feststellungen treffen zu?",
+      "q": "Fall 1: Ein Kaufhaus möchte einen Ladendetektiv beschäftigen. Fall 2: Ein Discothekenbetreiber braucht Personal für die Einlasskontrolle. Welche zwei Feststellungen treffen zu?",
       "options": [
-        "Die Einlasskontrolle bei Veranstaltungen setzt die Sachkundeprüfung voraus.",
-        "Die Industrie- und Handelskammer erteilt die Bewachungserlaubnis.",
+        "Die Bewachung im Einlassbereich einer gastgewerblichen Diskothek setzt die Sachkundeprüfung voraus.",
+        "Die IHK erteilt die Bewachungserlaubnis.",
         "Für die Tätigkeit als Ladendetektiv ist die Sachkundeprüfung erforderlich.",
         "Die Erlaubnis ist unbefristet und kann nicht widerrufen werden."
       ],
@@ -1459,18 +1459,18 @@
         0,
         2
       ],
-      "explanation": "Richtig sind zwei Aussagen: Für die Tätigkeit als Ladendetektiv ist die Sachkundeprüfung erforderlich. Und: Die Einlasskontrolle bei Veranstaltungen setzt die Sachkundeprüfung voraus. Rechtsgrundlage: § 34a Abs. 1a GewO.",
-      "ref": "§ 34a Abs. 1a GewO"
+      "explanation": "§ 34a Abs. 1a Satz 2 Nr. 2 und Nr. 3 GewO: Der Schutz vor Ladendieben und die Bewachung im Einlassbereich gastgewerblicher Diskotheken sind sachkundepflichtig.",
+      "ref": "§ 34a Abs. 1a Satz 2 Nr. 2 und 3 GewO"
     },
     "ar": {
-      "q": "الحالة 1: يريد متجر كبير توظيف محقق متجر. الحالة 2: يحتاج منظم فعالية إلى موظفين لمراقبة الدخول. أي استنتاجين من التالي ينطبقان؟",
+      "q": "الْحَالَةُ 1: يُرِيدُ مَتْجَرٌ كَبِيرٌ تَوْظِيفَ مُحَقِّقِ مَتْجَرٍ. الْحَالَةُ 2: يَحْتَاجُ مُدِيرُ مَلْهًى لَيْلِيٍّ إِلَى مُوَظَّفِينَ لِمُرَاقَبَةِ الدُّخُولِ. أَيُّ اسْتِنْتَاجَيْنِ مِمَّا يَلِي يَنْطَبِقَانِ؟",
       "options": [
-        "مراقبة الدخول في الفعاليات تفترض اختبار المعرفة الفنية.",
-        "غرفة التجارة والصناعة هي التي تمنح تصريح الحراسة.",
-        "نشاط محقق المتجر يتطلب اختبار المعرفة الفنية.",
-        "التصريح غير محدد المدة ولا يمكن سحبه."
+        "الْحِرَاسَةُ فِي مَنْطِقَةِ الدُّخُولِ لِمَلْهًى لَيْلِيٍّ تِجَارِيٍّ تَتَطَلَّبُ اخْتِبَارَ الْكِفَايَةِ الْمِهْنِيَّةِ.",
+        "غُرْفَةُ الصِّنَاعَةِ وَالتِّجَارَةِ تَمْنَحُ تَرْخِيصَ الْحِرَاسَةِ.",
+        "نَشَاطُ مُحَقِّقِ الْمَتْجَرِ يَتَطَلَّبُ اخْتِبَارَ الْكِفَايَةِ الْمِهْنِيَّةِ.",
+        "التَّرْخِيصُ غَيْرُ مُحَدَّدِ الْمُدَّةِ وَلَا يُمْكِنُ سَحْبُهُ."
       ],
-      "explanation": "الصحيح عبارتان: نشاط محقق المتجر يتطلب اختبار المعرفة الفنية. وأيضاً: مراقبة الدخول في الفعاليات تفترض اختبار المعرفة الفنية. الأساس القانوني: § 34a Abs. 1a GewO.",
+      "explanation": "تَنْصُّ الْمَادَّةُ 34a الْفِقْرَةُ 1a الْجُمْلَةُ 2 رَقْمُ 2 وَرَقْمُ 3 مِنْ نِظَامِ الْمِهَنِ عَلَى أَنَّ الْحِمَايَةَ مِنْ سَارِقِي الْمَتَاجِرِ وَالْحِرَاسَةَ فِي مَنْطِقَةِ الدُّخُولِ لِلْمَلَاهِي اللَّيْلِيَّةِ التِّجَارِيَّةِ تَتَطَلَّبَانِ اخْتِبَارَ الْكِفَايَةِ.",
       "correct": [
         0,
         2
@@ -1488,28 +1488,28 @@
     "level": 2,
     "type": "single",
     "de": {
-      "q": "Ein Bewachungsunternehmen bewacht eine Großveranstaltung. Wie ist die Rechtslage?",
+      "q": "Ein Bewachungsunternehmen übernimmt in leitender Funktion die Bewachung einer zugangsgeschützten Großveranstaltung. Wie ist die Rechtslage?",
       "options": [
         "Für Bewachungen im Objektschutz ist keine Erlaubnis notwendig.",
-        "Die Bewachung von Großveranstaltungen gehört zu den sachkundepflichtigen Tätigkeiten.",
+        "Diese Bewachung setzt in leitender Funktion die Sachkundeprüfung voraus.",
         "Die Sachkundeprüfung wird von der Polizei abgenommen.",
         "Ein Bewachungsunternehmen braucht nur eine Gewerbeanmeldung."
       ],
       "correct": [
         1
       ],
-      "explanation": "Richtig ist: Die Bewachung von Großveranstaltungen gehört zu den sachkundepflichtigen Tätigkeiten. Rechtsgrundlage: § 34a Abs. 1a GewO.",
-      "ref": "§ 34a Abs. 1a GewO"
+      "explanation": "§ 34a Abs. 1a Satz 2 Nr. 5 GewO verlangt die Sachkundeprüfung für Bewachungen von zugangsgeschützten Großveranstaltungen in leitender Funktion. Für nicht leitende Kräfte genügt grundsätzlich die Unterrichtung; die Zuverlässigkeitsüberprüfung nach Satz 5 gilt auch für sie.",
+      "ref": "§ 34a Abs. 1a Satz 2 Nr. 5, Satz 5 Nr. 1 GewO"
     },
     "ar": {
-      "q": "تحرس شركة حراسة فعالية كبرى. كيف هي الوضعية القانونية؟",
+      "q": "تَتَوَلَّى شَرِكَةُ حِرَاسَةٍ بِصِفَةٍ قِيَادِيَّةٍ حِرَاسَةَ فَعَالِيَّةٍ كُبْرَى مَحْمِيَّةِ الدُّخُولِ. كَيْفَ هِيَ الْوَضْعِيَّةُ الْقَانُونِيَّةُ؟",
       "options": [
-        "حراسة المنشآت لا تحتاج إلى تصريح.",
-        "حراسة الفعاليات الكبرى من الأنشطة التي تتطلب اختبار المعرفة الفنية.",
-        "اختبار المعرفة الفنية تجريه الشرطة.",
-        "شركة الحراسة تحتاج فقط إلى إشعار بمزاولة النشاط."
+        "حِرَاسَةُ الْمَرَافِقِ لَا تَحْتَاجُ إِلَى تَرْخِيصٍ.",
+        "هَذِهِ الْحِرَاسَةُ تَتَطَلَّبُ بِصِفَةٍ قِيَادِيَّةٍ اخْتِبَارَ الْكِفَايَةِ الْمِهْنِيَّةِ.",
+        "تُجْرِي الشُّرْطَةُ اخْتِبَارَ الْكِفَايَةِ الْمِهْنِيَّةِ.",
+        "تَحْتَاجُ شَرِكَةُ الْحِرَاسَةِ إِلَى إِشْعَارٍ بِمُزَاوَلَةِ النَّشَاطِ فَقَطْ."
       ],
-      "explanation": "الصحيح: حراسة الفعاليات الكبرى من الأنشطة التي تتطلب اختبار المعرفة الفنية. الأساس القانوني: § 34a Abs. 1a GewO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "explanation": "تَنْصُّ الْمَادَّةُ 34a الْفِقْرَةُ 1a الْجُمْلَةُ 2 رَقْمُ 5 مِنْ نِظَامِ الْمِهَنِ عَلَى اخْتِبَارِ الْكِفَايَةِ الْمِهْنِيَّةِ لِحِرَاسَةِ الْفَعَالِيَّاتِ الْكُبْرَى مَحْمِيَّةِ الدُّخُولِ بِصِفَةٍ قِيَادِيَّةٍ. وَتَكْفِي لِغَيْرِ الْقِيَادِيِّينَ مِنْ حَيْثُ الْأَصْلِ التَّعْلِيمَاتُ، وَيَسْرِي عَلَيْهِمْ أَيْضًا التَّحَقُّقُ مِنَ الْمُوثُوقِيَّةِ وَفْقَ الْجُمْلَةِ 5.",
       "correct": [
         1
       ]
@@ -1525,9 +1525,9 @@
     "level": 2,
     "type": "single",
     "de": {
-      "q": "Ein Unternehmen bewacht eine Unterkunft für Geflüchtete. Welche Feststellung ist korrekt?",
+      "q": "Ein Unternehmen übernimmt in leitender Funktion die Bewachung einer Unterkunft für Geflüchtete. Welche Feststellung ist korrekt?",
       "options": [
-        "Die Bewachung von Flüchtlingsunterkünften setzt die Sachkundeprüfung voraus.",
+        "Die Bewachung in leitender Funktion setzt die Sachkundeprüfung voraus.",
         "Die Erlaubnisbehörde prüft nur die fachliche Qualifikation.",
         "Bewachungstätigkeiten gelten rechtlich als reine Nebentätigkeit.",
         "Die Unterrichtung dauert mindestens sechs Monate."
@@ -1535,18 +1535,18 @@
       "correct": [
         0
       ],
-      "explanation": "Richtig ist: Die Bewachung von Flüchtlingsunterkünften setzt die Sachkundeprüfung voraus. Rechtsgrundlage: § 34a Abs. 1a GewO.",
-      "ref": "§ 34a Abs. 1a GewO"
+      "explanation": "§ 34a Abs. 1a Satz 2 Nr. 4 GewO: Die Bewachung von Aufnahmeeinrichtungen, Gemeinschaftsunterkünften oder anderen Einrichtungen für Asylsuchende und Flüchtlinge ist in leitender Funktion sachkundepflichtig. Auch nicht leitende Kräfte werden nach Satz 5 zuverlässigkeitsüberprüft.",
+      "ref": "§ 34a Abs. 1a Satz 2 Nr. 4, Satz 5 Nr. 1 GewO"
     },
     "ar": {
-      "q": "تحرس شركة مأوى للاجئين. أي من العبارات التالية ينطبق؟",
+      "q": "تَتَوَلَّى شَرِكَةٌ بِصِفَةٍ قِيَادِيَّةٍ حِرَاسَةَ مَأْوًى لِلَّاجِئِينَ. أَيُّ الْعِبَارَاتِ التَّالِيَةِ يَنْطَبِقُ؟",
       "options": [
-        "حراسة مآوي اللاجئين تفترض اختبار المعرفة الفنية.",
-        "جهة التصريح تفحص المؤهل الفني فقط.",
-        "أنشطة الحراسة تُعد قانوناً نشاطاً ثانوياً محضاً.",
-        "مدة التوعية ستة أشهر على الأقل."
+        "الْحِرَاسَةُ بِصِفَةٍ قِيَادِيَّةٍ تَتَطَلَّبُ اخْتِبَارَ الْكِفَايَةِ الْمِهْنِيَّةِ.",
+        "تَفْحَصُ جِهَةُ التَّرْخِيصِ الْمُؤَهِّلَ الْفَنِّيَّ فَقَطْ.",
+        "تُعَدُّ أَنْشِطَةُ الْحِرَاسَةِ قَانُونًا نَشَاطًا ثَانَوِيًّا مَحْضًا.",
+        "تَسْتَغْرِقُ التَّعْلِيمَاتُ سِتَّةَ أَشْهُرٍ عَلَى الْأَقَلِّ."
       ],
-      "explanation": "الصحيح: حراسة مآوي اللاجئين تفترض اختبار المعرفة الفنية. الأساس القانوني: § 34a Abs. 1a GewO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "explanation": "تَنْصُّ الْمَادَّةُ 34a الْفِقْرَةُ 1a الْجُمْلَةُ 2 رَقْمُ 4 مِنْ نِظَامِ الْمِهَنِ عَلَى أَنَّ حِرَاسَةَ مَرَاكِزِ الِاسْتِقْبَالِ وَالْمَسَاكِنِ الْمُشْتَرَكَةِ وَغَيْرِهَا مِنَ الْمَرَافِقِ الْمُخَصَّصَةِ لِطَالِبِي اللُّجُوءِ وَاللَّاجِئِينَ تَتَطَلَّبُ اخْتِبَارَ الْكِفَايَةِ الْمِهْنِيَّةِ بِصِفَةٍ قِيَادِيَّةٍ. وَيَجْرِي التَّحَقُّقُ مِنْ مُوثُوقِيَّةِ غَيْرِ الْقِيَادِيِّينَ أَيْضًا وَفْقَ الْجُمْلَةِ 5.",
       "correct": [
         0
       ]
@@ -1562,29 +1562,29 @@
     "level": 2,
     "type": "multiple",
     "de": {
-      "q": "Fall 1: Ein Bewachungsunternehmen bewacht eine Großveranstaltung. Fall 2: Ein Unternehmen bewacht eine Unterkunft für Geflüchtete. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "q": "Fall 1: Ein Bewachungsunternehmen übernimmt in leitender Funktion die Bewachung einer zugangsgeschützten Großveranstaltung. Fall 2: Ein Unternehmen übernimmt in leitender Funktion die Bewachung einer Unterkunft für Geflüchtete. Welche zwei Aussagen entsprechen der Rechtslage?",
       "options": [
         "Die Erlaubnis kann auf eine andere Person übertragen werden.",
-        "Die Bewachung von Flüchtlingsunterkünften setzt die Sachkundeprüfung voraus.",
+        "Die Bewachung der Flüchtlingsunterkunft setzt in leitender Funktion die Sachkundeprüfung voraus.",
         "Ordnungswidrigkeiten im Bewachungsgewerbe verjähren nach einem Monat.",
-        "Die Bewachung von Großveranstaltungen gehört zu den sachkundepflichtigen Tätigkeiten."
+        "Die Bewachung der zugangsgeschützten Großveranstaltung setzt in leitender Funktion die Sachkundeprüfung voraus."
       ],
       "correct": [
         1,
         3
       ],
-      "explanation": "Richtig sind zwei Aussagen: Die Bewachung von Großveranstaltungen gehört zu den sachkundepflichtigen Tätigkeiten. Und: Die Bewachung von Flüchtlingsunterkünften setzt die Sachkundeprüfung voraus. Rechtsgrundlage: § 34a Abs. 1a GewO.",
-      "ref": "§ 34a Abs. 1a GewO"
+      "explanation": "§ 34a Abs. 1a Satz 2 Nr. 4 und 5 GewO: Beide Bewachungen sind in leitender Funktion sachkundepflichtig. Für nicht leitende Kräfte gilt die Zuverlässigkeitsüberprüfung nach Satz 5.",
+      "ref": "§ 34a Abs. 1a Satz 2 Nr. 4 und 5 GewO"
     },
     "ar": {
-      "q": "الحالة 1: تحرس شركة حراسة فعالية كبرى. الحالة 2: تحرس شركة مأوى للاجئين. أي عبارتين تطابقان الوضع القانوني؟",
+      "q": "الْحَالَةُ 1: تَتَوَلَّى شَرِكَةُ حِرَاسَةٍ بِصِفَةٍ قِيَادِيَّةٍ حِرَاسَةَ فَعَالِيَّةٍ كُبْرَى مَحْمِيَّةِ الدُّخُولِ. الْحَالَةُ 2: تَتَوَلَّى شَرِكَةٌ بِصِفَةٍ قِيَادِيَّةٍ حِرَاسَةَ مَأْوًى لِلَّاجِئِينَ. أَيُّ عِبَارَتَيْنِ تُطَابِقَانِ الْوَضْعَ الْقَانُونِيَّ؟",
       "options": [
-        "يمكن نقل التصريح إلى شخص آخر.",
-        "حراسة مآوي اللاجئين تفترض اختبار المعرفة الفنية.",
-        "مخالفات قانون الحراسة تسقط بالتقادم بعد شهر واحد.",
-        "حراسة الفعاليات الكبرى من الأنشطة التي تتطلب اختبار المعرفة الفنية."
+        "يُمْكِنُ نَقْلُ التَّرْخِيصِ إِلَى شَخْصٍ آخَرَ.",
+        "حِرَاسَةُ مَأْوَى اللَّاجِئِينَ تَتَطَلَّبُ بِصِفَةٍ قِيَادِيَّةٍ اخْتِبَارَ الْكِفَايَةِ الْمِهْنِيَّةِ.",
+        "مُخَالَفَاتُ قَانُونِ الْحِرَاسَةِ تَسْقُطُ بِالتَّقَادُمِ بَعْدَ شَهْرٍ وَاحِدٍ.",
+        "حِرَاسَةُ الْفَعَالِيَّةِ الْكُبْرَى مَحْمِيَّةِ الدُّخُولِ تَتَطَلَّبُ بِصِفَةٍ قِيَادِيَّةٍ اخْتِبَارَ الْكِفَايَةِ الْمِهْنِيَّةِ."
       ],
-      "explanation": "الصحيح عبارتان: حراسة الفعاليات الكبرى من الأنشطة التي تتطلب اختبار المعرفة الفنية. وأيضاً: حراسة مآوي اللاجئين تفترض اختبار المعرفة الفنية. الأساس القانوني: § 34a Abs. 1a GewO.",
+      "explanation": "تَنْصُّ الْمَادَّةُ 34a الْفِقْرَةُ 1a الْجُمْلَةُ 2 رَقْمُ 4 وَرَقْمُ 5 مِنْ نِظَامِ الْمِهَنِ عَلَى أَنَّ الْحِرَاسَتَيْنِ تَتَطَلَّبَانِ اخْتِبَارَ الْكِفَايَةِ الْمِهْنِيَّةِ بِصِفَةٍ قِيَادِيَّةٍ. وَيَسْرِي التَّحَقُّقُ مِنَ الْمُوثُوقِيَّةِ وَفْقَ الْجُمْلَةِ 5 عَلَى غَيْرِ الْقِيَادِيِّينَ.",
       "correct": [
         1,
         3
@@ -1716,28 +1716,28 @@
     "level": 2,
     "type": "single",
     "de": {
-      "q": "Ein Mitarbeiter hat nur die Unterrichtung und soll eine Leitungsfunktion übernehmen. Wie ist die Rechtslage?",
+      "q": "Ein Mitarbeiter hat nur die Unterrichtung und soll in leitender Funktion eine Flüchtlingsunterkunft bewachen. Wie ist die Rechtslage?",
       "options": [
         "Für Bewachungen im Objektschutz ist keine Erlaubnis notwendig.",
         "Die Sachkundeprüfung wird von der Polizei abgenommen.",
         "Ein Bewachungsunternehmen braucht nur eine Gewerbeanmeldung.",
-        "Für leitende Funktionen in der Bewachung ist die Sachkundeprüfung erforderlich."
+        "Für diese leitende Funktion ist die Sachkundeprüfung erforderlich."
       ],
       "correct": [
         3
       ],
-      "explanation": "Richtig ist: Für leitende Funktionen in der Bewachung ist die Sachkundeprüfung erforderlich. Rechtsgrundlage: § 34a Abs. 1a GewO.",
-      "ref": "§ 34a Abs. 1a GewO"
+      "explanation": "§ 34a Abs. 1a Satz 2 Nr. 4 GewO verlangt für die Bewachung von Flüchtlingsunterkünften in leitender Funktion die Sachkundeprüfung. Die Unterrichtung allein reicht dafür nicht aus.",
+      "ref": "§ 34a Abs. 1a Satz 2 Nr. 4 GewO"
     },
     "ar": {
-      "q": "يمتلك موظف التوعية فقط وسيتولى وظيفة قيادية. كيف هي الوضعية القانونية؟",
+      "q": "يَمْتَلِكُ مُوَظَّفٌ التَّعْلِيمَاتِ فَقَطْ وَسَيَتَوَلَّى بِصِفَةٍ قِيَادِيَّةٍ حِرَاسَةَ مَأْوًى لِلَّاجِئِينَ. كَيْفَ هِيَ الْوَضْعِيَّةُ الْقَانُونِيَّةُ؟",
       "options": [
-        "حراسة المنشآت لا تحتاج إلى تصريح.",
-        "اختبار المعرفة الفنية تجريه الشرطة.",
-        "شركة الحراسة تحتاج فقط إلى إشعار بمزاولة النشاط.",
-        "الوظائف القيادية في الحراسة تتطلب اختبار المعرفة الفنية."
+        "حِرَاسَةُ الْمَرَافِقِ لَا تَحْتَاجُ إِلَى تَرْخِيصٍ.",
+        "تُجْرِي الشُّرْطَةُ اخْتِبَارَ الْكِفَايَةِ الْمِهْنِيَّةِ.",
+        "تَحْتَاجُ شَرِكَةُ الْحِرَاسَةِ إِلَى إِشْعَارٍ بِمُزَاوَلَةِ النَّشَاطِ فَقَطْ.",
+        "هَذِهِ الْوَظِيفَةُ الْقِيَادِيَّةُ تَتَطَلَّبُ اخْتِبَارَ الْكِفَايَةِ الْمِهْنِيَّةِ."
       ],
-      "explanation": "الصحيح: الوظائف القيادية في الحراسة تتطلب اختبار المعرفة الفنية. الأساس القانوني: § 34a Abs. 1a GewO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "explanation": "تَنْصُّ الْمَادَّةُ 34a الْفِقْرَةُ 1a الْجُمْلَةُ 2 رَقْمُ 4 مِنْ نِظَامِ الْمِهَنِ عَلَى اخْتِبَارِ الْكِفَايَةِ الْمِهْنِيَّةِ لِحِرَاسَةِ مَآوِي اللَّاجِئِينَ بِصِفَةٍ قِيَادِيَّةٍ. وَلَا تَكْفِي التَّعْلِيمَاتُ وَحْدَهَا لِذَلِكَ.",
       "correct": [
         3
       ]
@@ -1764,7 +1764,7 @@
         2
       ],
       "explanation": "Richtig ist: Die Sachkundeprüfung kann bei der Industrie- und Handelskammer wiederholt werden. Rechtsgrundlage: § 34a Abs. 1a GewO.",
-      "ref": "§ 34a Abs. 1a GewO"
+      "ref": "§ 11 Abs. 6 BewachV"
     },
     "ar": {
       "q": "يريد متقدم إعادة اختبار المعرفة الفنية. أي من العبارات التالية ينطبق؟",
@@ -1790,29 +1790,29 @@
     "level": 2,
     "type": "multiple",
     "de": {
-      "q": "Fall 1: Ein Mitarbeiter hat nur die Unterrichtung und soll eine Leitungsfunktion übernehmen. Fall 2: Ein Bewerber möchte die Sachkundeprüfung wiederholen. Welche zwei Aussagen entsprechen der Rechtslage?",
+      "q": "Fall 1: Ein Mitarbeiter hat nur die Unterrichtung und soll in leitender Funktion eine Flüchtlingsunterkunft bewachen. Fall 2: Ein Bewerber möchte die Sachkundeprüfung wiederholen. Welche zwei Aussagen entsprechen der Rechtslage?",
       "options": [
         "Die Erlaubnis kann auf eine andere Person übertragen werden.",
-        "Für leitende Funktionen in der Bewachung ist die Sachkundeprüfung erforderlich.",
+        "Für diese leitende Funktion ist die Sachkundeprüfung erforderlich.",
         "Ordnungswidrigkeiten im Bewachungsgewerbe verjähren nach einem Monat.",
-        "Die Sachkundeprüfung kann bei der Industrie- und Handelskammer wiederholt werden."
+        "Die Sachkundeprüfung kann bei der IHK wiederholt werden."
       ],
       "correct": [
         1,
         3
       ],
-      "explanation": "Richtig sind zwei Aussagen: Für leitende Funktionen in der Bewachung ist die Sachkundeprüfung erforderlich. Und: Die Sachkundeprüfung kann bei der Industrie- und Handelskammer wiederholt werden. Rechtsgrundlage: § 34a Abs. 1a GewO.",
-      "ref": "§ 34a Abs. 1a GewO"
+      "explanation": "Die Bewachung von Flüchtlingsunterkünften in leitender Funktion setzt nach § 34a Abs. 1a Satz 2 Nr. 4 GewO die Sachkundeprüfung voraus. Die Prüfung kann nach § 11 Abs. 6 BewachV wiederholt werden.",
+      "ref": "§ 34a Abs. 1a Satz 2 Nr. 4 GewO; § 11 Abs. 6 BewachV"
     },
     "ar": {
-      "q": "الحالة 1: يمتلك موظف التوعية فقط وسيتولى وظيفة قيادية. الحالة 2: يريد متقدم إعادة اختبار المعرفة الفنية. أي عبارتين تطابقان الوضع القانوني؟",
+      "q": "الْحَالَةُ 1: يَمْتَلِكُ مُوَظَّفٌ التَّعْلِيمَاتِ فَقَطْ وَسَيَتَوَلَّى بِصِفَةٍ قِيَادِيَّةٍ حِرَاسَةَ مَأْوًى لِلَّاجِئِينَ. الْحَالَةُ 2: يُرِيدُ مُتَقَدِّمٌ إِعَادَةَ اخْتِبَارِ الْكِفَايَةِ الْمِهْنِيَّةِ. أَيُّ عِبَارَتَيْنِ تُطَابِقَانِ الْوَضْعَ الْقَانُونِيَّ؟",
       "options": [
-        "يمكن نقل التصريح إلى شخص آخر.",
-        "الوظائف القيادية في الحراسة تتطلب اختبار المعرفة الفنية.",
-        "مخالفات قانون الحراسة تسقط بالتقادم بعد شهر واحد.",
-        "يمكن إعادة اختبار المعرفة الفنية لدى غرفة التجارة والصناعة."
+        "يُمْكِنُ نَقْلُ التَّرْخِيصِ إِلَى شَخْصٍ آخَرَ.",
+        "هَذِهِ الْوَظِيفَةُ الْقِيَادِيَّةُ تَتَطَلَّبُ اخْتِبَارَ الْكِفَايَةِ الْمِهْنِيَّةِ.",
+        "مُخَالَفَاتُ قَانُونِ الْحِرَاسَةِ تَسْقُطُ بِالتَّقَادُمِ بَعْدَ شَهْرٍ وَاحِدٍ.",
+        "يُمْكِنُ إِعَادَةُ اخْتِبَارِ الْكِفَايَةِ الْمِهْنِيَّةِ لَدَى غُرْفَةِ الصِّنَاعَةِ وَالتِّجَارَةِ."
       ],
-      "explanation": "الصحيح عبارتان: الوظائف القيادية في الحراسة تتطلب اختبار المعرفة الفنية. وأيضاً: يمكن إعادة اختبار المعرفة الفنية لدى غرفة التجارة والصناعة. الأساس القانوني: § 34a Abs. 1a GewO.",
+      "explanation": "تَتَطَلَّبُ حِرَاسَةُ مَآوِي اللَّاجِئِينَ بِصِفَةٍ قِيَادِيَّةٍ اخْتِبَارَ الْكِفَايَةِ الْمِهْنِيَّةِ وَفْقَ الْمَادَّةِ 34a الْفِقْرَةِ 1a الْجُمْلَةِ 2 رَقْمِ 4 مِنْ نِظَامِ الْمِهَنِ. وَيُمْكِنُ إِعَادَةُ الِاخْتِبَارِ وَفْقَ الْمَادَّةِ 11 الْفِقْرَةِ 6 مِنْ لَائِحَةِ الْحِرَاسَةِ.",
       "correct": [
         1,
         3
@@ -1830,7 +1830,7 @@
     "level": 3,
     "type": "single",
     "de": {
-      "q": "Ein Bewachungsunternehmen setzt einen Mitarbeiter ohne Sachkunde bei einer Großveranstaltung ein. Welche Aussage ist richtig?",
+      "q": "Ein Bewachungsunternehmen setzt einen Mitarbeiter ohne Sachkunde in leitender Funktion bei einer zugangsgeschützten Großveranstaltung ein. Welche Aussage ist richtig?",
       "options": [
         "Der Einsatz ist unzulässig und kann behördliche Maßnahmen gegen das Unternehmen auslösen.",
         "Die Bewachungserlaubnis ist nur für bewaffnete Tätigkeiten erforderlich.",
@@ -1840,18 +1840,18 @@
       "correct": [
         0
       ],
-      "explanation": "Richtig ist: Der Einsatz ist unzulässig und kann behördliche Maßnahmen gegen das Unternehmen auslösen. Rechtsgrundlage: § 34a Abs. 1a GewO.",
-      "ref": "§ 34a Abs. 1a GewO"
+      "explanation": "Für diese leitende Tätigkeit ist nach § 34a Abs. 1a Satz 2 Nr. 5 GewO die Sachkundeprüfung erforderlich. Der Einsatz ohne Sachkunde ist unzulässig und kann Maßnahmen der Gewerbeaufsicht nach sich ziehen.",
+      "ref": "§ 34a Abs. 1a Satz 2 Nr. 5 GewO"
     },
     "ar": {
-      "q": "تستخدم شركة حراسة موظفاً دون معرفة فنية في فعالية كبرى. أي من العبارات التالية صحيحة؟",
+      "q": "تَسْتَخْدِمُ شَرِكَةُ حِرَاسَةٍ مُوَظَّفًا دُونَ كِفَايَةٍ مِهْنِيَّةٍ بِصِفَةٍ قِيَادِيَّةٍ فِي فَعَالِيَّةٍ كُبْرَى مَحْمِيَّةِ الدُّخُولِ. أَيُّ الْعِبَارَاتِ التَّالِيَةِ صَحِيحَةٌ؟",
       "options": [
-        "الاستخدام غير جائز ويمكن أن يثير إجراءات إدارية ضد الشركة.",
-        "تصريح الحراسة مطلوب فقط للأنشطة المسلحة.",
-        "فحص الموثوقية تجريه دائرة الضرائب فقط.",
-        "يجوز ممارسة أي نشاط حراسة دون إبلاغ الجهة المختصة."
+        "الِاسْتِخْدَامُ غَيْرُ جَائِزٍ وَيُمْكِنُ أَنْ يُثِيرَ إِجْرَاءَاتٍ إِدَارِيَّةً ضِدَّ الشَّرِكَةِ.",
+        "تَرْخِيصُ الْحِرَاسَةِ مَطْلُوبٌ فَقَطْ لِلْأَنْشِطَةِ الْمُسَلَّحَةِ.",
+        "تَفْحَصُ دَائِرَةُ الضَّرَائِبِ فَقَطْ مُوثُوقِيَّةَ الشَّخْصِ.",
+        "يَجُوزُ مُزَاوَلَةُ أَيِّ نَشَاطِ حِرَاسَةٍ دُونَ إِبْلَاغِ الْجِهَةِ الْمُخْتَصَّةِ."
       ],
-      "explanation": "الصحيح: الاستخدام غير جائز ويمكن أن يثير إجراءات إدارية ضد الشركة. الأساس القانوني: § 34a Abs. 1a GewO. يجب مراعاة هذه القاعدة مباشرة في مهنة الحراسة.",
+      "explanation": "تَتَطَلَّبُ هَذِهِ الْوَظِيفَةُ الْقِيَادِيَّةُ اخْتِبَارَ الْكِفَايَةِ الْمِهْنِيَّةِ وَفْقَ الْمَادَّةِ 34a الْفِقْرَةِ 1a الْجُمْلَةِ 2 رَقْمِ 5 مِنْ نِظَامِ الْمِهَنِ. وَالِاسْتِخْدَامُ دُونَ كِفَايَةٍ مِهْنِيَّةٍ غَيْرُ جَائِزٍ وَيُمْكِنُ أَنْ يَسْتَدْعِيَ إِجْرَاءَاتٍ مِنْ جِهَةِ الرَّقَابَةِ عَلَى النَّشَاطِ التِّجَارِيِّ.",
       "correct": [
         0
       ]
@@ -1904,10 +1904,10 @@
     "level": 3,
     "type": "multiple",
     "de": {
-      "q": "Fall 1: Ein Bewachungsunternehmen setzt einen Mitarbeiter ohne Sachkunde bei einer Großveranstaltung ein. Fall 2: Die Behörde prüft die Zuverlässigkeit eines Antragstellers. Welche zwei Feststellungen treffen zu?",
+      "q": "Fall 1: Ein Bewachungsunternehmen setzt einen Mitarbeiter ohne Sachkunde in leitender Funktion bei einer zugangsgeschützten Großveranstaltung ein. Fall 2: Die Behörde prüft die Zuverlässigkeit eines Antragstellers. Welche zwei Feststellungen treffen zu?",
       "options": [
         "Grundlage sind Auskünfte aus dem Bundeszentralregister und dem Gewerbezentralregister.",
-        "Die Industrie- und Handelskammer erteilt die Bewachungserlaubnis.",
+        "Die IHK erteilt die Bewachungserlaubnis.",
         "Der Einsatz ist unzulässig und kann behördliche Maßnahmen gegen das Unternehmen auslösen.",
         "Die Erlaubnis ist unbefristet und kann nicht widerrufen werden."
       ],
@@ -1915,18 +1915,18 @@
         0,
         2
       ],
-      "explanation": "Richtig sind zwei Aussagen: Der Einsatz ist unzulässig und kann behördliche Maßnahmen gegen das Unternehmen auslösen. Und: Grundlage sind Auskünfte aus dem Bundeszentralregister und dem Gewerbezentralregister. Rechtsgrundlage: § 34a Abs. 1a GewO.",
-      "ref": "§ 34a Abs. 1a GewO"
+      "explanation": "Für die leitende Bewachung einer zugangsgeschützten Großveranstaltung ist die Sachkundeprüfung erforderlich; der Einsatz ohne Sachkunde ist unzulässig. Die Zuverlässigkeit wird unter anderem anhand von Auskünften aus dem Bundeszentralregister und dem Gewerbezentralregister geprüft.",
+      "ref": "§ 34a Abs. 1a Satz 2 Nr. 5 GewO; § 34a Abs. 1 Nr. 1 GewO"
     },
     "ar": {
-      "q": "الحالة 1: تستخدم شركة حراسة موظفاً دون معرفة فنية في فعالية كبرى. الحالة 2: تفحص الجهة موثوقية مقدم الطلب. أي استنتاجين من التالي ينطبقان؟",
+      "q": "الْحَالَةُ 1: تَسْتَخْدِمُ شَرِكَةُ حِرَاسَةٍ مُوَظَّفًا دُونَ كِفَايَةٍ مِهْنِيَّةٍ بِصِفَةٍ قِيَادِيَّةٍ فِي فَعَالِيَّةٍ كُبْرَى مَحْمِيَّةِ الدُّخُولِ. الْحَالَةُ 2: تَفْحَصُ الْجِهَةُ مُوثُوقِيَّةَ مُقَدِّمِ طَلَبٍ. أَيُّ اسْتِنْتَاجَيْنِ مِمَّا يَلِي يَنْطَبِقَانِ؟",
       "options": [
-        "الأساس معلومات من السجل المركزي الاتحادي وسجل الأنشطة التجارية.",
-        "غرفة التجارة والصناعة هي التي تمنح تصريح الحراسة.",
-        "الاستخدام غير جائز ويمكن أن يثير إجراءات إدارية ضد الشركة.",
-        "التصريح غير محدد المدة ولا يمكن سحبه."
+        "الْأَسَاسُ مَعْلُومَاتٌ مِنَ السِّجِلِّ الْمَرْكَزِيِّ الِاتِّحَادِيِّ وَسِجِلِّ الْأَنْشِطَةِ التِّجَارِيَّةِ.",
+        "غُرْفَةُ الصِّنَاعَةِ وَالتِّجَارَةِ تَمْنَحُ تَرْخِيصَ الْحِرَاسَةِ.",
+        "الِاسْتِخْدَامُ غَيْرُ جَائِزٍ وَيُمْكِنُ أَنْ يُثِيرَ إِجْرَاءَاتٍ إِدَارِيَّةً ضِدَّ الشَّرِكَةِ.",
+        "التَّرْخِيصُ غَيْرُ مُحَدَّدِ الْمُدَّةِ وَلَا يُمْكِنُ سَحْبُهُ."
       ],
-      "explanation": "الصحيح عبارتان: الاستخدام غير جائز ويمكن أن يثير إجراءات إدارية ضد الشركة. وأيضاً: الأساس معلومات من السجل المركزي الاتحادي وسجل الأنشطة التجارية. الأساس القانوني: § 34a Abs. 1a GewO.",
+      "explanation": "تَتَطَلَّبُ الْحِرَاسَةُ الْقِيَادِيَّةُ لِفَعَالِيَّةٍ كُبْرَى مَحْمِيَّةِ الدُّخُولِ اخْتِبَارَ الْكِفَايَةِ الْمِهْنِيَّةِ، وَالِاسْتِخْدَامُ دُونَهُ غَيْرُ جَائِزٍ. وَتُفْحَصُ الْمُوثُوقِيَّةُ مِنْ بَيْنِ مَا تُفْحَصُ بِهِ مَعْلُومَاتٌ مِنَ السِّجِلِّ الْمَرْكَزِيِّ الِاتِّحَادِيِّ وَسِجِلِّ الْأَنْشِطَةِ التِّجَارِيَّةِ.",
       "correct": [
         0,
         2

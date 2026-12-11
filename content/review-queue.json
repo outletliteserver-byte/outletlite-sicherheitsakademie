@@ -312,10 +312,13 @@
       "kind": "written",
       "section": "r01",
       "file": "content/questions/r01.json",
-      "contentSha256": "da902d22bfaf39f7e31a85cc610f9c03620a3e98353dd5db1b94ede6a35fe692",
+      "contentSha256": "b9f43811be10efeb398db2e2b7edd2c6e896cb7475430fc1638f10f6455853be",
       "legal": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-batch-r01-legal-20261211.md"
+        ],
+        "reviewer": "assistant statutory source check, not lawyer certification"
       },
       "translation": {
         "status": "PENDING",
@@ -329,7 +332,7 @@
         "status": "PENDING",
         "evidence": []
       },
-      "correction": "NOT_ASSESSED"
+      "correction": "CORRECTED_PARTIAL_REVIEW"
     },
     {
       "id": "SK-R01-0014",
@@ -362,10 +365,13 @@
       "kind": "written",
       "section": "r01",
       "file": "content/questions/r01.json",
-      "contentSha256": "471d23a49d2c51043bb45725c010b3cb82c79611e50bff64ef672bb4cc02fb76",
+      "contentSha256": "54f9cd069748fa30ce4352b1de8e0dbbec45935b0d771e545180aff552fe54cb",
       "legal": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-batch-r01-legal-20261211.md"
+        ],
+        "reviewer": "assistant statutory source check, not lawyer certification"
       },
       "translation": {
         "status": "PENDING",
@@ -379,7 +385,7 @@
         "status": "PENDING",
         "evidence": []
       },
-      "correction": "NOT_ASSESSED"
+      "correction": "CORRECTED_PARTIAL_REVIEW"
     },
     {
       "id": "SK-R01-0016",
@@ -462,10 +468,13 @@
       "kind": "written",
       "section": "r01",
       "file": "content/questions/r01.json",
-      "contentSha256": "44b37a5f628b0a0034202a7ad2524c9ff265cc219d1b1fdb505d29bd2e4de3bf",
+      "contentSha256": "ff73b0e8c7863600668c7e3271c0fdf8c6e336b634db7483bcc34a86fd6391a7",
       "legal": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-batch-r01-legal-20261211.md"
+        ],
+        "reviewer": "assistant statutory source check, not lawyer certification"
       },
       "translation": {
         "status": "PENDING",
@@ -479,7 +488,7 @@
         "status": "PENDING",
         "evidence": []
       },
-      "correction": "NOT_ASSESSED"
+      "correction": "CORRECTED_PARTIAL_REVIEW"
     },
     {
       "id": "SK-R01-0020",
@@ -541,10 +550,13 @@
       "kind": "written",
       "section": "r01",
       "file": "content/questions/r01.json",
-      "contentSha256": "4e2e49a7999083ccd69539b5d2a0827193aa05ca47b8ff028cb4a8b262daeb7c",
+      "contentSha256": "eed7d7e34c942805f754f6a489c44d34c84ee4fc9cb00fdf446f5afc004ca577",
       "legal": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-batch-r01-legal-20261211.md"
+        ],
+        "reviewer": "assistant statutory source check, not lawyer certification"
       },
       "translation": {
         "status": "PENDING",
@@ -558,7 +570,7 @@
         "status": "PENDING",
         "evidence": []
       },
-      "correction": "NOT_ASSESSED"
+      "correction": "CORRECTED_PARTIAL_REVIEW"
     },
     {
       "id": "SK-R01-0023",
@@ -566,10 +578,13 @@
       "kind": "written",
       "section": "r01",
       "file": "content/questions/r01.json",
-      "contentSha256": "3bd5cde4a60dbaf6bf130035dd54c1e8cc4fe561b5073d353eda1fa402410c71",
+      "contentSha256": "a83f8054c85326afbd3d75ff6b542638f45324a59a82a9ab4630f910a1cbe02b",
       "legal": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-batch-r01-legal-20261211.md"
+        ],
+        "reviewer": "assistant statutory source check, not lawyer certification"
       },
       "translation": {
         "status": "PENDING",
@@ -583,7 +598,7 @@
         "status": "PENDING",
         "evidence": []
       },
-      "correction": "NOT_ASSESSED"
+      "correction": "CORRECTED_PARTIAL_REVIEW"
     },
     {
       "id": "SK-R01-0024",
@@ -591,10 +606,13 @@
       "kind": "written",
       "section": "r01",
       "file": "content/questions/r01.json",
-      "contentSha256": "e8bbe095b3e861a4ef0fa629d5934a31f79b92caa977c9cc0931b2f2242692f2",
+      "contentSha256": "9338ca0d43bb0c04e4318b2353c44f6d7971f95f04600e366eaffa40aa8542f2",
       "legal": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-batch-r01-legal-20261211.md"
+        ],
+        "reviewer": "assistant statutory source check, not lawyer certification"
       },
       "translation": {
         "status": "PENDING",
@@ -608,7 +626,7 @@
         "status": "PENDING",
         "evidence": []
       },
-      "correction": "NOT_ASSESSED"
+      "correction": "CORRECTED_PARTIAL_REVIEW"
     },
     {
       "id": "SK-R01-0025",
@@ -616,10 +634,13 @@
       "kind": "written",
       "section": "r01",
       "file": "content/questions/r01.json",
-      "contentSha256": "23a428b409f3ebd491e2f041c3e643032e85a448b24b341b3106148f4c5555ef",
+      "contentSha256": "db57a3e0ca58a25716e1cedae8892b1bdf673d91fb0e7a9d3644bed9b3dcd793",
       "legal": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-batch-r01-legal-20261211.md"
+        ],
+        "reviewer": "assistant statutory source check, not lawyer certification"
       },
       "translation": {
         "status": "PENDING",
@@ -633,7 +654,7 @@
         "status": "PENDING",
         "evidence": []
       },
-      "correction": "NOT_ASSESSED"
+      "correction": "CORRECTED_PARTIAL_REVIEW"
     },
     {
       "id": "SK-R01-0026",
@@ -641,10 +662,13 @@
       "kind": "written",
       "section": "r01",
       "file": "content/questions/r01.json",
-      "contentSha256": "bc00d3a6a3be049db9cab3323fb76656803f0654d725a27fb93a332cfa97bb92",
+      "contentSha256": "089e52d27fe7d977017f9ceb18da4b07fe2025291a1bceba1415fc8047738b7c",
       "legal": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-batch-r01-legal-20261211.md"
+        ],
+        "reviewer": "assistant statutory source check, not lawyer certification"
       },
       "translation": {
         "status": "PENDING",
@@ -658,7 +682,7 @@
         "status": "PENDING",
         "evidence": []
       },
-      "correction": "NOT_ASSESSED"
+      "correction": "CORRECTED_PARTIAL_REVIEW"
     },
     {
       "id": "SK-R01-0027",
@@ -666,10 +690,13 @@
       "kind": "written",
       "section": "r01",
       "file": "content/questions/r01.json",
-      "contentSha256": "123cdb5982e9d4d6bef5daffa9d0204fb157fde2c0685b164628a1a181a9be19",
+      "contentSha256": "37c5672cb4672bf33ed979d8a8a65c4c9a71ae7461305f6d173b8aa8cbca671b",
       "legal": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-batch-r01-legal-20261211.md"
+        ],
+        "reviewer": "assistant statutory source check, not lawyer certification"
       },
       "translation": {
         "status": "PENDING",
@@ -683,7 +710,7 @@
         "status": "PENDING",
         "evidence": []
       },
-      "correction": "NOT_ASSESSED"
+      "correction": "CORRECTED_PARTIAL_REVIEW"
     },
     {
       "id": "SK-R01-0028",
@@ -691,10 +718,13 @@
       "kind": "written",
       "section": "r01",
       "file": "content/questions/r01.json",
-      "contentSha256": "77acdf430329e7aaff7d42e4fa0034c9513dd854a5c762af73bcc0c4b670d775",
+      "contentSha256": "dc656e9f96c5cfcfd2e3886b1b89501543ff0ba280f51d17e2097b285bf73869",
       "legal": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-batch-r01-legal-20261211.md"
+        ],
+        "reviewer": "assistant statutory source check, not lawyer certification"
       },
       "translation": {
         "status": "PENDING",
@@ -708,7 +738,7 @@
         "status": "PENDING",
         "evidence": []
       },
-      "correction": "NOT_ASSESSED"
+      "correction": "CORRECTED_PARTIAL_REVIEW"
     },
     {
       "id": "SK-R01-0029",
@@ -741,10 +771,13 @@
       "kind": "written",
       "section": "r01",
       "file": "content/questions/r01.json",
-      "contentSha256": "eab89f818c14bc97a86f7b5d8146900e238e4fc1c4e0a7c31b31d7ea01fcb986",
+      "contentSha256": "ce84b8f84241c1898d8a5db1823b298517267aeca2fd55d4dd5ea8aa4e13cad8",
       "legal": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-batch-r01-legal-20261211.md"
+        ],
+        "reviewer": "assistant statutory source check, not lawyer certification"
       },
       "translation": {
         "status": "PENDING",
@@ -758,7 +791,7 @@
         "status": "PENDING",
         "evidence": []
       },
-      "correction": "NOT_ASSESSED"
+      "correction": "CORRECTED_PARTIAL_REVIEW"
     },
     {
       "id": "SK-R01-0031",
@@ -766,10 +799,13 @@
       "kind": "written",
       "section": "r01",
       "file": "content/questions/r01.json",
-      "contentSha256": "cf6c79bc1ad1ee40a7992e5b5d16f945c6bff0bedfbf60aa75950a92747f708d",
+      "contentSha256": "2ae266ab7d5ca02e10932c0c78a0180135a465fba2846071caf292561d26e1a0",
       "legal": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-batch-r01-legal-20261211.md"
+        ],
+        "reviewer": "assistant statutory source check, not lawyer certification"
       },
       "translation": {
         "status": "PENDING",
@@ -783,7 +819,7 @@
         "status": "PENDING",
         "evidence": []
       },
-      "correction": "NOT_ASSESSED"
+      "correction": "CORRECTED_PARTIAL_REVIEW"
     },
     {
       "id": "SK-R01-0032",
@@ -816,10 +852,13 @@
       "kind": "written",
       "section": "r01",
       "file": "content/questions/r01.json",
-      "contentSha256": "a80c6be5bfc082a5201eb2df2435b6750fcd54dc5e91fe546cb3c86bdba7a431",
+      "contentSha256": "303370f33d7313e3ee200a32a85823ddc8049fe1b6be362e36fef1ee9713361e",
       "legal": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-batch-r01-legal-20261211.md"
+        ],
+        "reviewer": "assistant statutory source check, not lawyer certification"
       },
       "translation": {
         "status": "PENDING",
@@ -833,7 +872,7 @@
         "status": "PENDING",
         "evidence": []
       },
-      "correction": "NOT_ASSESSED"
+      "correction": "CORRECTED_PARTIAL_REVIEW"
     },
     {
       "id": "SK-R01-0034",
@@ -866,10 +905,13 @@
       "kind": "written",
       "section": "r01",
       "file": "content/questions/r01.json",
-      "contentSha256": "0cf835b378a734e977cf016fabcb2770e62f419d3d36b11c0c4e01c934d3c558",
+      "contentSha256": "a750b1c8c9f28563754d7d7e0492c092f3785d8cb1a629ce3766453fe9c12fd5",
       "legal": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-batch-r01-legal-20261211.md"
+        ],
+        "reviewer": "assistant statutory source check, not lawyer certification"
       },
       "translation": {
         "status": "PENDING",
@@ -883,7 +925,7 @@
         "status": "PENDING",
         "evidence": []
       },
-      "correction": "NOT_ASSESSED"
+      "correction": "CORRECTED_PARTIAL_REVIEW"
     },
     {
       "id": "SK-R01-0036",
@@ -891,10 +933,13 @@
       "kind": "written",
       "section": "r01",
       "file": "content/questions/r01.json",
-      "contentSha256": "09ba95e7088d3ef7509c310388135ba8b753911e7719a9d3ad31e04126c7be18",
+      "contentSha256": "b7e752a8bc12d43de19c08dadedde766224703df859a24be49113311e951298e",
       "legal": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-batch-r01-legal-20261211.md"
+        ],
+        "reviewer": "assistant statutory source check, not lawyer certification"
       },
       "translation": {
         "status": "PENDING",
@@ -908,7 +953,7 @@
         "status": "PENDING",
         "evidence": []
       },
-      "correction": "NOT_ASSESSED"
+      "correction": "CORRECTED_PARTIAL_REVIEW"
     },
     {
       "id": "SK-R01-0037",
@@ -941,10 +986,13 @@
       "kind": "written",
       "section": "r01",
       "file": "content/questions/r01.json",
-      "contentSha256": "a67f1f6ad3e1c499bea47ea7abdb0c8242c831994e21d2a63a0c979d9d58621c",
+      "contentSha256": "ef4d5b286f76afb2a6b50be7408298594d1071d0fe71a295603df7b2ee3f38bf",
       "legal": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-batch-r01-legal-20261211.md"
+        ],
+        "reviewer": "assistant statutory source check, not lawyer certification"
       },
       "translation": {
         "status": "PENDING",
@@ -958,7 +1006,7 @@
         "status": "PENDING",
         "evidence": []
       },
-      "correction": "NOT_ASSESSED"
+      "correction": "CORRECTED_PARTIAL_REVIEW"
     },
     {
       "id": "SK-R01-0039",
@@ -966,10 +1014,13 @@
       "kind": "written",
       "section": "r01",
       "file": "content/questions/r01.json",
-      "contentSha256": "609c4dcb5adce1579fae6564c221e4ac5cc5087e45942e053efcd0fe6ad41d05",
+      "contentSha256": "86012bc77fa20d457471cf8ab97997790a88d40b5056056fa08df2d782854ae1",
       "legal": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-batch-r01-legal-20261211.md"
+        ],
+        "reviewer": "assistant statutory source check, not lawyer certification"
       },
       "translation": {
         "status": "PENDING",
@@ -983,7 +1034,7 @@
         "status": "PENDING",
         "evidence": []
       },
-      "correction": "NOT_ASSESSED"
+      "correction": "CORRECTED_PARTIAL_REVIEW"
     },
     {
       "id": "SK-R01-0040",
@@ -991,10 +1042,13 @@
       "kind": "written",
       "section": "r01",
       "file": "content/questions/r01.json",
-      "contentSha256": "d377b0ba0debfdbe7f444933e0f2fa2fe8a0daff60a22aff1d2d968702e49455",
+      "contentSha256": "9586015494da31299d67be25f4fbf4b8814094a41f7103b8ff55c5728a465282",
       "legal": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-batch-r01-legal-20261211.md"
+        ],
+        "reviewer": "assistant statutory source check, not lawyer certification"
       },
       "translation": {
         "status": "PENDING",
@@ -1008,7 +1062,7 @@
         "status": "PENDING",
         "evidence": []
       },
-      "correction": "NOT_ASSESSED"
+      "correction": "CORRECTED_PARTIAL_REVIEW"
     },
     {
       "id": "SK-R01-0041",
@@ -1016,10 +1070,13 @@
       "kind": "written",
       "section": "r01",
       "file": "content/questions/r01.json",
-      "contentSha256": "f8d6b1b236f8e5bbd64b7c0f743311ba5a436e576d6b2e868d6e6c1f4ab211d6",
+      "contentSha256": "cd1a554280d82d57e28329be403fdf4161397f8f9d1f5bdc9bf8871945442f7d",
       "legal": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-batch-r01-legal-20261211.md"
+        ],
+        "reviewer": "assistant statutory source check, not lawyer certification"
       },
       "translation": {
         "status": "PENDING",
@@ -1033,7 +1090,7 @@
         "status": "PENDING",
         "evidence": []
       },
-      "correction": "NOT_ASSESSED"
+      "correction": "CORRECTED_PARTIAL_REVIEW"
     },
     {
       "id": "SK-R01-0042",
@@ -1041,10 +1098,13 @@
       "kind": "written",
       "section": "r01",
       "file": "content/questions/r01.json",
-      "contentSha256": "686a8dd24df21ff3353f6ef4af5cf90997f258c921da1e30fca702042823d089",
+      "contentSha256": "5c13d86da1990d1f0a156162997fdd98f813976f7ec36278d221f0aac61307cc",
       "legal": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-batch-r01-legal-20261211.md"
+        ],
+        "reviewer": "assistant statutory source check, not lawyer certification"
       },
       "translation": {
         "status": "PENDING",
@@ -1058,7 +1118,7 @@
         "status": "PENDING",
         "evidence": []
       },
-      "correction": "NOT_ASSESSED"
+      "correction": "CORRECTED_PARTIAL_REVIEW"
     },
     {
       "id": "SK-R01-0043",
@@ -1141,10 +1201,13 @@
       "kind": "written",
       "section": "r01",
       "file": "content/questions/r01.json",
-      "contentSha256": "5ac34f6f9b0de1183ef78b3fe7072ac5cd1ba34bbd3d51914204b3d55ec009c0",
+      "contentSha256": "d739ecb46fd6995fe68387d94526381edf8112ef9d450e382a63aed7a3665623",
       "legal": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-batch-r01-legal-20261211.md"
+        ],
+        "reviewer": "assistant statutory source check, not lawyer certification"
       },
       "translation": {
         "status": "PENDING",
@@ -1158,7 +1221,7 @@
         "status": "PENDING",
         "evidence": []
       },
-      "correction": "NOT_ASSESSED"
+      "correction": "CORRECTED_PARTIAL_REVIEW"
     },
     {
       "id": "SK-R01-0047",
@@ -1166,10 +1229,13 @@
       "kind": "written",
       "section": "r01",
       "file": "content/questions/r01.json",
-      "contentSha256": "779653608de5903bfa0dea5e3d71d7d8c08d8f27a89dcbd68419583fc5340411",
+      "contentSha256": "0a6328411e10596f924b9c08ba99e8a72fe4fab35d75a6d6ef332559b06afab9",
       "legal": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-batch-r01-legal-20261211.md"
+        ],
+        "reviewer": "assistant statutory source check, not lawyer certification"
       },
       "translation": {
         "status": "PENDING",
@@ -1183,7 +1249,7 @@
         "status": "PENDING",
         "evidence": []
       },
-      "correction": "NOT_ASSESSED"
+      "correction": "CORRECTED_PARTIAL_REVIEW"
     },
     {
       "id": "SK-R01-0048",
@@ -1191,10 +1257,13 @@
       "kind": "written",
       "section": "r01",
       "file": "content/questions/r01.json",
-      "contentSha256": "2473482e5666a5f199354b976c37f0d54629514a7a263138bf1937547f5da0e5",
+      "contentSha256": "56b89261d81ad4dfd7eaa06ebdbbed1bac76254929f5b2af5d5a2b16e47d283f",
       "legal": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-batch-r01-legal-20261211.md"
+        ],
+        "reviewer": "assistant statutory source check, not lawyer certification"
       },
       "translation": {
         "status": "PENDING",
@@ -1208,7 +1277,7 @@
         "status": "PENDING",
         "evidence": []
       },
-      "correction": "NOT_ASSESSED"
+      "correction": "CORRECTED_PARTIAL_REVIEW"
     },
     {
       "id": "SK-R01-0049",
@@ -1216,10 +1285,13 @@
       "kind": "written",
       "section": "r01",
       "file": "content/questions/r01.json",
-      "contentSha256": "647d4a969bd81128bb3b45a2aeb4ae6dc47b7754de2a815f87b79a21f469f242",
+      "contentSha256": "124bcbe70cd4174c34906c7a14db5a8811384447fc0ac845d4506ea1219f102c",
       "legal": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-batch-r01-legal-20261211.md"
+        ],
+        "reviewer": "assistant statutory source check, not lawyer certification"
       },
       "translation": {
         "status": "PENDING",
@@ -1233,7 +1305,7 @@
         "status": "PENDING",
         "evidence": []
       },
-      "correction": "NOT_ASSESSED"
+      "correction": "CORRECTED_PARTIAL_REVIEW"
     },
     {
       "id": "SK-R01-0050",
@@ -1266,10 +1338,13 @@
       "kind": "written",
       "section": "r01",
       "file": "content/questions/r01.json",
-      "contentSha256": "95bbd24d8fe93cf6aadf602951544ae8e919d0ad9c81574b9e4d0e9b1c20f7bb",
+      "contentSha256": "408124bbede9a9b7636c56fdffa4fe386b9a7fdc94b01600c210f4a9cbab8b5a",
       "legal": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-batch-r01-legal-20261211.md"
+        ],
+        "reviewer": "assistant statutory source check, not lawyer certification"
       },
       "translation": {
         "status": "PENDING",
@@ -1283,7 +1358,7 @@
         "status": "PENDING",
         "evidence": []
       },
-      "correction": "NOT_ASSESSED"
+      "correction": "CORRECTED_PARTIAL_REVIEW"
     },
     {
       "id": "SK-R01-0052",
@@ -24166,10 +24241,13 @@
       "kind": "written",
       "section": "r06",
       "file": "content/questions/r06.json",
-      "contentSha256": "5f3d0d83babdf9ee98dea1d6547e31552eb6d1b504f7c77d3e19c82bbcb4ba90",
+      "contentSha256": "ce201f6d602f80077f1fd6d764f48d77f5f9c8c982d6a4b186ec9ad8c161c103",
       "legal": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-batch-r01-legal-20261211.md"
+        ],
+        "reviewer": "assistant statutory source check, not lawyer certification"
       },
       "translation": {
         "status": "PENDING",
@@ -24183,7 +24261,7 @@
         "status": "PENDING",
         "evidence": []
       },
-      "correction": "NOT_ASSESSED"
+      "correction": "CORRECTED_PARTIAL_REVIEW"
     },
     {
       "id": "SK-R06-0048",
@@ -24191,10 +24269,13 @@
       "kind": "written",
       "section": "r06",
       "file": "content/questions/r06.json",
-      "contentSha256": "d43e97700b0554caac93c14fada1971e649f32c03a863993da966a787966a008",
+      "contentSha256": "c2185263a76769c21df6c338b6ac97caed14dac249c19f031afce410b7a6c6a2",
       "legal": {
-        "status": "PENDING",
-        "evidence": []
+        "status": "REVIEWED",
+        "evidence": [
+          "docs/content-review-batch-r01-legal-20261211.md"
+        ],
+        "reviewer": "assistant statutory source check, not lawyer certification"
       },
       "translation": {
         "status": "PENDING",
@@ -24208,7 +24289,7 @@
         "status": "PENDING",
         "evidence": []
       },
-      "correction": "NOT_ASSESSED"
+      "correction": "CORRECTED_PARTIAL_REVIEW"
     },
     {
       "id": "SK-R06-0049",
