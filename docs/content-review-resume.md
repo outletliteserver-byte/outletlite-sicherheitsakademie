@@ -13,8 +13,9 @@
 
 ## Resume precisely
 
-1. Continue Sachkunde written `content/questions/r01.json`, starting at
-   `SK-R01-0005`; use the subject and stable ID in each queue record.
+1. Continue Sachkunde written `content/questions/r01.json`: finish the pending
+   `SK-R01-0001` through `SK-R01-0003`, then continue from `SK-R01-0005`;
+   use the subject and stable ID in each queue record.
 2. Verify the legal proposition and distractors against authoritative sources.
    Document sources, findings, reviewer identity and date; record independent
    translation, vocalization and educational reviews separately.
