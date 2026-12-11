@@ -1,17 +1,13 @@
-﻿import { useEffect, useMemo, useRef, useState } from 'react';
-import { Icon, Bar, Pill } from '../../app/src/components/ui';
+﻿import { useEffect, useRef, useState } from 'react';
+import { Icon, Pill } from '../../app/src/components/ui';
 import { navigate } from '../../app/src/lib/router';
 import { useAppState, addExam } from '../../app/src/store';
 import { buildExam, scoreTask } from '../../app/src/lib/study';
-import { useLang, levelLabel } from '../i18n';
+import { configForTrack } from '../../app/src/lib/exam-config';
+import { useLang } from '../i18n';
 import { Bilingual } from '../components/Bilingual';
 import type { PageCtx } from '../App';
 import type { Question, ExamResult } from '../../app/src/types';
-
-const EXAM_SIZE_SACHKUNDE = 82;
-const EXAM_MINUTES_SACHKUNDE = 90;
-const EXAM_SIZE_UNTERRICHTUNG = 40;
-const EXAM_MINUTES_UNTERRICHTUNG = 45;
 
 function getCorrect(q: Question): number[] {
   return (q.correct ?? q.de.correct ?? []).slice().sort((a, b) => a - b);
@@ -26,20 +22,25 @@ export function Exam({ ctx }: { ctx: PageCtx }) {
   const [answers, setAnswers] = useState<Record<string, number[]>>({});
   const [flagged, setFlagged] = useState<Set<string>>(new Set());
   const track = ((state.settings as any).track === 'unterrichtung') ? 'unterrichtung' : 'sachkunde';
-  const EXAM_SIZE = track === 'unterrichtung' ? EXAM_SIZE_UNTERRICHTUNG : EXAM_SIZE_SACHKUNDE;
-  const EXAM_MINUTES = track === 'unterrichtung' ? EXAM_MINUTES_UNTERRICHTUNG : EXAM_MINUTES_SACHKUNDE;
-  const [remaining, setRemaining] = useState(EXAM_MINUTES * 60);
+  const cfg = configForTrack(track);
+  const [remaining, setRemaining] = useState(cfg.minutes * 60);
   const [startedAt, setStartedAt] = useState<number>(0);
   const [showConfirm, setShowConfirm] = useState(false);
+  const [startError, setStartError] = useState<string | null>(null);
   const timerRef = useRef<number | null>(null);
 
   const start = () => {
-    const qs = buildExam(state, ctx.sections, ctx.bySection, EXAM_SIZE);
+    const qs = buildExam(state, ctx.sections, ctx.bySection, cfg.totalQuestions, { targetSingle: cfg.targetSingle, targetMultiple: cfg.targetMultiple });
+    if (qs.length < cfg.totalQuestions) {
+      setStartError(`Nicht genügend eindeutige Fragen verfügbar (${qs.length}/${cfg.totalQuestions}). Bitte Fragenbestand ergänzen.`);
+      return;
+    }
+    setStartError(null);
     setQuestions(qs);
     setAnswers({});
     setFlagged(new Set());
     setIndex(0);
-    setRemaining(EXAM_MINUTES * 60);
+    setRemaining(cfg.minutes * 60);
     setStartedAt(Date.now());
     setPhase('run');
   };
@@ -66,7 +67,7 @@ export function Exam({ ctx }: { ctx: PageCtx }) {
     }
   }, [remaining, phase]); // eslint-disable-line
 
-  function submit(auto = false) {
+  function submit(_auto = false) {
     if (timerRef.current) window.clearInterval(timerRef.current);
     const perSection: Record<string, { points: number; max: number }> = {};
     let points = 0;
@@ -74,7 +75,7 @@ export function Exam({ ctx }: { ctx: PageCtx }) {
     const wrongIds: string[] = [];
     for (const q of questions) {
       const sel = answers[q.id] ?? [];
-      const sc = scoreTask(q, sel);
+      const sc = scoreTask(q, sel, { singlePoints: cfg.singlePoints, multiplePoints: cfg.multiplePoints });
       points += sc.points;
       maxPoints += sc.max;
       const ps = perSection[q.section] ?? { points: 0, max: 0 };
@@ -83,7 +84,10 @@ export function Exam({ ctx }: { ctx: PageCtx }) {
       perSection[q.section] = ps;
       if (sc.points < sc.max) wrongIds.push(q.id);
     }
+    points = Math.round(points * 100) / 100;
+    maxPoints = Math.round(maxPoints * 100) / 100;
     const percent = maxPoints ? Math.round((points / maxPoints) * 100) : 0;
+    const passed = points >= cfg.passPoints;
     const result: ExamResult = {
       id: `ex-${Date.now()}`,
       kind: 'written',
@@ -91,7 +95,7 @@ export function Exam({ ctx }: { ctx: PageCtx }) {
       points,
       maxPoints,
       percent,
-      passed: percent >= 50,
+      passed,
       durationSec: Math.max(1, Math.round((Date.now() - startedAt) / 1000)),
       perSection,
       wrongIds,
@@ -118,8 +122,9 @@ export function Exam({ ctx }: { ctx: PageCtx }) {
   if (phase === 'intro') {
     const title = track === 'unterrichtung' ? 'Wissenskontrolle (Unterrichtung)' : t('exam.title');
     const subtitle = track === 'unterrichtung'
-      ? `${EXAM_SIZE} Aufgaben, ${EXAM_MINUTES} Minuten. Übung zur Wissenskontrolle für die Unterrichtung nach §34a GewO – keine offizielle IHK-Sachkundeprüfung.`
-      : t('exam.subtitle');
+      ? `${cfg.totalQuestions} Aufgaben, ${cfg.minutes} Minuten. Interne Übung zur Wissenskontrolle der Unterrichtung nach §34a GewO – keine offizielle IHK-Prüfung und kein Zertifikat.`
+      : `${cfg.totalQuestions} Aufgaben, ${cfg.minutes} Minuten, ${cfg.totalPoints} Punkte. Bestehen ab ${cfg.passPoints} Punkten. Übungssimulation – keine offizielle IHK-Prüfung.`;
+    const canStart = ctx.questions.length >= cfg.totalQuestions;
     return (
       <div className="page">
         <div className="page-head">
@@ -130,15 +135,21 @@ export function Exam({ ctx }: { ctx: PageCtx }) {
           </div>
         </div>
         <section className="card card-accent" style={{ maxWidth: 760 }}>
-          <h2 className="card-title">{t('exam.title')}</h2>
+          <h2 className="card-title">{title}</h2>
           <ul className="check-list">
-            <li><Icon name="check" size={16} /> 82 {t('common.questions')} Â· {t('exam.subtitle')}</li>
-            <li><Icon name="clock" size={16} /> 90 {t('common.minutes')}</li>
-            <li><Icon name="target" size={16} /> {t('result.passAt')}</li>
+            <li><Icon name="check" size={16} /> {cfg.totalQuestions} {t('common.questions')} · {cfg.totalPoints} Punkte</li>
+            <li><Icon name="clock" size={16} /> {cfg.minutes} {t('common.minutes')}</li>
+            <li><Icon name="target" size={16} /> Bestehen ab {cfg.passPoints} Punkten (Punktewertung, nicht Prozent der Fragenzahl)</li>
           </ul>
-          <p className="muted small" style={{ marginTop: 12 }}>{t('exam.disclaimer')}</p>
+          <p className="muted small" style={{ marginTop: 12 }}>
+            {track === 'sachkunde'
+              ? 'Simulation zur Lernkontrolle. Teilpunkte (versioniert): Aufgabenpunkte × max(0, richtige − falsche Markierungen) / richtige Antworten; Minimum 0. Offizielle IHK-Regeln können je Prüfungsordnung variieren; Konfiguration versioniert.'
+              : 'Interne Wissenskontrolle zur Lernunterstützung. Keine offizielle Unterrichtung, keine Bescheinigung, kein Ersatz für die IHK-Unterrichtung nach §34a GewO.'}
+          </p>
+          {!canStart && <p className="muted small" style={{ marginTop: 12, color: '#ffb3b3' }}>Nicht genügend eindeutige Fragen im aktiven Track ({ctx.questions.length}/{cfg.totalQuestions}).</p>}
+          {startError && <p className="muted small" style={{ marginTop: 12, color: '#ffb3b3' }}>{startError}</p>}
           <div className="actions" style={{ marginTop: 18 }}>
-            <button className="btn btn-primary" onClick={start}><Icon name="play" size={18} /> {t('exam.start')}</button>
+            <button className="btn btn-primary" onClick={start} disabled={!canStart}><Icon name="play" size={18} /> {t('exam.start')}</button>
           </div>
         </section>
       </div>

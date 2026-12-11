@@ -1,5 +1,6 @@
 import type { AppState, Question, SectionMeta } from '../types';
 import { todayKey } from '../store';
+import type { ExamConfig } from './exam-config';
 
 export type Pool = { questions: Question[]; sections: SectionMeta[]; bySection: Map<string, Question[]> };
 
@@ -45,12 +46,10 @@ export function wrongQuestions(state: AppState, pool: Question[]): Question[] {
   });
 }
 
-/** Builds the daily cycle: due cards first, then unseen, then solid cards for review. */
 export function buildDaily(state: AppState, pool: Question[], size = 20): Question[] {
   const due = shuffle(dueQuestions(state, pool));
   const unseen = shuffle(unseenQuestions(state, pool));
   const rest = shuffle(pool.filter((q) => state.records[q.id]));
-
   const out: Question[] = [];
   const push = (list: Question[]) => {
     for (const q of list) {
@@ -65,15 +64,13 @@ export function buildDaily(state: AppState, pool: Question[], size = 20): Questi
   return out;
 }
 
-/** Builds a weekly set that mirrors the section weighting of the real written exam. */
 export function buildWeekly(state: AppState, sections: SectionMeta[], bySection: Map<string, Question[]>, size = 82): Question[] {
   const active = sections.filter((s) => s.count > 0);
-  const totalCount = active.reduce((a, s) => a + s.count, 0);
+  const totalCount = active.reduce((a, s) => a + s.count, 0) || 1;
   const out: Question[] = [];
   const used = new Set<string>();
-
   for (const s of active) {
-    const quota = Math.max(2, Math.round((s.count / totalCount) * size));
+    const quota = Math.max(1, Math.round((s.count / totalCount) * size));
     const pool = bySection.get(s.id) ?? [];
     const due = shuffle(dueQuestions(state, pool));
     const unseen = shuffle(unseenQuestions(state, pool));
@@ -81,14 +78,10 @@ export function buildWeekly(state: AppState, sections: SectionMeta[], bySection:
     const picked: Question[] = [];
     for (const q of [...due, ...unseen, ...rest]) {
       if (picked.length >= quota) break;
-      if (!used.has(q.id)) {
-        picked.push(q);
-        used.add(q.id);
-      }
+      if (!used.has(q.id)) { picked.push(q); used.add(q.id); }
     }
     out.push(...picked);
   }
-  // top up to the requested size from anything left
   const leftovers = shuffle([...bySection.values()].flat()).filter((q) => !used.has(q.id));
   for (const q of leftovers) {
     if (out.length >= size) break;
@@ -98,17 +91,55 @@ export function buildWeekly(state: AppState, sections: SectionMeta[], bySection:
   return shuffle(out).slice(0, size);
 }
 
-/** Written exam simulation: 82 tasks, weighted like the real exam. */
-export function buildExam(state: AppState, sections: SectionMeta[], bySection: Map<string, Question[]>, size = 82): Question[] {
-  return buildWeekly(state, sections, bySection, size);
+/** Exam builder. Ensures unique questions and respects available pool. */
+export function buildExam(state: AppState, sections: SectionMeta[], bySection: Map<string, Question[]>, size = 82, cfg?: Pick<ExamConfig,'targetSingle'|'targetMultiple'>): Question[] {
+  const all = [...bySection.values()].flat();
+  const unique = Array.from(new Map(all.map(q => [q.id, q])).values());
+  const requested = Math.min(size, unique.length);
+  if (!cfg) return buildWeekly(state, sections, bySection, requested);
+
+  // Composition-aware selection for Sachkunde: target single/multiple counts, but never exceed pool.
+  const singles = shuffle(unique.filter(q => q.type !== 'multiple'));
+  const multis = shuffle(unique.filter(q => q.type === 'multiple'));
+  const wantMulti = Math.min(cfg.targetMultiple, multis.length, requested);
+  const wantSingle = Math.min(cfg.targetSingle, singles.length, requested - wantMulti);
+  let picked: Question[] = [...multis.slice(0, wantMulti), ...singles.slice(0, wantSingle)];
+  if (picked.length < requested) {
+    const used = new Set(picked.map(q=>q.id));
+    const rest = shuffle(unique.filter(q => !used.has(q.id)));
+    picked = picked.concat(rest.slice(0, requested - picked.length));
+  }
+  return shuffle(picked).slice(0, requested);
 }
 
-export function scoreTask(question: Question, selected: number[]): { points: number; max: number } {
+export function taskMaxPoints(question: Question, cfg?: Pick<ExamConfig,'singlePoints'|'multiplePoints'>): number {
+  const correctCount = (question.correct ?? question.de.correct ?? []).length || 1;
+  if (cfg) return correctCount > 1 ? cfg.multiplePoints : cfg.singlePoints;
+  return correctCount; // legacy
+}
+
+/**
+ * Partial-credit scoring (2025 model, versioned):
+ * points = taskMax * max(0, correctSelected - wrongSelected) / correctCount
+ * - correctSelected: selected options that are correct
+ * - wrongSelected: selected options that are NOT correct (wrongly marked)
+ * - unanswered/empty = 0
+ * - wrong extra selections reduce points (can go to 0), never negative
+ */
+export function scoreTask(question: Question, selected: number[], cfg?: Pick<ExamConfig,'singlePoints'|'multiplePoints'>): { points: number; max: number; correctCount: number; correctSelected: number; wrongSelected: number } {
   const correct = (question.correct ?? (question.de as { correct?: number[] }).correct ?? []).slice().sort((a, b) => a - b);
-  const max = correct.length || 1;
-  let points = 0;
-  for (const i of selected) if (correct.includes(i)) points++;
-  return { points: Math.min(points, max), max };
+  const correctCount = correct.length || 1;
+  const max = taskMaxPoints(question, cfg);
+  const uniqueSelected = Array.from(new Set((selected || []).filter((n) => Number.isInteger(n))));
+  let correctSelected = 0;
+  let wrongSelected = 0;
+  for (const i of uniqueSelected) {
+    if (correct.includes(i)) correctSelected++; else wrongSelected++;
+  }
+  const raw = Math.max(0, correctSelected - wrongSelected) / correctCount;
+  // round to 2 decimals for multi-point tasks, keep exact for integers
+  const points = Math.min(max, Math.round(raw * max * 100) / 100);
+  return { points, max, correctCount, correctSelected, wrongSelected };
 }
 
 export function streakDays(state: AppState): number {

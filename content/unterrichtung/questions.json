@@ -1015,5 +1015,534 @@
       ],
       "explanation": "تُسْتَخْدَمُ الْمُرَاقَبَةُ بِالْفِيدْيُو لِلتَّأْمِينِ وَالْمُرَاقَبَةِ فِي الْإِطَارِ الْقَانُونِيِّ الْمَسْمُوحِ بِهِ. وَيَجِبُ مُرَاعَاةُ حِمَايَةِ الْبَيَانَاتِ وَوَاجِبِ التَّعْرِيفِ."
     }
+  },
+  {
+    "id": "u01-006",
+    "track": "unterrichtung",
+    "section": "u01",
+    "topic": "Bewachungserlaubnis",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Wer erteilt im Regelfall die Bewachungserlaubnis nach § 34a GewO?",
+      "options": [
+        "Die zuständige Behörde (z. B. Gewerbeamt/Ordnungsamt nach Landesrecht)",
+        "Jedes Sicherheitsunternehmen selbst",
+        "Der Kunde des Bewachungsauftrags",
+        "Die Krankenkasse"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Die Erlaubnis für das Bewachungsgewerbe wird von der zuständigen Behörde erteilt. Zuständigkeiten können je nach Bundesland unterschiedlich organisiert sein.",
+      "ref": "§ 34a GewO"
+    },
+    "ar": {
+      "q": "مَنْ يَمْنَحُ فِي الْغَالِبِ تَرْخِيصَ الْحِرَاسَةِ وَفْقَ الْمَادَّةِ 34a مِنْ نِظَامِ الْمِهَنِ التِّجَارِيَّةِ؟",
+      "options": [
+        "السُّلْطَةُ الْمُخْتَصَّةُ (مِثْلُ مَكْتَبِ الْمِهَنِ/مَكْتَبِ النِّظَامِ حَسَبَ قَانُونِ الْوِلَايَةِ)",
+        "كُلُّ شَرِكَةِ حِرَاسَةٍ بِنَفْسِهَا",
+        "عَمِيلُ مُهِمَّةِ الْحِرَاسَةِ",
+        "صُنْدُوقُ التَّأْمِينِ الصِّحِّيِّ"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "تَمْنَحُ السُّلْطَةُ الْمُخْتَصَّةُ تَرْخِيصَ مِهْنَةِ الْحِرَاسَةِ. وَقَدْ تَخْتَلِفُ الْجِهَةُ الْمُخْتَصَّةُ حَسَبَ الْوِلَايَةِ."
+    }
+  },
+  {
+    "id": "u01-007",
+    "track": "unterrichtung",
+    "section": "u01",
+    "topic": "Pflichten",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Welche Pflichten können im Bewachungsgewerbe gelten? (2 Antworten)",
+      "options": [
+        "Mitarbeiter vor Einsatzbeginn unterrichten lassen",
+        "Dienstanweisungen beachten",
+        "Ohne Prüfung beliebige Personen einsetzen",
+        "Gesetze ignorieren, wenn der Kunde es wünscht"
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "explanation": "Bewachungsunternehmen müssen gesetzliche Pflichten erfüllen, z. B. Unterrichtung und Dienstanweisungen. Kundenwünsche heben Gesetze nicht auf.",
+      "ref": "§ 34a GewO; BewachV"
+    },
+    "ar": {
+      "q": "مَا الْوَاجِبَاتُ الَّتِي يُمْكِنُ أَنْ تَنْطَبِقَ فِي مِهْنَةِ الْحِرَاسَةِ؟ (إِجَابَتَانِ)",
+      "options": [
+        "إِخْضَاعُ الْمُوَظَّفِينَ لِلتَّعْلِيمَاتِ قَبْلَ بَدْءِ الْعَمَلِ",
+        "الِالْتِزَامُ بِتَعْلِيمَاتِ الْخِدْمَةِ",
+        "تَشْغِيلُ أَيِّ أَشْخَاصٍ دُونَ تَحَقُّقٍ",
+        "تَجَاهُلُ الْقَوَانِينِ إِذَا طَلَبَ الزَّبُونُ ذَلِكَ"
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "explanation": "يَجِبُ عَلَى شَرِكَاتِ الْحِرَاسَةِ الْوَفَاءُ بِالْوَاجِبَاتِ الْقَانُونِيَّةِ، مِثْلِ التَّعْلِيمَاتِ وَتَعْلِيمَاتِ الْعَمَلِ. وَلَا تُلْغِي رَغْبَاتُ الزَّبُونِ الْقَانُونَ."
+    }
+  },
+  {
+    "id": "u02-005",
+    "track": "unterrichtung",
+    "section": "u02",
+    "topic": "Staatsgewalt",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Wem steht das Gewaltmonopol grundsätzlich zu?",
+      "options": [
+        "Dem Staat",
+        "Privaten Sicherheitsfirmen",
+        "Beliebigen Bürgern ohne Grenzen",
+        "Dem Ladendetektiv immer"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Das Gewaltmonopol liegt grundsätzlich beim Staat. Private Sicherheitskräfte dürfen nur im Rahmen der gesetzlichen Befugnisse handeln.",
+      "ref": "Grundgesetz; Rechtsstaat"
+    },
+    "ar": {
+      "q": "لِمَنْ يَعُودُ احْتِكَارُ اسْتِعْمَالِ الْقُوَّةِ فِي الْأَصْلِ؟",
+      "options": [
+        "لِلدَّوْلَةِ",
+        "لِشَرِكَاتِ الْأَمْنِ الْخَاصَّةِ",
+        "لِأَيِّ مُوَاطِنٍ دُونَ حُدُودٍ",
+        "لِمُرَاقِبِ الْمَتْجَرِ دَائِمًا"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "يَعُودُ احْتِكَارُ الْقُوَّةِ فِي الْأَصْلِ إِلَى الدَّوْلَةِ. وَلَا يَجُوزُ لِعَامِلِي الْأَمْنِ الْخَاصِّ التَّصَرُّفُ إِلَّا فِي إِطَارِ الصَّلَاحِيَّاتِ الْقَانُونِيَّةِ."
+    }
+  },
+  {
+    "id": "u02-006",
+    "track": "unterrichtung",
+    "section": "u02",
+    "topic": "Gefahr",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Was sollte ein Sicherheitsmitarbeiter bei einer Gefahr zuerst tun?",
+      "options": [
+        "Lage einschätzen, Eigenschutz beachten und Hilfe/Leitstelle informieren",
+        "Gefahr ignorieren",
+        "Unüberlegt eingreifen ohne Information",
+        "Beweise vernichten"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Professionelles Handeln beginnt mit Lagebeurteilung, Eigenschutz und Meldung. Unüberlegtes Eingreifen kann Gefahr erhöhen.",
+      "ref": "Eigensicherung; Dienstanweisung"
+    },
+    "ar": {
+      "q": "مَاذَا يَنْبَغِي لِمُوَظَّفِ الْأَمْنِ أَنْ يَفْعَلَ أَوَّلًا عِنْدَ وُجُودِ خَطَرٍ؟",
+      "options": [
+        "تَقْيِيمُ الْمَوْقِفِ وَمُرَاعَاةُ السَّلَامَةِ الشَّخْصِيَّةِ وَإِبْلَاغُ الْمُسَاعَدَةِ/غُرْفَةِ الْعَمَلِيَّاتِ",
+        "تَجَاهُلُ الْخَطَرِ",
+        "التَّدَخُّلُ بِتَهَوُّرٍ دُونَ مَعْلُومَاتٍ",
+        "إِتْلَافُ الْأَدِلَّةِ"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "يَبْدَأُ التَّصَرُّفُ الْمِهْنِيُّ بِتَقْيِيمِ الْمَوْقِفِ وَحِمَايَةِ النَّفْسِ وَالْإِبْلَاغِ. فَالتَّدَخُّلُ الْمُتَهَوِّرُ قَدْ يَزِيدُ الْخَطَرَ."
+    }
+  },
+  {
+    "id": "u03-005",
+    "track": "unterrichtung",
+    "section": "u03",
+    "topic": "Diebstahl",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Was beschreibt ein Diebstahl grundsätzlich?",
+      "options": [
+        "Wegnahme einer fremden beweglichen Sache",
+        "Ein erlaubter Kauf",
+        "Ein freundliches Gespräch",
+        "Eine Parkkontrolle"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Diebstahl ist die Wegnahme einer fremden beweglichen Sache. Die genaue rechtliche Bewertung hängt vom Einzelfall ab.",
+      "ref": "§ 242 StGB"
+    },
+    "ar": {
+      "q": "مَاذَا يَصِفُ السَّرِقَةُ بِشَكْلٍ أَسَاسِيٍّ؟",
+      "options": [
+        "أَخْذُ شَيْءٍ مَنْقُولٍ مَمْلُوكٍ لِلْغَيْرِ",
+        "شِرَاءٌ مَسْمُوحٌ",
+        "حِوَارٌ وِدِّيٌّ",
+        "مُرَاقَبَةُ مَوْقِفِ سَيَّارَاتٍ"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "السَّرِقَةُ هِيَ أَخْذُ شَيْءٍ مَنْقُولٍ مَمْلُوكٍ لِلْغَيْرِ. وَيَعْتَمِدُ التَّقْيِيمُ الْقَانُونِيُّ الدَّقِيقُ عَلَى الْحَالَةِ."
+    }
+  },
+  {
+    "id": "u03-006",
+    "track": "unterrichtung",
+    "section": "u03",
+    "topic": "Sachbeschädigung",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Welche Handlung kann eine Sachbeschädigung sein?",
+      "options": [
+        "Das absichtliche Beschädigen oder Zerstören einer fremden Sache",
+        "Das Zurückgeben eines geliehenen Gegenstands",
+        "Das Reinigen eines eigenen Autos",
+        "Das Bezahlen an der Kasse"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Sachbeschädigung betrifft das Beschädigen oder Zerstören fremder Sachen.",
+      "ref": "§ 303 StGB"
+    },
+    "ar": {
+      "q": "أَيُّ تَصَرُّفٍ يُمْكِنُ أَنْ يَكُونَ إِتْلَافًا لِمُمْتَلَكَاتٍ؟",
+      "options": [
+        "إِتْلَافُ شَيْءٍ مَمْلُوكٍ لِلْغَيْرِ أَوْ تَدْمِيرُهُ عَمْدًا",
+        "إِعَادَةُ شَيْءٍ مُسْتَعَارٍ",
+        "تَنْظِيفُ السَّيَّارَةِ الْخَاصَّةِ",
+        "الدَّفْعُ عِنْدَ صُنْدُوقِ الْمَحَاسَبَةِ"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "يَتَعَلَّقُ إِتْلَافُ الْمُمْتَلَكَاتِ بِإِضْرَارِ أَشْيَاءَ مَمْلُوكَةٍ لِلْغَيْرِ أَوْ تَدْمِيرِهَا."
+    }
+  },
+  {
+    "id": "u04-004",
+    "track": "unterrichtung",
+    "section": "u04",
+    "topic": "Besitz/Eigentum",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Was ist der Unterschied zwischen Besitz und Eigentum vereinfacht?",
+      "options": [
+        "Besitz ist die tatsächliche Herrschaft über eine Sache, Eigentum ist die rechtliche Herrschaft",
+        "Beides ist immer dasselbe",
+        "Eigentum bedeutet nur anfassen dürfen",
+        "Besitz gibt immer das Recht zur Zerstörung"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Besitzer ist, wer eine Sache tatsächlich hat. Eigentümer ist, wem die Sache rechtlich gehört. Beides kann auseinanderfallen.",
+      "ref": "§§ 854, 903 BGB"
+    },
+    "ar": {
+      "q": "مَا الْفَرْقُ الْمُبَسَّطُ بَيْنَ الْحِيَازَةِ وَالْمِلْكِيَّةِ؟",
+      "options": [
+        "الْحِيَازَةُ هِيَ السَّيْطَرَةُ الْفِعْلِيَّةُ عَلَى الشَّيْءِ، وَالْمِلْكِيَّةُ هِيَ السُّلْطَةُ الْقَانُونِيَّةُ عَلَيْهِ",
+        "كِلَاهُمَا الشَّيْءُ نَفْسُهُ دَائِمًا",
+        "الْمِلْكِيَّةُ تَعْنِي فَقَطْ حَقَّ اللَّمْسِ",
+        "الْحِيَازَةُ تُعْطِي دَائِمًا حَقَّ التَّدْمِيرِ"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "الْحَائِزُ هُوَ مَنْ يَمْلِكُ الشَّيْءَ فِعْلِيًّا. وَالْمَالِكُ هُوَ مَنْ يَمْلِكُهُ قَانُونًا. وَقَدْ يَخْتَلِفُ الْأَمْرَانِ."
+    }
+  },
+  {
+    "id": "u04-005",
+    "track": "unterrichtung",
+    "section": "u04",
+    "topic": "Notstand/Selbsthilfe",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Was ist das Ziel erlaubter Selbsthilfe im BGB-Kontext?",
+      "options": [
+        "Eine drohende Gefahr vorläufig abzuwehren, wenn obrigkeitliche Hilfe nicht rechtzeitig erreichbar ist",
+        "Sich selbst zu rächen",
+        "Andere grundlos zu verletzen",
+        "Eigentum absichtlich zu zerstören"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Selbsthilfe ist nur unter engen Voraussetzungen erlaubt und dient der Sicherung eines Anspruchs, nicht der Rache.",
+      "ref": "§§ 227 ff. BGB"
+    },
+    "ar": {
+      "q": "مَا الْهَدَفُ مِنَ الْمُسَاعَدَةِ الذَّاتِيَّةِ الْمَسْمُوحَةِ فِي سِيَاقِ الْقَانُونِ الْمَدَنِيِّ؟",
+      "options": [
+        "دَفْعُ خَطَرٍ وَشِيكٍ مُؤَقَّتًا عِنْدَمَا لَا يُمْكِنُ الْحُصُولُ عَلَى مَسَاعَدَةِ السُّلْطَةِ فِي الْوَقْتِ الْمُنَاسِبِ",
+        "الِانْتِقَامُ لِلنَّفْسِ",
+        "إِيذَاءُ الْآخَرِينَ دُونَ سَبَبٍ",
+        "تَدْمِيرُ الْمُمْتَلَكَاتِ عَمْدًا"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "لَا تُسْمَحُ الْمُسَاعَدَةُ الذَّاتِيَّةُ إِلَّا بِشُرُوطٍ ضَيِّقَةٍ وَهِيَ لِحِمَايَةِ حَقٍّ لَا لِلِانْتِقَامِ."
+    }
+  },
+  {
+    "id": "u05-004",
+    "track": "unterrichtung",
+    "section": "u05",
+    "topic": "Videoüberwachung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Was ist bei Videoüberwachung wichtig?",
+      "options": [
+        "Kennzeichnung, Zweckbindung und nur notwendige Speicherung",
+        "Kameras verstecken und alles unbegrenzt speichern",
+        "Aufnahmen an Unbeteiligte geben",
+        "Mikrofone immer heimlich aktivieren"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Videoüberwachung muss erkennbar, zweckgebunden und verhältnismäßig sein. Speicherfristen und Datenschutz sind zu beachten.",
+      "ref": "§ 4 BDSG; DSGVO"
+    },
+    "ar": {
+      "q": "مَا الْأَمْرُ الْمُهِمُّ فِي الْمُرَاقَبَةِ بِالْفِيدْيُو؟",
+      "options": [
+        "التَّعْرِيفُ الْوَاضِحُ وَارْتِبَاطُ الْغَرَضِ وَالتَّخْزِينُ الضَّرُورِيُّ فَقَطْ",
+        "إِخْفَاءُ الْكَامِيرَاتِ وَتَخْزِينُ كُلِّ شَيْءٍ بِلَا حَدٍّ",
+        "إِعْطَاءُ التَّسْجِيلَاتِ لِأَشْخَاصٍ غَيْرِ مَعْنِيِّينَ",
+        "تَفْعِيلُ الْمِيكْرُوفُونَاتِ سِرًّا دَائِمًا"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "يَجِبُ أَنْ تَكُونَ الْمُرَاقَبَةُ بِالْفِيدْيُو وَاضِحَةً وَمُرْتَبِطَةً بِغَرَضٍ وَمُتَنَاسِبَةً. وَيَجِبُ مُرَاعَاةُ مُدَدِ التَّخْزِينِ وَحِمَايَةِ الْبَيَانَاتِ."
+    }
+  },
+  {
+    "id": "u05-005",
+    "track": "unterrichtung",
+    "section": "u05",
+    "topic": "Verschwiegenheit",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Wie gehen Sicherheitsmitarbeiter mit Dienstgeheimnissen um?",
+      "options": [
+        "Verschwiegen behandeln und nicht unbefugt weitergeben",
+        "In sozialen Medien teilen",
+        "An Unbekannte erzählen",
+        "Laut in der Pause ausplaudern"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Betriebliche und persönliche Informationen aus dem Einsatz sind vertraulich zu behandeln.",
+      "ref": "Verschwiegenheitspflicht; DSGVO"
+    },
+    "ar": {
+      "q": "كَيْفَ يَتَعَامَلُ مُوَظَّفُو الْأَمْنِ مَعَ أَسْرَارِ الْعَمَلِ؟",
+      "options": [
+        "يُعَامِلُونَهَا بِسِرِّيَّةٍ وَلَا يُفْشُونَهَا دُونَ تَفْوِيضٍ",
+        "يَنْشُرُونَهَا عَلَى وَسَائِلِ التَّوَاصُلِ",
+        "يَحْكُونَهَا لِغُرَبَاءَ",
+        "يُذِيعُونَهَا صَوْتًا عَالِيًا فِي الِاسْتِرَاحَةِ"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "يَجِبُ التَّعَامُلُ بِسِرِّيَّةٍ مَعَ الْمَعْلُومَاتِ الْمِهْنِيَّةِ وَالشَّخْصِيَّةِ الْمُتَعَلِّقَةِ بِالْمُهِمَّةِ."
+    }
+  },
+  {
+    "id": "u06-004",
+    "track": "unterrichtung",
+    "section": "u06",
+    "topic": "Kommunikation",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Was verbessert die Kommunikation im Sicherheitsdienst?",
+      "options": [
+        "Klare, höfliche und verständliche Sprache",
+        "Beleidigende Ausdrücke",
+        "Unklare Befehle",
+        "Absichtlich verwirren"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Klare und respektvolle Kommunikation reduziert Missverständnisse und unterstützt Deeskalation.",
+      "ref": "Umgang mit Menschen"
+    },
+    "ar": {
+      "q": "مَا الَّذِي يُحَسِّنُ التَّوَاصُلَ فِي الْخِدْمَةِ الْأَمْنِيَّةِ؟",
+      "options": [
+        "لُغَةٌ وَاضِحَةٌ وَمُهَذَّبَةٌ وَمَفْهُومَةٌ",
+        "عِبَارَاتٌ مُهِينَةٌ",
+        "أَوَامِرُ غَيْرُ وَاضِحَةٍ",
+        "التَّشْوِيشُ الْمَتَعَمَّدُ"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "يُقَلِّلُ التَّوَاصُلُ الْوَاضِحُ وَالْمُحْتَرَمُ سُوءُ الْفَهْمِ وَيَدْعَمُ خَفْضَ التَّصْعِيدِ."
+    }
+  },
+  {
+    "id": "u06-005",
+    "track": "unterrichtung",
+    "section": "u06",
+    "topic": "Konflikt",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Welche Verhaltensweisen unterstützen Deeskalation? (2 Antworten)",
+      "options": [
+        "Ruhige Stimme und sachliche Worte",
+        "Sicherheitsabstand halten",
+        "Personen vor Publikum verspotten",
+        "Drohgebärden zeigen"
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "explanation": "Ruhige Stimme, sachliche Sprache und Abstand helfen, Konflikte zu entschärfen. Spott und Drohgebärden wirken eskalierend.",
+      "ref": "Deeskalation"
+    },
+    "ar": {
+      "q": "أَيُّ سُلُوكَيْنِ يَدْعَمَانِ خَفْضَ التَّصْعِيدِ؟ (إِجَابَتَانِ)",
+      "options": [
+        "صَوْتٌ هَادِئٌ وَكَلَامٌ مَوْضُوعِيٌّ",
+        "الْحِفَاظُ عَلَى مَسَافَةِ أَمَانٍ",
+        "السُّخْرِيَةُ مِنَ الْأَشْخَاصِ أَمَامَ الْجُمْهُورِ",
+        "إِظْهَارُ إِيمَاءَاتٍ تَهْدِيدِيَّةٍ"
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "explanation": "يُسَاعِدُ الصَّوْتُ الْهَادِئُ وَاللُّغَةُ الْمَوْضُوعِيَّةُ وَالْمَسَافَةُ عَلَى تَهْدِئَةِ النِّزَاعِ. أَمَّا السُّخْرِيَةُ وَالتَّهْدِيدُ فَيُصَعِّدَانِ الْمَوْقِفَ."
+    }
+  },
+  {
+    "id": "u07-004",
+    "track": "unterrichtung",
+    "section": "u07",
+    "topic": "Arbeitsmittel",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Wie sollten Arbeitsmittel im Sicherheitsdienst verwendet werden?",
+      "options": [
+        "Nur bestimmungsgemäß und nach Einweisung",
+        "Beliebig und ohne Prüfung",
+        "Defekte Geräte trotzdem nutzen",
+        "Sicherheitsfunktionen deaktivieren"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Arbeitsmittel müssen sicher und bestimmungsgemäß genutzt werden. Mängel sind zu melden.",
+      "ref": "DGUV; Arbeitsschutz"
+    },
+    "ar": {
+      "q": "كَيْفَ يَجِبُ اسْتِخْدَامُ وَسَائِلِ الْعَمَلِ فِي الْخِدْمَةِ الْأَمْنِيَّةِ؟",
+      "options": [
+        "وَفْقَ الْغَرَضِ الْمُخَصَّصِ وَبَعْدَ التَّعْلِيمِ",
+        "بِشَكْلٍ عَشْوَائِيٍّ دُونَ تَحَقُّقٍ",
+        "اسْتِخْدَامُ الْأَجْهِزَةِ الْمَعِيبَةِ عَلَى أَيِّ حَالٍ",
+        "تَعْطِيلُ وَظَائِفِ السَّلَامَةِ"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "يَجِبُ اسْتِخْدَامُ وَسَائِلِ الْعَمَلِ بِشَكْلٍ آمِنٍ وَوَفْقَ الْغَرَضِ الْمُخَصَّصِ. وَيَجِبُ الْإِبْلَاغُ عَنِ الْأَعْطَالِ."
+    }
+  },
+  {
+    "id": "u07-005",
+    "track": "unterrichtung",
+    "section": "u07",
+    "topic": "Meldewege",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Warum sind klare Meldewege wichtig?",
+      "options": [
+        "Damit Vorfälle schnell und zuverlässig an die richtige Stelle gemeldet werden",
+        "Damit niemand etwas erfährt",
+        "Damit Meldungen verzögert werden",
+        "Damit nur Gerüchte weitergegeben werden"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Klare Meldewege sorgen dafür, dass Gefahren, Störungen und Vorfälle schnell bearbeitet werden können.",
+      "ref": "Dienstanweisung; Sicherheitsorganisation"
+    },
+    "ar": {
+      "q": "لِمَاذَا تُعَدُّ مَسَارَاتُ الْإِبْلَاغِ الْوَاضِحَةُ مُهِمَّةً؟",
+      "options": [
+        "لِكَيْ يُبَلَّغَ عَنِ الْحَوَادِثِ بِسُرْعَةٍ وَمَوْثُوقِيَّةٍ إِلَى الْجِهَةِ الصَّحِيحَةِ",
+        "حَتَّى لَا يَعْرِفَ أَحَدٌ شَيْئًا",
+        "لِتَأْخِيرِ الْبَلَاغَاتِ",
+        "لِتَمْرِيرِ الْإِشَاعَاتِ فَقَطْ"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "تَضْمَنُ مَسَارَاتُ الْإِبْلَاغِ الْوَاضِحَةُ مُعَالَجَةَ الْمَخَاطِرِ وَالِاضْطِرَابَاتِ وَالْحَوَادِثِ بِسُرْعَةٍ."
+    }
+  },
+  {
+    "id": "u08-005",
+    "track": "unterrichtung",
+    "section": "u08",
+    "topic": "Zutrittskontrolle",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Was ist eine Aufgabe der Zutrittskontrolle?",
+      "options": [
+        "Berechtigte Personen einlassen und unberechtigten Zutritt verhindern",
+        "Alle Personen ohne Prüfung durchlassen",
+        "Türen dauerhaft offen lassen",
+        "Ausweise nie kontrollieren"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Zutrittskontrolle schützt Bereiche vor unbefugtem Zutritt und setzt klare Prüf- und Meldeprozesse voraus.",
+      "ref": "Sicherheitstechnik; Dienstanweisung"
+    },
+    "ar": {
+      "q": "مَا إِحْدَى مَهَامِ مُرَاقَبَةِ الدُّخُولِ؟",
+      "options": [
+        "السَّمَاحُ لِلْأَشْخَاصِ الْمُخَوَّلِينَ بِالدُّخُولِ وَمَنْعُ الدُّخُولِ غَيْرِ الْمُصَرَّحِ بِهِ",
+        "إِدْخَالُ جَمِيعِ الْأَشْخَاصِ دُونَ تَحَقُّقٍ",
+        "تَرْكُ الْأَبْوَابِ مَفْتُوحَةً دَائِمًا",
+        "عَدَمُ فَحْصِ الْهُوِيَّاتِ أَبَدًا"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "تَحْمِي مُرَاقَبَةُ الدُّخُولِ الْمَنَاطِقَ مِنَ الدُّخُولِ غَيْرِ الْمُصَرَّحِ بِهِ وَتَتَطَلَّبُ إِجْرَاءَاتِ تَحَقُّقٍ وَإِبْلَاغٍ وَاضِحَةٍ."
+    }
   }
 ]

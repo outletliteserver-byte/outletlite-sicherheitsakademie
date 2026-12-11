@@ -131,7 +131,7 @@ const dict: Dict = {
   'exam.unanswered': { de: 'Offen', ar: 'مفتوح' },
 
   'result.title': { de: 'Prüfungsergebnis', ar: 'نتيجة الاختبار' },
-  'result.passAt': { de: 'Bestanden ab 50 %', ar: 'النجاح من 50 %' },
+    'result.passAt': { de: 'Bestehen ab 60 Punkten (Sachkunde) / Bestehensgrenze je Modus', ar: 'النجاح من 60 نقطة (اختبار الكفاءة) / حسب وضع التدريب' },
   'result.perSection': { de: 'Ergebnis je Sachgebiet', ar: 'النتيجة حسب المجال' },
   'result.wrongQuestions': { de: 'Falsch beantwortete Fragen', ar: 'أسئلة أُجيب عنها خطأ' },
   'result.retryExam': { de: 'Neue Simulation', ar: 'محاكاة جديدة' },
