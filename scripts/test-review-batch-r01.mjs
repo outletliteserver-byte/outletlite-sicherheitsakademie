@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+const questions = JSON.parse(await readFile(new URL('../content/questions/r01.json', import.meta.url), 'utf8'));
+const q = questions.find(q => q.id === 'SK-R01-0004');
+assert.match(q.de.ref, /144/);
+assert.match(q.de.ref, /15/);
+assert.match(q.de.explanation, /vorsätzlich oder fahrlässig/);
+assert.match(q.ar.explanation, /144/);
+assert.match(q.ar.explanation, /15/);
+console.log('PASS: SK-R01-0004 legal references and intent');
