@@ -535,8 +535,8 @@
         "SK-R02-0195",
         "SK-R02-0196"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
+      "status": "MERGED",
+      "mergedSha256": "55a81927e6209be302fa108e5fafdf6a5119f883ae4654fe85661e24f32e33ed",
       "note": ""
     },
     {
