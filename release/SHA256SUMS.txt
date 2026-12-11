@@ -3,4 +3,4 @@
 9a26628d94aee79f14ecf7a5dea9f91338909a12bd0c4e635079c8708c221695  OutletLite-Sicherheitsakademie-1.0.0-win-x64-portable.zip
 2be51e21c672c8aec2027a8b231885106517bd6fa757236206aede27d4fec9a1  linux/OutletLite-Sicherheitsakademie-1.0.0-Linux-x86_64.AppImage
 43bbb0c824c92756a1f3c122d4c1559d02785ffd0c52007e636b59573977de76  OutletLite Sicherheitsakademie-1.0.0-mac.zip
-CAC2988047F3770C8FB4AE1436B6BDC2CC72ACC6DA37997787B9234A41255B50  android/OutletLite-Sicherheitsakademie-1.0.0-Android.apk
+2C3F8FB0BB186ADC268BC1628335DE6C0EFA403BE89DC6C0EC0397376A4D1B2D  android/OutletLite-Sicherheitsakademie-1.0.0-Android.apk
