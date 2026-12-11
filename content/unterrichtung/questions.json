@@ -1,0 +1,1019 @@
+[
+  {
+    "id": "u01-001",
+    "track": "unterrichtung",
+    "section": "u01",
+    "topic": "Rechtsgrundlagen",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Welches Gesetz regelt das Bewachungsgewerbe auf Gewerbeebene grundsätzlich?",
+      "options": [
+        "Die Gewerbeordnung (GewO)",
+        "Das Straßenverkehrsgesetz (StVG)",
+        "Das Bürgerliche Gesetzbuch (BGB) allein",
+        "Die Datenschutz-Grundverordnung (DSGVO)"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Das Bewachungsgewerbe ist ein Gewerbe. Die grundlegenden gewerberechtlichen Pflichten ergeben sich aus der Gewerbeordnung (GewO), insbesondere aus § 34a GewO.",
+      "ref": "§ 34a GewO"
+    },
+    "ar": {
+      "q": "مَا الْقَانُونُ الَّذِي يُنَظِّمُ مِهْنَةَ الْحِرَاسَةِ الْأَمْنِيَّةِ مِنَ النَّاحِيَةِ التِّجَارِيَّةِ بِشَكْلٍ أَسَاسِيٍّ؟",
+      "options": [
+        "نِظَامُ الْمِهَنِ التِّجَارِيَّةِ (GewO)",
+        "قَانُونُ السَّيْرِ عَلَى الطُّرُقِ (StVG)",
+        "الْقَانُونُ الْمَدَنِيُّ (BGB) وَحْدَهُ",
+        "اللَّائِحَةُ الْعَامَّةُ لِحِمَايَةِ الْبَيَانَاتِ (DSGVO)"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "تُعَدُّ مِهْنَةُ الْحِرَاسَةِ مِهْنَةً تِجَارِيَّةً. وَتَنْشَأُ الْوَاجِبَاتُ التِّجَارِيَّةُ الْأَسَاسِيَّةُ مِنْ نِظَامِ الْمِهَنِ التِّجَارِيَّةِ (GewO)، وَلَا سِيَّمَا الْمَادَّةُ 34a مِنْهُ."
+    }
+  },
+  {
+    "id": "u01-002",
+    "track": "unterrichtung",
+    "section": "u01",
+    "topic": "Rechtsgrundlagen",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Wofür steht die Unterrichtung nach § 34a GewO?",
+      "options": [
+        "Für eine vorgeschriebene Grundunterweisung vor Aufnahme bestimmter Bewachungstätigkeiten",
+        "Für die bestandene Sachkundeprüfung bei der IHK",
+        "Für einen Waffenschein",
+        "Für eine polizeiliche Ausbildung"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Die Unterrichtung nach § 34a GewO ist eine gesetzlich vorgeschriebene Grundunterweisung. Sie ist nicht dasselbe wie die Sachkundeprüfung nach § 34a GewO.",
+      "ref": "§ 34a GewO"
+    },
+    "ar": {
+      "q": "مَاذَا تَعْنِي التَّعْلِيمَاتُ الْأَسَاسِيَّةُ وَفْقَ الْمَادَّةِ 34a مِنْ نِظَامِ الْمِهَنِ التِّجَارِيَّةِ (GewO)؟",
+      "options": [
+        "تَعْلِيمَاتٌ أَسَاسِيَّةٌ إِلْزَامِيَّةٌ قَبْلَ بَدْءِ بَعْضِ أَنْشِطَةِ الْحِرَاسَةِ",
+        "اجْتِيَازُ اخْتِبَارِ الْكِفَايَةِ الْمِهْنِيَّةِ لَدَى غُرْفَةِ الصِّنَاعَةِ وَالتِّجَارَةِ (IHK)",
+        "رُخْصَةُ حَمْلِ سِلَاحٍ",
+        "تَدْرِيبٌ شُرَطِيٌّ"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "التَّعْلِيمَاتُ الْأَسَاسِيَّةُ وَفْقَ الْمَادَّةِ 34a GewO هِيَ تَعْلِيمَاتٌ أَسَاسِيَّةٌ يَفْرِضُهَا الْقَانُونُ. وَلَيْسَتْ هِيَ نَفْسَهَا اخْتِبَارَ الْكِفَايَةِ الْمِهْنِيَّةِ وَفْقَ الْمَادَّةِ 34a GewO."
+    }
+  },
+  {
+    "id": "u02-001",
+    "track": "unterrichtung",
+    "section": "u02",
+    "topic": "Öffentliche Sicherheit",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Was ist die Hauptaufgabe privater Sicherheitskräfte?",
+      "options": [
+        "Schützen, beobachten und melden im Rahmen des übertragenen Auftrags",
+        "Gesetze selbst zu erlassen",
+        "Strafen zu verhängen",
+        "Polizeiliche Ermittlungen zu übernehmen"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Private Sicherheitskräfte handeln im Rahmen ihres Auftrags. Sie schützen Personen und Objekte, beobachten und melden. Hoheitliche Befugnisse der Polizei stehen ihnen nicht allgemein zu.",
+      "ref": "§ 34a GewO; Aufgaben des Bewachungsgewerbes"
+    },
+    "ar": {
+      "q": "مَا الْمُهِمَّةُ الرَّئِيسِيَّةُ لِعَامِلِي الْأَمْنِ الْخَاصِّ؟",
+      "options": [
+        "الْحِمَايَةُ وَالْمُلَاحَظَةُ وَالْإِبْلَاغُ فِي إِطَارِ الْمُهِمَّةِ الْمُوكَلَةِ",
+        "إِصْدَارُ الْقَوَانِينِ",
+        "فَرْضُ الْعُقُوبَاتِ",
+        "تَوَلِّي التَّحْقِيقَاتِ الشُّرَطِيَّةِ"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "يَعْمَلُ عَامِلُ الْأَمْنِ الْخَاصُّ فِي إِطَارِ مُهِمَّتِهِ. فَهُوَ يَحْمِي الْأَشْخَاصَ وَالْمُمْتَلَكَاتِ وَيُرَاقِبُ وَيُبْلِغُ. وَلَا تَكُونُ لَهُ صَلَاحِيَّاتُ السُّلْطَةِ الشُّرَطِيَّةِ بِشَكْلٍ عَامٍّ."
+    }
+  },
+  {
+    "id": "u03-001",
+    "track": "unterrichtung",
+    "section": "u03",
+    "topic": "Strafrecht",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Was bedeutet Notwehr?",
+      "options": [
+        "Eine Verteidigung, die erforderlich ist, um einen gegenwärtigen rechtswidrigen Angriff abzuwehren",
+        "Jede Form von Rache nach einem Angriff",
+        "Eine Strafe durch das Sicherheitspersonal",
+        "Die Festnahme ohne jeden Grund"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Notwehr ist die Verteidigung, die erforderlich ist, um einen gegenwärtigen rechtswidrigen Angriff von sich oder einem anderen abzuwenden.",
+      "ref": "§ 32 StGB"
+    },
+    "ar": {
+      "q": "مَاذَا يَعْنِي الدِّفَاعُ الشَّرْعِيُّ (Notwehr)؟",
+      "options": [
+        "دِفَاعٌ ضَرُورِيٌّ لِصَدِّ اعْتِدَاءٍ حَالٍ غَيْرِ مَشْرُوعٍ",
+        "أَيُّ شَكْلٍ مِنْ أَشْكَالِ الِانْتِقَامِ بَعْدَ الِاعْتِدَاءِ",
+        "عُقُوبَةٌ يَفْرِضُهَا مُوَظَّفُ الْأَمْنِ",
+        "تَوْقِيفٌ بِدُونِ أَيِّ سَبَبٍ"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "الدِّفَاعُ الشَّرْعِيُّ هُوَ الدِّفَاعُ الضَّرُورِيُّ لِدَفْعِ اعْتِدَاءٍ حَالٍ غَيْرِ مَشْرُوعٍ عَنِ النَّفْسِ أَوْ عَنْ غَيْرِهِ."
+    }
+  },
+  {
+    "id": "u04-001",
+    "track": "unterrichtung",
+    "section": "u04",
+    "topic": "BGB",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Was setzt ein wirksamer Hausverweis des Hausrechtsinhabers voraus?",
+      "options": [
+        "Eine klare Erklärung gegenüber der betroffenen Person",
+        "Immer eine schriftliche Richterentscheidung",
+        "Die Zustimmung der Polizei",
+        "Eine öffentliche Bekanntmachung"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Ein Hausverweis muss gegenüber der betroffenen Person deutlich erklärt werden. Der Hausrechtsinhaber entscheidet, wem er den Aufenthalt gestattet.",
+      "ref": "Hausrecht; §§ 858 ff., 1004 BGB analog"
+    },
+    "ar": {
+      "q": "مَاذَا يَتَطَلَّبُ أَمْرُ الْمُغَادَرَةِ الصَّادِرُ مِنْ صَاحِبِ حَقِّ اسْتِعْمَالِ الْمَكَانِ؟",
+      "options": [
+        "إِفَادَةً وَاضِحَةً مُوَجَّهَةً إِلَى الشَّخْصِ الْمَعْنِيِّ",
+        "قَرَارًا قَضَائِيًّا مَكْتُوبًا دَائِمًا",
+        "مُوَافَقَةَ الشُّرْطَةِ",
+        "إِعْلَانًا عَامًّا"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "يَجِبُ أَنْ يُبَلَّغَ أَمْرُ الْمُغَادَرَةِ بِوُضُوحٍ إِلَى الشَّخْصِ الْمَعْنِيِّ. وَيُقَرِّرُ صَاحِبُ حَقِّ اسْتِعْمَالِ الْمَكَانِ مَنْ يُسْمَحُ لَهُ بِالْبَقَاءِ."
+    }
+  },
+  {
+    "id": "u05-001",
+    "track": "unterrichtung",
+    "section": "u05",
+    "topic": "Datenschutz",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Welche Grundregel gilt beim Umgang mit personenbezogenen Daten?",
+      "options": [
+        "Nur so viele Daten wie nötig und nur für einen zulässigen Zweck verarbeiten",
+        "Alle Daten sammeln, falls sie später nützlich sind",
+        "Daten an Freunde weitergeben, wenn sie fragen",
+        "Daten öffentlich posten, wenn kein Name sichtbar ist"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Datenschutz verlangt Zweckbindung und Datenminimierung: personenbezogene Daten dürfen nur für einen klaren, zulässigen Zweck und nur im notwendigen Umfang verarbeitet werden.",
+      "ref": "Art. 5 DSGVO"
+    },
+    "ar": {
+      "q": "مَا الْقَاعِدَةُ الْأَسَاسِيَّةُ عِنْدَ التَّعَامُلِ مَعَ الْبَيَانَاتِ الشَّخْصِيَّةِ؟",
+      "options": [
+        "مُعَالَجَةُ الْقَدْرِ الضَّرُورِيِّ فَقَطْ وَلِغَرَضٍ مَشْرُوعٍ فَقَطْ",
+        "جَمْعُ كُلِّ الْبَيَانَاتِ احْتِيَاطًا لِلْمُسْتَقْبَلِ",
+        "تَمْرِيرُ الْبَيَانَاتِ إِلَى الْأَصْدِقَاءِ عِنْدَ الطَّلَبِ",
+        "نَشْرُ الْبَيَانَاتِ عَلَنًا إِذَا لَمْ يَظْهَرِ الِاسْمُ"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "تَتَطَلَّبُ حِمَايَةُ الْبَيَانَاتِ تَحْدِيدَ الْغَرَضِ وَتَقْلِيلَ الْبَيَانَاتِ: لَا تُعَالَجُ الْبَيَانَاتُ الشَّخْصِيَّةُ إِلَّا لِغَرَضٍ وَاضِحٍ مَشْرُوعٍ وَبِالْقَدْرِ الضَّرُورِيِّ فَقَطْ."
+    }
+  },
+  {
+    "id": "u06-001",
+    "track": "unterrichtung",
+    "section": "u06",
+    "topic": "Umgang mit Menschen",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Was ist in einem Konfliktgespräch zuerst sinnvoll?",
+      "options": [
+        "Ruhig bleiben, Abstand halten und klar, respektvoll kommunizieren",
+        "Sofort laut werden, um Stärke zu zeigen",
+        "Die Person vor anderen bloßstellen",
+        "Drohungen aussprechen"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Deeskalation beginnt mit Ruhe, sicherem Abstand und klarer, respektvoller Kommunikation. Lautstärke, Bloßstellung und Drohungen verschärfen Konflikte.",
+      "ref": "Deeskalation; professionelle Eigensicherung"
+    },
+    "ar": {
+      "q": "مَا الْخُطْوَةُ الْأَنْسَبُ أَوَّلًا فِي حِوَارِ نِزَاعٍ؟",
+      "options": [
+        "الْبَقَاءُ هَادِئًا مَعَ الْحِفَاظِ عَلَى مَسَافَةٍ وَالتَّوَاصُلُ بِوُضُوحٍ وَاحْتِرَامٍ",
+        "رَفْعُ الصَّوْتِ فَوْرًا لِإِظْهَارِ الْقُوَّةِ",
+        "إِحْرَاجُ الشَّخْصِ أَمَامَ الْآخَرِينَ",
+        "إِطْلَاقُ التَّهْدِيدَاتِ"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "يَبْدَأُ خَفْضُ التَّصْعِيدِ بِالْهُدُوءِ وَالْمَسَافَةِ الْآمِنَةِ وَالتَّوَاصُلِ الْوَاضِحِ الْمُحْتَرَمِ. أَمَّا رَفْعُ الصَّوْتِ وَالْإِحْرَاجُ وَالتَّهْدِيدُ فَتُؤَدِّي إِلَى تَصْعِيدِ النِّزَاعِ."
+    }
+  },
+  {
+    "id": "u07-001",
+    "track": "unterrichtung",
+    "section": "u07",
+    "topic": "Unfallverhütung",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Warum sind Unfallverhütungsvorschriften im Sicherheitsdienst wichtig?",
+      "options": [
+        "Sie schützen Beschäftigte und andere Personen vor vermeidbaren Gefahren",
+        "Sie gelten nur für Büroarbeit",
+        "Sie ersetzen jede Einsatzplanung",
+        "Sie sind nur freiwillige Tipps ohne Bedeutung"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Unfallverhütungsvorschriften dienen dem Schutz von Beschäftigten und Dritten. Sie müssen im Arbeitsalltag beachtet werden.",
+      "ref": "DGUV-Vorschriften; Arbeitsschutz"
+    },
+    "ar": {
+      "q": "لِمَاذَا تَعُدُّ تَعْلِيمَاتُ الْوِقَايَةِ مِنَ الْحَوَادِثِ مُهِمَّةً فِي الْخِدْمَةِ الْأَمْنِيَّةِ؟",
+      "options": [
+        "لِأَنَّهَا تَحْمِي الْعَامِلِينَ وَالْأَشْخَاصَ الْآخَرِينَ مِنَ الْمَخَاطِرِ الَّتِي يُمْكِنُ تَجَنُّبُهَا",
+        "لِأَنَّهَا تَنْطَبِقُ فَقَطْ عَلَى الْعَمَلِ الْمَكْتَبِيِّ",
+        "لِأَنَّهَا تُغْنِي عَنْ أَيِّ تَخْطِيطٍ لِلْمُهِمَّةِ",
+        "لِأَنَّهَا نَصَائِحُ تَطَوُّعِيَّةٌ لَا أَهَمِّيَّةَ لَهَا"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "تَهْدِفُ تَعْلِيمَاتُ الْوِقَايَةِ مِنَ الْحَوَادِثِ إِلَى حِمَايَةِ الْعَامِلِينَ وَالْغَيْرِ. وَيَجِبُ مُرَاعَاتُهَا فِي الْعَمَلِ الْيَوْمِيِّ."
+    }
+  },
+  {
+    "id": "u08-001",
+    "track": "unterrichtung",
+    "section": "u08",
+    "topic": "Erste Hilfe",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Was ist bei einem medizinischen Notfall zuerst wichtig?",
+      "options": [
+        "Eigene Sicherheit beachten, Lage prüfen und Hilfe alarmieren",
+        "Den Vorfall ignorieren",
+        "Nur Fotos machen",
+        "Die betroffene Person sofort ohne Prüfung bewegen"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Im Notfall gilt: Eigenschutz, Überblick, Hilfe holen/Notruf. Danach folgen situationsgerechte Maßnahmen wie Erste Hilfe.",
+      "ref": "Notfallmanagement; Erste Hilfe"
+    },
+    "ar": {
+      "q": "مَا الْأَمْرُ الْأَهَمُّ أَوَّلًا فِي حَالَةِ طَارِئَةٍ طِبِّيَّةٍ؟",
+      "options": [
+        "مُرَاعَاةُ السَّلَامَةِ الشَّخْصِيَّةِ وَتَقْيِيمُ الْمَوْقِفِ وَطَلَبُ الْمُسَاعَدَةِ",
+        "تَجَاهُلُ الْحَادِثِ",
+        "الِاكْتِفَاءُ بِالْتِقَاطِ الصُّوَرِ",
+        "تَحْرِيكُ الشَّخْصِ الْمُصَابِ فَوْرًا دُونَ تَقْيِيمٍ"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "فِي حَالَاتِ الطَّوَارِئِ يَنْطَبِقُ التَّرْتِيبُ التَّالِي: حِمَايَةُ النَّفْسِ، ثُمَّ تَقْيِيمُ الْمَوْقِفِ، ثُمَّ طَلَبُ الْمُسَاعَدَةِ/الِاتِّصَالُ بِالطَّوَارِئِ. وَبَعْدَ ذَلِكَ تُتَّخَذُ إِجْرَاءَاتُ الْإِسْعَافِ الْأَوَّلِيِّ الْمُنَاسِبَةُ."
+    }
+  },
+  {
+    "id": "u01-003",
+    "track": "unterrichtung",
+    "section": "u01",
+    "topic": "Gewerberecht",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Wer benötigt für eine selbständige Bewachungstätigkeit grundsätzlich eine Gewerbeanmeldung?",
+      "options": [
+        "Der Gewerbetreibende, der das Bewachungsgewerbe ausübt",
+        "Nur der Kunde",
+        "Nur die Polizei",
+        "Keiner, weil Bewachung immer erlaubnisfrei ist"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Wer ein Gewerbe selbständig betreibt, muss es grundsätzlich anmelden. Für das Bewachungsgewerbe gelten zusätzlich besondere Anforderungen nach § 34a GewO.",
+      "ref": "§ 14 GewO; § 34a GewO"
+    },
+    "ar": {
+      "q": "مَنْ يَحْتَاجُ فِي الْأَصْلِ إِلَى تَسْجِيلٍ تِجَارِيٍّ لِمُمَارَسَةِ نَشَاطِ الْحِرَاسَةِ بِصِفَةٍ مُسْتَقِلَّةٍ؟",
+      "options": [
+        "صَاحِبُ النَّشَاطِ التِّجَارِيِّ الَّذِي يُمَارِسُ مِهْنَةَ الْحِرَاسَةِ",
+        "الزَّبُونُ فَقَطْ",
+        "الشُّرْطَةُ فَقَطْ",
+        "لَا أَحَدَ، لِأَنَّ الْحِرَاسَةَ مُبَاحَةٌ دَائِمًا دُونَ شُرُوطٍ"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "مَنْ يُمَارِسُ نَشَاطًا تِجَارِيًّا بِصِفَةٍ مُسْتَقِلَّةٍ يَجِبُ عَلَيْهِ فِي الْأَصْلِ تَسْجِيلُهُ. وَتَنْطَبِقُ عَلَى مِهْنَةِ الْحِرَاسَةِ أَيْضًا مُتَطَلَّبَاتٌ خَاصَّةٌ وَفْقَ الْمَادَّةِ 34a GewO."
+    }
+  },
+  {
+    "id": "u01-004",
+    "track": "unterrichtung",
+    "section": "u01",
+    "topic": "Bewachungsverordnung",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Was regelt die Bewachungsverordnung (BewachV) unter anderem?",
+      "options": [
+        "Pflichten im Bewachungsgewerbe wie Ausweis, Kennzeichnung und Dienstanweisung",
+        "Die Höhe der Einkommensteuer",
+        "Die Straßenverkehrsregeln",
+        "Die Bauordnung von Wohnungen"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Die BewachV ergänzt § 34a GewO und regelt konkrete Pflichten, zum Beispiel zu Dienstausweis, Kennzeichnung und Dienstanweisungen.",
+      "ref": "BewachV"
+    },
+    "ar": {
+      "q": "مَاذَا تُنَظِّمُ لَائِحَةُ الْحِرَاسَةِ (BewachV) مِنْ بَيْنِ أُمُورٍ أُخْرَى؟",
+      "options": [
+        "وَاجِبَاتٍ فِي مِهْنَةِ الْحِرَاسَةِ مِثْلَ بِطَاقَةِ الْخِدْمَةِ وَالتَّعْرِيفِ وَتَعْلِيمَاتِ الْعَمَلِ",
+        "مِقْدَارَ ضَرِيبَةِ الدَّخْلِ",
+        "قَوَاعِدَ الْمُرُورِ",
+        "نِظَامَ بِنَاءِ الْمَسَاكِنِ"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "تُكَمِّلُ لَائِحَةُ BewachV الْمَادَّةَ 34a GewO وَتُنَظِّمُ وَاجِبَاتٍ عَمَلِيَّةً، مِثْلَ بِطَاقَةِ الْخِدْمَةِ وَالتَّعْرِيفِ وَتَعْلِيمَاتِ الْعَمَلِ."
+    }
+  },
+  {
+    "id": "u02-002",
+    "track": "unterrichtung",
+    "section": "u02",
+    "topic": "Öffentliche Ordnung",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Was bedeutet \"öffentliche Ordnung\" vereinfacht?",
+      "options": [
+        "Die ungeschriebenen Regeln für ein geordnetes Zusammenleben, deren Beachtung allgemein erwartet wird",
+        "Nur die Regeln eines privaten Vereins",
+        "Die persönliche Meinung des Sicherheitsmitarbeiters",
+        "Nur Verkehrsregeln"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Die öffentliche Ordnung umfasst wichtige ungeschriebene Regeln des Zusammenlebens. Sicherheitskräfte müssen sie kennen, handeln aber immer im Rahmen der Gesetze.",
+      "ref": "Öffentliche Sicherheit und Ordnung"
+    },
+    "ar": {
+      "q": "مَاذَا يَعْنِي \"النِّظَامُ الْعَامُّ\" بِشَكْلٍ مُبَسَّطٍ؟",
+      "options": [
+        "الْقَوَاعِدُ غَيْرُ الْمَكْتُوبَةُ لِلْعَيْشِ الْمُنَظَّمِ الَّتِي يُتَوَقَّعُ احْتِرَامُهَا عَامَّةً",
+        "قَوَاعِدُ نَادٍ خَاصٍّ فَقَطْ",
+        "الرَّأْيُ الشَّخْصِيُّ لِمُوَظَّفِ الْأَمْنِ",
+        "قَوَاعِدُ الْمُرُورِ فَقَطْ"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "يَشْمَلُ النِّظَامُ الْعَامُّ قَوَاعِدَ مُهِمَّةً غَيْرَ مَكْتُوبَةٍ لِلْعَيْشِ الْمُشْتَرَكِ. وَيَجِبُ عَلَى عَامِلِي الْأَمْنِ مَعْرِفَتُهَا، لَكِنَّهُمْ يَتَصَرَّفُونَ دَائِمًا فِي إِطَارِ الْقَانُونِ."
+    }
+  },
+  {
+    "id": "u02-003",
+    "track": "unterrichtung",
+    "section": "u02",
+    "topic": "Jedermannsrechte",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Wann darf nach Jedermann-Recht eine Person vorläufig festgehalten werden?",
+      "options": [
+        "Wenn sie auf frischer Tat betroffen oder verfolgt wird und Fluchtgefahr besteht oder die Identität nicht sofort feststellbar ist",
+        "Bei jedem Verdacht ohne weitere Voraussetzungen",
+        "Nur wenn der Sicherheitsmitarbeiter schlechte Laune hat",
+        "Niemals, unter keinen Umständen"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Das Jedermann-Festnahmerecht nach § 127 Abs. 1 StPO gilt nur unter bestimmten Voraussetzungen, besonders bei frischer Tat und fehlender anderer Sicherung der Strafverfolgung.",
+      "ref": "§ 127 Abs. 1 StPO"
+    },
+    "ar": {
+      "q": "مَتَى يَجُوزُ حَبْسُ شَخْصٍ مُؤَقَّتًا بِحَقِّ التَّوْقِيفِ لِأَيِّ شَخْصٍ؟",
+      "options": [
+        "إِذَا ضُبِطَ مُتَلَبِّسًا أَوْ تَمَّتْ مُطَارَدَتُهُ وَكَانَ هُنَاكَ خَطَرُ هُرُوبٍ أَوْ تَعَذَّرَ التَّعَرُّفُ عَلَى هُوِيَّتِهِ فَوْرًا",
+        "عِنْدَ أَيِّ شُبْهَةٍ دُونَ شُرُوطٍ أُخْرَى",
+        "فَقَطْ إِذَا كَانَ مُوَظَّفُ الْأَمْنِ فِي مَزَاجٍ سَيِّئٍ",
+        "لَا يَجُوزُ أَبَدًا وَتَحْتَ أَيِّ ظَرْفٍ"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "حَقُّ التَّوْقِيفِ لِأَيِّ شَخْصٍ وَفْقَ § 127 الفِقْرَةِ 1 StPO لَا يَنْطَبِقُ إِلَّا بِشُرُوطٍ مُحَدَّدَةٍ، خَاصَّةً عِنْدَ التَّلَبُّسِ وَعَدَمِ وُجُودِ وَسِيلَةٍ أُخْرَى لِضَمَانِ الْمُلَاحَقَةِ الْجِنَائِيَّةِ."
+    }
+  },
+  {
+    "id": "u03-002",
+    "track": "unterrichtung",
+    "section": "u03",
+    "topic": "Strafrecht",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Was ist eine Körperverletzung im einfachen Sinn?",
+      "options": [
+        "Eine rechtswidrige gesundheitliche Schädigung oder körperliche Misshandlung einer anderen Person",
+        "Ein höfliches Gespräch",
+        "Ein schriftlicher Vertrag",
+        "Eine Parkplatzkontrolle"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Körperverletzung meint die rechtswidrige Beeinträchtigung der körperlichen Unversehrtheit oder Gesundheit einer anderen Person.",
+      "ref": "§ 223 StGB"
+    },
+    "ar": {
+      "q": "مَا هُوَ الْإِيذَاءُ الْبَدَنِيُّ بِمَعْنًى بَسِيطٍ؟",
+      "options": [
+        "إِضْرَارٌ غَيْرُ مَشْرُوعٍ بِصِحَّةِ شَخْصٍ آخَرَ أَوْ إِسَاءَةٌ بَدَنِيَّةٌ لَهُ",
+        "حِوَارٌ مُهَذَّبٌ",
+        "عَقْدٌ مَكْتُوبٌ",
+        "مُرَاقَبَةُ مَوْقِفِ سَيَّارَاتٍ"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "يَعْنِي الْإِيذَاءُ الْبَدَنِيُّ الْمَسَاسَ غَيْرَ الْمَشْرُوعَ بِسَلَامَةِ جِسْمِ شَخْصٍ آخَرَ أَوْ صِحَّتِهِ."
+    }
+  },
+  {
+    "id": "u03-003",
+    "track": "unterrichtung",
+    "section": "u03",
+    "topic": "Waffen",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Was ist beim Umgang mit erlaubnispflichtigen Waffen im Sicherheitsdienst besonders wichtig?",
+      "options": [
+        "Nur mit Berechtigung, nach Vorschrift und mit großer Sorgfalt handeln",
+        "Waffe an Kollegen ohne Prüfung weitergeben",
+        "Waffe offen zur Einschüchterung zeigen",
+        "Munition beliebig lagern"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Umgang mit Waffen erfordert Erlaubnis, Sachkunde/Unterweisung je nach Einsatz, sichere Handhabung und strikte Beachtung der Vorschriften.",
+      "ref": "WaffG; BewachV"
+    },
+    "ar": {
+      "q": "مَا الْأَمْرُ الْمُهِمُّ جِدًّا عِنْدَ التَّعَامُلِ مَعَ الْأَسْلِحَةِ الْخَاضِعَةِ لِلتَّرْخِيصِ فِي الْخِدْمَةِ الْأَمْنِيَّةِ؟",
+      "options": [
+        "التَّصَرُّفُ فَقَطْ بِتَرْخِيصٍ وَوَفْقَ التَّعْلِيمَاتِ وَبِعِنَايَةٍ كَبِيرَةٍ",
+        "تَسْلِيمُ السِّلَاحِ لِلزُّمَلَاءِ دُونَ تَحَقُّقٍ",
+        "إِظْهَارُ السِّلَاحِ عَلَنًا لِلتَّخْوِيفِ",
+        "تَخْزِينُ الذَّخِيرَةِ بِشَكْلٍ عَشْوَائِيٍّ"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "يَتَطَلَّبُ التَّعَامُلُ مَعَ الْأَسْلِحَةِ تَرْخِيصًا، وَتَدْرِيبًا مُنَاسِبًا، وَتَعَامُلًا آمِنًا، وَالِالْتِزَامَ الصَّارِمَ بِالتَّعْلِيمَاتِ."
+    }
+  },
+  {
+    "id": "u04-002",
+    "track": "unterrichtung",
+    "section": "u04",
+    "topic": "Sachbeschädigung/Schadensersatz",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Wer fremdes Eigentum beschädigt, kann welche Folge auslösen?",
+      "options": [
+        "Schadensersatzpflicht und mögliche strafrechtliche Folgen",
+        "Einen Bonus vom Eigentümer",
+        "Keine Folge, wenn es dunkel ist",
+        "Automatisch eine Beförderung"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Die Beschädigung fremden Eigentums kann zivilrechtliche Schadensersatzpflichten und strafrechtliche Konsequenzen nach sich ziehen.",
+      "ref": "§ 823 BGB; § 303 StGB"
+    },
+    "ar": {
+      "q": "مَنْ يُتْلِفُ مُمْتَلَكَاتِ الْغَيْرِ، مَا النَّتِيجَةُ الَّتِي قَدْ تَتَرَتَّبُ عَلَى ذَلِكَ؟",
+      "options": [
+        "الْتِزَامٌ بِتَعْوِيضِ الضَّرَرِ وَاحْتِمَالُ عَوَاقِبَ جِنَائِيَّةٍ",
+        "مُكَافَأَةٌ مِنَ الْمَالِكِ",
+        "لَا نَتِيجَةَ إِذَا كَانَ الظَّلَامُ سَائِدًا",
+        "تَرْقِيَةٌ تِلْقَائِيَّةٌ"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "قَدْ يُؤَدِّي إِتْلَافُ مُمْتَلَكَاتِ الْغَيْرِ إِلَى الْتِزَامٍ مَدَنِيٍّ بِتَعْوِيضِ الضَّرَرِ وَإِلَى عَوَاقِبَ جِنَائِيَّةٍ."
+    }
+  },
+  {
+    "id": "u05-002",
+    "track": "unterrichtung",
+    "section": "u05",
+    "topic": "Datenschutz",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Was ist ein Beispiel für personenbezogene Daten?",
+      "options": [
+        "Name und Adresse einer Person",
+        "Nur die Farbe eines Gebäudes",
+        "Eine anonyme Wetterangabe",
+        "Die Uhrzeit auf einer öffentlichen Uhr"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Personenbezogene Daten sind Informationen, die sich auf eine identifizierbare Person beziehen, z. B. Name oder Adresse.",
+      "ref": "Art. 4 Nr. 1 DSGVO"
+    },
+    "ar": {
+      "q": "مَا مِثَالُ الْبَيَانَاتِ الشَّخْصِيَّةِ؟",
+      "options": [
+        "اسْمُ شَخْصٍ وَعُنْوَانُهُ",
+        "لَوْنُ الْمَبْنَى فَقَطْ",
+        "مَعْلُومَةٌ جَوِّيَّةٌ مَجْهُولَةُ الْمَصْدَرِ",
+        "وَقْتُ سَاعَةٍ عَامَّةٍ"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "الْبَيَانَاتُ الشَّخْصِيَّةُ هِيَ مَعْلُومَاتٌ تَتَعَلَّقُ بِشَخْصٍ يُمْكِنُ التَّعَرُّفُ عَلَيْهِ، مِثْلُ الِاسْمِ أَوِ الْعُنْوَانِ."
+    }
+  },
+  {
+    "id": "u06-002",
+    "track": "unterrichtung",
+    "section": "u06",
+    "topic": "Deeskalation",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Eine Person schreit Sie im Einsatz an. Welche Reaktion ist professionell?",
+      "options": [
+        "Ruhig bleiben, Sicherheitsabstand halten, sachlich sprechen und nicht provozieren",
+        "Zurückschreien",
+        "Die Person beleidigen",
+        "Sofort ohne Anlass körperlich angreifen"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Professionelles Verhalten bedeutet Selbstkontrolle, Abstand, klare Sprache und Deeskalation. Gegenschreien oder Beleidigungen verschärfen die Lage.",
+      "ref": "Deeskalation"
+    },
+    "ar": {
+      "q": "شَخْصٌ يَصْرُخُ فِي وَجْهِكَ أَثْنَاءَ الْعَمَلِ. مَا التَّصَرُّفُ الْمِهْنِيُّ؟",
+      "options": [
+        "الْبَقَاءُ هَادِئًا، وَالْحِفَاظُ عَلَى مَسَافَةِ أَمَانٍ، وَالتَّحَدُّثُ بِمَوْضُوعِيَّةٍ دُونَ اسْتِفْزَازٍ",
+        "الصُّرَاخُ فِي وَجْهِهِ",
+        "إِهَانَةُ الشَّخْصِ",
+        "مُهَاجَمَتُهُ جَسَدِيًّا فَوْرًا دُونَ سَبَبٍ"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "السُّلُوكُ الْمِهْنِيُّ يَعْنِي ضَبْطَ النَّفْسِ، وَالْحِفَاظَ عَلَى الْمَسَافَةِ، وَاسْتِعْمَالَ لُغَةٍ وَاضِحَةٍ، وَخَفْضَ التَّصْعِيدِ. أَمَّا الصُّرَاخُ أَوِ الْإِهَانَةُ فَيُزِيدَانِ الْمَوْقِفَ سُوءًا."
+    }
+  },
+  {
+    "id": "u07-002",
+    "track": "unterrichtung",
+    "section": "u07",
+    "topic": "Arbeitsschutz",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Wozu dient persönliche Schutzausrüstung (PSA)?",
+      "options": [
+        "Sie schützt vor bestimmten Gefahren am Arbeitsplatz",
+        "Sie dient nur als Dekoration",
+        "Sie ersetzt alle anderen Sicherheitsmaßnahmen vollständig",
+        "Sie ist nur für Büroangestellte"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "PSA reduziert Risiken, z. B. durch Schutzkleidung oder Sicherheitsschuhe. Sie ergänzt andere Schutzmaßnahmen.",
+      "ref": "Arbeitsschutz; DGUV"
+    },
+    "ar": {
+      "q": "مَا الْغَرَضُ مِنْ مُعَدَّاتِ الْحِمَايَةِ الشَّخْصِيَّةِ؟",
+      "options": [
+        "حِمَايَةُ الشَّخْصِ مِنْ مَخَاطِرَ مُحَدَّدَةٍ فِي مَكَانِ الْعَمَلِ",
+        "الزِّينَةُ فَقَطْ",
+        "تُغْنِي كَامِلًا عَنْ جَمِيعِ تَدَابِيرِ السَّلَامَةِ الْأُخْرَى",
+        "هِيَ لِمُوَظَّفِي الْمَكْتَبِ فَقَطْ"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "تُقَلِّلُ مُعَدَّاتُ الْحِمَايَةِ الشَّخْصِيَّةُ الْمَخَاطِرَ، مِثْلَ مَلَابِسِ الْحِمَايَةِ أَوْ أَحْذِيَةِ السَّلَامَةِ. وَهِيَ تُكَمِّلُ تَدَابِيرَ الْحِمَايَةِ الْأُخْرَى."
+    }
+  },
+  {
+    "id": "u08-002",
+    "track": "unterrichtung",
+    "section": "u08",
+    "topic": "Notruf",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Welche Nummer ist der europaweite Notruf?",
+      "options": [
+        "112",
+        "123",
+        "911 nur in Deutschland",
+        "000"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Der europaweite Notruf ist 112. In Deutschland ist außerdem 110 für die Polizei wichtig.",
+      "ref": "Notfallkommunikation"
+    },
+    "ar": {
+      "q": "مَا رَقْمُ الطَّوَارِئِ الْمُوَحَّدُ فِي أُورُوبَّا؟",
+      "options": [
+        "112",
+        "123",
+        "911 فِي أَلْمَانِيَا فَقَطْ",
+        "000"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "رَقْمُ الطَّوَارِئِ الْمُوَحَّدُ فِي أُورُوبَّا هُوَ 112. وَفِي أَلْمَانِيَا يُعَدُّ رَقْمُ 110 مُهِمًّا أَيْضًا لِلشُّرْطَةِ."
+    }
+  },
+  {
+    "id": "u08-003",
+    "track": "unterrichtung",
+    "section": "u08",
+    "topic": "Eigensicherung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Was gehört zur Eigensicherung bei einem Einsatz?",
+      "options": [
+        "Gefahren erkennen, Abstand halten, Lage melden und nicht unüberlegt handeln",
+        "Ohne Information in eine Gefahr laufen",
+        "Handy ausschalten und weggehen",
+        "Immer allein in unbekannte Risiken gehen"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Eigensicherung bedeutet, die eigene Sicherheit zuerst zu beachten: Lage prüfen, Abstand halten, Unterstützung anfordern und besonnen handeln.",
+      "ref": "Eigensicherung"
+    },
+    "ar": {
+      "q": "مَا الَّذِي يَدْخُلُ فِي تَأْمِينِ السَّلَامَةِ الشَّخْصِيَّةِ أَثْنَاءَ الْمُهِمَّةِ؟",
+      "options": [
+        "التَّعَرُّفُ عَلَى الْخَطَرِ، وَالْحِفَاظُ عَلَى الْمَسَافَةِ، وَالْإِبْلَاغُ عَنِ الْمَوْقِفِ، وَعَدَمُ التَّصَرُّفِ بِتَهَوُّرٍ",
+        "الدُّخُولُ فِي الْخَطَرِ دُونَ مَعْلُومَاتٍ",
+        "إِغْلَاقُ الْهَاتِفِ وَالْمُغَادَرَةُ",
+        "الدُّخُولُ وَحِيدًا دَائِمًا فِي مَخَاطِرَ مَجْهُولَةٍ"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "تَعْنِي السَّلَامَةُ الشَّخْصِيَّةُ تَقْدِيمَ سَلَامَتِكَ أَوَّلًا: تَقْيِيمُ الْمَوْقِفِ، وَالْحِفَاظُ عَلَى الْمَسَافَةِ، وَطَلَبُ الدَّعْمِ، وَالتَّصَرُّفُ بِتَعَقُّلٍ."
+    }
+  },
+  {
+    "id": "u01-005",
+    "track": "unterrichtung",
+    "section": "u01",
+    "topic": "Zuverlässigkeit",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Warum ist Zuverlässigkeit im Bewachungsgewerbe wichtig?",
+      "options": [
+        "Weil Sicherheitskräfte verantwortungsvoll mit Menschen, Eigentum und sensiblen Situationen umgehen",
+        "Weil sie dann keine Regeln beachten müssen",
+        "Weil sie nur im Büro arbeiten",
+        "Weil sie keine Anweisungen brauchen"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Zuverlässigkeit ist zentral, da Sicherheitskräfte oft Zugang zu sensiblen Bereichen haben und in Konfliktlagen professionell handeln müssen.",
+      "ref": "§ 34a GewO"
+    },
+    "ar": {
+      "q": "لِمَاذَا تُعَدُّ الْمَوْثُوقِيَّةُ مُهِمَّةً فِي مِهْنَةِ الْحِرَاسَةِ؟",
+      "options": [
+        "لِأَنَّ عَامِلِي الْأَمْنِ يَتَعَامَلُونَ بِمَسْؤُولِيَّةٍ مَعَ النَّاسِ وَالْمُمْتَلَكَاتِ وَالْمَوَاقِفِ الْحَسَّاسَةِ",
+        "لِأَنَّهُمْ لَا يَحْتَاجُونَ إِلَى اتِّبَاعِ الْقَوَاعِدِ",
+        "لِأَنَّهُمْ يَعْمَلُونَ فِي الْمَكْتَبِ فَقَطْ",
+        "لِأَنَّهُمْ لَا يَحْتَاجُونَ إِلَى تَعْلِيمَاتٍ"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "الْمَوْثُوقِيَّةُ أَسَاسِيَّةٌ لِأَنَّ عَامِلِي الْأَمْنِ غَالِبًا مَا تَكُونُ لَهُمْ وُصُولٌ إِلَى مَنَاطِقَ حَسَّاسَةٍ وَعَلَيْهِمُ التَّصَرُّفُ بِمِهْنِيَّةٍ فِي حَالَاتِ النِّزَاعِ."
+    }
+  },
+  {
+    "id": "u02-004",
+    "track": "unterrichtung",
+    "section": "u02",
+    "topic": "Aufgabenabgrenzung",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Welche Aussage ist richtig?",
+      "options": [
+        "Private Sicherheitskräfte haben nicht automatisch dieselben Befugnisse wie die Polizei",
+        "Private Sicherheitskräfte dürfen immer wie Polizeibeamte handeln",
+        "Private Sicherheitskräfte dürfen Urteile sprechen",
+        "Private Sicherheitskräfte dürfen Gesetze aufheben"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Sicherheitsmitarbeiter sind keine Polizeibeamten. Ihre Befugnisse ergeben sich aus Auftrag, Gesetz und besonderen Rechten wie Jedermann-Rechten.",
+      "ref": "Rechtsstellung des Bewachungspersonals"
+    },
+    "ar": {
+      "q": "أَيُّ عِبَارَةٍ صَحِيحَةٌ؟",
+      "options": [
+        "لَا يَمْلِكُ عَامِلُو الْأَمْنِ الْخَاصُّ تِلْقَائِيًّا نَفْسَ صَلَاحِيَّاتِ الشُّرْطَةِ",
+        "يَجُوزُ لِعَامِلِي الْأَمْنِ الْخَاصِّ التَّصَرُّفُ دَائِمًا كَضُبَّاطِ شُرْطَةٍ",
+        "يَجُوزُ لِعَامِلِي الْأَمْنِ الْخَاصِّ إِصْدَارُ الْأَحْكَامِ",
+        "يَجُوزُ لِعَامِلِي الْأَمْنِ الْخَاصِّ إِلْغَاءُ الْقَوَانِينِ"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "مُوَظَّفُو الْأَمْنِ لَيْسُوا ضُبَّاطَ شُرْطَةٍ. وَتَنْشَأُ صَلَاحِيَّاتُهُمْ مِنَ الْمُهِمَّةِ وَالْقَانُونِ وَحُقُوقٍ خَاصَّةٍ مِثْلِ حُقُوقِ أَيِّ شَخْصٍ."
+    }
+  },
+  {
+    "id": "u03-004",
+    "track": "unterrichtung",
+    "section": "u03",
+    "topic": "Notwehr/Nothilfe",
+    "level": 2,
+    "type": "multiple",
+    "de": {
+      "q": "Welche Aussagen zur Notwehr/Nothilfe sind richtig? (2 Antworten)",
+      "options": [
+        "Notwehr darf nur gegen einen gegenwärtigen rechtswidrigen Angriff eingesetzt werden",
+        "Die Verteidigung muss erforderlich sein",
+        "Nach einem beendeten Angriff ist freie Rache erlaubt",
+        "Notwehr ist immer unverhältnismäßig"
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "explanation": "Notwehr setzt einen gegenwärtigen, rechtswidrigen Angriff voraus und die Verteidigung muss erforderlich sein. Rache nach Beendigung des Angriffs ist keine Notwehr.",
+      "ref": "§ 32 StGB"
+    },
+    "ar": {
+      "q": "مَا الْعِبَارَاتُ الصَّحِيحَةُ عَنِ الدِّفَاعِ الشَّرْعِيِّ أَوْ نُصْرَةِ الْغَيْرِ؟ (إِجَابَتَانِ)",
+      "options": [
+        "لَا يُسْتَعْمَلُ الدِّفَاعُ الشَّرْعِيُّ إِلَّا ضِدَّ اعْتِدَاءٍ حَالٍ غَيْرِ مَشْرُوعٍ",
+        "يَجِبُ أَنْ يَكُونَ الدِّفَاعُ ضَرُورِيًّا",
+        "بَعْدَ انْتِهَاءِ الِاعْتِدَاءِ يَجُوزُ الِانْتِقَامُ الْحُرُّ",
+        "الدِّفَاعُ الشَّرْعِيُّ غَيْرُ مُتَنَاسِبٍ دَائِمًا"
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "explanation": "يَشْتَرِطُ الدِّفَاعُ الشَّرْعِيُّ وُجُودَ اعْتِدَاءٍ حَالٍ غَيْرِ مَشْرُوعٍ وَأَنْ يَكُونَ الدِّفَاعُ ضَرُورِيًّا. وَالِانْتِقَامُ بَعْدَ انْتِهَاءِ الِاعْتِدَاءِ لَيْسَ دِفَاعًا شَرْعِيًّا."
+    }
+  },
+  {
+    "id": "u04-003",
+    "track": "unterrichtung",
+    "section": "u04",
+    "topic": "Betreten/Besitz",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Wer darf grundsätzlich entscheiden, wer ein privates Grundstück betreten darf?",
+      "options": [
+        "Der Hausrechtsinhaber oder eine bevollmächtigte Person",
+        "Jede beliebige Person",
+        "Nur Passanten",
+        "Niemand"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Das Hausrecht steht dem berechtigten Inhaber zu. Er kann Regeln für den Zutritt festlegen und Hausverbote erteilen.",
+      "ref": "Hausrecht"
+    },
+    "ar": {
+      "q": "مَنْ يَحُقُّ لَهُ فِي الْأَصْلِ أَنْ يُقَرِّرَ مَنْ يَدْخُلُ أَرْضًا خَاصَّةً؟",
+      "options": [
+        "صَاحِبُ حَقِّ اسْتِعْمَالِ الْمَكَانِ أَوْ شَخْصٌ مُفَوَّضٌ",
+        "أَيُّ شَخْصٍ كَانَ",
+        "الْمَارَّةُ فَقَطْ",
+        "لَا أَحَدَ"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "يَعُودُ حَقُّ اسْتِعْمَالِ الْمَكَانِ إِلَى صَاحِبِهِ الْمُخَوَّلِ. وَيُمْكِنُهُ وَضْعُ قَوَاعِدَ لِلدُّخُولِ وَإِصْدَارُ أَوَامِرِ الْمَنْعِ."
+    }
+  },
+  {
+    "id": "u05-003",
+    "track": "unterrichtung",
+    "section": "u05",
+    "topic": "Datenschutz",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Darf ein Sicherheitsmitarbeiter vertrauliche Personendaten aus Neugier weitergeben?",
+      "options": [
+        "Nein, das ist unzulässig",
+        "Ja, immer",
+        "Ja, wenn die Daten interessant sind",
+        "Ja, in sozialen Medien"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Personenbezogene Daten dürfen nur bei rechtlicher Grundlage und zulässigem Zweck verarbeitet oder weitergegeben werden. Neugier ist kein zulässiger Grund.",
+      "ref": "Art. 5, 6 DSGVO"
+    },
+    "ar": {
+      "q": "هَلْ يَجُوزُ لِمُوَظَّفِ الْأَمْنِ تَمْرِيرُ بَيَانَاتٍ شَخْصِيَّةٍ سِرِّيَّةٍ بِدَافِعِ الْفُضُولِ؟",
+      "options": [
+        "لَا، هَذَا غَيْرُ مَسْمُوحٍ",
+        "نَعَمْ، دَائِمًا",
+        "نَعَمْ، إِذَا كَانَتِ الْبَيَانَاتُ مُثِيرَةً لِلِاهْتِمَامِ",
+        "نَعَمْ، عَلَى وَسَائِلِ التَّوَاصُلِ الِاجْتِمَاعِيِّ"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "لَا يَجُوزُ مُعَالَجَةُ الْبَيَانَاتِ الشَّخْصِيَّةِ أَوْ تَمْرِيرُهَا إِلَّا بِسَنَدٍ قَانُونِيٍّ وَغَرَضٍ مَشْرُوعٍ. وَالْفُضُولُ لَيْسَ سَبَبًا مَشْرُوعًا."
+    }
+  },
+  {
+    "id": "u06-003",
+    "track": "unterrichtung",
+    "section": "u06",
+    "topic": "Konfliktmanagement",
+    "level": 2,
+    "type": "single",
+    "de": {
+      "q": "Was hilft bei Deeskalation?",
+      "options": [
+        "Sachliche Sprache, klare Grenzen und respektvoller Umgang",
+        "Persönliche Beleidigungen",
+        "Ironie und Provokation",
+        "Drohen ohne Grund"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Deeskalation gelingt durch sachliche, respektvolle Kommunikation, klare Regeln und ruhiges Auftreten.",
+      "ref": "Konfliktmanagement"
+    },
+    "ar": {
+      "q": "مَا الَّذِي يُسَاعِدُ عَلَى خَفْضِ التَّصْعِيدِ؟",
+      "options": [
+        "لُغَةٌ مَوْضُوعِيَّةٌ وَحُدُودٌ وَاضِحَةٌ وَتَعَامُلٌ مُحْتَرَمٌ",
+        "إِهَانَاتٌ شَخْصِيَّةٌ",
+        "السُّخْرِيَةُ وَالِاسْتِفْزَازُ",
+        "التَّهْدِيدُ دُونَ سَبَبٍ"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "يَنْجَحُ خَفْضُ التَّصْعِيدِ مِنْ خِلَالِ التَّوَاصُلِ الْمَوْضُوعِيِّ الْمُحْتَرَمِ، وَوَضْعِ حُدُودٍ وَاضِحَةٍ، وَالتَّصَرُّفِ الْهَادِئِ."
+    }
+  },
+  {
+    "id": "u07-003",
+    "track": "unterrichtung",
+    "section": "u07",
+    "topic": "Brandschutz",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Was tun Sie bei Brandalarm zuerst nach Dienstanweisung?",
+      "options": [
+        "Alarm ernst nehmen, Personen warnen/evakuieren und Meldung machen",
+        "Alarm ignorieren",
+        "Aufzug benutzen, obwohl es verboten ist",
+        "Fenster schließen und nichts melden"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Bei Brandalarm gelten die Dienstanweisung und der Alarmplan: alarmieren, Menschen in Sicherheit bringen, zuständige Stellen informieren.",
+      "ref": "Brandschutzordnung; Dienstanweisung"
+    },
+    "ar": {
+      "q": "مَاذَا تَفْعَلُ عِنْدَ إِنْذَارِ حَرِيقٍ أَوَّلًا وَفْقَ تَعْلِيمَاتِ الْعَمَلِ؟",
+      "options": [
+        "أَخْذُ الْإِنْذَارِ عَلَى مَحْمَلِ الْجِدِّ، وَتَحْذِيرُ الْأَشْخَاصِ/إِخْلَاؤُهُمْ، وَإِبْلَاغُ الْجِهَاتِ الْمَعْنِيَّةِ",
+        "تَجَاهُلُ الْإِنْذَارِ",
+        "اسْتِخْدَامُ الْمِصْعَدِ رَغْمَ الْمَنْعِ",
+        "إِغْلَاقُ النَّوَافِذِ دُونَ إِبْلَاغٍ"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "عِنْدَ إِنْذَارِ الْحَرِيقِ تَنْطَبِقُ تَعْلِيمَاتُ الْعَمَلِ وَخُطَّةُ الْإِنْذَارِ: إِطْلَاقُ التَّنْبِيهِ، وَإِيصَالُ النَّاسِ إِلَى مَكَانٍ آمِنٍ، وَإِبْلَاغُ الْجِهَاتِ الْمَسْؤُولَةِ."
+    }
+  },
+  {
+    "id": "u08-004",
+    "track": "unterrichtung",
+    "section": "u08",
+    "topic": "Sicherheitstechnik",
+    "level": 1,
+    "type": "single",
+    "de": {
+      "q": "Wozu dient eine Videoüberwachungsanlage im Sicherheitsdienst?",
+      "options": [
+        "Zur Beobachtung und Dokumentation im zulässigen Rahmen",
+        "Zur privaten Unterhaltung der Mitarbeiter",
+        "Zum heimlichen Abhören privater Gespräche",
+        "Zum Ersetzen aller gesetzlichen Regeln"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Videoüberwachung dient der Sicherung und Beobachtung im rechtlich zulässigen Rahmen. Datenschutz und Kennzeichnungspflichten sind zu beachten.",
+      "ref": "BDSG § 4; DSGVO"
+    },
+    "ar": {
+      "q": "مَا الْغَرَضُ مِنْ نِظَامِ الْمُرَاقَبَةِ بِالْفِيدْيُو فِي الْخِدْمَةِ الْأَمْنِيَّةِ؟",
+      "options": [
+        "لِلْمُرَاقَبَةِ وَالتَّوْثِيقِ فِي الْإِطَارِ الْمَسْمُوحِ بِهِ",
+        "لِلتَّرْفِيهِ الشَّخْصِيِّ لِلْمُوَظَّفِينَ",
+        "لِلتَّنَصُّتِ السِّرِّيِّ عَلَى الْمُحَادَثَاتِ الْخَاصَّةِ",
+        "لِاسْتِبْدَالِ جَمِيعِ الْقَوَاعِدِ الْقَانُونِيَّةِ"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "تُسْتَخْدَمُ الْمُرَاقَبَةُ بِالْفِيدْيُو لِلتَّأْمِينِ وَالْمُرَاقَبَةِ فِي الْإِطَارِ الْقَانُونِيِّ الْمَسْمُوحِ بِهِ. وَيَجِبُ مُرَاعَاةُ حِمَايَةِ الْبَيَانَاتِ وَوَاجِبِ التَّعْرِيفِ."
+    }
+  }
+]

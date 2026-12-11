@@ -16,13 +16,8 @@ export function Bilingual({
   arClass?: string;
 }) {
   const { mode } = useLang();
-  if (mode === 'ar') {
-    return (
-      <Tag className={className} dir="rtl" lang="ar">
-        <span className={arClass}>{ar}</span>
-      </Tag>
-    );
-  }
+  // German is the primary examination language. Arabic is the supporting learning language.
+  // German must never be omitted.
   if (mode === 'de') {
     return (
       <Tag className={className} lang="de">
@@ -30,7 +25,7 @@ export function Bilingual({
       </Tag>
     );
   }
-  // both
+  // both / ar: always show German original first, Arabic translation immediately below.
   return (
     <Tag className={`bilingual ${className}`.trim()}>
       <span className={`bi-de ${deClass}`.trim()} lang="de">{de}</span>
@@ -41,7 +36,6 @@ export function Bilingual({
 
 export function BilingualText({ de, ar, className = '' }: { de: string; ar: string; className?: string }) {
   const { mode } = useLang();
-  if (mode === 'ar') return <span className={className} dir="rtl" lang="ar">{ar}</span>;
   if (mode === 'de') return <span className={className} lang="de">{de}</span>;
   return (
     <span className={`bilingual-inline ${className}`.trim()}>

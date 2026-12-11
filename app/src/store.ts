@@ -1,5 +1,5 @@
-import { useSyncExternalStore } from 'react';
-import type { AppState, ExamResult, QRecord, Settings } from './types';
+﻿import { useSyncExternalStore } from 'react';
+import type { AppState, ExamResult, QRecord, Settings, Track, TrackState } from './types';
 
 const KEY = 'olsa.state.v1';
 
@@ -11,11 +11,11 @@ const defaultSettings: Settings = {
   dailyGoal: 20,
   autoSpeak: false,
   fontSize: 'normal',
+  track: 'sachkunde',
 };
 
-function emptyState(): AppState {
+function emptyTrack(): TrackState {
   return {
-    version: 1,
     records: {},
     bookmarks: [],
     oralSeen: {},
@@ -23,8 +23,48 @@ function emptyState(): AppState {
     oralResults: [],
     dayLog: {},
     streak: { current: 0, best: 0, last: '' },
+  };
+}
+
+function emptyState(): AppState {
+  return {
+    version: 2,
+    tracks: { unterrichtung: emptyTrack(), sachkunde: emptyTrack() },
     settings: { ...defaultSettings },
     createdAt: Date.now(),
+  };
+}
+
+function migrate(raw: any): AppState {
+  if (!raw || typeof raw !== 'object') return emptyState();
+  if (raw.version === 2 && raw.tracks && raw.settings) {
+    const base = emptyState();
+    return {
+      ...base,
+      ...raw,
+      settings: { ...defaultSettings, ...(raw.settings ?? {}) },
+      tracks: {
+        unterrichtung: { ...emptyTrack(), ...(raw.tracks?.unterrichtung ?? {}) },
+        sachkunde: { ...emptyTrack(), ...(raw.tracks?.sachkunde ?? {}) },
+      },
+    };
+  }
+  // v1 migration: old flat state becomes sachkunde track
+  const base = emptyState();
+  const legacyTrack: TrackState = {
+    records: raw.records ?? {},
+    bookmarks: raw.bookmarks ?? [],
+    oralSeen: raw.oralSeen ?? {},
+    exams: raw.exams ?? [],
+    oralResults: raw.oralResults ?? [],
+    dayLog: raw.dayLog ?? {},
+    streak: raw.streak ?? { current: 0, best: 0, last: '' },
+  };
+  return {
+    ...base,
+    tracks: { ...base.tracks, sachkunde: { ...emptyTrack(), ...legacyTrack } },
+    settings: { ...defaultSettings, ...(raw.settings ?? {}), track: 'sachkunde' },
+    createdAt: raw.createdAt ?? Date.now(),
   };
 }
 
@@ -32,9 +72,7 @@ function load(): AppState {
   try {
     const raw = localStorage.getItem(KEY);
     if (!raw) return emptyState();
-    const parsed = JSON.parse(raw) as AppState;
-    if (!parsed || parsed.version !== 1) return emptyState();
-    return { ...emptyState(), ...parsed, settings: { ...defaultSettings, ...(parsed.settings ?? {}) } };
+    return migrate(JSON.parse(raw));
   } catch {
     return emptyState();
   }
@@ -69,13 +107,36 @@ export function subscribe(fn: () => void) {
   return () => listeners.delete(fn);
 }
 
-export function useAppState(): AppState {
-  return useSyncExternalStore(subscribe, getState, getState);
+export type AppView = AppState & TrackState & { activeTrack: Track };
+
+export function asView(s: AppState): AppView {
+  const track = activeTrack(s);
+  const ts = getTrackState(s, track);
+  return { ...s, ...ts, activeTrack: track };
+}
+
+export function useAppState(): AppView {
+  return useSyncExternalStore(subscribe, () => asView(getState()), () => asView(getState()));
+}
+
+export function activeTrack(state: AppState = getState()): Track {
+  return (state.settings.track === 'unterrichtung' ? 'unterrichtung' : 'sachkunde');
+}
+
+export function getTrackState(s: AppState = getState(), track: Track = activeTrack(s)): TrackState {
+  return s.tracks[track] ?? emptyTrack();
 }
 
 export function setState(updater: (s: AppState) => AppState) {
   state = updater(state);
   emit();
+}
+
+export function updateTrack(track: Track, updater: (t: TrackState) => TrackState) {
+  setState((s) => ({
+    ...s,
+    tracks: { ...s.tracks, [track]: updater(s.tracks[track] ?? emptyTrack()) },
+  }));
 }
 
 export function todayKey(d = new Date()): string {
@@ -93,9 +154,10 @@ export function recordAnswer(id: string, correctCount: number, maxCount: number,
   const now = Date.now();
   const ok = correctCount >= Math.ceil(maxCount / 2) && correctCount > 0;
   const today = todayKey();
+  const track = activeTrack();
 
-  setState((s) => {
-    const prev: QRecord = s.records[id] ?? { seen: 0, correct: 0, wrong: 0, box: 0, due: 0, last: 0 };
+  updateTrack(track, (ts) => {
+    const prev: QRecord = ts.records[id] ?? { seen: 0, correct: 0, wrong: 0, box: 0, due: 0, last: 0 };
     const intervals = [0, 1, 3, 7, 16, 35];
     const box = ok ? Math.min(5, prev.box + 1) : Math.max(0, prev.box - 1);
     const rec: QRecord = {
@@ -107,9 +169,9 @@ export function recordAnswer(id: string, correctCount: number, maxCount: number,
       last: now,
     };
 
-    const day = s.dayLog[today] ?? { answered: 0, correct: 0, seconds: 0 };
+    const day = ts.dayLog[today] ?? { answered: 0, correct: 0, seconds: 0 };
     const dayLog = {
-      ...s.dayLog,
+      ...ts.dayLog,
       [today]: {
         answered: day.answered + 1,
         correct: day.correct + (ok ? 1 : 0),
@@ -117,35 +179,38 @@ export function recordAnswer(id: string, correctCount: number, maxCount: number,
       },
     };
 
-    let streak = s.streak;
+    let streak = ts.streak;
     if (streak.last !== today) {
       const diff = streak.last ? dayDiff(streak.last, today) : 999;
       const current = diff === 1 ? streak.current + 1 : 1;
       streak = { current, best: Math.max(streak.best, current), last: today };
     }
 
-    return { ...s, records: { ...s.records, [id]: rec }, dayLog, streak };
+    return { ...ts, records: { ...ts.records, [id]: rec }, dayLog, streak };
   });
 }
 
 export function toggleBookmark(id: string) {
-  setState((s) => ({
-    ...s,
-    bookmarks: s.bookmarks.includes(id) ? s.bookmarks.filter((b) => b !== id) : [id, ...s.bookmarks],
+  const track = activeTrack();
+  updateTrack(track, (ts) => ({
+    ...ts,
+    bookmarks: ts.bookmarks.includes(id) ? ts.bookmarks.filter((b) => b !== id) : [id, ...ts.bookmarks],
   }));
 }
 
 export function addExam(result: ExamResult) {
-  setState((s) => ({ ...s, exams: [result, ...s.exams].slice(0, 60) }));
+  const track = activeTrack();
+  updateTrack(track, (ts) => ({ ...ts, exams: [result, ...ts.exams].slice(0, 60) }));
 }
 
 export function rateOral(scenarioId: string, rating: 0 | 1 | 2 | 3) {
-  setState((s) => {
-    const prev = s.oralSeen[scenarioId];
+  const track = activeTrack();
+  updateTrack(track, (ts) => {
+    const prev = ts.oralSeen[scenarioId];
     return {
-      ...s,
+      ...ts,
       oralSeen: {
-        ...s.oralSeen,
+        ...ts.oralSeen,
         [scenarioId]: { seen: (prev?.seen ?? 0) + 1, best: Math.max(prev?.best ?? 0, rating) as 0 | 1 | 2 | 3, last: Date.now() },
       },
     };
@@ -153,8 +218,9 @@ export function rateOral(scenarioId: string, rating: 0 | 1 | 2 | 3) {
 }
 
 export function addOralResult(r: { scored: number; total: number; ratings: { scenarioId: string; rating: 0 | 1 | 2 | 3 }[] }) {
-  setState((s) => ({
-    ...s,
+  const track = activeTrack();
+  updateTrack(track, (ts) => ({
+    ...ts,
     oralResults: [
       {
         id: `OR-${Date.now()}`,
@@ -162,7 +228,7 @@ export function addOralResult(r: { scored: number; total: number; ratings: { sce
         ratings: r.ratings,
         passed: r.total > 0 && r.scored / r.total >= 0.5,
       },
-      ...s.oralResults,
+      ...ts.oralResults,
     ].slice(0, 40),
   }));
 }
@@ -171,8 +237,12 @@ export function updateSettings(patch: Partial<Settings>) {
   setState((s) => ({ ...s, settings: { ...s.settings, ...patch } }));
 }
 
-export function resetProgress() {
-  setState((s) => ({ ...emptyState(), settings: s.settings, createdAt: s.createdAt }));
+export function resetProgress(track: Track = activeTrack()) {
+  updateTrack(track, () => emptyTrack());
+}
+
+export function setTrack(track: Track) {
+  updateSettings({ track });
 }
 
 export function exportProgress(): string {
@@ -181,12 +251,18 @@ export function exportProgress(): string {
 
 export function importProgress(json: string): boolean {
   try {
-    const parsed = JSON.parse(json) as AppState;
-    if (!parsed || parsed.version !== 1 || typeof parsed.records !== 'object') return false;
-    state = { ...emptyState(), ...parsed, settings: { ...defaultSettings, ...(parsed.settings ?? {}) } };
+    const parsed = JSON.parse(json);
+    if (!parsed || typeof parsed !== 'object') return false;
+    state = migrate(parsed);
     emit();
     return true;
   } catch {
     return false;
   }
+}
+
+// Compatibility helpers used by existing screens (read from active track)
+export function useTrackState(): TrackState {
+  const s = useAppState();
+  return getTrackState(s, activeTrack(s));
 }

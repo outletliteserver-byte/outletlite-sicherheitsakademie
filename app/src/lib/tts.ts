@@ -108,8 +108,21 @@ export function stopSpeaking() {
   if (typeof window !== 'undefined' && 'speechSynthesis' in window) window.speechSynthesis.cancel();
 }
 
+export function pauseSpeaking() {
+  if (typeof window !== 'undefined' && 'speechSynthesis' in window) window.speechSynthesis.pause();
+}
+
+export function resumeSpeaking() {
+  if (typeof window !== 'undefined' && 'speechSynthesis' in window) window.speechSynthesis.resume();
+}
+
 export function isSpeaking(): boolean {
   if (window.OLNative?.isSpeaking) return !!window.OLNative.isSpeaking();
   if (typeof window !== 'undefined' && 'speechSynthesis' in window) return window.speechSynthesis.speaking;
+  return false;
+}
+
+export function isPaused(): boolean {
+  if (typeof window !== 'undefined' && 'speechSynthesis' in window) return window.speechSynthesis.paused;
   return false;
 }

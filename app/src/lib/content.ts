@@ -1,5 +1,5 @@
 import { manifest, questionLoaders, oralLoaders } from '../data/index';
-import type { Manifest, OralScenario, Question, SectionMeta } from '../types';
+import type { Manifest, OralScenario, Question, SectionMeta, Track } from '../types';
 
 export const meta = manifest as unknown as Manifest & { oralCounts: Record<string, number> };
 
@@ -9,6 +9,10 @@ let cache: Question[] | null = null;
 let bySectionCache: Map<string, Question[]> | null = null;
 let oralCache: OralScenario[] | null = null;
 
+function markTrack<T extends { track?: Track }>(items: T[], track: Track): T[] {
+  return items.map((item) => ({ ...item, track: (item.track ?? track) as Track }));
+}
+
 export async function loadAllQuestions(): Promise<Question[]> {
   if (cache) return cache;
   const parts = await Promise.all(
@@ -17,7 +21,8 @@ export async function loadAllQuestions(): Promise<Question[]> {
       return (mod.default ?? mod) as Question[];
     }),
   );
-  cache = parts.flat();
+  // Existing r01-r12 banks are Sachkunde (§34a Sachkundeprüfung) material.
+  cache = markTrack(parts.flat(), 'sachkunde');
   return cache;
 }
 
@@ -26,7 +31,7 @@ export async function loadBySection(): Promise<Map<string, Question[]>> {
   const entries = await Promise.all(
     Object.entries(questionLoaders).map(async ([id, load]) => {
       const mod = await load();
-      return [id, (mod.default ?? mod) as Question[]] as const;
+      return [id, markTrack((mod.default ?? mod) as Question[], 'sachkunde')] as const;
     }),
   );
   bySectionCache = new Map(entries);
@@ -45,13 +50,14 @@ export async function loadOral(): Promise<OralScenario[]> {
       return (mod.default ?? mod) as OralScenario[];
     }),
   );
-  oralCache = parts.flat();
+  oralCache = markTrack(parts.flat(), 'sachkunde');
   return oralCache;
 }
 
 export const questionIndex = new Map<string, Question>();
 
 export function indexQuestions(list: Question[]) {
+  questionIndex.clear();
   for (const q of list) questionIndex.set(q.id, q);
 }
 

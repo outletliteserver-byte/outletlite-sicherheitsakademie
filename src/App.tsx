@@ -1,10 +1,10 @@
 import { useEffect, useMemo, useState } from 'react';
-import { useAppState, updateSettings } from '../app/src/store';
+import { useAppState, updateSettings, setTrack } from '../app/src/store';
 import { loadAllQuestions, loadBySection, loadOral, indexQuestions, sections } from '../app/src/lib/content';
 import { useRoute, navigate } from '../app/src/lib/router';
 import { useLang } from './i18n';
 import { Icon } from '../app/src/components/ui';
-import type { OralScenario, Question, SectionMeta } from '../app/src/types';
+import type { OralScenario, Question, SectionMeta, Track } from '../app/src/types';
 
 import { Home } from './screens/Home';
 import { Learn } from './screens/Learn';
@@ -40,11 +40,28 @@ export function App() {
     let cancelled = false;
     (async () => {
       try {
-        const [qs, bs, or] = await Promise.all([loadAllQuestions(), loadBySection(), loadOral()]);
+        const [qs, bs, or, uMod] = await Promise.all([
+          loadAllQuestions(),
+          loadBySection(),
+          loadOral(),
+          import('../app/src/data/unterrichtung.json').catch(() => ({ default: [] as any[] })),
+        ]);
         if (cancelled) return;
-        indexQuestions(qs);
-        setQuestions(qs);
-        setBySection(bs);
+        const unterrichtung = ((uMod as any).default ?? []) as Question[];
+        const allQs = [...qs, ...unterrichtung.map((q) => ({ ...q, track: 'unterrichtung' as Track }))];
+        // build bySection for both tracks
+        const merged = new Map<string, Question[]>();
+        for (const [k, v] of bs.entries()) merged.set(k, v);
+        // group unterrichtung by section
+        for (const q of unterrichtung) {
+          const key = q.section || 'u01';
+          const arr = merged.get(key) ?? [];
+          arr.push({ ...q, track: 'unterrichtung' as Track });
+          merged.set(key, arr);
+        }
+        indexQuestions(allQs);
+        setQuestions(allQs);
+        setBySection(merged);
         setOral(or);
         setLoaded(true);
       } catch (e) {
@@ -69,7 +86,24 @@ export function App() {
     html.dataset.font = state.settings.fontSize;
   }, [langAttr, dir, state.settings.theme, state.settings.fontSize]);
 
-  const ctx: PageCtx = useMemo(() => ({ questions, bySection, oral, sections, loaded }), [questions, bySection, oral, loaded]);
+  const active = (state.settings.track === 'unterrichtung' ? 'unterrichtung' : 'sachkunde') as Track;
+  const ctx: PageCtx = useMemo(() => {
+    const qs = questions.filter((q) => (q.track ?? 'sachkunde') === active);
+    const or = oral.filter((o: any) => (o.track ?? 'sachkunde') === active);
+    const secs = active === 'sachkunde'
+      ? sections
+      : UNTERRICHTUNG_SECTIONS.map((s) => {
+          const list = qs.filter((q) => q.section === s.id);
+          const levels = [0,0,0];
+          for (const q of list) levels[(q.level ?? 1) - 1]++;
+          return { ...s, count: list.length, levels };
+        });
+    const bs = new Map<string, Question[]>();
+    for (const s of secs) bs.set(s.id, qs.filter((q) => q.section === s.id));
+    // also keep any section ids present
+    for (const q of qs) { if (!bs.has(q.section)) bs.set(q.section, [ ...(bs.get(q.section) ?? []), q ]); }
+    return { questions: qs, bySection: bs, oral: or, sections: secs, loaded };
+  }, [questions, bySection, oral, loaded, active]);
 
   if (!loaded) {
     return (
@@ -123,33 +157,44 @@ function Header() {
   const resolved = theme === 'auto'
     ? (typeof window !== 'undefined' && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
     : theme;
+  const track = (state.settings.track === 'unterrichtung' ? 'unterrichtung' : 'sachkunde') as Track;
 
   return (
     <header className="header">
       <button className="brand" onClick={() => navigate('#/')} aria-label={t('nav.home')}>
         <span className="brand-mark" aria-hidden="true"><Icon name="shield" size={22} /></span>
         <span className="brand-name">
-          <span className="brand-title">OutletLite</span>
-          <span className="brand-sub">Sicherheitsakademie</span>
+          <span className="brand-title">Sicherheitsakademie</span>
+          <span className="brand-sub">{track === 'unterrichtung' ? 'Unterrichtung §34a' : 'Sachkunde §34a'}</span>
         </span>
       </button>
 
       <div className="header-actions">
+        <div className="segmented" role="radiogroup" aria-label="Qualifikation">
+          <button role="radio" aria-checked={track === 'unterrichtung'} className={`seg-btn ${track === 'unterrichtung' ? 'active' : ''}`} onClick={() => setTrack('unterrichtung')} title="Kleiner §34a-Schein – Unterrichtung">
+            Unterrichtung
+          </button>
+          <button role="radio" aria-checked={track === 'sachkunde'} className={`seg-btn ${track === 'sachkunde' ? 'active' : ''}`} onClick={() => setTrack('sachkunde')} title="Großer §34a-Schein – Sachkundeprüfung">
+            Sachkunde
+          </button>
+        </div>
+
         <div className="streak-chip" title={t('common.streak')} aria-label={`${t('common.streak')}: ${streak}`}>
           <Icon name="flameStreak" size={16} />
           <span>{streak}</span>
         </div>
 
-        <div className="segmented" role="radiogroup" aria-label={t('a11y.language')}>
-          {(['de', 'ar', 'both'] as const).map((v) => (
+        <div className="segmented hide-mobile" role="radiogroup" aria-label={t('a11y.language')}>
+          {(['de', 'both'] as const).map((v) => (
             <button
               key={v}
               role="radio"
-              aria-checked={mode === v}
-              className={`seg-btn ${mode === v ? 'active' : ''}`}
+              aria-checked={mode === v || (v === 'both' && mode === 'ar')}
+              className={`seg-btn ${(mode === v || (v === 'both' && mode === 'ar')) ? 'active' : ''}`}
               onClick={() => updateSettings({ lang: v })}
+              title={v === 'de' ? 'Deutsch (Prüfungssprache)' : 'Deutsch + Arabisch (Lernunterstützung)'}
             >
-              {v === 'de' ? 'DE' : v === 'ar' ? 'AR' : 'DE+AR'}
+              {v === 'de' ? 'DE' : 'DE+AR'}
             </button>
           ))}
         </div>
@@ -174,6 +219,17 @@ const NAV = [
   { route: 'oral', hash: '#/oral', icon: 'oral', key: 'nav.oral' },
   { route: 'more', hash: '#/settings', icon: 'more', key: 'nav.more' },
 ] as const;
+
+const UNTERRICHTUNG_SECTIONS: SectionMeta[] = [
+  { id: 'u01', nameDe: 'Rechtsgrundlagen & Gewerberecht', nameAr: 'الْأُسُسُ الْقَانُونِيَّةُ وَقَانُونُ الْمِهَنِ', sg: 1, short: 'Recht', icon: 'scale', count: 0, levels: [0,0,0] },
+  { id: 'u02', nameDe: 'Öffentliche Sicherheit & Ordnung', nameAr: 'الْأَمْنُ وَالنِّظَامُ الْعَامُّ', sg: 2, short: 'Ordnung', icon: 'shield', count: 0, levels: [0,0,0] },
+  { id: 'u03', nameDe: 'Strafrecht & Umgang mit Waffen', nameAr: 'الْقَانُونُ الْجِنَائِيُّ وَالتَّعَامُلُ مَعَ الْأَسْلِحَةِ', sg: 3, short: 'Straf', icon: 'gavel', count: 0, levels: [0,0,0] },
+  { id: 'u04', nameDe: 'Bürgerliches Recht & Hausrecht', nameAr: 'الْقَانُونُ الْمَدَنِيُّ وَحَقُّ اسْتِعْمَالِ الْمَكَانِ', sg: 4, short: 'BGB', icon: 'book', count: 0, levels: [0,0,0] },
+  { id: 'u05', nameDe: 'Datenschutz', nameAr: 'حِمَايَةُ الْبَيَانَاتِ', sg: 5, short: 'DSGVO', icon: 'lock', count: 0, levels: [0,0,0] },
+  { id: 'u06', nameDe: 'Umgang mit Menschen & Deeskalation', nameAr: 'التَّعَامُلُ مَعَ النَّاسِ وَخَفْضُ التَّصْعِيدِ', sg: 6, short: 'Menschen', icon: 'people', count: 0, levels: [0,0,0] },
+  { id: 'u07', nameDe: 'Unfallverhütung & Arbeitsschutz', nameAr: 'الْوِقَايَةُ مِنَ الْحَوَادِثِ وَالسَّلَامَةُ الْمِهْنِيَّةُ', sg: 7, short: 'UVV', icon: 'helmet', count: 0, levels: [0,0,0] },
+  { id: 'u08', nameDe: 'Erste Hilfe & Notfall', nameAr: 'الْإِسْعَافُ الْأَوَّلِيُّ وَالطَّوَارِئُ', sg: 8, short: 'Notfall', icon: 'aid', count: 0, levels: [0,0,0] },
+];
 
 function isActive(routeName: string, navRoute: string) {
   if (navRoute === 'home') return routeName === 'home';

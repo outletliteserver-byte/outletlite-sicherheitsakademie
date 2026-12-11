@@ -72,10 +72,11 @@ export function SettingsScreen({ ctx }: { ctx: PageCtx }) {
       <div className="settings-grid">
         <section className="card">
           <h2 className="card-title">{t('settings.language')}</h2>
+          <p className="muted small" style={{ marginBottom: 10 }}>Deutsch bleibt immer sichtbar (Prüfungssprache). Arabisch wird als Lernunterstützung angezeigt.</p>
           <div className="segmented" role="radiogroup" aria-label={t('settings.language')}>
-            {(['de', 'ar', 'both'] as const).map((v) => (
-              <button key={v} role="radio" aria-checked={s.lang === v} className={`seg-btn ${s.lang === v ? 'active' : ''}`} onClick={() => updateSettings({ lang: v })}>
-                {v === 'de' ? 'Deutsch' : v === 'ar' ? 'العربية' : 'DE + AR'}
+            {(['de', 'both'] as const).map((v) => (
+              <button key={v} role="radio" aria-checked={s.lang === v || (v === 'both' && s.lang === 'ar')} className={`seg-btn ${(s.lang === v || (v === 'both' && s.lang === 'ar')) ? 'active' : ''}`} onClick={() => updateSettings({ lang: v })}>
+                {v === 'de' ? 'Deutsch' : 'Deutsch + Arabisch'}
               </button>
             ))}
           </div>

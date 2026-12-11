@@ -1,4 +1,5 @@
 export type Lang = 'de' | 'ar';
+export type Track = 'unterrichtung' | 'sachkunde';
 
 export interface QuestionText {
   q: string;
@@ -11,6 +12,7 @@ export interface QuestionText {
 
 export interface Question {
   id: string;
+  track?: Track;
   section: string;
   topic?: string;
   level: 1 | 2 | 3;
@@ -41,6 +43,7 @@ export interface Manifest {
 
 export interface OralScenario {
   id: string;
+  track?: Track;
   section: string;
   situation: string;
   situationAr: string;
@@ -91,10 +94,10 @@ export interface Settings {
   dailyGoal: number;
   autoSpeak: boolean;
   fontSize: 'normal' | 'gross';
+  track: Track;
 }
 
-export interface AppState {
-  version: 1;
+export interface TrackState {
   records: Record<string, QRecord>;
   bookmarks: string[];
   oralSeen: Record<string, { seen: number; best: 0 | 1 | 2 | 3; last: number }>;
@@ -102,6 +105,19 @@ export interface AppState {
   oralResults: OralResult[];
   dayLog: Record<string, { answered: number; correct: number; seconds: number }>;
   streak: { current: number; best: number; last: string };
+}
+
+export interface AppState {
+  version: 2;
+  tracks: Record<Track, TrackState>;
   settings: Settings;
   createdAt: number;
+  // v1 legacy fields kept optional for migration
+  records?: Record<string, QRecord>;
+  bookmarks?: string[];
+  oralSeen?: Record<string, { seen: number; best: 0 | 1 | 2 | 3; last: number }>;
+  exams?: ExamResult[];
+  oralResults?: OralResult[];
+  dayLog?: Record<string, { answered: number; correct: number; seconds: number }>;
+  streak?: { current: number; best: number; last: string };
 }

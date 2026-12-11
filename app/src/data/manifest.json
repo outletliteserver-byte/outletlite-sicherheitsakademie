@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T22:56:36.091Z",
+ "generatedAt": "2026-12-11T01:04:17.852Z",
  "total": 2054,
  "oralTotal": 144,
  "sections": [
@@ -185,5 +185,6 @@
   "oral-c1": 30,
   "oral-c2": 27,
   "oral-d": 15
- }
+ },
+ "unterrichtungTotal": 29
 }

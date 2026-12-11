@@ -13,6 +13,7 @@ export function Home({ ctx }: { ctx: PageCtx }) {
   const today = getTodayStats(state);
   const streak = streakDays(state);
   const ov = useMemo(() => overall(state, ctx.questions), [state, ctx.questions]);
+  const track = (state.settings as any).track === 'unterrichtung' ? 'unterrichtung' : 'sachkunde';
 
   const goalPct = state.settings.dailyGoal > 0 ? Math.min(1, today.answered / state.settings.dailyGoal) : 0;
 
@@ -34,9 +35,13 @@ export function Home({ ctx }: { ctx: PageCtx }) {
     <div className="page">
       <div className="page-head">
         <div>
-          <p className="eyebrow">OutletLite</p>
-          <h1 className="page-title">{t('home.greeting')}</h1>
-          <p className="page-sub">{t('app.subtitle')}</p>
+          <p className="eyebrow">{track === 'unterrichtung' ? 'Kleiner §34a-Schein' : 'Großer §34a-Schein'}</p>
+          <h1 className="page-title">{track === 'unterrichtung' ? 'Unterrichtung §34a GewO' : 'Sachkundeprüfung §34a GewO'}</h1>
+          <p className="page-sub">
+            {track === 'unterrichtung'
+              ? 'Lernen und Wissenskontrolle für die Unterrichtung nach §34a GewO. Deutsch ist Prüfungssprache, Arabisch unterstützt das Verständnis.'
+              : 'Lernen und Prüfungsvorbereitung für die Sachkundeprüfung im Bewachungsgewerbe. Deutsch ist Prüfungssprache, Arabisch unterstützt das Verständnis.'}
+          </p>
         </div>
         <div className="offline-badge" aria-label={t('app.offline')}>
           <span className="dot" /> {t('app.offline')}

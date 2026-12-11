@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+﻿import { useEffect, useMemo, useRef, useState } from 'react';
 import { Icon, Bar, Pill } from '../../app/src/components/ui';
 import { navigate } from '../../app/src/lib/router';
 import { useAppState, addExam } from '../../app/src/store';
@@ -8,8 +8,10 @@ import { Bilingual } from '../components/Bilingual';
 import type { PageCtx } from '../App';
 import type { Question, ExamResult } from '../../app/src/types';
 
-const EXAM_SIZE = 82;
-const EXAM_MINUTES = 90;
+const EXAM_SIZE_SACHKUNDE = 82;
+const EXAM_MINUTES_SACHKUNDE = 90;
+const EXAM_SIZE_UNTERRICHTUNG = 40;
+const EXAM_MINUTES_UNTERRICHTUNG = 45;
 
 function getCorrect(q: Question): number[] {
   return (q.correct ?? q.de.correct ?? []).slice().sort((a, b) => a - b);
@@ -23,6 +25,9 @@ export function Exam({ ctx }: { ctx: PageCtx }) {
   const [index, setIndex] = useState(0);
   const [answers, setAnswers] = useState<Record<string, number[]>>({});
   const [flagged, setFlagged] = useState<Set<string>>(new Set());
+  const track = ((state.settings as any).track === 'unterrichtung') ? 'unterrichtung' : 'sachkunde';
+  const EXAM_SIZE = track === 'unterrichtung' ? EXAM_SIZE_UNTERRICHTUNG : EXAM_SIZE_SACHKUNDE;
+  const EXAM_MINUTES = track === 'unterrichtung' ? EXAM_MINUTES_UNTERRICHTUNG : EXAM_MINUTES_SACHKUNDE;
   const [remaining, setRemaining] = useState(EXAM_MINUTES * 60);
   const [startedAt, setStartedAt] = useState<number>(0);
   const [showConfirm, setShowConfirm] = useState(false);
@@ -111,19 +116,23 @@ export function Exam({ ctx }: { ctx: PageCtx }) {
   }
 
   if (phase === 'intro') {
+    const title = track === 'unterrichtung' ? 'Wissenskontrolle (Unterrichtung)' : t('exam.title');
+    const subtitle = track === 'unterrichtung'
+      ? `${EXAM_SIZE} Aufgaben, ${EXAM_MINUTES} Minuten. Übung zur Wissenskontrolle für die Unterrichtung nach §34a GewO – keine offizielle IHK-Sachkundeprüfung.`
+      : t('exam.subtitle');
     return (
       <div className="page">
         <div className="page-head">
           <div>
             <p className="eyebrow">{t('nav.exam')}</p>
-            <h1 className="page-title">{t('exam.title')}</h1>
-            <p className="page-sub">{t('exam.subtitle')}</p>
+            <h1 className="page-title">{title}</h1>
+            <p className="page-sub">{subtitle}</p>
           </div>
         </div>
         <section className="card card-accent" style={{ maxWidth: 760 }}>
           <h2 className="card-title">{t('exam.title')}</h2>
           <ul className="check-list">
-            <li><Icon name="check" size={16} /> 82 {t('common.questions')} · {t('exam.subtitle')}</li>
+            <li><Icon name="check" size={16} /> 82 {t('common.questions')} Â· {t('exam.subtitle')}</li>
             <li><Icon name="clock" size={16} /> 90 {t('common.minutes')}</li>
             <li><Icon name="target" size={16} /> {t('result.passAt')}</li>
           </ul>
@@ -163,7 +172,7 @@ export function Exam({ ctx }: { ctx: PageCtx }) {
       <div className="exam-layout">
         <section className="card quiz-card exam-question">
           <div className="question-head">
-            <div className="question-id muted small">{t('common.question')} {index + 1} / {questions.length} · {q.section.toUpperCase()}</div>
+            <div className="question-id muted small">{t('common.question')} {index + 1} / {questions.length} Â· {q.section.toUpperCase()}</div>
             <div className="question-actions">
               <Pill tone="gold">L{q.level}</Pill>
               <button className={`icon-btn ${flagged.has(q.id) ? 'active-gold' : ''}`} onClick={() => toggleFlag(q.id)} aria-label={flagged.has(q.id) ? t('exam.unflag') : t('exam.flag')} title={flagged.has(q.id) ? t('exam.unflag') : t('exam.flag')}>
@@ -232,3 +241,5 @@ export function Exam({ ctx }: { ctx: PageCtx }) {
     </div>
   );
 }
+
+

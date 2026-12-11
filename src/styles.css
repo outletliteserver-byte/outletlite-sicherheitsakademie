@@ -862,3 +862,33 @@ button.history-row:hover { background: var(--surface-2); border-radius: 8px; }
 @supports (padding: max(0px)) {
   .bottom-nav { padding-bottom: max(0px, env(safe-area-inset-bottom)); }
 }
+
+/* === Responsive/layout fixes (tablet + desktop) === */
+.main { max-width: 1400px; }
+.page { width: 100%; }
+.page-head { align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+.hero-grid { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: stretch; }
+@media (max-width: 1100px) { .hero-grid { grid-template-columns: 1fr; } }
+.grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px; }
+@media (max-width: 900px) { .grid-2 { grid-template-columns: 1fr; } }
+.section-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+.card { min-width: 0; }
+.stat-row { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 10px; }
+@media (max-width: 700px) { .stat-row { grid-template-columns: 1fr; } }
+.question-text { font-size: clamp(1.05rem, 1.6vw, 1.35rem); line-height: 1.55; }
+.option { width: 100%; text-align: start; }
+.option-body { min-width: 0; }
+.option-de, .option-ar { display: block; white-space: normal; overflow-wrap: anywhere; }
+.bilingual .bi-de { display:block; }
+.bilingual .bi-ar { display:block; margin-top: 6px; color: var(--text-muted); }
+.option.correct { border-color: #2e9b5f; background: rgba(46,155,95,0.12); }
+.option.wrong { border-color: #d45555; background: rgba(212,85,85,0.12); }
+.option.correct .option-letter, .feedback-ok { color: #7ee0a6; }
+.option.wrong .option-letter, .feedback-bad { color: #ff9b9b; }
+.feedback-ok { border: 1px solid rgba(46,155,95,0.45); background: rgba(46,155,95,0.10); }
+.feedback-bad { border: 1px solid rgba(212,85,85,0.45); background: rgba(212,85,85,0.10); }
+.pill.good, .good { color: #7ee0a6; }
+.pill.bad, .bad { color: #ff9b9b; }
+.hide-mobile { display: inline-flex; }
+@media (max-width: 860px) { .hide-mobile { display: none; } .header { gap: 8px; padding: 0 12px; } .brand-sub{display:none;} }
+@media (min-width: 1400px) { .main { padding: 28px 40px 40px; } .page { max-width: 1360px; margin: 0 auto; } }
