@@ -16,7 +16,7 @@ Die Behörde stellt fest, dass ein Erlaubnisinhaber nicht mehr zuverlässig ist.
 @Erlaubnispflicht nach § 34a GewO|2|§ 34a Abs. 1 GewO
 Ein Antragsteller fragt nach den Voraussetzungen der Erlaubnis. :: يسأل مقدم الطلب عن شروط التصريح. :: Voraussetzungen sind Zuverlässigkeit, geordnete Vermögensverhältnisse, Haftpflichtversicherung und die erforderliche Qualifikation. :: الشروط هي الموثوقية والأوضاع المالية المنظمة وتأمين المسؤولية المدنية والمؤهل المطلوب.
 @Erlaubnispflicht nach § 34a GewO|2|§ 34a Abs. 1 GewO
-Ein Unternehmen will nur einen einzigen Auftrag pro Jahr übernehmen. :: تريد شركة تنفيذ مهمة واحدة فقط في السنة. :: Die Erlaubnispflicht besteht unabhängig vom Umfang der Bewachungstätigkeit. :: واجب التصريح قائم بغض النظر عن حجم نشاط الحراسة.
+Ein Unternehmen will nur einen einzigen Auftrag pro Jahr übernehmen. :: تريد شركة تنفيذ مهمة واحدة فقط في السنة. :: Die Erlaubnispflicht besteht unabhängig vom Umfang der gewerbsmäßigen Bewachungstätigkeit. :: واجب التصريح قائم بغض النظر عن حجم نشاط الحراسة التجاري.
 @Erlaubnispflicht nach § 34a GewO|2|§ 34a Abs. 1 GewO
 Eine GmbH möchte ein Bewachungsgewerbe betreiben. :: ترغب شركة ذات مسؤولية محدودة في ممارسة نشاط الحراسة. :: Die Erlaubnis wird auch juristischen Personen erteilt, wenn die gesetzlichen Voraussetzungen erfüllt sind. :: يُمنح التصريح أيضاً للأشخاص الاعتباريين إذا توفرت الشروط القانونية.
 @Erlaubnispflicht nach § 34a GewO|2|§ 34a Abs. 1 GewO
@@ -25,8 +25,8 @@ Ein Bewachungsunternehmen bewacht nur ein einziges Bürogebäude. :: تحرس ش
 Ein Mitbewerber erstattet Anzeige gegen ein Unternehmen ohne Erlaubnis. :: يقدم منافس بلاغاً ضد شركة تعمل دون تصريح. :: Die Behörde kann die Ausübung des Gewerbes untersagen und ein Bußgeld verhängen. :: يجوز للجهة منع ممارسة النشاط وفرض غرامة إدارية.
 @Unterrichtung nach § 34a GewO|1|§ 34a Abs. 1a GewO
 Ein neuer Mitarbeiter soll im Objektschutz eingesetzt werden. :: سيُوظف موظف جديد في حراسة المنشآت. :: Vor dem Einsatz muss die Unterrichtung nach § 34a GewO nachgewiesen werden. :: يجب إثبات التوعية وفق المادة 34a قبل بدء العمل.
-@Unterrichtung nach § 34a GewO|1|§ 34a Abs. 1a GewO
-Ein Bewerber fragt nach der Dauer der Unterrichtung. :: يسأل متقدم عن مدة التوعية. :: Die Unterrichtung umfasst 40 Stunden und endet mit einer Prüfung vor der Industrie- und Handelskammer. :: تشمل التوعية 40 ساعة وتنتهي باختبار أمام غرفة التجارة والصناعة.
+@Unterrichtung nach § 34a GewO|1|§ 6 Abs. 2 BewachV
+Ein Bewerber fragt nach der Dauer der Verständnisfragen in der Unterrichtung. :: يسأل متقدم عن مدة أسئلة الفهم في التوعية. :: Die Verständnisfragen sind in der Regel nach 45 Minuten zu beantworten. :: يتم عادة الإجابة على أسئلة الفهم بعد 45 دقيقة.
 @Unterrichtung nach § 34a GewO|2|§ 34a Abs. 1a GewO
 Ein Teilnehmer will wissen, welche Inhalte die Unterrichtung vermittelt. :: يريد مشارك معرفة المحتوى الذي تقدمه التوعية. :: Vermittelt werden Rechtskunde, Umgang mit Menschen, Sicherheitstechnik und Erste Hilfe. :: تُقدَّم المعرفة القانونية والتعامل مع الناس وتقنية الأمن والإسعافات الأولية.
 @Unterrichtung nach § 34a GewO|1|§ 34a Abs. 1a GewO
@@ -39,8 +39,8 @@ Ein Absolvent fragt nach seinem Nachweis. :: يسأل متخرج عن إثبات
 Ein Bewacher wurde bisher nur als Aushilfe eingesetzt. :: عمل حارس حتى الآن كمساعد فقط. :: Die Unterrichtungspflicht gilt auch für Aushilfen und Teilzeitkräfte. :: واجب التوعية يسري أيضاً على المساعدين والعاملين بدوام جزئي.
 @Unterrichtung nach § 34a GewO|2|§ 34a Abs. 1a GewO
 Ein Bewachungsunternehmen wechselt den Auftraggeber. :: تغير شركة الحراسة العميل. :: Die einmal erworbene Unterrichtung bleibt gültig und muss nicht wiederholt werden. :: التوعية التي تم الحصول عليها تبقى صالحة ولا يلزم تكرارها.
-@Unterrichtung nach § 34a GewO|3|§ 34a Abs. 1a GewO
-Ein Teilnehmer besteht die Abschlussprüfung der Unterrichtung nicht. :: لا ينجح مشارك في اختبار التوعية النهائي. :: Die Prüfung kann bei der Industrie- und Handelskammer wiederholt werden. :: يمكن إعادة الاختبار لدى غرفة التجارة والصناعة.
+@Unterrichtung nach § 34a GewO|3|§ 6 Abs. 2 BewachV
+Ein Teilnehmer besteht die Verständnisfragen der Unterrichtung nicht. :: لا ينجح مشارك في أسئلة الفهم للتوعية. :: Die Verständnisfragen können bei der Industrie- und Handelskammer wiederholt werden. :: يمكن إعادة أسئلة الفهم لدى غرفة التجارة والصناعة.
 @Unterrichtung nach § 34a GewO|2|§ 34a Abs. 1a GewO
 Ein Bewacher will die Unterrichtung im Ausland absolvieren. :: يريد حارس إتمام التوعية في الخارج. :: Die Unterrichtung muss bei einer inländischen Industrie- und Handelskammer nachgewiesen werden. :: يجب إثبات التوعية أمام غرفة تجارة وصناعة داخل البلاد.
 @Sachkundeprüfung nach § 34a GewO|1|§ 34a Abs. 1a GewO
@@ -73,9 +73,9 @@ Ein Antragsteller hat erhebliche Steuerrückstände. :: على مقدم الطل
 Die Behörde zweifelt an den Vermögensverhältnissen. :: تشكك الجهة في الأوضاع المالية. :: Die Behörde kann Auskunft bei der Finanzbehörde einholen und Nachweise verlangen. :: يمكن للجهة طلب معلومات من مصلحة الضرائب ومستندات إثبات.
 @Zuverlässigkeit und Vermögen|2|§ 34a Abs. 1 Nr. 2 GewO
 Ein Bewachungsunternehmen hat keine geordneten Vermögensverhältnisse. :: لا تمتلك شركة حراسة أوضاعاً مالية منظمة. :: Geordnete Vermögensverhältnisse sind eine zwingende Voraussetzung für die Erlaubnis. :: الأوضاع المالية المنظمة شرط إلزامي للحصول على التصريح.
-@Zuverlässigkeit und Vermögen|1|§ 34a Abs. 1 Nr. 3 GewO
+@Zuverlässigkeit und Vermögen|1|§ 34a Abs. 1 Nr. 4 GewO
 Ein Antragsteller fragt nach der Versicherungspflicht. :: يسأل مقدم الطلب عن واجب التأمين. :: Der Unternehmer muss eine Haftpflichtversicherung mit ausreichender Deckung nachweisen. :: يجب على صاحب المشروع إثبات تأمين مسؤولية مدنية بتغطية كافية.
-@Zuverlässigkeit und Vermögen|2|§ 34a Abs. 1 Nr. 3 GewO
+@Zuverlässigkeit und Vermögen|2|§ 34a Abs. 1 Nr. 4 GewO
 Die Haftpflichtversicherung wird gekündigt und nicht ersetzt. :: يُنهى تأمين المسؤولية المدنية ولا يُستبدل. :: Der Wegfall der Versicherung kann zum Widerruf der Erlaubnis führen. :: سقوط التأمين يمكن أن يؤدي إلى سحب التصريح.
 @Zuverlässigkeit und Vermögen|3|§ 34a Abs. 1 GewO
 Ein Bewachungsunternehmen meldet der Behörde eine Änderung der Geschäftsleitung nicht. :: لا تبلغ شركة الحراسة الجهة عن تغيير الإدارة. :: Änderungen der für die Erlaubnis maßgeblichen Verhältnisse sind der Behörde unverzüglich mitzuteilen. :: يجب إبلاغ الجهة فوراً بالتغييرات في الظروف المؤثرة على التصريح.
@@ -251,3 +251,59 @@ Eine Behörde prüft, ob sie statt einer Schließung auch eine Auflage erteilen 
 Ein Sicherheitsdienst untersagt das Fotografieren auf einem öffentlichen Platz. :: تمنع خدمة أمن التصوير في ساحة عامة. :: Auf öffentlichen Flächen kann ein privater Dienst das Fotografieren nicht generell verbieten; Grundlage wäre das Hausrecht auf privaten Flächen. :: في الأماكن العامة لا يجوز لخدمة خاصة منع التصوير بشكل عام, والأساس سيكون حق المنزل في الأماكن الخاصة.
 @Öffentliche Sicherheit und Ordnung|2|§ 127 Abs. 1 StPO
 Ein Sicherheitsmitarbeiter will einen Randalierer mit auf die Wache nehmen, um den Fall zu klären. :: يريد موظف أمن اصطحاب مثير شغب إلى مركز الشركة لتوضيح الحادثة. :: Private dürfen niemanden zu einer Vernehmung mitnehmen; sie übergeben die Person der Polizei, wenn die Voraussetzungen vorliegen. :: لا يجوز للخاص اصطحاب أحد للاستجواب, بل يسلّم الشخص للشرطة إذا توفرت الشروط.
+@Unterrichtung Inhalte|1|§ 34a Abs. 1a GewO
+Ein Teilnehmer fragt gezielt nach Datenschutz und Sicherheitstechnik. :: يسأل مشارك تحديداً عن حماية البيانات وتقنية الأمن. :: Die Unterrichtung umfasst Datenschutz und Sicherheitstechnik als eigenständige Inhalte. :: تشمل التوعية حماية البيانات وتقنية الأمن كمحتوى مستقل.
+@Unterrichtung Teilnahme|1|§ 6 Abs. 2 BewachV
+Ein Teilnehmer fragt nach der Anwesenheitspflicht. :: يسأل مشارك عن واجب الحضور. :: Die Unterrichtung verlangt Teilnahme ohne Fehlzeiten; Fehlzeiten müssen nachgeholt werden. :: تتطلب التوعية مشاركة دون غياب؛ يجب تعويض الغياب.
+@Unterrichtung Teilnahme|2|§ 6 Abs. 2 BewachV
+Ein Teilnehmer hat eine Stunde gefehlt. :: غاب مشارك ساعة واحدة. :: Auch kurze Fehlzeiten müssen nachgeholt werden, bevor die Bescheinigung erteilt wird; Teilnahme ohne Fehlzeiten ist Voraussetzung. :: حتى الغياب القصير يجب تعويضه قبل منح الشهادة؛ المشاركة دون غياب شرط أساسي.
+@Unterrichtung Zertifikat|1|§ 6 Abs. 2 BewachV
+Ein Absolvent fragt nach der Gültigkeit seines Nachweises. :: يسأل متخرج عن صلاحية إثباته. :: Die Bescheinigung über die Unterrichtung ist nicht befristet und muss nicht erneuert werden. :: الشهادة عن التوعية غير محددة المدة ولا تحتاج إلى تجديد.
+@Unterrichtung Zertifikat|2|§ 6 Abs. 2 BewachV
+Ein Bewacher fragt, ob er die Bescheinigung wiederholen muss. :: يسأل حارس عما إذا كان يجب عليه تكرار الشهادة. :: Die Unterrichtungsbescheinigung gilt unbegrenzt; es gibt keine Wiederholungspflicht. :: شهادة التوعية صالحة بلا حدود؛ لا يوجد واجب تكرار.
+@Unterrichtung Wiederholung|1|§ 6 Abs. 2 BewachV
+Ein Teilnehmer besteht die Verständnisfragen nicht. :: لا ينجح مشارك في أسئلة الفهم. :: Nicht bestandene Verständnisfragen können wiederholt werden; die Bescheinigung wird erst nach Bestehen ausgestellt. :: يمكن إعادة أسئلة الفهم غير الناجحة؛ تُمنح الشهادة فقط بعد النجاح.
+@Beschäftigungsverbot|1|§ 34a Abs. 4 GewO
+Ein Bewachungsunternehmen beschäftigt einen unzuverlässigen Mitarbeiter. :: تشغل شركة حراسة موظفاً غير موثوق. :: Die Behörde kann die Beschäftigung unzuverlässiger Personen untersagen. :: يجوز للجهة منع تشغيل أشخاص غير موثوقين.
+@Beschäftigungsverbot|2|§ 34a Abs. 4 GewO
+Ein Mitarbeiter wird wegen Diebstahls verurteilt. :: يُدان موظف بالسرقة. :: Nach rechtskräftiger Verurteilung kann ein Beschäftigungsverbot nach § 34a Abs. 4 GewO ausgesprochen werden. :: بعد الحكم النهائي يمكن إصدار منع توظيف وفق المادة 34a الفقرة 4.
+@Bewacherregister|1|§ 34a Abs. 1a GewO; § 16 BewachV
+Ein Bewachungsunternehmen fragt nach dem Bewacherregister. :: تسأل شركة حراسة عن سجل الحراس. :: Das Bewacherregister wird nach § 16 BewachV geführt und enthält Erlaubnisdaten. :: يُدار سجل الحراس وفق المادة 16 من لائحة الحراسة ويحتوي بيانات التصاريح.
+@Bewacherregister|2|§ 34a Abs. 4 GewO
+Ein unzuverlässiger Bewacher wird im Register eingetragen. :: يُسجل حارس غير موثوق في السجل. :: Die Behörde trägt Unzuverlässigkeit in das Bewacherregister ein. :: تسجل الجهة عدم الموثوقية في سجل الحراس.
+@Nothilfe|1|§ 32 StGB
+Ein Wachmann greift ein, um einen Überfall zu verhindern. :: يتدخل حارس لمنع سرقة. :: Die Nothilfe nach § 32 StGB rechtfertigt das Eingreifen zum Schutz fremder Rechtsgüter. :: يبرر العون في حالة الطوارئ وفق المادة 32 من القانون الجنائي التدخل لحماية حقوق الغير.
+@Nothilfe|2|§ 32 StGB
+Ein Bewacher wendet Gewalt an, um einen Angriff abzuwehren. :: يستخدم حارس القوة لصد هجوم. :: Auch private Personen dürfen Nothilfe leisten; die Mittel müssen verhältnismäßig sein. :: يجوز للأفراد الخاصين أيضاً تقديم العون في الطوارئ؛ يجب أن تكون الوسائل متناسبة.
+@Datenschutz und Überwachung|1|DSGVO
+Ein Bewachungsunternehmen nutzt Videoüberwachung. :: تستخدم شركة حراسة مراقبة بالفيديو. :: Videoüberwachung ist Verarbeitung personenbezogener Daten und benötigt Rechtsgrundlage nach DSGVO. :: المراقبة بالفيديو معالجة بيانات شخصية وتتطلب أساساً قانونياً وفق DSGVO.
+@Datenschutz und Überwachung|2|§ 201a StGB
+Ein Wachmann filmt heimlich in einer Umkleide. :: يصور حارس سراً في غرفة تغيير الملابس. :: Das unbefugte Aufnehmen nicht öffentlich zugänglicher Räume ist nach § 201a StGB strafbar. :: التصوير غير المصرح به لأماكن غير عامة يعاقب عليه وفق المادة 201a من القانون الجنائي.
+@Nötigung|1|§ 240 StGB
+Ein Bewacher droht einem Besucher mit Gewalt. :: يهدد حارس زائراً بالعنف. :: Wer einen Menschen mit Gewalt zu einer Handlung nötigt, macht sich nach § 240 StGB strafbar. :: من يكره شخصاً بالقوة على فعل شيء يعاقب عليه وفق المادة 240 من القانون الجنائي.
+@Sachkunde Diskothek|1|§ 34a Abs. 1a GewO
+Ein Veranstalter sucht Einlasspersonal für eine Diskothek. :: يبحث منظم فعالية عن موظفي دخول لملهى ليلي. :: Der Einlassbereich gastgewerblicher Diskotheken erfordert die Sachkundeprüfung. :: مراقبة الدخول في الملهى الليلي تتطلب اختبار المعرفة الفنية.
+@Sachkunde Diskothek|2|§ 34a Abs. 1a GewO
+Ein Türsteher arbeitet in einer Diskothek. :: يعمل حارس بوابة في ملهى ليلي. :: Für den Einlassbereich in Diskotheken ist die Sachkundeprüfung in leitender Funktion vorgeschrieben. :: لمراقبة الدخول في الملهى الليلي يُشترط اختبار المعرفة الفنية في وظيفة قيادية.
+@Sachkunde Leitende Funktion|1|§ 34a Abs. 1a GewO
+Ein Bewacher soll Ladendiebe festhalten. :: سيقوم حارس بإيقاف سارقي المتاجر. :: Der Schutz vor Ladendieben erfordert die Sachkundeprüfung in leitender Funktion. :: الحماية من سارقي المتاجر تتطلب اختبار المعرفة الفنية في وظيفة قيادية.
+@Sachkunde Leitende Funktion|2|§ 34a Abs. 1a GewO
+Ein Bewacher soll Asylbewerberunterkünfte bewachen. :: سيقوم حارس بحراسة مأوى طالبي اللجوء. :: Die Bewachung von Asylunterkünften in leitender Funktion erfordert die Sachkundeprüfung. :: حراسة مأوى اللاجئين في وظيفة قيادية تتطلب اختبار المعرفة الفنية.
+@Sachkunde Leitende Funktion|3|§ 34a Abs. 1a GewO
+Ein Bewacher soll Flüchtlingsunterkünfte leiten. :: سيقود حارس مأوى للاجئين. :: Die Bewachung von Flüchtlingsunterkünften in leitender Funktion erfordert die Sachkundeprüfung. :: حراسة مأوى اللاجئين في وظيفة قيادية تتطلب اختبار المعرفة الفنية.
+@Sachkunde Leitende Funktion|3|§ 34a Abs. 1a GewO
+Ein Veranstalter braucht Einlasskontrolle für eine Großveranstaltung. :: يحتاج منظم فعالية إلى مراقبة دخول لفعالية كبيرة. :: Einlasskontrollen bei zugangsgeschützten Großveranstaltungen in leitender Funktion erfordern die Sachkundeprüfung. :: مراقبة الدخول في الفعاليات الكبرى المحمية في وظيفة قيادية تتطلب اختبار المعرفة الفنية.
+@Sachkunde Prüfung|2|§ 18 Abs. 3 BewachV
+Ein Sachkundiger fragt nach der Gültigkeit seines Zertifikats. :: يسأل حامل شهادة المعرفة عن صلاحيتها. :: Das Sachkundezertifikat wird nach § 18 Abs. 3 BewachV ausgestellt und ist unbefristet gültig. :: تُصدر شهادة المعرفة الفنية وفق المادة 18 الفقرة 3 من لائحة الحراسة وهي صالحة بلا حدود.
+@Unterrichtung Alternativen|1|§ 8 BewachV
+Ein Bewacher hat eine abgeschlossene Ausbildung als Fachkraft für Schutz und Sicherheit. :: أتم حارس تدريباً متكاملاً كاختصاصي حماية وأمن. :: Die Unterrichtung kann durch eine anerkannte Ausbildung nach § 8 BewachV ersetzt werden. :: يمكن استبدال التوعية بتدريب معترف به وفق المادة 8 من لائحة الحراسة.
+@Unterrichtung Alternativen|2|§ 8 BewachV
+Ein Teilnehmer fragt, ob ein Meisterbrief die Unterrichtung ersetzt. :: يسأل مشارك عما إذا كانت شهادة الماستر تغني عن التوعية. :: Auch ein Meisterbrief im Bewachungsgewerbe ersetzt die Unterrichtung nach § 8 BewachV. :: تحل شهادة الماستر في مهنة الحراسة محل التوعية وفق المادة 8.
+@Unterrichtung Alternativen|3|§ 8 BewachV
+Ein ehemaliger Polizist will in der Bewachung arbeiten. :: يريد شرطي سابق العمل في الحراسة. :: Ehemalige Polizeivollzugsbeamte sind von der Unterrichtung befreit (§ 8 BewachV). :: عناصر الشرطة السابقون معفون من التوعية (المادة 8).
+@Unterrichtung Alternativen|3|§ 8 BewachV
+Ein Absolvent der Fachkraft für Schutz und Sicherheit sucht Arbeit. :: يبحث خريج اختصاصي حماية وأمن عن عمل. :: Die Ausbildung zur Fachkraft für Schutz und Sicherheit umfasst 3 Jahre und ersetzt die Unterrichtung. :: تدريب اختصاصي الحماية والأمن يستغرق 3 سنوات ويحل محل التوعية.
+@Unterrichtung Ersatznachweis|1|§ 8 BewachV
+Ein Teilnehmer fragt nach anerkannten Ersatznachweisen für die Unterrichtung. :: يسأل مشارك عن إثباتات بديلة معترف بها للتوعية. :: Als Ersatznachweis für die Unterrichtung gelten: Fachkraft für Schutz und Sicherheit, Meisterbrief, ehemaliger Polizeivollzugsbeamter (§ 8 BewachV). :: كإثبات بديل للتوعية يُعترف بـ: اختصاصي حماية وأمن، شهادة الماستر، ضابط شرطة سابق (المادة 8).
+@Sachkunde Wiederholung|2|§ 11 Abs. 6 BewachV
+Ein Bewerber ist bei der Sachkundeprüfung durchgefallen. :: رسب متقدم في اختبار المعرفة الفنية. :: Die Sachkundeprüfung kann nach § 11 Abs. 6 BewachV wiederholt werden. :: يمكن إعادة اختبار المعرفة الفنية وفق المادة 11 الفقرة 6 من لائحة الحراسة.

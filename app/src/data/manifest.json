@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-11T05:47:37.317Z",
- "total": 2054,
+ "generatedAt": "2026-12-11T06:50:51.449Z",
+ "total": 1855,
  "oralTotal": 144,
  "sections": [
   {
@@ -10,11 +10,11 @@
    "sg": 1,
    "short": "Recht",
    "icon": "scale",
-   "count": 189,
+   "count": 231,
    "levels": [
-    54,
-    104,
-    31
+    75,
+    119,
+    37
    ]
   },
   {
@@ -122,11 +122,11 @@
    "sg": 6,
    "short": "Menschen",
    "icon": "people",
-   "count": 159,
+   "count": 21,
    "levels": [
-    31,
-    87,
-    41
+    7,
+    10,
+    4
    ]
   },
   {
@@ -136,11 +136,11 @@
    "sg": 5,
    "short": "UVV",
    "icon": "helmet",
-   "count": 151,
+   "count": 48,
    "levels": [
-    46,
-    83,
-    22
+    19,
+    28,
+    1
    ]
   },
   {
