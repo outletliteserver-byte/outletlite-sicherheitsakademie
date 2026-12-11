@@ -4,9 +4,9 @@
     "section": "r01",
     "level": 2,
     "situation": "Ein Besucher ohne Ausweis will das Verwaltungsgebäude betreten. Der Sicherheitsmitarbeiter verlangt seinen Personalausweis und droht mit Festhalten, obwohl kein konkreter Anlass für eine Straftat vorliegt.",
-    "situationAr": "يريد زائر بدون بطاقة دخول مبنى الإدارة. يطلب موظف الأمن بطاقة هويته ويهدده بالاحتجاز رغم عدم وجود سبب محدد لجريمة.",
+    "situationAr": "يُرِيدُ زَاَئَرَ بِدُونِ بِطَاقَةَ دُخُولٍ مَبْنًى الإدارة. يُطْلَبُ مُوَظَّفُ الأَمْنِ بِطَاقَةَ هَوَيَتَهَ ويهدده بالاحتجاز رَغْمَ عَدَمَ وُجُودَ سَبَبَ مُحَدَّدِ لجريمة.",
     "question": "Darf der Sicherheitsdienst die Identität erzwingen, und wo liegen die Grenzen privater Befugnisse?",
-    "questionAr": "هل يجوز لخدمة الأمن فرض التحقق من الهوية, وأين تكمن حدود الصلاحيات الخاصة؟",
+    "questionAr": "هَلْ يَجُوزُ لِخِدْمَةِ الأَمْنِ فَرْضَ التحقق مِنَ اَلهَوَيَةَ, وأين تكمن حَدَوَدَ الصلاحيات الخاصة؟",
     "expected": [
       "Private Sicherheitskräfte haben kein allgemeines Recht, die Identität wie die Polizei festzustellen. Es gilt das Hausrecht des Betreibers.",
       "Die Polizei darf nach den Polizeigesetzen der Länder die Identität feststellen. Private dürfen das nur bei konkreten gesetzlichen Grundlagen.",
@@ -14,18 +14,18 @@
       "Bei Gefahr für Leib und Leben oder frischer Tat ist § 127 StPO zu prüfen. Die Polizei ist zu rufen."
     ],
     "expectedAr": [
-      "ليس لحراس الأمن الخاص حق عام في التحقق من الهوية كما تفعل الشرطة, بل يسري حق صاحب المبنى في تحديد الدخول.",
-      "للشرطة حق التحقق من الهوية وفق قوانين الشرطة في الولايات, أما الأفراد فبموجب أسس قانونية محددة فقط.",
-      "دون بيانات طوعية يبقى الخيار هو منع الدخول إلى المبنى, وليس الاحتجاز أو تفتيش الشخص.",
-      "عند خطر على الحياة أو وجود جريمة جارية يجب فحص المادة 127 من قانون الإجراءات الجنائية, ويجب استدعاء الشرطة."
+      "لَيْسَ لحراس الأَمْنِ الْخَاصِّ حَقُّ عَامٍ فِي التحقق مِنَ اَلهَوَيَةَ كما تفعل الشُّرْطَةُ, بَلْ يَسْرِي حَقُّ صَاحِبُ المبنى فِي تَحَدَيَدَ الدُّخُولِ.",
+      "لَلَشَرَطَةَ حَقُّ التحقق مِنَ اَلهَوَيَةَ وَفَقَ قوانين الشُّرْطَةُ فِي الولايات, أما الْأَفْرَادِ فبموجب أسس قانونيَّةَ مُحَدَّدَةٍ فَقَطَ.",
+      "دُونَ بَيَانَاتٍ طوعية يَبْقَى الخيار هُوَ مَنْعُ الدُّخُولِ إِلَى المبنى, وليس الاحتجاز أَوْ تَفَتَيَشَ الشخص.",
+      "عِنْدَ خَطَرَ عَلَى الحَيَاةِ أَوْ وُجُودَ جَرَيَمَةَ جَارِيَةً يَجِبُ فَحْصُ الْمَادَّةِ 127 مِنَ قَانُونِ اَلإَجَرَاَءَاَتَ اَلجَنَاَئَيَةَ, وَيَجِبُ استدعاء الشُّرْطَةُ."
     ],
     "criteria": [
       "Erkennt die fehlende hoheitliche Befugnis privater Sicherheitskräfte.",
       "Nennt Hausrecht, Freiwilligkeit und die Grenze der polizeilichen Identitätsfeststellung."
     ],
     "criteriaAr": [
-      "يَدَرَكَ غَيَاَبَ اَلَصَلَاَحَيَةَ اَلَسَيَاَدَيَةَ لَحَرَاَسَ اَلَأَمَنَ اَلَخَاَصَ.",
-      "يَذَكَرَ حَقَ صَاَحَبَ اَلَمَبَنَىَ وَاَلَطَوَعَيَةَ وَحَدَوَدَ اَلَتَحَقَقَ مَنَ اَلَهَوَيَةَ مَنَ قَبَلَ اَلَشَرَطَةَ."
+      "يَدَرَكَ غِيَابٍ الصَّلاَحِيَّةِ السَّيَادِيَّةُ لَحَرَاَسَ الأَمْنِ الْخَاصِّ.",
+      "يَذْكُرُ حَقُّ صَاحِبُ اَلَمَبَنَىَ وَاَلَطَوَعَيَةَ وَحَدَوَدَ اَلَتَحَقَقَ مِنَ اَلهَوَيَةَ مِنَ قَبْلَ الشُّرْطَةُ."
     ],
     "ref": "Art. 2 Abs. 1 GG; § 127 StPO"
   },
@@ -34,9 +34,9 @@
     "section": "r02",
     "level": 2,
     "situation": "Am Empfang erscheint ein Besucher ohne Anmeldung und will sofort zu einem Mitarbeiter. Der Sicherheitsmitarbeiter soll den Zutritt nur mit Ausweis und Begleitung erlauben, der Besucher weigert sich.",
-    "situationAr": "في الاستقبال يظهر زائر بدون موعد ويريد الذهاب فوراً إلى أحد الموظفين. يجب على موظف الأمن السماح بالدخول فقط ببطاقة ومرافقة, لكن الزائر يرفض.",
+    "situationAr": "فِي الاستقبال يُظْهِرُ زَاَئَرَ بِدُونِ موعد وَيُرِيدُ الذهاب فَوْرًا إِلَى أحد الْمُوَظَّفِينَ. يَجِبُ عَلَى مُوَظَّفُ الأَمْنِ السماح بالدخول فَقَطَ ببطاقة ومرافقة, لكن الزائر يرفض.",
     "question": "Wie ist die Zutrittskontrolle rechtlich zu begründen, und wie verhält sich der Mitarbeiter gegenüber dem Besucher?",
-    "questionAr": "كيف تُبرر مراقبة الدخول قانوناً, وكيف يتصرف الموظف تجاه الزائر؟",
+    "questionAr": "كَيْفَ تُبَرِّرَ مُرَاقَبَةُ الدُّخُولِ قانوناً, وكيف يَتَصَرَّفُ الْمُوَظَّفَ تِجَاهَ الزائر؟",
     "expected": [
       "Die Zutrittskontrolle stützt sich auf das Hausrecht des Betreibers nach § 903 BGB und auf die betriebliche Sicherheitsorganisation.",
       "Besucher erhalten einen Besucherausweis. Die Begleitung stellt sicher, dass nur freigegebene Bereiche betreten werden.",
@@ -44,18 +44,18 @@
       "Bei Weigerung bleibt der Zutritt verwehrt. Der Besucher ist höflich zu informieren und die zuständige Stelle zu rufen."
     ],
     "expectedAr": [
-      "تستند مراقبة الدخول إلى حق صاحب المبنى وفق المادة 903 من القانون المدني وإلى تنظيم الأمن في المنشأة.",
-      "يحصل الزوار على بطاقة زائر, وتضمن المرافقة دخول المناطق المصرح بها فقط.",
-      "تُجمع البيانات الشخصية في سجل الزوار وفق المادة 6 من اللائحة العامة لحماية البيانات وتُحفظ للمدة اللازمة فقط.",
-      "عند الرفض يبقى الدخول ممنوعاً, ويُبلَّغ الزائر بأدب وتُستدعى الجهة المختصة."
+      "تستند مُرَاقَبَةُ الدُّخُولِ إِلَى حَقُّ صَاحِبُ المبنى وَفَقَ الْمَادَّةِ 903 مِنَ الْقَانُونِ الْمَدَنِيِّ وإلى تَنْظِيمِ الأَمْنِ فِي المنشأة.",
+      "يَحْصُلُ الزُّوَّارِ عَلَى بِطَاقَةَ زَاَئَرَ, وتضمن المرافقة دُخُولٍ المناطق المصرح بِهَا فَقَطَ.",
+      "تُجمع البَيَانَاتِ الشَّخْصِيَّةِ فِي سِجِلِّ الزُّوَّارِ وَفَقَ الْمَادَّةِ 6 مِنَ اللائحة الْعَامَّةُ لِحِمَايَةِ البَيَانَاتِ وتُحفظ لِلْمُدَّةِ اللازمة فَقَطَ.",
+      "عِنْدَ الرفض يَبْقَى الدُّخُولِ ممنوعاً, ويُبلَّغ الزائر بأدب وتُستدعى الْجَهَةِ الْمُخْتَصَّةِ."
     ],
     "criteria": [
       "Erkennt das Hausrecht als Grundlage der Zutrittskontrolle.",
       "Nennt Ausweispflicht, Begleitung und den Datenschutz im Besucherbuch."
     ],
     "criteriaAr": [
-      "يَدَرَكَ حَقَ صَاَحَبَ اَلَمَبَنَىَ كَأَسَاَسَ لَمَرَاَقَبَةَ اَلَدَخَوَلَ.",
-      "يَذَكَرَ إَلَزَاَمَيَةَ اَلَبَطَاَقَةَ وَاَلَمَرَاَفَقَةَ وَحَمَاَيَةَ اَلَبَيَاَنَاَتَ فَيَ سَجَلَ اَلَزَوَاَرَ."
+      "يَدَرَكَ حَقُّ صَاحِبُ اَلَمَبَنَىَ كَأَسَاَسَ لِمُرَاقَبَةِ الدُّخُولِ.",
+      "يَذْكُرُ إَلَزَاَمَيَةَ اَلَبَطَاَقَةَ وَاَلَمَرَاَفَقَةَ وَحَمَاَيَةَ البَيَانَاتِ فِي سِجِلِّ الزُّوَّارِ."
     ],
     "ref": "§ 903 BGB; Art. 6 DSGVO"
   },
@@ -64,9 +64,9 @@
     "section": "r03",
     "level": 3,
     "situation": "Bei einer Veranstaltung zieht ein stark alkoholisierter Mann ein Messer und geht auf einen Ordner los. Der Sicherheitsmitarbeiter steht zwei Meter entfernt und muss sofort reagieren.",
-    "situationAr": "خلال فعالية يُخرج رجل مخمور بشدة سكيناً ويهجم على منظم. يقف موظف الأمن على بعد مترين ويجب أن يتصرف فوراً.",
+    "situationAr": "خِلَالَ فَعَالِيَةٍ يُخرج رَجُلٍ مخمور بِشَدَّةٍ سكيناً ويهجم عَلَى مُنَظِّمُ. يقف مُوَظَّفُ الأَمْنِ عَلَى بَعْدَ مترين وَيَجِبُ أَنْ يَتَصَرَّفُ فَوْرًا.",
     "question": "Welche Befugnisse hat der Sicherheitsmitarbeiter in dieser Situation, und wie prüft er die Verhältnismäßigkeit?",
-    "questionAr": "ما الصلاحيات التي يملكها موظف الأمن في هذه الحالة, وكيف يفحص التناسب؟",
+    "questionAr": "مَا الصلاحيات الَّتِي يملكها مُوَظَّفُ الأَمْنِ فِي هَذِهِ الْحَالَةُ, وكيف يفحص التناسب؟",
     "expected": [
       "Notwehr nach § 32 StGB erlaubt die erforderliche Verteidigung gegen einen gegenwärtigen rechtswidrigen Angriff.",
       "Geeignet ist zunächst Flucht, Warnen, Distanz und der Einsatz von Pfefferspray. Das mildeste wirksame Mittel ist zu wählen.",
@@ -74,18 +74,18 @@
       "Nach der Abwehr folgen Notruf, Erste Hilfe, Sicherung des Messers und eine sachliche Dokumentation ohne Schuldzuweisung."
     ],
     "expectedAr": [
-      "الدفاع المشروع وفق المادة 32 من قانون العقوبات يسمح بالدفاع اللازم ضد هجوم حاضر وغير قانوني.",
-      "المناسب أولاً هو الفرار والتحذير والحفاظ على المسافة واستخدام رذاذ الفلفل, ويجب اختيار أخف وسيلة فعالة.",
-      "أمام سكين لا يجوز الدفاع الجسدي إلا كملاذ أخير, والهدف رد الهجوم وليس معاقبة المهاجم.",
-      "بعد الدفاع يأتي الاتصال بالطوارئ والإسعاف الأولي وتأمين السكين وتوثيق موضوعي دون إلقاء اللوم."
+      "الدِّفَاعُ الْمَشْرُوعِ وَفَقَ الْمَادَّةِ 32 مِنَ قَانُونِ العقوبات يُسَمَحَ بالدفاع الْلاَزِمُ ضِدَّ هُجُومٍ حاضِرٍ وَغَيْرُ قَانُونِيٍّ.",
+      "الْمُنَاسِبُ أَوَّلًا هُوَ الفرار والتحذير والحفاظ عَلَى المسافة واستخدام رذاذ الفلفل, وَيَجِبُ اخْتِيَارِ أَخَفَّ وَسِيلَةٌ فعالة.",
+      "أَمَامَ سكين لَا يَجُوزُ الدِّفَاعُ الْجَسَدِيُّ إِلَّا كملاذ أخير, والهدف رَدُّ الْهُجُومِ وليس مُعَاقَبَةُ الْمُهَاجِمَ.",
+      "بَعْدَ الدِّفَاعُ يأتي الاتصال بالطوارئ وَالإِسْعَافُ الأولي وَتَأْمِينُ السكين وتوثيق مَوْضُوعِيٍّ دُونَ إلقاء اللوم."
     ],
     "criteria": [
       "Erkennt die Voraussetzungen der Notwehr und die Erforderlichkeit.",
       "Nennt milde Mittel, den Abbruch der Abwehr und die Pflicht zur Nachsorge."
     ],
     "criteriaAr": [
-      "يَدَرَكَ شَرَوَطَ اَلَدَفَاَعَ اَلَمَشَرَوَعَ وَضَرَوَرَتَهَ.",
-      "يَذَكَرَ اَلَوَسَاَئَلَ اَلَخَفَيَفَةَ وَوَقَفَ اَلَدَفَاَعَ وَوَاَجَبَ اَلَمَتَاَبَعَةَ."
+      "يَدَرَكَ شَرَوَطَ الدِّفَاعُ الْمَشْرُوعِ وَضَرَوَرَتَهَ.",
+      "يَذْكُرُ اَلوَسَاَئَلَ اَلَخَفَيَفَةَ وَوَقَفَ الدِّفَاعُ وَوَاَجَبَ اَلَمَتَاَبَعَةَ."
     ],
     "ref": "§ 32 StGB; § 34 StGB"
   },
@@ -94,9 +94,9 @@
     "section": "r04",
     "level": 3,
     "situation": "Eine Mitarbeiterin verlässt das Lager mit einem Rucksack, in dem die Kamera einen Laptop aus dem Bestand zeigt. Der Sicherheitsmitarbeiter soll sie ansprechen, ohne den Fall zu verfälschen.",
-    "situationAr": "تغادر موظفة المخزن بحقيبة ظهر تُظهر فيها الكاميرا حاسوباً محمولاً من المخزون. يجب على موظف الأمن التحدث معها دون تشويه الواقعة.",
+    "situationAr": "تغادر موظفة المَخْزَنِ بحقيبة ظهر تَظْهَرْ فِيهَا الكاميرا حاسوباً محمولاً مِنَ المخزون. يَجِبُ عَلَى مُوَظَّفُ الأَمْنِ التحدث معها دُونَ تشويه الواقعة.",
     "question": "Wie geht der Sicherheitsmitarbeiter mit dem Verdacht um, und welche Beweise darf er sichern?",
-    "questionAr": "كيف يتعامل موظف الأمن مع الاشتباه, وما الأدلة التي يجوز له تأمينها؟",
+    "questionAr": "كَيْفَ يتعامل مُوَظَّفُ الأَمْنِ مَعَ الاشتباه, وما اَلأَدَلَةَ الَّتِي يَجُوزُ لَهُ تأمينها؟",
     "expected": [
       "Der Verdacht ist sachlich zu prüfen. Der Mitarbeiter wird getrennt angesprochen und die Beobachtung vollständig dokumentiert.",
       "Die Videoaufzeichnung ist zu sichern und vor Veränderung zu schützen. Eine Kopie erhält nur die zuständige Stelle.",
@@ -104,18 +104,18 @@
       "Bei frischer Tat ist § 127 StPO zu prüfen. Die Polizei übernimmt die weiteren Maßnahmen und die Personalabteilung wird informiert."
     ],
     "expectedAr": [
-      "يُفحص الاشتباه بموضوعية, ويُتحدث مع الموظفة على انفراد, وتُوثق الملاحظة كاملة.",
-      "يجب تأمين تسجيل الكاميرا وحمايته من التغيير, ولا تحصل على نسخة إلا الجهة المختصة.",
-      "تفتيش الشخص دون موافقة غير جائز, وتُسلَّم الحقيبة طوعاً فقط أو تُستدعى الشرطة.",
-      "عند الجريمة الجارية يجب فحص المادة 127 من قانون الإجراءات الجنائية, وتتولى الشرطة الإجراءات التالية وتُبلَّغ إدارة الموارد البشرية."
+      "يُفحص الاشتباه بموضوعية, ويُتحدث مَعَ الموظفة عَلَى انفراد, وتُوثق الملاحظة كَامِلَةً.",
+      "يَجِبُ تَأْمِينِ تَسْجِيلُ الكاميرا وحمايته مِنَ التَّغْيِيرِ, وَلَا تحصل عَلَى نسخة إِلَّا الْجَهَةِ الْمُخْتَصَّةِ.",
+      "تَفَتَيَشَ الشخص دُونَ مُوَافَقَةِ غَيْرُ جَائِزٍ, وتُسلَّم الحقيبة طَوْعًا فَقَطَ أَوْ تُستدعى الشُّرْطَةُ.",
+      "عِنْدَ الجريمة الجارية يَجِبُ فَحْصُ الْمَادَّةِ 127 مِنَ قَانُونِ اَلإَجَرَاَءَاَتَ اَلجَنَاَئَيَةَ, وتتولى الشُّرْطَةُ اَلإَجَرَاَءَاَتَ التَّالِيَةِ وتُبلَّغ إِدَارَةُ الموارد البشرية."
     ],
     "criteria": [
       "Erkennt die Pflicht zur unvoreingenommenen Sachverhaltsaufklärung.",
       "Nennt Beweissicherung, Grenzen der Durchsuchung und das Vorgehen nach § 127 StPO."
     ],
     "criteriaAr": [
-      "يَدَرَكَ وَاَجَبَ تَوَضَيَحَ اَلَوَاَقَعَةَ دَوَنَ تَحَيَزَ.",
-      "يَذَكَرَ تَأَمَيَنَ اَلَأَدَلَةَ وَحَدَوَدَ اَلَتَفَتَيَشَ وَاَلَإَجَرَاَءَ وَفَقَ اَلَمَاَدَةَ 127."
+      "يَدَرَكَ وَاجِبُ تَوَضَيَحَ اَلَوَاَقَعَةَ دُونَ تَحَيَزَ.",
+      "يَذْكُرُ تَأْمِينِ اَلأَدَلَةَ وَحَدَوَدَ اَلَتَفَتَيَشَ وَاَلَإَجَرَاَءَ وَفَقَ الْمَادَّةِ 127."
     ],
     "ref": "§ 242 StGB; § 127 StPO"
   },
@@ -124,9 +124,9 @@
     "section": "r05",
     "level": 3,
     "situation": "Für ein Stadtfest ist eine Waffenverbotszone nach § 42 WaffG eingerichtet. Am Eingang will ein Besucher ein Taschenmesser mitführen, der Sicherheitsdienst kontrolliert.",
-    "situationAr": "أُقيمت منطقة يحظر فيها حمل الأسلحة وفق المادة 42 من قانون الأسلحة خلال مهرجان مدينة. عند المدخل يريد زائر حمل سكين جيب, ويقوم الأمن بالفحص.",
+    "situationAr": "أُقيمت منطقة يحظر فِيهَا حَمَلَ اَلأَسَلَحَةَ وَفَقَ الْمَادَّةِ 42 مِنَ قَانُونِ اَلأَسَلَحَةَ خِلَالَ مهرجان مَدِينَةٌ. عِنْدَ المدخل يُرِيدُ زَاَئَرَ حَمَلَ سكين جيب, ويقوم الأَمْنِ بالفحص.",
     "question": "Welche Rechtsgrundlage gilt für die Kontrolle, und wie ist mit dem Messer umzugehen?",
-    "questionAr": "ما الأساس القانوني للفحص, وكيف يُتعامل مع السكين؟",
+    "questionAr": "مَا الأَسَاسُ القَانُونِيُّ للفحص, وكيف يُتعامل مَعَ السكين؟",
     "expected": [
       "Die Waffenverbotszone beruht auf § 42 WaffG. Die Landesregierung legt Ort und Zeitraum durch Rechtsverordnung fest.",
       "In der Zone ist das Führen von Waffen verboten. Der Sicherheitsdienst kontrolliert auf Grundlage des Hausrechts und der Veranstalterregeln.",
@@ -134,18 +134,18 @@
       "Jeder Fall wird dokumentiert. Bei Widerstand wird die Polizei gerufen und die Kontrolle nicht mit Gewalt fortgesetzt."
     ],
     "expectedAr": [
-      "تستند منطقة حظر الأسلحة إلى المادة 42 من قانون الأسلحة, وتحدد حكومة الولاية المكان والمدة بمرسوم.",
-      "في المنطقة يُحظر حمل الأسلحة, ويفحص الأمن استناداً إلى حق صاحب المبنى وقواعد المنظم.",
-      "تُحفظ السكين بأمان حتى مغادرة المنطقة أو يُرفض دخول الزائر, ولا تأمر بالمصادرة إلا الشرطة.",
-      "تُوثق كل حالة, وعند المقاومة تُستدعى الشرطة ولا يُستمر الفحص بالقوة."
+      "تستند منطقة حَظْرُ اَلأَسَلَحَةَ إِلَى الْمَادَّةِ 42 مِنَ قَانُونِ اَلأَسَلَحَةَ, وتحدد حكومة الْوِلَايَةِ المَكَانِ والمدة بمرسوم.",
+      "فِي المنطقة يُحظر حَمَلَ اَلأَسَلَحَةَ, ويفحص الأَمْنِ استناداً إِلَى حَقُّ صَاحِبُ المبنى وقواعد الْمُنَظِّمَ.",
+      "تُحفظ السكين بأمان حَتَّى مغادرة المنطقة أَوْ يُرفض دُخُولٍ الزائر, وَلَا تأمر بالمصادرة إِلَّا الشُّرْطَةُ.",
+      "تُوثق كُلِّ حَالَةِ, وَعَنَدَ الْمُقَاوَمَةُ تُستدعى الشُّرْطَةُ وَلَا يُستمر الْفَحْصِ بِالْقُوَّةِ."
     ],
     "criteria": [
       "Erkennt § 42 WaffG als Grundlage der Waffenverbotszone.",
       "Nennt Verwahrung, Abweisung und die Grenze der Einziehung."
     ],
     "criteriaAr": [
-      "يَدَرَكَ اَلَمَاَدَةَ 42 مَنَ قَاَنَوَنَ اَلَأَسَلَحَةَ كَأَسَاَسَ لَمَنَطَقَةَ حَظَرَ اَلَأَسَلَحَةَ.",
-      "يَذَكَرَ اَلَحَفَظَ وَاَلَرَفَضَ وَحَدَوَدَ اَلَمَصَاَدَرَةَ."
+      "يَدَرَكَ الْمَادَّةِ 42 مِنَ قَانُونِ اَلأَسَلَحَةَ كَأَسَاَسَ لَمَنَطَقَةَ حَظْرُ اَلأَسَلَحَةَ.",
+      "يَذْكُرُ اَلَحَفَظَ وَاَلَرَفَضَ وَحَدَوَدَ اَلَمَصَاَدَرَةَ."
     ],
     "ref": "§ 42 WaffG; § 42a WaffG"
   },
@@ -154,9 +154,9 @@
     "section": "r06",
     "level": 2,
     "situation": "Ein neuer Auftraggeber bittet den Sicherheitsmitarbeiter, an zwei Abenden ohne Vertrag und ohne Erlaubnis des Gewerbes eine Baustelle zu bewachen. Der Mitarbeiter ist angestellt.",
-    "situationAr": "يطلب عميل جديد من موظف الأمن حراسة ورشة بناء في مساءين دون عقد ودون ترخيص للنشاط. الموظف يعمل بأجر لدى شركة.",
+    "situationAr": "يُطْلَبُ عَمِيلٌ جَدِيدٍ مِنَ مُوَظَّفُ الأَمْنِ حِرَاسَةُ وَرْشَةٌ بناءً فِي مساءين دُونَ عَقْدٍ ودون تَرَخَيَصَ للنشاط. الْمُوَظَّفَ يَعْمَلُ بأجر لَدَى شَرِكَةُ.",
     "question": "Darf diese Bewachung übernommen werden, und welche Folgen hat ein Verstoß?",
-    "questionAr": "هل يجوز قبول هذه الحراسة, وما عواقب المخالفة؟",
+    "questionAr": "هَلْ يَجُوزُ قبول هَذِهِ الْحِرَاسَةِ, وما عواقب المخالفة؟",
     "expected": [
       "Das Bewachungsgewerbe ist erlaubnispflichtig nach § 34a GewO. Ohne Erlaubnis darf die Tätigkeit nicht ausgeübt werden.",
       "Die Erlaubnis erteilt die zuständige Behörde. Der Mitarbeiter muss zuverlässig, geordnet und unterrichtet sein.",
@@ -164,18 +164,18 @@
       "Der Mitarbeiter lehnt den Auftrag ab, informiert seinen Arbeitgeber und dokumentiert die Anfrage."
     ],
     "expectedAr": [
-      "نشاط الحراسة يحتاج إلى ترخيص وفق المادة 34a من قانون الصناعة والتجارة, ولا يجوز ممارسته دون ترخيص.",
-      "تمنح الجهة المختصة الترخيص, ويجب أن يكون الموظف موثوقاً ومنظماً ومُدرَّباً.",
-      "ممارسة النشاط دون ترخيص مخالفة إدارية وفق المادة 144 من قانون الصناعة والتجارة وتُعاقب بغرامة.",
-      "يرفض الموظف المهمة ويُبلغ صاحب العمل ويوثق الطلب."
+      "نَشَاطِ الْحِرَاسَةِ يَحْتَاجُ إِلَى تَرَخَيَصَ وَفَقَ الْمَادَّةِ 34a مِنَ قَانُونِ الصناعة والتجارة, وَلَا يَجُوزُ ممارسته دُونَ تَرَخَيَصَ.",
+      "تَمْنَحُ الْجَهَةِ الْمُخْتَصَّةِ الترخيص, وَيَجِبُ أَنْ يَكُونَ الْمُوَظَّفَ مَوْثُوقًا ومنظماً ومُدرَّباً.",
+      "مُمَارَسَةُ النَّشَاطِ دُونَ تَرَخَيَصَ مُخَالَفَةٌ إِدَارِيَّةٌ وَفَقَ الْمَادَّةِ 144 مِنَ قَانُونِ الصناعة والتجارة وتُعاقب بغرامة.",
+      "يرفض الْمُوَظَّفَ المهمة ويُبلغ صَاحِبُ الْعَمَلِ ويوثق الطَّلَبِ."
     ],
     "criteria": [
       "Erkennt die Erlaubnispflicht nach § 34a GewO.",
       "Nennt die Folgen nach § 144 GewO und das korrekte Verhalten."
     ],
     "criteriaAr": [
-      "يَدَرَكَ إَلَزَاَمَيَةَ اَلَتَرَخَيَصَ وَفَقَ اَلَمَاَدَةَ 34a.",
-      "يَذَكَرَ عَوَاَقَبَ اَلَمَاَدَةَ 144 وَاَلَسَلَوَكَ اَلَصَحَيَحَ."
+      "يَدَرَكَ إَلَزَاَمَيَةَ اَلَتَرَخَيَصَ وَفَقَ الْمَادَّةِ 34a.",
+      "يَذْكُرُ عَوَاَقَبَ الْمَادَّةِ 144 وَاَلَسَلَوَكَ الصَّحِيحُ."
     ],
     "ref": "§ 34a GewO; § 144 GewO"
   },
@@ -184,9 +184,9 @@
     "section": "r07",
     "level": 2,
     "situation": "Ein Besucher verlangt am Empfang schriftlich Auskunft über alle Daten, die der Sicherheitsdienst über ihn gespeichert hat, und will eine Kopie des Besucherbuchs.",
-    "situationAr": "يطلب زائر في الاستقبال كتابياً معلومات عن كل البيانات التي يحفظها الأمن عنه, ويريد نسخة من سجل الزوار.",
+    "situationAr": "يُطْلَبُ زَاَئَرَ فِي الاستقبال كتابياً معلومات عَنْ كُلِّ البَيَانَاتِ الَّتِي يحفظها الأَمْنِ عنه, وَيُرِيدُ نسخة مِنَ سِجِلِّ الزُّوَّارِ.",
     "question": "Wie ist das Auskunftsersuchen zu bearbeiten, und welche Fristen und Grenzen gelten?",
-    "questionAr": "كيف يُعالج طلب المعلومات, وما المواعيد والحدود المطبقة؟",
+    "questionAr": "كَيْفَ يُعالج طَلَبُ المعلومات, وما المواعيد والحدود المطبقة؟",
     "expected": [
       "Art. 15 DSGVO gibt der betroffenen Person ein Recht auf Auskunft über die gespeicherten personenbezogenen Daten.",
       "Die Antwort erfolgt unverzüglich, spätestens innerhalb eines Monats. Eine Verlängerung ist bei Komplexität möglich.",
@@ -194,18 +194,18 @@
       "Der Antrag wird an den Datenschutzbeauftragten weitergeleitet und die Bearbeitung dokumentiert."
     ],
     "expectedAr": [
-      "تمنح المادة 15 من اللائحة العامة لحماية البيانات الشخص المعني حق الحصول على معلومات عن بياناته المحفوظة.",
-      "تكون الإجابة فوراً وفي موعد أقصاه شهر واحد, ويمكن التمديد عند التعقيد.",
-      "يجب التحقق من هوية مقدم الطلب, وتُحجب بيانات الأشخاص الآخرين في سجل الزوار.",
-      "يُحال الطلب إلى مسؤول حماية البيانات وتُوثق معالجته."
+      "تَمْنَحُ الْمَادَّةِ 15 مِنَ اللائحة الْعَامَّةُ لِحِمَايَةِ البَيَانَاتِ الشخص المعني حَقُّ الحصول عَلَى معلومات عَنْ بياناته المحفوظة.",
+      "تَكُونَ الْإِجَابَةِ فَوْرًا وَفِي موعد أقصاه شَهْرٍ وَاحِدٍ, وَيُمْكِنُ التمديد عِنْدَ التعقيد.",
+      "يَجِبُ التحقق مِنَ هَوَيَةَ مُقَدِّمُ الطَّلَبِ, وتُحجب بَيَانَاتٍ الْأَشْخَاصِ الآخرين فِي سِجِلِّ الزُّوَّارِ.",
+      "يُحال الطَّلَبِ إِلَى مسؤول حماية البَيَانَاتِ وتُوثق معالجته."
     ],
     "criteria": [
       "Erkennt das Auskunftsrecht nach Art. 15 DSGVO und die Monatsfrist.",
       "Nennt Identitätsprüfung, Schwärzung fremder Daten und die Weiterleitung."
     ],
     "criteriaAr": [
-      "يَدَرَكَ حَقَ اَلَمَعَلَوَمَاَتَ وَفَقَ اَلَمَاَدَةَ 15 وَمَدَةَ اَلَشَهَرَ.",
-      "يَذَكَرَ اَلَتَحَقَقَ مَنَ اَلَهَوَيَةَ وَحَجَبَ بَيَاَنَاَتَ اَلَغَيَرَ وَاَلَإَحَاَلَةَ."
+      "يَدَرَكَ حَقُّ اَلَمَعَلَوَمَاَتَ وَفَقَ الْمَادَّةِ 15 وَمَدَةَ اَلَشَهَرَ.",
+      "يَذْكُرُ اَلَتَحَقَقَ مِنَ اَلهَوَيَةَ وَحَجَبَ بَيَانَاتٍ الْغَيْرِ وَاَلَإَحَاَلَةَ."
     ],
     "ref": "Art. 15 DSGVO; Art. 12 DSGVO"
   },
@@ -214,9 +214,9 @@
     "section": "r08",
     "level": 2,
     "situation": "Um 2 Uhr löst die Einbruchmeldeanlage im Lager aus. Der Sicherheitsmitarbeiter sieht auf dem Monitor keine Person und soll die Alarmkette einleiten.",
-    "situationAr": "في الساعة الثانية صباحاً ينطلق نظام إنذار السطو في المخزن. لا يرى موظف الأمن أي شخص على الشاشة, وعليه تشغيل سلسلة الإنذار.",
+    "situationAr": "فِي الساعة الثَّانِيَةِ صباحاً ينطلق نظام إِنْذَارٍ السطو فِي المَخْزَنِ. لَا يَرَى مُوَظَّفُ الأَمْنِ أَيُّ شَخْصٍ عَلَى الشاشة, وعليه تَشْغِيلِ سلسلة الإِنْذَارُ.",
     "question": "Wie läuft die Alarmkette ab, und wie wird ein Fehlalarm richtig behandelt?",
-    "questionAr": "كيف تسير سلسلة الإنذار, وكيف يُعالج الإنذار الكاذب بشكل صحيح؟",
+    "questionAr": "كَيْفَ تسير سلسلة الإِنْذَارُ, وكيف يُعالج الإِنْذَارُ الكاذب بِشَكْلٍ صحيح؟",
     "expected": [
       "Die Alarmkette folgt der Anlagenplanung nach DIN EN 50131 und VdS 2311 mit Prüfung, Verifikation und Meldung.",
       "Der Mitarbeiter prüft die Meldung per Video und vor Ort, ohne sich selbst zu gefährden. Die Polizei wird nach Vorgabe informiert.",
@@ -224,18 +224,18 @@
       "Häufige Fehlalarme sind der Betreiberfirma zu melden, damit die Anlage gewartet und die Polizei nicht unnötig belastet wird."
     ],
     "expectedAr": [
-      "تتبع سلسلة الإنذار تخطيط النظام وفق المعيار DIN EN 50131 وVdS 2311 مع الفحص والتحقق والإبلاغ.",
-      "يفحص الموظف البلاغ عبر الكاميرا ثم في المكان دون تعريض نفسه للخطر, وتُبلغ الشرطة وفق التعليمات.",
-      "يُوثق الإنذار الكاذب وتُفحص السبب تقنياً, ويجب إزالة أسباب الإنذار الخاطئ.",
-      "تُبلَّغ شركة التشغيل بالإنذارات الكاذبة المتكررة لصيانة النظام وعدم إرهاق الشرطة دون داع."
+      "تتبع سلسلة الإِنْذَارُ تخطيط النِّظَامِ وَفَقَ المعيار DIN EN 50131 وVdS 2311 مَعَ الْفَحْصِ والتحقق والإبلاغ.",
+      "يفحص الْمُوَظَّفَ البلاغ عَبْرَ الكاميرا ثُمَّ فِي المَكَانِ دُونَ تعريض نَفْسِهِ للخطر, وتُبلغ الشُّرْطَةُ وَفَقَ التعليمات.",
+      "يُوثق الإِنْذَارُ الكاذب وتُفحص السَّبَبُ تقنياً, وَيَجِبُ إِزَالَةَ أسباب الإِنْذَارُ الخاطئ.",
+      "تَبْلُغُ شَرِكَةُ التَّشْغِيلِ بالإنذارات الكاذبة المتكررة لصيانة النِّظَامِ وعدم إرهاق الشُّرْطَةُ دُونَ داع."
     ],
     "criteria": [
       "Erkennt den Ablauf der Alarmkette und die Verifikation.",
       "Nennt Dokumentation, Ursachenprüfung und Meldung an den Betreiber."
     ],
     "criteriaAr": [
-      "يَدَرَكَ مَسَاَرَ سَلَسَلَةَ اَلَإَنَذَاَرَ وَاَلَتَحَقَقَ.",
-      "يَذَكَرَ اَلَتَوَثَيَقَ وَفَحَصَ اَلَسَبَبَ وَاَلَإَبَلَاَغَ إَلَىَ اَلَمَشَغَلَ."
+      "يَدَرَكَ مَسَاَرَ سَلَسَلَةَ الإِنْذَارُ وَاَلَتَحَقَقَ.",
+      "يَذْكُرُ التَّوْثِيقُ وَفَحْصِ السَّبَبُ وَاَلَإَبَلَاَغَ إِلَى اَلَمَشَغَلَ."
     ],
     "ref": "DIN EN 50131; VdS 2311"
   },
@@ -244,9 +244,9 @@
     "section": "r09",
     "level": 2,
     "situation": "Im Sicherheitsteam werden zwei Kollegen seit Wochen verspottet, ausgegrenzt und in Chats beleidigt. Ein Mitarbeiter beobachtet das und fragt, ob er eingreifen muss.",
-    "situationAr": "في فريق الأمن يتعرض زميلان منذ أسابيع للسخرية والإقصاء والإهانة في المحادثات. يلاحظ موظف ذلك ويسأل هل يجب أن يتدخل.",
+    "situationAr": "فِي فريق الأَمْنِ يَتَعَرَّضُ زميلان منذ أسابيع للسخرية والإقصاء والإهانة فِي المحادثات. يلاحظ مُوَظَّفُ ذَلِكَ وَيَسْأَلُ هَلْ يَجِبُ أَنْ يَتَدَخَّلُ.",
     "question": "Wie ist Mobbing arbeitsrechtlich einzuordnen, und welche Schritte sind einzuleiten?",
-    "questionAr": "كيف يُصنف التسلط في العمل قانوناً, وما الخطوات الواجب اتخاذها؟",
+    "questionAr": "كَيْفَ يُصنف التسلط فِي الْعَمَلِ قانوناً, وما الخطوات الْوَاجِبِ اتخاذها؟",
     "expected": [
       "Mobbing ist eine Verletzung der Persönlichkeitsrechte und kann gegen das AGG und die Fürsorgepflicht nach § 618 BGB verstoßen.",
       "Der Arbeitgeber muss Beschwerden nachgehen, den Sachverhalt aufklären und geeignete Maßnahmen ergreifen.",
@@ -254,18 +254,18 @@
       "Der Mitarbeiter dokumentiert Beobachtungen sachlich, ohne Partei zu ergreifen, und meldet den Vorfall der Führungskraft."
     ],
     "expectedAr": [
-      "التسلط في العمل انتهاك للحقوق الشخصية ويمكن أن يخالف قانون المساواة العامة وواجب الرعاية وفق المادة 618 من القانون المدني.",
-      "على صاحب العمل التحقيق في الشكاوى وتوضيح الواقعة واتخاذ تدابير مناسبة.",
-      "يمكن للمتضررين اللجوء إلى مجلس العمال أو المسؤول أو جهة الشكاوى وفق المادة 13 من قانون المساواة العامة.",
-      "يوثق الموظف ملاحظاته بموضوعية دون الانحياز ويبلغ المسؤول بالحادثة."
+      "التسلط فِي الْعَمَلِ اِنْتِهَاكِ للحقوق الشَّخْصِيَّةِ وَيُمْكِنُ أَنْ يُخَالِفُ قَانُونِ المُسَاوَاةِ الْعَامَّةُ وواجب الرعاية وَفَقَ الْمَادَّةِ 618 مِنَ الْقَانُونِ الْمَدَنِيِّ.",
+      "عَلَى صَاحِبُ الْعَمَلِ التحقيق فِي الشكاوى وتوضيح الواقعة واتخاذ تدابير مُنَاسِبَةٍ.",
+      "يُمْكِنُ للمتضررين الْلَجْوَءِ إِلَى مجلس العمال أَوْ المسؤول أَوْ جِهَةُ الشكاوى وَفَقَ الْمَادَّةِ 13 مِنَ قَانُونِ المُسَاوَاةِ الْعَامَّةُ.",
+      "يوثق الْمُوَظَّفَ ملاحظاته بموضوعية دُونَ الانحياز ويبلغ المسؤول بالحادثة."
     ],
     "criteria": [
       "Erkennt Mobbing als arbeitsrechtliche Pflichtverletzung.",
       "Nennt Fürsorgepflicht, Beschwerdeweg und sachliche Dokumentation."
     ],
     "criteriaAr": [
-      "يَدَرَكَ اَلَتَسَلَطَ كَإَخَلَاَلَ بَوَاَجَبَاَتَ اَلَعَمَلَ.",
-      "يَذَكَرَ وَاَجَبَ اَلَرَعَاَيَةَ وَمَسَاَرَ اَلَشَكَوَىَ وَاَلَتَوَثَيَقَ اَلَمَوَضَوَعَيَ."
+      "يَدَرَكَ اَلَتَسَلَطَ كَإَخَلَاَلَ بَوَاَجَبَاَتَ الْعَمَلِ.",
+      "يَذْكُرُ وَاجِبُ اَلَرَعَاَيَةَ وَمَسَاَرَ اَلَشَكَوَىَ وَاَلَتَوَثَيَقَ المَوْضُوعِيُّ."
     ],
     "ref": "§ 1 AGG; § 618 BGB"
   },
@@ -274,9 +274,9 @@
     "section": "r10",
     "level": 3,
     "situation": "Der Dienstplan sieht für den Sicherheitsmitarbeiter eine Schicht von 18 bis 6 Uhr vor, also zwölf Stunden, mit nur einer kurzen Pause von 20 Minuten.",
-    "situationAr": "تخطط جدولة العمل لموظف الأمن نوبة من الساعة 18 حتى 6 صباحاً, أي اثنتي عشرة ساعة, مع استراحة قصيرة واحدة مدتها 20 دقيقة.",
+    "situationAr": "تخطط جدولة الْعَمَلِ لِمُوَظَّفٍ الأَمْنِ نوبة مِنَ الساعة 18 حَتَّى 6 صباحاً, أَيُّ اثنتي عشرة سَاعَةٍ, مَعَ استراحة قَصِيرَةِ واحدة مدتها 20 دَقِيقَةً.",
     "question": "Ist diese Schicht nach dem Arbeitszeitgesetz zulässig, und welche Pausen sind vorgeschrieben?",
-    "questionAr": "هل هذه النوبة جائزة وفق قانون وقت العمل, وما الاستراحات المقررة؟",
+    "questionAr": "هَلْ هَذِهِ النوبة جَائِزَةٌ وَفَقَ قَانُونِ وَقْتٍ الْعَمَلِ, وما الاستراحات المقررة؟",
     "expected": [
       "Die werktägliche Arbeitszeit darf nach § 3 ArbZG grundsätzlich acht Stunden nicht überschreiten und nur auf zehn Stunden verlängert werden.",
       "Bei mehr als sechs Stunden sind 30 Minuten Pause, bei mehr als neun Stunden 45 Minuten Pause vorgeschrieben.",
@@ -284,18 +284,18 @@
       "Der Mitarbeiter meldet den Verstoß, die Führungskraft korrigiert den Plan und dokumentiert die Maßnahme."
     ],
     "expectedAr": [
-      "لا يجوز أن يتجاوز وقت العمل اليومي في أيام العمل ثماني ساعات وفق المادة 3, ولا يُمدد إلا إلى عشر ساعات.",
-      "عَنَدَ أَكَثَرَ مَنَ سَتَ سَاَعَاَتَ تَجَبَ اَسَتَرَاَحَةَ 30 دَقَيَقَةَ, وَعَنَدَ أَكَثَرَ مَنَ تَسَعَ سَاَعَاَتَ 45 دَقَيَقَةَ.",
-      "اثنتا عشرة ساعة غير جائزة دون استثناء تعاقدي أو رسمي, واستراحة 20 دقيقة تخالف المادة 4.",
-      "يبلغ الموظف بالمخالفة ويصحح المسؤول الجدول ويوثق الإجراء."
+      "لَا يَجُوزُ أَنْ يَتَجاوَزُ وَقْتٍ الْعَمَلِ اليومي فِي أيام الْعَمَلِ ثماني سَاَعَاَتَ وَفَقَ الْمَادَّةِ 3, وَلَا يُمدد إِلَّا إِلَى عَشَرَ سَاَعَاَتَ.",
+      "عِنْدَ أَكْثَرَ مِنَ سَتَ سَاَعَاَتَ تَجَبَ اَسَتَرَاَحَةَ 30 دَقِيقَةً, وَعَنَدَ أَكْثَرَ مِنَ تَسَعَ سَاَعَاَتَ 45 دَقِيقَةً.",
+      "اثنتا عشرة سَاعَةٍ غَيْرُ جَائِزَةٌ دُونَ استثناء تعاقدي أَوْ رَسْمِيٍّ, واستراحة 20 دَقِيقَةً تخالف الْمَادَّةِ 4.",
+      "يُبَلَّغَ الْمُوَظَّفَ بالمخالفة ويصحح المسؤول الجدول ويوثق الإِجْرَاءُ."
     ],
     "criteria": [
       "Erkennt die Höchstarbeitszeit und die Pausenregelung.",
       "Nennt die Rechtsfolge und das korrekte Meldeverfahren."
     ],
     "criteriaAr": [
-      "يَدَرَكَ اَلَحَدَ اَلَأَقَصَىَ لَوَقَتَ اَلَعَمَلَ وَتَنَظَيَمَ اَلَاَسَتَرَاَحَاَتَ.",
-      "يَذَكَرَ اَلَنَتَيَجَةَ اَلَقَاَنَوَنَيَةَ وَإَجَرَاَءَ اَلَإَبَلَاَغَ اَلَصَحَيَحَ."
+      "يَدَرَكَ الْحَدَّ اَلَأَقَصَىَ لَوَقَتَ الْعَمَلِ وَتَنَظَيَمَ اَلَاَسَتَرَاَحَاَتَ.",
+      "يَذْكُرُ النَّتِيجَةِ الْقَانُونِيَّةُ وَإَجَرَاَءَ الإِبْلَاغَ الصَّحِيحُ."
     ],
     "ref": "§ 3 ArbZG; § 4 ArbZG"
   },
@@ -304,9 +304,9 @@
     "section": "r11",
     "level": 3,
     "situation": "In der Kantine kippt eine Mitarbeiterin heißes Wasser über ihren Unterarm. Die Haut ist gerötet und bildet Blasen. Der Sicherheitsmitarbeiter kommt als Erster hinzu.",
-    "situationAr": "في المقصف تسكب موظفة ماءً ساخناً على ساعدها. الجلد محمر وتظهر فقاعات. يصل موظف الأمن أولاً إلى المكان.",
+    "situationAr": "فِي المقصف تسكب موظفة مَاءٍ ساخناً عَلَى ساعدها. الجلد محمر وتظهر فقاعات. يَصِلَ مُوَظَّفُ الأَمْنِ أَوَّلًا إِلَى المَكَانِ.",
     "question": "Welche Erste-Hilfe-Maßnahmen sind richtig, und wann wird der Rettungsdienst gerufen?",
-    "questionAr": "ما إجراءات الإسعاف الأولي الصحيحة, ومتى تُستدعى الطوارئ؟",
+    "questionAr": "مَا إِجْرَاءَاتٍ الإسعاف الأولي الصَّحِيحَةُ, ومتى تُستدعى الطوارئ؟",
     "expected": [
       "Die Verbrennung wird sofort mit handwarmem Wasser etwa zehn bis zwanzig Minuten gekühlt, ohne Eis oder Hausmittel.",
       "Kleidung wird nicht von der Wunde gezogen. Die Wunde wird locker und keimarm abgedeckt.",
@@ -314,18 +314,18 @@
       "Der Vorfall wird dokumentiert, die Betriebsanweisung geprüft und die Ursache im Arbeitsschutz nachbereitet."
     ],
     "expectedAr": [
-      "يُبرَّد الحرق فوراً بماء فاتر نحو عشر إلى عشرين دقيقة دون ثلج أو وسائل منزلية.",
-      "لا تُنزع الملابس عن الجرح, ويُغطى الجرح بشكل فضفاض ومعقم.",
-      "عند الفقاعات أو المساحات الكبيرة أو الوجه أو الألم الشديد تُستدعى الطوارئ على الرقم 112.",
-      "تُوثق الحادثة وتُراجع تعليمات التشغيل ويُعالج السبب في حماية العمل."
+      "يُبرَّد الحرق فَوْرًا بماء فاتر نَحْوَ عَشَرَ إِلَى عشرين دَقِيقَةً دُونَ ثلج أَوْ وسائل منزلية.",
+      "لَا تُنزع الْمَلَابِسِ عَنْ الجرح, ويُغطى الجرح بِشَكْلٍ فضفاض ومعقم.",
+      "عِنْدَ الفقاعات أَوْ المَسَاحَاتِ الْكَبِيرَةِ أَوْ الوجه أَوْ الألم الشديد تُستدعى الطَّوَارِئِ عَلَى الرقم 112.",
+      "تُوثق الحَادِثَةِ وتُراجع تعليمات التَّشْغِيلِ ويُعالج السَّبَبُ فِي حماية الْعَمَلِ."
     ],
     "criteria": [
       "Erkennt die richtige Kühlung und die Grenzen der Selbsthilfe.",
       "Nennt die Notrufindikation und die Dokumentationspflicht."
     ],
     "criteriaAr": [
-      "يَدَرَكَ اَلَتَبَرَيَدَ اَلَصَحَيَحَ وَحَدَوَدَ اَلَمَسَاَعَدَةَ اَلَذَاَتَيَةَ.",
-      "يَذَكَرَ دَوَاَعَيَ اَلَاَتَصَاَلَ بَاَلَطَوَاَرَئَ وَوَاَجَبَ اَلَتَوَثَيَقَ."
+      "يَدَرَكَ اَلَتَبَرَيَدَ الصَّحِيحُ وَحَدَوَدَ المساعدةُ الذاتيةُ.",
+      "يَذْكُرُ دَوَاَعَيَ اَلَاَتَصَاَلَ بَاَلَطَوَاَرَئَ وَوَاَجَبَ التَّوْثِيقُ."
     ],
     "ref": "§ 10 ArbSchG; DGUV Vorschrift 1"
   },
@@ -334,9 +334,9 @@
     "section": "r12",
     "level": 3,
     "situation": "Im Einsatzbericht schreibt der Mitarbeiter, der alkoholisierte Besucher sei selbst schuld gewesen, weil er sich provozierend verhalten habe. Die Führungskraft verlangt eine Überarbeitung.",
-    "situationAr": "يكتب الموظف في تقرير التدخل أن الزائر المخمور كان هو المذنب لأنه تصرف باستفزاز. يطلب المسؤول إعادة صياغة التقرير.",
+    "situationAr": "يكتب الْمُوَظَّفَ فِي تقرير التدخل أَنْ الزائر المخمور كَانَ هُوَ المذنب لِأَنَّهُ تَصَرَّفَ باستفزاز. يُطْلَبُ المسؤول إِعَادَةُ صياغة التقرير.",
     "question": "Warum ist diese Formulierung problematisch, und wie ist der Bericht sachlich zu fassen?",
-    "questionAr": "لماذا هذه الصياغة مشكلة, وكيف يُصاغ التقرير بموضوعية؟",
+    "questionAr": "لِمَاذَا هَذِهِ الصياغة مشكلة, وكيف يُصاغ التقرير بموضوعية؟",
     "expected": [
       "Ein Einsatzbericht muss Tatsachen und Beobachtungen trennen. Schuldzuweisungen und Wertungen gehören nicht in den Bericht.",
       "Wertende Aussagen können im Verfahren als befangen gelten und die Glaubwürdigkeit des Berichts schwächen.",
@@ -344,18 +344,18 @@
       "Personenbezogene Daten werden nur so weit wie nötig aufgenommen. Der Bericht ist nach Art. 5 DSGVO korrekt zu führen."
     ],
     "expectedAr": [
-      "يجب أن يفصل تقرير التدخل بين الوقائع والملاحظات, ولا تنتمي إلقاءات اللوم والتقييمات إلى التقرير.",
-      "يمكن أن تُعد التقييمات في الإجراء دليلاً على التحيز وتُضعف مصداقية التقرير.",
-      "يُكتب التقرير محايداً وقابلاً للتتبع مع الوقت والمكان والفعل والنتيجة.",
-      "تُدرج البيانات الشخصية بالقدر اللازم فقط, ويُمسك التقرير بشكل صحيح وفق المادة 5 من اللائحة العامة."
+      "يَجِبُ أَنْ يفصل تقرير التدخل بَيْنَ الوقائع والملاحظات, وَلَا تنتمي إلقاءات اللوم والتقييمات إِلَى التقرير.",
+      "يُمْكِنُ أَنْ تُعَدُّ التقييمات فِي الإِجْرَاءُ دليلاً عَلَى التحيز وتُضعف مصداقية التقرير.",
+      "يُكتب التقرير محايداً وقابلاً للتتبع مَعَ الوَقْتِ والمكان والفعل والنتيجة.",
+      "تُدْرِجُ البَيَانَاتِ الشَّخْصِيَّةِ بالقدر الْلاَزِمُ فَقَطَ, ويُمسك التقرير بِشَكْلٍ صَحِيحٌ وَفَقَ الْمَادَّةِ 5 مِنَ اللائحة الْعَامَّةُ."
     ],
     "criteria": [
       "Erkennt den Unterschied zwischen Tatsache und Wertung.",
       "Nennt die sachliche Berichtsform und den Datenschutz."
     ],
     "criteriaAr": [
-      "يَدَرَكَ اَلَفَرَقَ بَيَنَ اَلَوَاَقَعَةَ وَاَلَتَقَيَيَمَ.",
-      "يَذَكَرَ صَيَغَةَ اَلَتَقَرَيَرَ اَلَمَوَضَوَعَيَةَ وَحَمَاَيَةَ اَلَبَيَاَنَاَتَ."
+      "يَدَرَكَ اَلَفَرَقَ بَيْنَ اَلَوَاَقَعَةَ وَاَلَتَقَيَيَمَ.",
+      "يَذْكُرُ صَيَغَةَ اَلَتَقَرَيَرَ اَلَمَوَضَوَعَيَةَ وَحَمَاَيَةَ البَيَانَاتِ."
     ],
     "ref": "Art. 5 DSGVO; § 34a GewO"
   },
@@ -364,9 +364,9 @@
     "section": "r01",
     "level": 2,
     "situation": "Ein Mann steckt eine Flasche in die Jacke und verlässt den Laden ohne zu zahlen. Der Sicherheitsmitarbeiter sieht ihn, will ihn anhalten und die Polizei rufen.",
-    "situationAr": "يضع رجل زجاجة في سترته ويغادر المتجر دون دفع. يراه موظف الأمن ويريد إيقافه واستدعاء الشرطة.",
+    "situationAr": "يَضَعُ رَجُلٍ زجاجة فِي سترته وَيَغادُرُ الْمَتْجَرِ دُونَ دَفْعِ. يراه مُوَظَّفُ الأَمْنِ وَيُرِيدُ إيقافه واستدعاء الشُّرْطَةُ.",
     "question": "Unter welchen Voraussetzungen ist die vorläufige Festnahme nach § 127 StPO zulässig?",
-    "questionAr": "تحت أي شروط يجوز التوقيف المؤقت وفق المادة 127 من قانون الإجراءات الجنائية؟",
+    "questionAr": "تحت أَيُّ شروط يَجُوزُ التَّوْقِيفُ المُؤَقَّتُ وَفَقَ الْمَادَّةِ 127 مِنَ قَانُونِ اَلإَجَرَاَءَاَتَ الجنائية؟",
     "expected": [
       "§ 127 Abs. 1 StPO erlaubt das vorläufige Festhalten, wenn jemand auf frischer Tat betroffen oder verfolgt wird.",
       "Der Täter muss fluchtverdächtig sein oder seine Identität nicht sofort festgestellt werden können.",
@@ -374,18 +374,18 @@
       "Die Polizei wird unverzüglich gerufen, die Person wird nicht durchsucht und die Übergabe wird dokumentiert."
     ],
     "expectedAr": [
-      "تسمح المادة 127 الفقرة 1 بالتوقيف المؤقت إذا ضُبط شخص في الجريمة أو جرى تتبعه.",
-      "يجب أن يكون الجاني متهماً بالهرب أو لا يمكن إثبات هويته فوراً.",
-      "يجب أن يكون التوقيف متناسباً, ولا تُستخدم القوة إلا بالقدر اللازم.",
-      "تُستدعى الشرطة فوراً, ولا يُفتش الشخص, ويُوثق التسليم."
+      "تَسَمَحَ الْمَادَّةِ 127 الفقرة 1 بالتوقيف المُؤَقَّتُ إِذَا ضُبَطَ شَخْصٍ فِي الجريمة أَوْ جرى تتبعه.",
+      "يَجِبُ أَنْ يَكُونَ الْجَانِي متهماً بالهرب أَوْ لَا يُمْكِنُ إِثْبَاتُ هَوَيَتَهَ فَوْرًا.",
+      "يَجِبُ أَنْ يَكُونَ التَّوْقِيفُ متناسباً, وَلَا تُستخدم الْقُوَّةَ إِلَّا بالقدر الْلاَزِمُ.",
+      "تُستدعى الشُّرْطَةُ فَوْرًا, وَلَا يُفتش الشخص, ويُوثق التَّسْلِيمِ."
     ],
     "criteria": [
       "Erkennt die Voraussetzungen des § 127 StPO.",
       "Nennt Verhältnismäßigkeit und die unverzügliche Übergabe an die Polizei."
     ],
     "criteriaAr": [
-      "يَدَرَكَ شَرَوَطَ اَلَمَاَدَةَ 127.",
-      "يَذَكَرَ اَلَتَنَاَسَبَ وَاَلَتَسَلَيَمَ اَلَفَوَرَيَ إَلَىَ اَلَشَرَطَةَ."
+      "يَدَرَكَ شَرَوَطَ الْمَادَّةِ 127.",
+      "يَذْكُرُ اَلَتَنَاَسَبَ وَاَلَتَسَلَيَمَ اَلَفَوَرَيَ إِلَى الشُّرْطَةُ."
     ],
     "ref": "§ 127 StPO; § 242 StGB"
   },
@@ -394,9 +394,9 @@
     "section": "r02",
     "level": 2,
     "situation": "Im Eingangsbereich stolpert ein Besucher über einen umgekippten Werbeaufsteller und verletzt sich am Knie. Der Aufsteller stand seit dem Morgen im Laufweg.",
-    "situationAr": "في مدخل المبنى يتعثر زائر بحامل إعلانات منقلب ويُصاب في ركبته. كان الحامل في ممر المشاة منذ الصباح.",
+    "situationAr": "فِي مدخل المبنى يتعثر زَاَئَرَ بحامل إعلانات منقلب ويُصاب فِي ركبته. كَانَ الحامل فِي ممر المشاة منذ الصباح.",
     "question": "Welche Pflichten hat der Sicherheitsdienst jetzt, und wer haftet für den Sturz?",
-    "questionAr": "ما واجبات الأمن الآن, ومن يتحمل المسؤولية عن السقوط؟",
+    "questionAr": "مَا واجبات الأَمْنِ الآنَ, وَمَنِ يَتَحَمَّلُ الْمَسْؤُولِيَّةِ عَنْ السقوط؟",
     "expected": [
       "Zuerst werden Erste Hilfe geleistet, der Rettungsdienst gerufen und die Unfallstelle gesichert.",
       "Der Vorfall wird mit Zeit, Ort, Zeugen und Ursache dokumentiert. Fotos der Gefahrenstelle werden gesichert.",
@@ -404,18 +404,18 @@
       "Die Gefahrenquelle wird sofort beseitigt und die Kontrollpflicht im Rundgang nachweisbar verbessert."
     ],
     "expectedAr": [
-      "يُقدَّم أولاً الإسعاف الأولي وتُستدعى الطوارئ ويُؤمَّن مكان الحادث.",
-      "تُوثق الحادثة بالوقت والمكان والشهود والسبب, وتُؤمَّن صور موضع الخطر.",
-      "يلزم المشغل واجب السلامة المرورية وفق المادة 823 من القانون المدني, وعائق في الممر إخلال بالواجب.",
-      "تُزال مصدر الخطر فوراً ويُحسَّن واجب المراقبة في الجولة بشكل قابل للإثبات."
+      "يُقدَّم أَوَّلًا الإسعاف الأولي وتُستدعى الطَّوَارِئِ وَيُؤَمِّنَ مكان الحادث.",
+      "تُوثق الحَادِثَةِ بالوقت والمكان والشهود والسبب, وَتُؤَمِّنُ صور مَوْضِعَ الْخَطَرِ.",
+      "يَلْزَمُ المشغل وَاجِبُ السلامة المرورية وَفَقَ الْمَادَّةِ 823 مِنَ الْقَانُونِ الْمَدَنِيِّ, وعائق فِي الممر إِخْلَالٍ بِالْوَاجِبِ.",
+      "تُزال مصدر الْخَطَرِ فَوْرًا ويُحسَّن وَاجِبُ المراقبة فِي الجولة بِشَكْلٍ قَابِلٍ للإثبات."
     ],
     "criteria": [
       "Erkennt die Sofortpflichten nach einem Unfall.",
       "Nennt Verkehrssicherungspflicht, Haftung und Dokumentation."
     ],
     "criteriaAr": [
-      "يَدَرَكَ اَلَوَاَجَبَاَتَ اَلَفَوَرَيَةَ بَعَدَ اَلَحَاَدَثَ.",
-      "يَذَكَرَ وَاَجَبَ اَلَسَلَاَمَةَ وَاَلَمَسَؤَوَلَيَةَ وَاَلَتَوَثَيَقَ."
+      "يَدَرَكَ اَلَوَاَجَبَاَتَ اَلَفَوَرَيَةَ بَعْدَ اَلَحَاَدَثَ.",
+      "يَذْكُرُ وَاجِبُ اَلَسَلَاَمَةَ وَاَلَمَسَؤَوَلَيَةَ وَاَلَتَوَثَيَقَ."
     ],
     "ref": "§ 823 BGB; § 10 ArbSchG"
   },
@@ -424,9 +424,9 @@
     "section": "r04",
     "level": 2,
     "situation": "Ein Besucher schlägt im Foyer mit einem Schlüssel gegen eine Glasscheibe, die splittert. Der Sicherheitsmitarbeiter sieht es und soll eingreifen.",
-    "situationAr": "يضرب زائر في البهو بمفتاح زجاجاً فيتشقق. يرى موظف الأمن ذلك وعليه التدخل.",
+    "situationAr": "يَضَرَبَ زَاَئَرَ فِي البهو بمفتاح زجاجاً فيتشقق. يَرَى مُوَظَّفُ الأَمْنِ ذَلِكَ وعليه التدخل.",
     "question": "Wie ist die Tat rechtlich zu bewerten, und welche Maßnahmen sind zulässig?",
-    "questionAr": "كيف تُقيَّم الجريمة قانوناً, وما الإجراءات الجائزة؟",
+    "questionAr": "كَيْفَ تُقيَّم الجريمة قانوناً, وما اَلإَجَرَاَءَاَتَ الجائزة؟",
     "expected": [
       "Die Beschädigung einer fremden Sache ist Sachbeschädigung nach § 303 StGB.",
       "Der Mitarbeiter fordert den Besucher ruhig auf, von der Scheibe abzulassen, und sichert den Bereich.",
@@ -434,18 +434,18 @@
       "Fotos, Zeugen und die Schadenshöhe werden dokumentiert. Der Betreiber stellt Strafantrag."
     ],
     "expectedAr": [
-      "إتلاف شيء مملوك للغير جريمة إتلاف وفق المادة 303 من قانون العقوبات.",
-      "يطلب الموظف من الزائر بهدوء الكف عن الزجاج ويؤمّن المنطقة.",
-      "عند الجريمة الجارية يمكن احتجاز الشخص وفق المادة 127 من قانون الإجراءات الجنائية واستدعاء الشرطة.",
-      "تُوثق الصور والشهود وحجم الضرر, ويقدم المشغل بلاغاً جنائياً."
+      "إتلاف شَيْءٍ مملوك لِلْغَيْرِ جَرَيَمَةَ إتلاف وَفَقَ الْمَادَّةِ 303 مِنَ قَانُونِ العقوبات.",
+      "يُطْلَبُ الْمُوَظَّفَ مِنَ الزائر بهدوء الكف عَنْ الزجاج وَيُؤَمِّنَ المنطقة.",
+      "عِنْدَ الجريمة الجارية يُمْكِنُ احتجاز الشخص وَفَقَ الْمَادَّةِ 127 مِنَ قَانُونِ اَلإَجَرَاَءَاَتَ اَلجَنَاَئَيَةَ واستدعاء الشُّرْطَةُ.",
+      "تُوثق الصور والشهود وحجم الضَّرَرِ, ويقدم المشغل بَلَاغًا جنائياً."
     ],
     "criteria": [
       "Erkennt die Sachbeschädigung nach § 303 StGB.",
       "Nennt Sicherung, Festhalterecht und Beweissicherung."
     ],
     "criteriaAr": [
-      "يَدَرَكَ جَرَيَمَةَ اَلَإَتَلَاَفَ وَفَقَ اَلَمَاَدَةَ 303.",
-      "يَذَكَرَ اَلَتَأَمَيَنَ وَحَقَ اَلَاَحَتَجَاَزَ وَتَأَمَيَنَ اَلَأَدَلَةَ."
+      "يَدَرَكَ جَرَيَمَةَ اَلَإَتَلَاَفَ وَفَقَ الْمَادَّةِ 303.",
+      "يَذْكُرُ التَّأْمِينِ وَحَقُّ اَلَاَحَتَجَاَزَ وَتَأْمِينُ اَلأَدَلَةَ."
     ],
     "ref": "§ 303 StGB; § 127 StPO"
   },
@@ -454,9 +454,9 @@
     "section": "r05",
     "level": 2,
     "situation": "Am Eingang eines Clubs trägt ein Besucher ein Einhandmesser am Gürtel. Er sagt, er brauche es für die Arbeit und will es nicht abgeben.",
-    "situationAr": "عند مدخل نادٍ يحمل زائر سكيناً بيد واحدة على حزامه. يقول إنه يحتاجه للعمل ويرفض تسليمه.",
+    "situationAr": "عِنْدَ مدخل نادٍ يحمل زَاَئَرَ سكيناً بيد واحدة عَلَى حزامه. يقول إنه يحتاجه للعمل ويرفض تسليمه.",
     "question": "Wie ist das Führen des Einhandmessers zu bewerten, und welche Handlungsmöglichkeiten hat der Sicherheitsdienst?",
-    "questionAr": "كيف يُقيَّم حمل السكين بيد واحدة, وما خيارات الأمن؟",
+    "questionAr": "كَيْفَ يُقيَّم حَمَلَ السكين بيد واحدة, وما خيارات الأمن؟",
     "expected": [
       "Einhandmesser dürfen nach § 42a WaffG nicht geführt werden. Ausnahmen gelten nur bei anerkanntem Bedürfnis.",
       "Der Sicherheitsdienst prüft am Eingang und verweigert den Zutritt, solange das Messer geführt wird.",
@@ -464,18 +464,18 @@
       "Der Vorgang wird dokumentiert. Bei Bedrohung wird die Polizei gerufen und der Bereich gesichert."
     ],
     "expectedAr": [
-      "لا يجوز حمل السكاكين ذات اليد الواحدة وفق المادة 42a من قانون الأسلحة, ولا تُطبق الاستثناءات إلا عند حاجة معترف بها.",
-      "يفحص الأمن عند المدخل ويرفض الدخول ما دامت السكين محمولة.",
-      "يمكن حفظ السكين طوعاً, أما أخذها ضد الإرادة فلا يجوز إلا وفق قواعد حق صاحب المبنى ومع الشرطة.",
-      "تُوثق الواقعة, وعند التهديد تُستدعى الشرطة ويُؤمَّن المكان."
+      "لَا يَجُوزُ حَمَلَ السكاكين ذات اليد الواحدة وَفَقَ الْمَادَّةِ 42a مِنَ قَانُونِ اَلأَسَلَحَةَ, وَلَا تُطَبَّقُ الاستثناءات إِلَّا عِنْدَ حاجة مُعْتَرَفٍ بِهَا.",
+      "يفحص الأَمْنِ عِنْدَ المدخل ويرفض الدُّخُولِ مَا دَامَتِ السكين محمولة.",
+      "يُمْكِنُ حِفْظُ السكين طَوْعًا, أما أَخْذَهَا ضِدَّ الْإِرَادَةِ فَلَا يَجُوزُ إِلَّا وَفَقَ قواعد حَقُّ صَاحِبُ المبنى ومع الشُّرْطَةُ.",
+      "تُوثق الواقعة, وَعَنَدَ التهديد تُستدعى الشُّرْطَةُ وَيُؤَمِّنَ المَكَانِ."
     ],
     "criteria": [
       "Erkennt das Verbot nach § 42a WaffG.",
       "Nennt Zutrittsverweigerung, Verwahrung und die Grenzen der Wegnahme."
     ],
     "criteriaAr": [
-      "يَدَرَكَ اَلَحَظَرَ وَفَقَ اَلَمَاَدَةَ 42a.",
-      "يَذَكَرَ رَفَضَ اَلَدَخَوَلَ وَاَلَحَفَظَ وَحَدَوَدَ اَلَأَخَذَ."
+      "يَدَرَكَ اَلَحَظَرَ وَفَقَ الْمَادَّةِ 42a.",
+      "يَذْكُرُ رَفْضُ الدُّخُولِ وَاَلَحَفَظَ وَحَدَوَدَ اَلَأَخَذَ."
     ],
     "ref": "§ 42a WaffG; § 42 WaffG"
   },
@@ -484,9 +484,9 @@
     "section": "r06",
     "level": 2,
     "situation": "Ein Auftraggeber will den Pfortendienst mit einem Mitarbeiter besetzen, der keine Sachkundeprüfung nach § 34a GewO hat. Der Mitarbeiter soll nur Besucher empfangen und Ausweise prüfen.",
-    "situationAr": "يريد عميل تعيين موظف في خدمة البوابة لا يحمل شهادة الكفاءة وفق المادة 34a من قانون الصناعة والتجارة. سيتولى فقط استقبال الزوار وفحص البطاقات.",
+    "situationAr": "يُرِيدُ عَمِيلٌ تعيين مُوَظَّفُ فِي خِدْمَةُ البوابة لَا يحمل شَهَادَةُ الْكَفَاءَةِ وَفَقَ الْمَادَّةِ 34a مِنَ قَانُونِ الصناعة والتجارة. سَيَتَوَلَّى فَقَطَ استقبال الزُّوَّارِ وَفَحْصِ البطاقات.",
     "question": "Ist der Pfortendienst eine Bewachungstätigkeit, und welche Qualifikation ist erforderlich?",
-    "questionAr": "هل خدمة البوابة نشاط حراسة, وما المؤهل المطلوب؟",
+    "questionAr": "هَلْ خِدْمَةُ البوابة نَشَاطِ حِرَاسَةُ, وما الْمُؤَهَّلَ المطلوب؟",
     "expected": [
       "Der Pfortendienst kann Bewachungstätigkeit sein, wenn er dem Schutz von Leben, Eigentum oder Zutritt dient.",
       "Für bestimmte Tätigkeiten ist die Sachkundeprüfung nach § 34a GewO erforderlich. Die BewachV regelt Einzelheiten.",
@@ -494,18 +494,18 @@
       "Der Mitarbeiter meldet die fehlende Qualifikation und übernimmt keine Aufgaben, die er nicht ausüben darf."
     ],
     "expectedAr": [
-      "يمكن أن تكون خدمة البوابة نشاط حراسة إذا كانت تخدم حماية الحياة أو الممتلكات أو تنظيم الدخول.",
-      "تتطلب بعض الأنشطة شهادة الكفاءة وفق المادة 34a, وتنظم لائحة الحراسة التفاصيل.",
-      "لا يجوز تعيين الموظف دون المؤهل المطلوب, وعلى صاحب العمل تنظيم التدريب.",
-      "يبلغ الموظف بنقص مؤهله ولا يتولى مهام لا يجوز له ممارستها."
+      "يُمْكِنُ أَنْ تَكُونَ خِدْمَةُ البوابة نَشَاطِ حِرَاسَةُ إِذَا كَانَتِ تخدم حماية الحَيَاةِ أَوْ الممتلكات أَوْ تَنْظِيمِ الدُّخُولِ.",
+      "تتطلب بعض الأَنْشِطَةِ شَهَادَةُ الْكَفَاءَةِ وَفَقَ الْمَادَّةِ 34a, وتنظم لَائِحَةِ الْحِرَاسَةِ التفاصيل.",
+      "لَا يَجُوزُ تعيين الْمُوَظَّفَ دُونَ الْمُؤَهَّلَ الْمَطْلُوبُ, وَعَلَى صَاحِبُ الْعَمَلِ تَنْظِيمِ التَّدْرِيبِ.",
+      "يُبَلَّغَ الْمُوَظَّفَ بنقص مؤهله وَلَا يَتَوَلَّى مَهَامِّ لَا يَجُوزُ لَهُ ممارستها."
     ],
     "criteria": [
       "Erkennt die Einordnung des Pfortendienstes als Bewachung.",
       "Nennt Sachkundeprüfung, BewachV und die Pflicht des Arbeitgebers."
     ],
     "criteriaAr": [
-      "يَدَرَكَ تَصَنَيَفَ خَدَمَةَ اَلَبَوَاَبَةَ كَنَشَاَطَ حَرَاَسَةَ.",
-      "يَذَكَرَ شَهَاَدَةَ اَلَكَفَاَءَةَ وَلَاَئَحَةَ اَلَحَرَاَسَةَ وَوَاَجَبَ صَاَحَبَ اَلَعَمَلَ."
+      "يَدَرَكَ تَصَنَيَفَ خِدْمَةُ اَلَبَوَاَبَةَ كَنَشَاَطَ حِرَاسَةُ.",
+      "يَذْكُرُ شَهَادَةُ الْكَفَاءَةِ وَلَاَئَحَةَ الْحِرَاسَةِ وَوَاَجَبَ صَاحِبُ الْعَمَلِ."
     ],
     "ref": "§ 34a GewO; BewachV"
   },
@@ -514,9 +514,9 @@
     "section": "r07",
     "level": 3,
     "situation": "Ein Mitarbeiter verliert auf dem Parkplatz einen USB-Stick mit einer Kopie der Kundendatei. Der Verlust fällt am nächsten Morgen auf, eine Woche nach dem Kopieren.",
-    "situationAr": "يفقد موظف في موقف السيارات ذاكرة USB تحتوي نسخة من ملف العملاء. يُكتشف الفقد صباح اليوم التالي, بعد أسبوع من النسخ.",
+    "situationAr": "يَفْقِدُ مُوَظَّفُ فِي موقف السَّيَّارَاتِ ذاكرة USB تحتوي نسخة مِنَ ملف العملاء. يُكتشَفُ الفقد صباح اليَوْمِ التَّالِيَ, بَعْدَ أسبوع مِنَ النسخ.",
     "question": "Welche Meldepflichten treffen das Unternehmen, und was ist sofort zu tun?",
-    "questionAr": "ما واجبات الإبلاغ على الشركة, وما يجب فعله فوراً؟",
+    "questionAr": "مَا واجبات الإِبْلَاغَ عَلَى الشَّرِكَةِ, وما يَجِبُ فِعْلَهُ فوراً؟",
     "expected": [
       "Der Verlust personenbezogener Daten ist ein Datenschutzvorfall und unverzüglich dem Datenschutzbeauftragten zu melden.",
       "Die Meldung an die Aufsichtsbehörde erfolgt nach Art. 33 DSGVO innerhalb von 72 Stunden, wenn ein Risiko besteht.",
@@ -524,18 +524,18 @@
       "Der Vorfall wird dokumentiert, der Stick gesperrt und die Ursache durch ein Verbot privater Datenträger behoben."
     ],
     "expectedAr": [
-      "فقدان البيانات الشخصية حادث حماية بيانات ويجب الإبلاغ عنه فوراً لمسؤول حماية البيانات.",
-      "يُبلَّغ الاتصال الرقابي وفق المادة 33 من اللائحة العامة خلال 72 ساعة عند وجود خطر.",
-      "عند الخطر المرتفع يُبلَّغ المعنيون وفق المادة 34, وتُقفل البيانات أو تُغيَّر.",
-      "تُوثق الحادثة وتُقفل الذاكرة ويُعالج السبب بحظر وسائط البيانات الخاصة."
+      "فقدان البَيَانَاتِ الشَّخْصِيَّةِ حادث حماية بَيَانَاتٍ وَيَجِبُ الإِبْلَاغَ عنه فَوْرًا لمسؤول حماية البَيَانَاتِ.",
+      "يُبَلَّغَ الاتصال الرقابي وَفَقَ الْمَادَّةِ 33 مِنَ اللائحة الْعَامَّةُ خِلَالَ 72 سَاعَةٍ عِنْدَ وُجُودَ خَطَرَ.",
+      "عِنْدَ الْخَطَرِ المرتفع يُبَلَّغَ المعنيون وَفَقَ الْمَادَّةِ 34, وتُقفل البَيَانَاتِ أَوْ تَغَيُّرٍ.",
+      "تُوثق الحَادِثَةِ وتُقفل الذاكرة ويُعالج السَّبَبُ بحظر وسائط البَيَانَاتِ الْخَاصَّةِ."
     ],
     "criteria": [
       "Erkennt die 72-Stunden-Meldepflicht nach Art. 33 DSGVO.",
       "Nennt Betroffeneninformation, Sperrung und Ursachenbehebung."
     ],
     "criteriaAr": [
-      "يَدَرَكَ وَاَجَبَ اَلَإَبَلَاَغَ خَلَاَلَ 72 سَاَعَةَ وَفَقَ اَلَمَاَدَةَ 33.",
-      "يَذَكَرَ إَبَلَاَغَ اَلَمَعَنَيَيَنَ وَاَلَإَقَفَاَلَ وَمَعَاَلَجَةَ اَلَسَبَبَ."
+      "يَدَرَكَ وَاجِبُ الإِبْلَاغَ خِلَالَ 72 سَاعَةٍ وَفَقَ الْمَادَّةِ 33.",
+      "يَذْكُرُ إِبْلَاغِ اَلَمَعَنَيَيَنَ وَاَلَإَقَفَاَلَ وَمَعَاَلَجَةَ السَّبَبُ."
     ],
     "ref": "Art. 33 DSGVO; Art. 34 DSGVO"
   },
@@ -544,9 +544,9 @@
     "section": "r08",
     "level": 2,
     "situation": "Im Lager wurde ein Fluchtweg durch Paletten und einen Gitterwagen zugestellt. Der Sicherheitsmitarbeiter entdeckt es beim Rundgang vor der Schicht.",
-    "situationAr": "في المخزن سُدَّ مخرج الطوارئ بمنصات وعربة شبكية. يكتشف موظف الأمن ذلك في جولته قبل النوبة.",
+    "situationAr": "فِي المَخْزَنِ سَدُّ مخرج الطَّوَارِئِ بمنصات وعربة شبكية. يُكتشَفُ مُوَظَّفُ الأَمْنِ ذَلِكَ فِي جولته قَبْلَ النوبة.",
     "question": "Warum ist der zugestellte Fluchtweg ein Sicherheitsmangel, und welche Maßnahmen sind nötig?",
-    "questionAr": "لماذا يُعد مخرج الطوارئ المسدود عيباً أمنياً, وما الإجراءات اللازمة؟",
+    "questionAr": "لِمَاذَا يُعَدُّ مخرج الطَّوَارِئِ المسدود عَيْبًا أمنياً, وما اَلإَجَرَاَءَاَتَ اللازمة؟",
     "expected": [
       "Fluchtwege müssen nach § 4 ArbStättV und ASR A2.3 jederzeit frei und sicher nutzbar sein.",
       "Der Weg wird sofort geräumt und der Bereich gegen erneutes Abstellen gesichert.",
@@ -554,18 +554,18 @@
       "Bei Wiederholung sind organisatorische Maßnahmen, Kennzeichnung und Kontrollen im Rundgang festzulegen."
     ],
     "expectedAr": [
-      "يجب أن تكون مخارج الطوارئ حرة وآمنة في كل وقت وفق المادة 4 من لائحة أماكن العمل وASR A2.3.",
-      "يُفرَّغ الممر فوراً ويُؤمَّن المكان ضد الإغلاق مجدداً.",
-      "يُوثق العيب ويُبلَّغ المسؤول عن القسم.",
-      "عند التكرار تُحدد تدابير تنظيمية ولافتات ورقابة في الجولة."
+      "يَجِبُ أَنْ تَكُونَ مخارج الطَّوَارِئِ حُرَّةٍ وآمنة فِي كُلِّ وَقْتٍ وَفَقَ الْمَادَّةِ 4 مِنَ لَائِحَةِ أماكن الْعَمَلِ وASR A2.3.",
+      "يُفرَّغ الممر فَوْرًا وَيُؤَمِّنَ المَكَانِ ضِدَّ الإِغْلَاقِ مجدداً.",
+      "يُوثق الْعَيْبِ ويُبلَّغ المسؤول عَنْ القسم.",
+      "عِنْدَ التكرار تُحدد تدابير تنظيمية ولافتات ورقابة فِي الجولة."
     ],
     "criteria": [
       "Erkennt die Pflicht zum freien Fluchtweg.",
       "Nennt Soforträumung, Meldung und vorbeugende Maßnahmen."
     ],
     "criteriaAr": [
-      "يدرك واجب بقاء مخرج الطوارئ حراً.",
-      "يَذَكَرَ اَلَإَفَرَاَغَ اَلَفَوَرَيَ وَاَلَإَبَلَاَغَ وَاَلَتَدَاَبَيَرَ اَلَوَقَاَئَيَةَ."
+      "يدرك وَاجِبُ بقاء مخرج الطَّوَارِئِ حراً.",
+      "يَذْكُرُ اَلَإَفَرَاَغَ اَلَفَوَرَيَ وَاَلَإَبَلَاَغَ وَاَلَتَدَاَبَيَرَ اَلَوَقَاَئَيَةَ."
     ],
     "ref": "§ 4 ArbStättV; ASR A2.3"
   },
@@ -574,9 +574,9 @@
     "section": "r09",
     "level": 2,
     "situation": "Ein stark betrunkener Gast beschimpft das Personal, wirft ein Glas um und weigert sich zu gehen. Der Sicherheitsmitarbeiter soll ihn aus dem Lokal begleiten.",
-    "situationAr": "ضيف مخمور بشدة يسب الموظفين ويقلب كأساً ويرفض المغادرة. يجب على موظف الأمن مرافقته إلى خارج المطعم.",
+    "situationAr": "ضَيْفٍ مخمور بِشَدَّةٍ يَسُبُّ الْمُوَظَّفِينَ ويقلب كأساً ويرفض الْمُغَادَرَةَ. يَجِبُ عَلَى مُوَظَّفُ الأَمْنِ مرافقته إِلَى خارج المطعم.",
     "question": "Wie deeskaliert der Mitarbeiter, und wo liegen die rechtlichen Grenzen?",
-    "questionAr": "كيف يهدئ الموظف الموقف, وأين الحدود القانونية؟",
+    "questionAr": "كَيْفَ يهدئ الْمُوَظَّفَ الموقف, وأين الحدود القانونية؟",
     "expected": [
       "Der Mitarbeiter spricht ruhig, hält Abstand, bietet einen Ausweg an und vermeidet Provokationen.",
       "Auf Grundlage des Hausrechts wird der Gast zum Verlassen aufgefordert. Bei Weigerung kann er begleitet werden.",
@@ -584,10 +584,10 @@
       "Bei Gewalt wird die Polizei gerufen. Der Vorfall wird dokumentiert und Verletzte werden versorgt."
     ],
     "expectedAr": [
-      "يتحدث الموظف بهدوء ويحافظ على المسافة ويعرض مخرجاً ويتجنب الاستفزاز.",
-      "استناداً إلى حق صاحب المبنى يُطلب من الضيف المغادرة, وعند الرفض يمكن مرافقته.",
-      "لا يجوز الإكراه الجسدي إلا بالقدر اللازم والمتناسب, ويجب احترام كرامة الضيف وصحته.",
-      "عند العنف تُستدعى الشرطة وتُوثق الواقعة ويُسعف المصابون."
+      "يتحدث الْمُوَظَّفَ بهدوء ويحافظ عَلَى المسافة وَيَعْرِضُ مخرجاً ويتجنب الاِسْتِفْزازِ.",
+      "استناداً إِلَى حَقُّ صَاحِبُ المبنى يُطْلَبُ مِنَ الضَّيْفِ الْمُغَادَرَةَ, وَعَنَدَ الرفض يُمْكِنُ مرافقته.",
+      "لَا يَجُوزُ الإكراه الْجَسَدِيُّ إِلَّا بالقدر الْلاَزِمُ والمتناسب, وَيَجِبُ احْتِرَامُ كرامة الضَّيْفِ وصحته.",
+      "عِنْدَ العنف تُستدعى الشُّرْطَةُ وتُوثق الواقعة ويُسعف المصابون."
     ],
     "criteria": [
       "Erkennt die Grundsätze der Deeskalation.",
@@ -595,7 +595,7 @@
     ],
     "criteriaAr": [
       "يَدَرَكَ مَبَاَدَئَ تَهَدَئَةَ اَلَمَوَقَفَ.",
-      "يَذَكَرَ حَقَ صَاَحَبَ اَلَمَبَنَىَ وَاَلَتَنَاَسَبَ وَحَدَوَدَ اَلَقَوَةَ."
+      "يَذْكُرُ حَقُّ صَاحِبُ اَلَمَبَنَىَ وَاَلَتَنَاَسَبَ وَحَدَوَدَ الْقُوَّةَ."
     ],
     "ref": "§ 903 BGB; § 127 StPO"
   },
@@ -604,9 +604,9 @@
     "section": "r10",
     "level": 2,
     "situation": "Der Sicherheitsdienst hat für Nachtschichten im Parkhaus keine Gefährdungsbeurteilung. Die Mitarbeiter sind allein unterwegs und haben kein Notrufgerät.",
-    "situationAr": "لا يوجد تقييم للمخاطر في نشاط الأمن لنوبات الليل في موقف السيارات. الموظفون يتنقلون وحدهم دون جهاز استغاثة.",
+    "situationAr": "لَا يَوْجَدُ تَقْيِيمِ للمخاطر فِي نَشَاطِ الأَمْنِ لنوبات الليل فِي موقف السَّيَّارَاتِ. الموظفون يتنقلون وحدهم دُونَ جهاز استغاثة.",
     "question": "Welche Pflichten hat der Arbeitgeber nach dem Arbeitsschutzgesetz, und welche Maßnahmen fehlen?",
-    "questionAr": "ما واجبات صاحب العمل وفق قانون حماية العمل, وما التدابير الناقصة؟",
+    "questionAr": "مَا واجبات صَاحِبُ الْعَمَلِ وَفَقَ قَانُونِ حماية الْعَمَلِ, وما التدابير الناقصة؟",
     "expected": [
       "Der Arbeitgeber muss nach § 5 ArbSchG eine Gefährdungsbeurteilung für jede Tätigkeit erstellen und dokumentieren.",
       "Für Alleinarbeit sind geeignete Schutzmaßnahmen wie Notruf und Kontrollen festzulegen, die Gefährdungsbeurteilung ist nach § 6 ArbSchG zu dokumentieren.",
@@ -614,18 +614,18 @@
       "Der Sicherheitsmitarbeiter meldet die Lücke, fordert ein Notrufgerät und dokumentiert die Gefährdung."
     ],
     "expectedAr": [
-      "على صاحب العمل وفق المادة 5 إعداد تقييم للمخاطر لكل نشاط وتوثيقه.",
-      "للعمل الفردي تُحدد تدابير حماية مناسبة مثل الاستغاثة والرقابة, ويُوثق تقييم المخاطر وفق المادة 6.",
-      "يُدرَّب الموظفون وتُفحص التدابير بانتظام من حيث فعاليتها.",
-      "يبلغ موظف الأمن بالثغرة ويطالب بجهاز استغاثة ويوثق الخطر."
+      "عَلَى صَاحِبُ الْعَمَلِ وَفَقَ الْمَادَّةِ 5 إعداد تَقْيِيمِ للمخاطر لِكُلِّ نَشَاطِ وتوثيقه.",
+      "للعمل الفردي تُحدد تدابير حماية مُنَاسِبَةٍ مِثْلَ الاستغاثة والرقابة, ويُوثق تَقْيِيمِ المخاطر وَفَقَ الْمَادَّةِ 6.",
+      "يُدرَّب الموظفون وتُفحص التدابير بانتظام مِنَ حيث فعاليتها.",
+      "يُبَلَّغَ مُوَظَّفُ الأَمْنِ بالثغرة ويطالب بجهاز استغاثة ويوثق الْخَطَرِ."
     ],
     "criteria": [
       "Erkennt die Pflicht zur Gefährdungsbeurteilung.",
       "Nennt Alleinarbeitsschutz, Unterweisung und Überprüfung."
     ],
     "criteriaAr": [
-      "يَدَرَكَ وَاَجَبَ تَقَيَيَمَ اَلَمَخَاَطَرَ.",
-      "يَذَكَرَ حَمَاَيَةَ اَلَعَمَلَ اَلَفَرَدَيَ وَاَلَتَدَرَيَبَ وَاَلَمَرَاَجَعَةَ."
+      "يَدَرَكَ وَاجِبُ تَقْيِيمِ اَلَمَخَاَطَرَ.",
+      "يَذْكُرُ حَمَاَيَةَ الْعَمَلِ اَلَفَرَدَيَ وَاَلَتَدَرَيَبَ وَاَلَمَرَاَجَعَةَ."
     ],
     "ref": "§ 5 ArbSchG; § 6 ArbSchG"
   },
@@ -634,9 +634,9 @@
     "section": "r11",
     "level": 3,
     "situation": "Ein älterer Besucher sackt im Foyer zusammen, kann nicht mehr klar sprechen und hat einen hängenden Mundwinkel. Der Sicherheitsmitarbeiter ist zuerst vor Ort.",
-    "situationAr": "ينهار زائر مسن في البهو ولا يستطيع الكلام بوضوح وزاوية فمه متدلية. موظف الأمن أول من يصل.",
+    "situationAr": "ينهار زَاَئَرَ مسن فِي البهو وَلَا يَسْتَطِيعُ الكلام بِوُضُوحٍ وزاوية فمه متدلية. مُوَظَّفُ الأَمْنِ أول مِنَ يَصِلَ.",
     "question": "Wie erkennt der Mitarbeiter den Schlaganfall, und welche Schritte sind sofort einzuleiten?",
-    "questionAr": "كيف يتعرف الموظف على السكتة الدماغية, وما الخطوات الفورية؟",
+    "questionAr": "كَيْفَ يتعرف الْمُوَظَّفَ عَلَى السكتة الدماغية, وما الخطوات الفورية؟",
     "expected": [
       "Hängender Mundwinkel, Sprachstörung und Armschwäche sind typische Zeichen eines Schlaganfalls.",
       "Sofort wird der Rettungsdienst unter 112 mit Ort, Alter und Symptomen gerufen.",
@@ -645,9 +645,9 @@
     ],
     "expectedAr": [
       "تدلي زاوية الفم واضطراب الكلام وضعف الذراع علامات نموذجية للسكتة الدماغية.",
-      "تُستدعى الطوارئ فوراً على الرقم 112 مع المكان والعمر والأعراض.",
-      "يُهدَّأ الزائر وتُفك الملابس الضيقة ولا تُعطى مشروبات.",
-      "تُراقب التنفس والوعي, وعند توقف التنفس يبدأ الإنعاش."
+      "تُستدعى الطَّوَارِئِ فَوْرًا عَلَى الرقم 112 مَعَ المَكَانِ والعمر والأعراض.",
+      "يُهدَّأ الزائر وتُفك الْمَلَابِسِ الضيقة وَلَا تُعْطَى مشروبات.",
+      "تُراقب التنفس والوعي, وَعَنَدَ تَوَقُّفٍ التنفس يَبْدَأُ الإنعاش."
     ],
     "criteria": [
       "Erkennt die typischen Schlaganfallzeichen.",
@@ -655,7 +655,7 @@
     ],
     "criteriaAr": [
       "يَدَرَكَ عَلَاَمَاَتَ اَلَسَكَتَةَ اَلَدَمَاَغَيَةَ اَلَنَمَوَذَجَيَةَ.",
-      "يَذَكَرَ اَلَاَتَصَاَلَ بَاَلَطَوَاَرَئَ وَاَلَرَعَاَيَةَ وَمَرَاَقَبَةَ اَلَوَظَاَئَفَ اَلَحَيَوَيَةَ."
+      "يَذْكُرُ اَلَاَتَصَاَلَ بَاَلَطَوَاَرَئَ وَاَلَرَعَاَيَةَ وَمَرَاَقَبَةَ اَلَوَظَاَئَفَ اَلَحَيَوَيَةَ."
     ],
     "ref": "§ 323c StGB; § 10 ArbSchG"
   },
@@ -664,9 +664,9 @@
     "section": "r12",
     "level": 3,
     "situation": "Die Führungskraft weist den Mitarbeiter an, bei Ruhestörungen grundsätzlich sofort körperlichen Zwang einzusetzen und keine Polizei zu rufen. Der Mitarbeiter hält das für falsch.",
-    "situationAr": "يأمر المسؤول الموظف باستخدام الإكراه الجسدي فوراً عند الإزعاج وعدم استدعاء الشرطة أبداً. يرى الموظف أن ذلك خطأ.",
+    "situationAr": "يأمر المسؤول الْمُوَظَّفَ باستخدام الإكراه الْجَسَدِيُّ فَوْرًا عِنْدَ الإزعاج وعدم استدعاء الشُّرْطَةُ أَبَدًا. يَرَى الْمُوَظَّفَ أَنْ ذَلِكَ خَطَأٍ.",
     "question": "Wie verhält sich der Mitarbeiter bei einer rechtswidrigen Dienstanweisung?",
-    "questionAr": "كيف يتصرف الموظف عند تعليمات عمل غير قانونية؟",
+    "questionAr": "كَيْفَ يَتَصَرَّفُ الْمُوَظَّفَ عِنْدَ تعليمات عَمَلٍ غَيْرُ قانونية؟",
     "expected": [
       "Der Mitarbeiter muss die Anweisung nicht befolgen, wenn sie erkennbar rechtswidrig ist und eine Straftat verlangt.",
       "Zwang ist nur nach § 32 StGB oder den Regeln des Hausrechts und nur verhältnismäßig zulässig.",
@@ -674,18 +674,18 @@
       "Bei Gefahr für Dritte wird die Polizei gerufen. Arbeitsrechtliche Schritte bleiben dem Arbeitgeber vorbehalten."
     ],
     "expectedAr": [
-      "لا يلزم الموظف بتنفيذ التعليمات إذا كانت مخالفة للقانون بوضوح وتطلب جريمة.",
-      "لا يجوز الإكراه إلا وفق المادة 32 من قانون العقوبات أو قواعد حق صاحب المبنى وبشكل متناسب.",
-      "يوثق الموظف التعليمات ويبلغ المستوى الإداري التالي ويطلب التوضيح.",
-      "عند خطر على الغير تُستدعى الشرطة, وتبقى الإجراءات العمالية من اختصاص صاحب العمل."
+      "لَا يَلْزَمُ الْمُوَظَّفَ بتنفيذ التعليمات إِذَا كَانَتِ مُخَالَفَةٌ للقانون بِوُضُوحٍ وتطلب جَرَيَمَةَ.",
+      "لَا يَجُوزُ الإكراه إِلَّا وَفَقَ الْمَادَّةِ 32 مِنَ قَانُونِ العقوبات أَوْ قواعد حَقُّ صَاحِبُ المبنى وَبِشَكْلٍ متناسب.",
+      "يوثق الْمُوَظَّفَ التعليمات ويبلغ المستوى الإداري التَّالِيَ وَيَطْلَبُ التوضيح.",
+      "عِنْدَ خَطَرَ عَلَى الْغَيْرِ تُستدعى الشُّرْطَةُ, وَتَبْقَى اَلإَجَرَاَءَاَتَ العمالية مِنَ اختصاص صَاحِبُ الْعَمَلِ."
     ],
     "criteria": [
       "Erkennt das Recht und die Pflicht zur Ablehnung rechtswidriger Weisungen.",
       "Nennt Verhältnismäßigkeit, Dokumentation und Eskalation."
     ],
     "criteriaAr": [
-      "يَدَرَكَ حَقَ وَوَاَجَبَ رَفَضَ اَلَتَعَلَيَمَاَتَ غَيَرَ اَلَقَاَنَوَنَيَةَ.",
-      "يَذَكَرَ اَلَتَنَاَسَبَ وَاَلَتَوَثَيَقَ وَاَلَتَصَعَيَدَ."
+      "يَدَرَكَ حَقُّ وَوَاَجَبَ رَفْضُ اَلَتَعَلَيَمَاَتَ غَيْرُ الْقَانُونِيَّةُ.",
+      "يَذْكُرُ اَلَتَنَاَسَبَ وَاَلَتَوَثَيَقَ وَاَلَتَصَعَيَدَ."
     ],
     "ref": "§ 106 GewO; § 32 StGB"
   },
@@ -694,9 +694,9 @@
     "section": "r01",
     "level": 2,
     "situation": "Vor der Tür wird ein Gast von zwei Männern geschlagen und getreten. Ein Sicherheitsmitarbeiter sieht die Tat aus zehn Metern Entfernung und wird später als Zeuge befragt.",
-    "situationAr": "أمام الباب يتعرض ضيف للضرب باليد والركل من رجلين. يرى موظف أمن الجريمة من عشرة أمتار ويُستجوب لاحقاً كشاهد.",
+    "situationAr": "أَمَامَ الْبَابِ يَتَعَرَّضُ ضَيْفٍ للضرب باليد والركل مِنَ رجلين. يَرَى مُوَظَّفُ أَمْنٍ الجريمة مِنَ عشرة أمتار ويُستجوب لاحِقًا كشاهد.",
     "question": "Was muss der Mitarbeiter als Zeuge beachten, und wie sichert er seine Beobachtung?",
-    "questionAr": "ماذا يجب أن يراعي الموظف كشاهد, وكيف يؤمّن ملاحظته؟",
+    "questionAr": "ماذا يَجِبُ أَنْ يراعي الْمُوَظَّفَ كشاهد, وكيف يُؤَمِّنُ ملاحظته؟",
     "expected": [
       "Der Mitarbeiter greift nur ein, wenn er sich nicht selbst gefährdet, und ruft die Polizei.",
       "Er merkt sich Täterbeschreibung, Fluchtrichtung, Fahrzeug und beteiligte Personen.",
@@ -704,10 +704,10 @@
       "Als Zeuge sagt er nur das wahrgenommene Geschehen, trennt Tatsachen von Vermutungen und nennt Widersprüche offen."
     ],
     "expectedAr": [
-      "لا يتدخل الموظف إلا إذا لم يعرض نفسه للخطر, ويستدعي الشرطة.",
-      "يتذكر أوصاف الجناة واتجاه الهرب والمركبة والأشخاص المشاركين.",
-      "تُسجل الملاحظة فوراً كتابياً بالوقت والمكان والتفاصيل ما دامت الذاكرة حاضرة.",
-      "كشاهد يقول ما رآه فقط ويفصل الوقائع عن الافتراضات ويذكر التناقضات بصراحة."
+      "لَا يَتَدَخَّلُ الْمُوَظَّفَ إِلَّا إِذَا لَمْ يُعْرَضَ نَفْسِهِ للخطر, ويستدعي الشُّرْطَةُ.",
+      "يتذكر أوصاف الجناة واتجاه الْهَرَبِ والمركبة والأشخاص المشاركين.",
+      "تُسجل الملاحظة فَوْرًا كتابياً بالوقت والمكان والتفاصيل مَا دَامَتِ الذاكرة حاضرة.",
+      "كشاهد يقول مَا رآه فَقَطَ ويفصل الوقائع عَنْ الافتراضات ويذكر التناقضات بصراحة."
     ],
     "criteria": [
       "Erkennt die Pflichten und Grenzen des Zeugen.",
@@ -715,7 +715,7 @@
     ],
     "criteriaAr": [
       "يَدَرَكَ وَاَجَبَاَتَ اَلَشَاَهَدَ وَحَدَوَدَهَ.",
-      "يَذَكَرَ تَأَمَيَنَ اَلَأَدَلَةَ وَاَلَفَصَلَ بَيَنَ اَلَمَلَاَحَظَةَ وَاَلَاَفَتَرَاَضَ."
+      "يَذْكُرُ تَأْمِينِ اَلأَدَلَةَ وَاَلَفَصَلَ بَيْنَ اَلَمَلَاَحَظَةَ وَاَلَاَفَتَرَاَضَ."
     ],
     "ref": "§ 223 StGB; § 48 StPO"
   },
@@ -724,9 +724,9 @@
     "section": "r02",
     "level": 2,
     "situation": "Eine Kamera am Eingang ist so ausgerichtet, dass sie den öffentlichen Gehweg und die gegenüberliegende Haustür erfasst. Der Betreiber will den Bereich trotzdem überwachen.",
-    "situationAr": "كاميرا عند المدخل موجهة بحيث تصور الرصيف العام وباب المنزل المقابل. يريد المشغل مراقبة المنطقة رغم ذلك.",
+    "situationAr": "كاميرا عِنْدَ المدخل موجهة بحيث تصور الرَّصِيفِ الْعَامِّ وباب المَنْزِلِ المُقَابَلُ. يُرِيدُ المشغل مُرَاقَبَةُ المنطقة رَغْمَ ذَلِكَ.",
     "question": "Ist diese Ausrichtung datenschutzrechtlich zulässig, und was ist zu ändern?",
-    "questionAr": "هل هذا التوجيه جائز وفق حماية البيانات, وما الذي يجب تغييره؟",
+    "questionAr": "هَلْ هَذَا التوجيه جَائِزٍ وَفَقَ حماية البَيَانَاتِ, وما الَّذِي يَجِبُ تغييره؟",
     "expected": [
       "Die Überwachung öffentlicher Flächen ist nur bei einer Rechtsgrundlage und einem berechtigten Zweck zulässig.",
       "Der Gehweg und fremde Wohnungstüren sind zu verdecken. Die Kamera wird auf den eigenen Eingangsbereich begrenzt.",
@@ -734,18 +734,18 @@
       "Der Bereich ist zu kennzeichnen, die Speicherfrist zu begrenzen und die Maßnahme zu dokumentieren."
     ],
     "expectedAr": [
-      "لا تجوز مراقبة الأماكن العامة إلا بأساس قانوني وهدف مشروع.",
-      "يجب حجب الرصيف وأبواب المنازل الغريبة وتقتصر الكاميرا على مدخل المبنى.",
-      "يجب أن تكون المعالجة وفق المادة 6 من اللائحة العامة والمادة 4 من قانون حماية البيانات ضرورية ومتناسبة.",
-      "تُعلَّم المنطقة وتُحدد مدة التخزين ويُوثق الإجراء."
+      "لَا تَجُوزُ مُرَاقَبَةُ اَلأَمَاكَنَ الْعَامَّةُ إِلَّا بَأَسَاَسَ قَانُونِيٍّ وهدف مَشْرُوعٍ.",
+      "يَجِبُ حجب الرَّصِيفِ وأبواب المنازل الغريبة وتقتصر الكاميرا عَلَى مدخل المبنى.",
+      "يَجِبُ أَنْ تَكُونَ المعالجة وَفَقَ الْمَادَّةِ 6 مِنَ اللائحة الْعَامَّةُ والمادة 4 مِنَ قَانُونِ حماية البَيَانَاتِ ضَرُورِيَّةً ومتناسبة.",
+      "تُعلَّم المنطقة وتُحدد مُدَّةُ التخزين ويُوثق الإِجْرَاءُ."
     ],
     "criteria": [
       "Erkennt die Grenzen der Videoüberwachung öffentlicher Flächen.",
       "Nennt Zweckbindung, Verdeckung und Kennzeichnung."
     ],
     "criteriaAr": [
-      "يَدَرَكَ حَدَوَدَ اَلَمَرَاَقَبَةَ بَاَلَفَيَدَيَوَ لَلَأَمَاَكَنَ اَلَعَاَمَةَ.",
-      "يَذَكَرَ رَبَطَ اَلَهَدَفَ وَاَلَحَجَبَ وَاَلَإَعَلَاَنَ."
+      "يَدَرَكَ حَدَوَدَ اَلَمَرَاَقَبَةَ بِالْفِيدِيُو لِلْأَمَاكِنِ الْعَامَّةُ.",
+      "يَذْكُرُ رَبَطَ اَلَهَدَفَ وَاَلَحَجَبَ وَاَلَإَعَلَاَنَ."
     ],
     "ref": "Art. 6 DSGVO; § 4 BDSG"
   },
@@ -754,9 +754,9 @@
     "section": "r03",
     "level": 2,
     "situation": "Der Sicherheitsmitarbeiter beobachtet, wie ein Kunde zwei Parfümflaschen in den Rucksack steckt und ohne zu zahlen den Kassenbereich passiert.",
-    "situationAr": "يرى موظف الأمن عميلاً يضع زجاجتي عطر في حقيبته ويجتاز منطقة الصندوق دون دفع.",
+    "situationAr": "يَرَى مُوَظَّفُ الأَمْنِ عَمِيلًا يَضَعُ زجاجتي عطر فِي حقيبته ويجتاز منطقة الصندوق دُونَ دَفْعِ.",
     "question": "Wie geht der Mitarbeiter vor, und wann übergibt er den Fall an die Polizei?",
-    "questionAr": "كيف يتصرف الموظف, ومتى يسلّم الحالة إلى الشرطة؟",
+    "questionAr": "كَيْفَ يَتَصَرَّفُ الْمُوَظَّفَ, ومتى يُسَلِّمُ الْحَالَةُ إِلَى الشرطة؟",
     "expected": [
       "Der Mitarbeiter spricht den Kunden erst nach dem Kassenbereich an und nennt den Grund des Anhaltens.",
       "Die Tatbeobachtung wird vollständig dokumentiert. Zeugen und Videosequenz werden gesichert.",
@@ -764,18 +764,18 @@
       "Die Polizei wird gerufen und die Übergabe mit Zeit und Namen dokumentiert. Eine Durchsuchung erfolgt nur freiwillig oder durch die Polizei."
     ],
     "expectedAr": [
-      "يتحدث الموظف مع العميل بعد منطقة الصندوق فقط ويذكر سبب إيقافه.",
-      "تُوثق ملاحظة الجريمة كاملة ويُؤمَّن الشهود ومقطع الفيديو.",
-      "عند الجريمة الجارية والاشتباه بالهرب يجوز التوقيف المؤقت وفق المادة 127.",
-      "تُستدعى الشرطة ويُوثق التسليم بالوقت والأسماء, ولا يُفتش إلا طوعاً أو من قبل الشرطة."
+      "يتحدث الْمُوَظَّفَ مَعَ الْعَمِيلِ بَعْدَ منطقة الصندوق فَقَطَ ويذكر سَبَبَ إيقافه.",
+      "تُوثق ملاحظة الجريمة كَامِلَةً وَيُؤَمِّنَ اَلشَهَوَدَ ومقطع الْفِيدِيُو.",
+      "عِنْدَ الجريمة الجارية والاشتباه بالهرب يَجُوزُ التَّوْقِيفُ المُؤَقَّتُ وَفَقَ الْمَادَّةِ 127.",
+      "تُستدعى الشُّرْطَةُ ويُوثق التَّسْلِيمِ بالوقت والأسماء, وَلَا يُفتش إِلَّا طَوْعًا أَوْ مِنَ قَبْلَ الشُّرْطَةُ."
     ],
     "criteria": [
       "Erkennt das korrekte Vorgehen beim Ladendiebstahl.",
       "Nennt § 127 StPO, Beweissicherung und die Grenzen der Durchsuchung."
     ],
     "criteriaAr": [
-      "يَدَرَكَ اَلَإَجَرَاَءَ اَلَصَحَيَحَ فَيَ سَرَقَةَ اَلَمَتَجَرَ.",
-      "يَذَكَرَ اَلَمَاَدَةَ 127 وَتَأَمَيَنَ اَلَأَدَلَةَ وَحَدَوَدَ اَلَتَفَتَيَشَ."
+      "يَدَرَكَ الإِجْرَاءُ الصَّحِيحُ فِي سَرَقَةَ الْمَتْجَرِ.",
+      "يَذْكُرُ الْمَادَّةِ 127 وَتَأْمِينُ اَلأَدَلَةَ وَحَدَوَدَ اَلَتَفَتَيَشَ."
     ],
     "ref": "§ 127 StPO; § 242 StGB"
   },
@@ -784,9 +784,9 @@
     "section": "r04",
     "level": 3,
     "situation": "Zwei Männer betreten den Markt, einer bedroht die Kassiererin mit einem Messer und verlangt die Tageseinnahmen. Der Sicherheitsmitarbeiter steht zehn Meter entfernt.",
-    "situationAr": "يدخل رجلان المتجر, أحدهما يهدد أمين الصندوق بسكين ويطلب إيرادات اليوم. موظف الأمن يقف على بعد عشرة أمتار.",
+    "situationAr": "يَدْخُلُ رَجُلَانِ الْمَتْجَرِ, أحدهما يهدد أمين الصندوق بسكين وَيَطْلَبُ إيرادات اليَوْمِ. مُوَظَّفُ الأَمْنِ يقف عَلَى بَعْدَ عشرة أمتار.",
     "question": "Wie verhält sich der Sicherheitsmitarbeiter, und was ist nach der Tat zu tun?",
-    "questionAr": "كيف يتصرف موظف الأمن, وما يجب فعله بعد الجريمة؟",
+    "questionAr": "كَيْفَ يَتَصَرَّفُ مُوَظَّفُ الأَمْنِ, وما يَجِبُ فِعْلَهُ بَعْدَ الجريمة؟",
     "expected": [
       "Die Eigensicherung hat Vorrang. Der Mitarbeiter greift bei einer Messerbedrohung nicht ein und gefährdet niemanden.",
       "Er beobachtet Täter, Fluchtrichtung und Fahrzeug und ruft sofort die Polizei unter 110.",
@@ -794,18 +794,18 @@
       "Die Beobachtungen werden getrennt und sachlich dokumentiert. Zeugen bleiben bis zum Eintreffen der Polizei vor Ort."
     ],
     "expectedAr": [
-      "الأولوية للحماية الذاتية, فلا يتدخل الموظف عند تهديد بسكين ولا يعرض أحداً للخطر.",
-      "يراقب الجناة واتجاه الهرب والمركبة ويستدعي الشرطة فوراً على الرقم 110.",
-      "بعد الجريمة يُسعف المصابون ويُغلق مكان الجريمة ولا يُغيَّر شيء.",
-      "تُوثق الملاحظات منفصلة وبموضوعية, ويبقى الشهود في المكان حتى وصول الشرطة."
+      "الأولوية للحماية الذاتيةُ, فَلَا يَتَدَخَّلُ الْمُوَظَّفَ عِنْدَ تَهْدِيدٍ بسكين وَلَا يُعْرَضَ أَحَدًا للخطر.",
+      "يَراقبُ الجناة واتجاه الْهَرَبِ والمركبة ويستدعي الشُّرْطَةُ فَوْرًا عَلَى الرقم 110.",
+      "بَعْدَ الجريمة يُسعف المصابون ويُغلق مكان الجريمة وَلَا يُغيَّر شَيْءٍ.",
+      "تُوثق الملاحظات منفصلة وبموضوعية, وَيَبْقَى اَلشَهَوَدَ فِي المَكَانِ حَتَّى وَصَوَلَ الشُّرْطَةُ."
     ],
     "criteria": [
       "Erkennt den Vorrang der Eigensicherung.",
       "Nennt Notruf, Beweissicherung und Zeugenbetreuung."
     ],
     "criteriaAr": [
-      "يَدَرَكَ أَوَلَوَيَةَ اَلَحَمَاَيَةَ اَلَذَاَتَيَةَ.",
-      "يَذَكَرَ اَلَاَتَصَاَلَ بَاَلَطَوَاَرَئَ وَتَأَمَيَنَ اَلَأَدَلَةَ وَرَعَاَيَةَ اَلَشَهَوَدَ."
+      "يَدَرَكَ أَوَلَوَيَةَ الْحِمَايَةِ الذاتيةُ.",
+      "يَذْكُرُ اَلَاَتَصَاَلَ بَاَلَطَوَاَرَئَ وَتَأْمِينُ اَلأَدَلَةَ وَرَعَاَيَةَ اَلشَهَوَدَ."
     ],
     "ref": "§ 249 StGB; § 32 StGB"
   }
