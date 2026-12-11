@@ -76,6 +76,10 @@ if (!appOnly) {
 
   run('content: validator', 'node', ['scripts/validate-content.mjs']);
   run('content: language integrity', 'node', ['scripts/audit-language.mjs']);
+  run('content: generator safety', 'node', ['scripts/test-bank-safety.mjs']);
+  run('content: review queue integrity', 'node', ['scripts/test-review-queue.mjs']);
+  run('content: security terminology regression', 'node', ['scripts/test-security-context-regression.mjs']);
+  run('content: acceptance gate tests', 'node', ['scripts/test-bilingual-acceptance.mjs']);
 
   const jsonFiles = walk(path.join(ROOT, 'content', 'questions'))
     .concat(walk(path.join(ROOT, 'content', 'oral')))

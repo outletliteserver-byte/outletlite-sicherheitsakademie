@@ -1,5 +1,6 @@
 #!/usr/bin/env node
-// Builds content/questions/rNN.json from content/facts/rNN.txt.
+// Checks generated questions without modifying the curated content bank.
+// Optional --output-dir creates a new candidate directory outside the project.
 //
 // Fact file format (UTF-8, one item per line):
 //   @Topic|level|legal reference
@@ -13,7 +14,25 @@ const path = require('node:path');
 
 const ROOT = path.resolve(__dirname, '..');
 const FDIR = path.join(ROOT, 'content', 'facts');
-const QDIR = path.join(ROOT, 'content', 'questions');
+const args = process.argv.slice(2);
+if (args.length && (args.length !== 2 || args[0] !== '--output-dir' || !args[1])) {
+  throw new Error('Usage: node scripts/build-bank.cjs [--output-dir NEW_EXTERNAL_DIRECTORY]');
+}
+let outputDir = null;
+if (args.length) {
+  const requested = path.resolve(args[1]);
+  // Require an existing parent and a new destination. Resolve symlinks before
+  // checking boundaries so an alias cannot target the canonical content tree.
+  const parent = fs.realpathSync(path.dirname(requested));
+  const resolved = path.join(parent, path.basename(requested));
+  const project = fs.realpathSync(ROOT);
+  const relative = path.relative(project, resolved);
+  if (!relative || (!relative.startsWith('..' + path.sep) && relative !== '..' && !path.isAbsolute(relative))) {
+    throw new Error('Candidate output must be outside the project');
+  }
+  fs.mkdirSync(resolved); // Refuse to overwrite any existing directory.
+  outputDir = resolved;
+}
 const distractors = require('./content/distractors.cjs');
 
 const SECTIONS = ['r01', 'r02', 'r03', 'r04', 'r05', 'r06', 'r07', 'r08', 'r09', 'r10', 'r11', 'r12'];
@@ -127,7 +146,6 @@ function placeCorrect(len, pos, total = 4) {
 }
 
 function build() {
-  fs.mkdirSync(QDIR, { recursive: true });
   const allStems = []; // { id, nq, toks }
   const problems = [];
   const report = [];
@@ -264,7 +282,7 @@ function build() {
     const ratio = multi / out.length;
     if (ratio > 0.45) problems.push(`${sectionId}: multiple share ${(ratio * 100).toFixed(0)}% > 45%`);
 
-    fs.writeFileSync(path.join(QDIR, sectionId + '.json'), JSON.stringify(out, null, 2) + '\n', 'utf8');
+    if (outputDir) fs.writeFileSync(path.join(outputDir, sectionId + '.json'), JSON.stringify(out, null, 2) + '\n', 'utf8');
     report.push(`${sectionId}: ${out.length} questions (${multi} multiple, ${((multi / out.length) * 100).toFixed(1)}%)`);
   });
 

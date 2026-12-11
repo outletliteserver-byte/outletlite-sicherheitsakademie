@@ -24,7 +24,13 @@ for (const { item, track, kind, file } of entries) {
   assert.equal(record.contentSha256, createHash('sha256').update(JSON.stringify(item)).digest('hex'), `content changed since review: ${item.id}`);
   for (const dimension of ['legal', 'translation', 'diacritics', 'education']) {
     assert.ok(['PENDING', 'REVIEWED', 'BLOCKED'].includes(record[dimension].status), `${item.id}: ${dimension}`);
-    if (record[dimension].status === 'REVIEWED') assert.ok(record[dimension].evidence?.length, `${item.id}: missing ${dimension} evidence`);
+    if (record[dimension].status === 'REVIEWED') {
+      assert.ok(record[dimension].evidence?.length, `${item.id}: missing ${dimension} evidence`);
+      if (dimension === 'diacritics') {
+        assert.doesNotMatch(record[dimension].reviewer ?? '', /assistant vocalization with text-identity guard/i,
+          `${item.id}: mechanical vocalization is not a linguistic review`);
+      }
+    }
   }
 }
 console.log(`PASS: ${entries.length} unique content items tracked and hash-bound`);
