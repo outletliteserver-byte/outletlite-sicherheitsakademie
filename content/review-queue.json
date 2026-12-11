@@ -22196,7 +22196,7 @@
       "track": "sachkunde",
       "kind": "written",
       "file": "content/questions/r04.json",
-      "contentSha256": "b3b24ab9619fe36c2407384295ee4376e72c9e275ee215c0ce1f27cb885e5e0f",
+      "contentSha256": "115c79d9c67bcf723a6704f369ee8b3cc582516b37d6149e4cffbe911578a5e5",
       "legal": {
         "status": "PENDING",
         "evidence": [],
@@ -22226,7 +22226,7 @@
       "track": "sachkunde",
       "kind": "written",
       "file": "content/questions/r04.json",
-      "contentSha256": "158a68cda9d27f3dd2f7296ddd479c94556de8fbed3900cd1d1dc9fa0cca70e4",
+      "contentSha256": "37b4343b1ee4b6551db5798f96957d6541f2ef64f117732bb056383f93769266",
       "legal": {
         "status": "PENDING",
         "evidence": [],
@@ -60379,7 +60379,7 @@
       "kind": "written",
       "section": "u08",
       "file": "content/unterrichtung/questions.json",
-      "contentSha256": "4d27a6739096c863ab1e60c5fe1c646de2779d6e3ad96c9c2af3a311d6e43d8a",
+      "contentSha256": "e2555a3e698bd31a50711dfe6d0aa57271d41cf55195dadf70ce4504c62373c7",
       "legal": {
         "status": "PENDING",
         "evidence": []

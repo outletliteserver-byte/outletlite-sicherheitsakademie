@@ -5975,24 +5975,24 @@
       "options": [
         "Ein Unterlassen ist niemals strafbar.",
         "Versuchte Straftaten bleiben immer straflos.",
-        "Urkundenunterdrückung begeht, wer eine Urkunde zerstört oder unterdrückt, um einem anderen Nachteil zuzufügt.",
+        "Urkundenunterdrückung begeht, wer eine Urkunde zerstört oder unterdrückt, um einem anderen Nachteil zuzufügen.",
         "Fahrlässiges Handeln ist grundsätzlich nicht strafbar."
       ],
       "correct": [
         2
       ],
-      "explanation": "Richtig ist: Urkundenunterdrückung begeht, wer eine Urkunde zerstört oder unterdrückt, um einem anderen Nachteil zuzufügt. Rechtsgrundlage: § 274 StGB.",
+      "explanation": "Richtig ist: Urkundenunterdrückung begeht, wer eine Urkunde zerstört oder unterdrückt, um einem anderen Nachteil zuzufügen. Rechtsgrundlage: § 274 StGB.",
       "ref": "§ 274 StGB"
     },
     "ar": {
-      "q": "يتلف مدين سند الدِّينِ لينكر التزامه بِالدَّفْعِ. أَيُّ مِنَ الْعِبَارَاتِ التَّالِيَةِ ينطبق؟",
+      "q": "يُتْلِفُ مَدِينٌ سَنَدَ الدَّيْنِ لِيُنْكِرَ الْتِزَامَهُ بِالدَّفْعِ. أَيُّ مِنَ الْعِبَارَاتِ التَّالِيَةِ صَحِيحَةٌ؟",
       "options": [
         "اَلاَمَتَنَاَعَ عَنْ الْفِعْلُ لَا يُعَاقَبُ عَلَيْهِ أَبَدًا.",
         "الشُّرُوعِ فِي الجريمة يَبْقَى دَائِمًا بِلَا عقاب.",
-        "إخفاء الوثائق يرتكبه مِنَ يتلف وَثِيقَةَ oder يحجبها لإلحاق ضرر بالغير.",
+        "جَرِيمَةُ إِتْلَافِ الْمُسْتَنَدَاتِ يَرْتَكِبُهَا مَنْ يُتْلِفُ مُسْتَنَدًا أَوْ يُخْفِيهِ لِإِلْحَاقِ ضَرَرٍ بِالْغَيْرِ.",
         "الْفِعْلُ بِالْإِهْمَالِ لَا يُعَاقَبُ عَلَيْهِ قانوناً."
       ],
-      "explanation": "الصَّحِيحُ: إخفاء الوثائق يرتكبه مِنَ يتلف وَثِيقَةَ oder يحجبها لإلحاق ضرر بالغير. الأَسَاسُ القَانُونِيُّ: § 274 StGB. يَجِبُ مَرَاعَاةُ هَذِهِ الْقَاعِدَةِ مُبَاشَرَةً فِي مِهْنَةِ الْحِرَاسَةِ.",
+      "explanation": "الصَّحِيحُ: جَرِيمَةُ إِتْلَافِ الْمُسْتَنَدَاتِ يَرْتَكِبُهَا مَنْ يُتْلِفُ مُسْتَنَدًا أَوْ يُخْفِيهِ لِإِلْحَاقِ ضَرَرٍ بِالْغَيْرِ. الْأَسَاسُ الْقَانُونِيُّ: § 274 StGB. يَجِبُ مُرَاعَاةُ هَذِهِ الْقَاعِدَةِ مُبَاشَرَةً فِي مِهْنَةِ الْحِرَاسَةِ.",
       "correct": [
         2
       ]
@@ -6010,27 +6010,27 @@
     "de": {
       "q": "Fall 1: Ein Gastwirt behält die Sozialversicherungsbeiträge seiner Angestellten für sich ein. Fall 2: Ein Schuldner vernichtet den Schuldschein, um seine Zahlungspflicht zu bestreiten. Welche zwei Aussagen sind richtig?",
       "options": [
-        "Der Rücktritt vom Versuch istausgeschlossen.",
+        "Der Rücktritt vom Versuch ist ausgeschlossen.",
         "Das Vorenthalten von Arbeitsentgelt ist strafbar, wenn der Arbeitgeber die Beiträge nicht abführt.",
         "Täterschaft und Teilnahme sind rechtlich gleich.",
-        "Urkundenunterdrückung begeht, wer eine Urkunde zerstört oder unterdrückt, um einem anderen Nachteil zuzufügt."
+        "Urkundenunterdrückung begeht, wer eine Urkunde zerstört oder unterdrückt, um einem anderen Nachteil zuzufügen."
       ],
       "correct": [
         1,
         3
       ],
-      "explanation": "Richtig sind zwei Aussagen: Das Vorenthalten von Arbeitsentgelt ist strafbar, wenn der Arbeitgeber die Beiträge nicht abführt. Und: Urkundenunterdrückung begeht, wer eine Urkunde zerstört oder unterdrückt, um einem anderen Nachteil zuzufügt. Rechtsgrundlage: § 266a StGB.",
+      "explanation": "Richtig sind zwei Aussagen: Das Vorenthalten von Arbeitsentgelt ist strafbar, wenn der Arbeitgeber die Beiträge nicht abführt. Und: Urkundenunterdrückung begeht, wer eine Urkunde zerstört oder unterdrückt, um einem anderen Nachteil zuzufügen. Rechtsgrundlage: § 266a StGB.",
       "ref": "§ 266a StGB"
     },
     "ar": {
-      "q": "الْحَالَةُ 1: يَحْتَفِظُ صَاحِبُ مَطْعَمٍ باشتراكات التَّأْمِينِ الاجتماعي لموظفيه لنفسه. الْحَالَةُ 2: يتلف مدين سند الدِّينِ لينكر التزامه بِالدَّفْعِ. أَيُّ عِبَارَتَيْنِ مِنَ التَّالِيَ صحيحتان؟",
+      "q": "الْحَالَةُ 1: يَحْتَفِظُ صَاحِبُ مَطْعَمٍ بِاشْتِرَاكَاتِ التَّأْمِينِ الِاجْتِمَاعِيِّ لِمُوَظَّفِيهِ لِنَفْسِهِ. الْحَالَةُ 2: يُتْلِفُ مَدِينٌ سَنَدَ الدَّيْنِ لِيُنْكِرَ الْتِزَامَهُ بِالدَّفْعِ. أَيُّ عِبَارَتَيْنِ مِنَ التَّالِي صَحِيحَتَانِ؟",
       "options": [
-        "العدول عَنْ الشُّرُوعِ مَسْتَبْعَدٌ.",
+        "الْعُدُولُ عَنِ الشُّرُوعِ مَسْتَبْعَدٌ.",
         "حجب اشتراكات التَّأْمِينِ معاقب عَلَيْهِ إِذَا لَمْ يورد صَاحِبُ الْعَمَلِ الاشتراكات.",
         "الْفَاعِلُ الأَصْلِيِّ والشريك متساويان قانوناً.",
-        "إخفاء الوثائق يرتكبه مِنَ يتلف وَثِيقَةَ oder يحجبها لإلحاق ضرر بالغير."
+        "جَرِيمَةُ إِتْلَافِ الْمُسْتَنَدَاتِ يَرْتَكِبُهَا مَنْ يُتْلِفُ مُسْتَنَدًا أَوْ يُخْفِيهِ لِإِلْحَاقِ ضَرَرٍ بِالْغَيْرِ."
       ],
-      "explanation": "الصَّحِيحُ عِبَارَتَانِ: حجب اشتراكات التَّأْمِينِ معاقب عَلَيْهِ إِذَا لَمْ يورد صَاحِبُ الْعَمَلِ الاشتراكات. وَأَيْضًا: إخفاء الوثائق يرتكبه مِنَ يتلف وَثِيقَةَ oder يحجبها لإلحاق ضرر بالغير. الأَسَاسُ القَانُونِيُّ: § 266a StGB.",
+      "explanation": "الصَّحِيحُ عِبَارَتَانِ: حَجْبُ اشْتِرَاكَاتِ التَّأْمِينِ مُعَاقَبٌ عَلَيْهِ إِذَا لَمْ يُوَرِّدْ صَاحِبُ الْعَمَلِ الِاشْتِرَاكَاتِ. وَأَيْضًا: جَرِيمَةُ إِتْلَافِ الْمُسْتَنَدَاتِ يَرْتَكِبُهَا مَنْ يُتْلِفُ مُسْتَنَدًا أَوْ يُخْفِيهِ لِإِلْحَاقِ ضَرَرٍ بِالْغَيْرِ. الْأَسَاسُ الْقَانُونِيُّ: § 266a StGB.",
       "correct": [
         1,
         3
