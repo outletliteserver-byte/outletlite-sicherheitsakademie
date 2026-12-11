@@ -415,9 +415,9 @@
         "SK-R02-0099",
         "SK-R02-0100"
       ],
-      "status": "MERGED",
-      "mergedSha256": "2d3d2bd6743297df349cc6dcf18b88459060dcc60586d70fd279aeeb7646691d",
-      "note": ""
+      "status": "PENDING",
+      "mergedSha256": "",
+      "note": "reverted: output contained mojibake (Arabic -> ?)"
     },
     {
       "id": "W008",
