@@ -2105,8 +2105,8 @@
       "correct": [
         1
       ],
-      "explanation": "Richtig ist: Der Unternehmer muss eine Haftpflichtversicherung mit ausreichender Deckung nachweisen. Rechtsgrundlage: § 34a Abs. 1 Nr. 3 GewO.",
-      "ref": "§ 34a Abs. 1 Nr. 3 GewO"
+      "explanation": "Richtig ist: Der Unternehmer muss eine Haftpflichtversicherung mit ausreichender Deckung nachweisen. Rechtsgrundlage: § 34a Abs. 1 Nr. 4 GewO.",
+      "ref": "§ 34a Abs. 1 Nr. 4 GewO"
     },
     "ar": {
       "q": "يسأل مقدم الطلب عن واجب التأمين. ما هو الصحيح في هذه الحالة؟",
@@ -2143,8 +2143,8 @@
         0,
         2
       ],
-      "explanation": "Richtig sind zwei Aussagen: Geordnete Vermögensverhältnisse sind eine zwingende Voraussetzung für die Erlaubnis. Und: Der Unternehmer muss eine Haftpflichtversicherung mit ausreichender Deckung nachweisen. Rechtsgrundlage: § 34a Abs. 1 Nr. 2 GewO.",
-      "ref": "§ 34a Abs. 1 Nr. 2 GewO"
+      "explanation": "Richtig sind zwei Aussagen: Geordnete Vermögensverhältnisse sind eine zwingende Voraussetzung für die Erlaubnis. Und: Der Unternehmer muss eine Haftpflichtversicherung mit ausreichender Deckung nachweisen. Rechtsgrundlage: § 34a Abs. 1 Nr. 2 und Nr. 4 GewO.",
+      "ref": "§ 34a Abs. 1 Nr. 2 und Nr. 4 GewO"
     },
     "ar": {
       "q": "الحالة 1: لا تمتلك شركة حراسة أوضاعاً مالية منظمة. الحالة 2: يسأل مقدم الطلب عن واجب التأمين. أي استنتاجين من التالي ينطبقان؟",
@@ -2182,8 +2182,8 @@
       "correct": [
         3
       ],
-      "explanation": "Richtig ist: Der Wegfall der Versicherung kann zum Widerruf der Erlaubnis führen. Rechtsgrundlage: § 34a Abs. 1 Nr. 3 GewO.",
-      "ref": "§ 34a Abs. 1 Nr. 3 GewO"
+      "explanation": "Richtig ist: Der Wegfall der Versicherung kann zum Widerruf der Erlaubnis führen. Rechtsgrundlage: § 34a Abs. 1 Nr. 4 GewO.",
+      "ref": "§ 34a Abs. 1 Nr. 4 GewO"
     },
     "ar": {
       "q": "يُنهى تأمين المسؤولية المدنية ولا يُستبدل. كيف هي الوضعية القانونية؟",
@@ -2219,8 +2219,8 @@
       "correct": [
         2
       ],
-      "explanation": "Richtig ist: Änderungen der für die Erlaubnis maßgeblichen Verhältnisse sind der Behörde unverzüglich mitzuteilen. Rechtsgrundlage: § 34a Abs. 1 GewO.",
-      "ref": "§ 34a Abs. 1 GewO"
+      "explanation": "Richtig ist: Änderungen der für die Erlaubnis maßgeblichen Verhältnisse sind der Behörde unverzüglich mitzuteilen. Rechtsgrundlage: § 34a Abs. 1 GewO; § 16 BewachV.",
+      "ref": "§ 34a Abs. 1 GewO; § 16 BewachV"
     },
     "ar": {
       "q": "لا تبلغ شركة الحراسة الجهة عن تغيير الإدارة. أي من العبارات التالية ينطبق؟",
@@ -2257,8 +2257,8 @@
         1,
         3
       ],
-      "explanation": "Richtig sind zwei Aussagen: Der Wegfall der Versicherung kann zum Widerruf der Erlaubnis führen. Und: Änderungen der für die Erlaubnis maßgeblichen Verhältnisse sind der Behörde unverzüglich mitzuteilen. Rechtsgrundlage: § 34a Abs. 1 Nr. 3 GewO.",
-      "ref": "§ 34a Abs. 1 Nr. 3 GewO"
+      "explanation": "Richtig sind zwei Aussagen: Der Wegfall der Versicherung kann zum Widerruf der Erlaubnis führen. Und: Änderungen der für die Erlaubnis maßgeblichen Verhältnisse sind der Behörde unverzüglich mitzuteilen. Rechtsgrundlage: § 34a Abs. 1 Nr. 4 GewO; § 16 BewachV.",
+      "ref": "§ 34a Abs. 1 Nr. 4 GewO; § 16 BewachV"
     },
     "ar": {
       "q": "الحالة 1: يُنهى تأمين المسؤولية المدنية ولا يُستبدل. الحالة 2: لا تبلغ شركة الحراسة الجهة عن تغيير الإدارة. أي عبارتين تطابقان الوضع القانوني؟",
@@ -2410,8 +2410,8 @@
       "correct": [
         1
       ],
-      "explanation": "Richtig ist: Die Behörde kann die Beschäftigung unzuverlässiger Personen untersagen. Rechtsgrundlage: § 35 GewO.",
-      "ref": "§ 35 GewO"
+      "explanation": "Richtig ist: Die Behörde kann die Beschäftigung unzuverlässiger Personen untersagen. Rechtsgrundlage: § 34a Abs. 4 GewO.",
+      "ref": "§ 34a Abs. 4 GewO"
     },
     "ar": {
       "q": "يشغل صاحب نشاط أشخاصاً دون الموثوقية المطلوبة. كيف هي الوضعية القانونية؟",
@@ -2485,8 +2485,8 @@
         1,
         3
       ],
-      "explanation": "Richtig sind zwei Aussagen: Die Behörde kann die Beschäftigung unzuverlässiger Personen untersagen. Und: Die Berufsfreiheit ist durch Art. 12 Abs. 1 GG geschützt und kann durch Gesetz beschränkt werden. Rechtsgrundlage: § 35 GewO.",
-      "ref": "§ 35 GewO"
+      "explanation": "Richtig sind zwei Aussagen: Die Behörde kann die Beschäftigung unzuverlässiger Personen untersagen. Und: Die Berufsfreiheit ist durch Art. 12 Abs. 1 GG geschützt und kann durch Gesetz beschränkt werden. Rechtsgrundlage: § 34a Abs. 4 GewO; Art. 12 Abs. 1 GG.",
+      "ref": "§ 34a Abs. 4 GewO; Art. 12 Abs. 1 GG"
     },
     "ar": {
       "q": "الحالة 1: يشغل صاحب نشاط أشخاصاً دون الموثوقية المطلوبة. الحالة 2: يستند صاحب مشروع إلى حرية المهنة. أي عبارتين تطابقان الوضع القانوني؟",
@@ -4157,8 +4157,8 @@
       "correct": [
         3
       ],
-      "explanation": "Richtig ist: Heimliche Aufnahmen verletzen das allgemeine Persönlichkeitsrecht und sind unzulässig. Rechtsgrundlage: § 34a GewO.",
-      "ref": "§ 34a GewO"
+      "explanation": "Richtig ist: Heimliche Aufnahmen verletzen das allgemeine Persönlichkeitsrecht und sind unzulässig. Rechtsgrundlage: § 201a StGB; Art. 2 Abs. 1, Art. 1 Abs. 1 GG.",
+      "ref": "§ 201a StGB; Art. 2 Abs. 1, Art. 1 Abs. 1 GG"
     },
     "ar": {
       "q": "يصور موظف أمن زائراً سراً في منطقة حساسة. ما هو الصحيح في هذه الحالة؟",
@@ -4234,8 +4234,8 @@
       "correct": [
         1
       ],
-      "explanation": "Richtig ist: Die Verarbeitung von Besucherdaten bedarf einer Rechtsgrundlage und eines festgelegten Zwecks. Rechtsgrundlage: § 34a GewO.",
-      "ref": "§ 34a GewO"
+      "explanation": "Richtig ist: Die Verarbeitung von Besucherdaten bedarf einer Rechtsgrundlage und eines festgelegten Zwecks. Rechtsgrundlage: Art. 6 Abs. 1 DSGVO; § 4 BDSG.",
+      "ref": "Art. 6 Abs. 1 DSGVO; § 4 BDSG"
     },
     "ar": {
       "q": "تجمع خدمة أمن بيانات عن الزوار دون تفويض. كيف هي الوضعية القانونية؟",
@@ -4271,8 +4271,8 @@
       "correct": [
         0
       ],
-      "explanation": "Richtig ist: Drohungen mit Gewalt sind unzulässig und können strafbar sein. Rechtsgrundlage: § 34a GewO.",
-      "ref": "§ 34a GewO"
+      "explanation": "Richtig ist: Drohungen mit Gewalt sind unzulässig und können strafbar sein. Rechtsgrundlage: § 240 StGB.",
+      "ref": "§ 240 StGB"
     },
     "ar": {
       "q": "يجب على شركة حراسة تهدئة نزاع فتهدد بالضرب. أي من العبارات التالية ينطبق؟",
@@ -4309,8 +4309,8 @@
         1,
         3
       ],
-      "explanation": "Richtig sind zwei Aussagen: Die Verarbeitung von Besucherdaten bedarf einer Rechtsgrundlage und eines festgelegten Zwecks. Und: Drohungen mit Gewalt sind unzulässig und können strafbar sein. Rechtsgrundlage: § 34a GewO.",
-      "ref": "§ 34a GewO"
+      "explanation": "Richtig sind zwei Aussagen: Die Verarbeitung von Besucherdaten bedarf einer Rechtsgrundlage und eines festgelegten Zwecks. Und: Drohungen mit Gewalt sind unzulässig und können strafbar sein. Rechtsgrundlage: Art. 6 Abs. 1 DSGVO; § 240 StGB.",
+      "ref": "Art. 6 Abs. 1 DSGVO; § 240 StGB"
     },
     "ar": {
       "q": "الحالة 1: تجمع خدمة أمن بيانات عن الزوار دون تفويض. الحالة 2: يجب على شركة حراسة تهدئة نزاع فتهدد بالضرب. أي عبارتين تطابقان الوضع القانوني؟",
@@ -5525,8 +5525,8 @@
       "correct": [
         3
       ],
-      "explanation": "Richtig ist: Die Beschäftigung ist der zuständigen Behörde vorher anzuzeigen; diese prüft die Zuverlässigkeit und teilt das Ergebnis mit. Rechtsgrundlage: § 34a Abs. 5 GewO.",
-      "ref": "§ 34a Abs. 5 GewO"
+      "explanation": "Richtig ist: Die Beschäftigung ist der zuständigen Behörde vorher anzuzeigen; diese prüft die Zuverlässigkeit und teilt das Ergebnis mit. Rechtsgrundlage: § 34a Abs. 1a GewO; § 16 BewachV.",
+      "ref": "§ 34a Abs. 1a GewO; § 16 BewachV"
     },
     "ar": {
       "q": "توظف شركة حارساً جديداً وتبدأ العمل به فوراً. ما هو الصحيح في هذه الحالة؟",
@@ -5602,8 +5602,8 @@
       "correct": [
         1
       ],
-      "explanation": "Richtig ist: Die Behörde kann die Beschäftigung untersagen; das Unternehmen muss den Mitarbeiter aus dem Bewachungsdienst nehmen. Rechtsgrundlage: § 34a Abs. 5 GewO.",
-      "ref": "§ 34a Abs. 5 GewO"
+      "explanation": "Richtig ist: Die Behörde kann die Beschäftigung untersagen; das Unternehmen muss den Mitarbeiter aus dem Bewachungsdienst nehmen. Rechtsgrundlage: § 34a Abs. 4 GewO.",
+      "ref": "§ 34a Abs. 4 GewO"
     },
     "ar": {
       "q": "يتبين في فحص أن موظفاً غير موثوق بسبب جرائم ذات صلة. كيف هي الوضعية القانونية؟",
@@ -5639,8 +5639,8 @@
       "correct": [
         0
       ],
-      "explanation": "Richtig ist: Wer keine Unterrichtung nachweist, darf keine Bewachungsaufgaben übernehmen, auch nicht als Praktikant. Rechtsgrundlage: § 34a Abs. 5 GewO.",
-      "ref": "§ 34a Abs. 5 GewO"
+      "explanation": "Richtig ist: Wer keine Unterrichtung nachweist, darf keine Bewachungsaufgaben übernehmen, auch nicht als Praktikant. Rechtsgrundlage: § 34a Abs. 1a GewO.",
+      "ref": "§ 34a Abs. 1a GewO"
     },
     "ar": {
       "q": "تشغّل شركة حراسة متدرباً دون إتمام التوعية في معرض. أي من العبارات التالية ينطبق؟",
@@ -5677,8 +5677,8 @@
         1,
         3
       ],
-      "explanation": "Richtig sind zwei Aussagen: Die Behörde kann die Beschäftigung untersagen; das Unternehmen muss den Mitarbeiter aus dem Bewachungsdienst nehmen. Und: Wer keine Unterrichtung nachweist, darf keine Bewachungsaufgaben übernehmen, auch nicht als Praktikant. Rechtsgrundlage: § 34a Abs. 5 GewO.",
-      "ref": "§ 34a Abs. 5 GewO"
+      "explanation": "Richtig sind zwei Aussagen: Die Behörde kann die Beschäftigung untersagen; das Unternehmen muss den Mitarbeiter aus dem Bewachungsdienst nehmen. Und: Wer keine Unterrichtung nachweist, darf keine Bewachungsaufgaben übernehmen, auch nicht als Praktikant. Rechtsgrundlage: § 34a Abs. 1a, Abs. 4 GewO.",
+      "ref": "§ 34a Abs. 1a, Abs. 4 GewO"
     },
     "ar": {
       "q": "الحالة 1: يتبين في فحص أن موظفاً غير موثوق بسبب جرائم ذات صلة. الحالة 2: تشغّل شركة حراسة متدرباً دون إتمام التوعية في معرض. أي عبارتين تطابقان الوضع القانوني؟",
@@ -6058,8 +6058,8 @@
       "correct": [
         1
       ],
-      "explanation": "Richtig ist: Nothilfe ist zulässig, wenn die Verteidigung erforderlich ist, um einen Angriff auf einen anderen abzuwenden. Rechtsgrundlage: § 34 StGB.",
-      "ref": "§ 34 StGB"
+      "explanation": "Richtig ist: Nothilfe ist zulässig, wenn die Verteidigung erforderlich ist, um einen Angriff auf einen anderen abzuwenden. Rechtsgrundlage: § 32 StGB (Nothilfe).",
+      "ref": "§ 32 StGB"
     },
     "ar": {
       "q": "يزعج رجلان سيدة عابرة, فيأتي حارس لنجدتها. كيف هي الوضعية القانونية؟",
@@ -6133,8 +6133,8 @@
         1,
         3
       ],
-      "explanation": "Richtig sind zwei Aussagen: Nothilfe ist zulässig, wenn die Verteidigung erforderlich ist, um einen Angriff auf einen anderen abzuwenden. Und: Die Festnahme setzt das Betreffen auf frischer Tat oder die Verfolgung im unmittelbaren Zusammenhang voraus; Vermutungen genügen nicht. Rechtsgrundlage: § 34 StGB.",
-      "ref": "§ 34 StGB"
+      "explanation": "Richtig sind zwei Aussagen: Nothilfe ist zulässig, wenn die Verteidigung erforderlich ist, um einen Angriff auf einen anderen abzuwenden. Und: Die Festnahme setzt das Betreffen auf frischer Tat oder die Verfolgung im unmittelbaren Zusammenhang voraus; Vermutungen genügen nicht. Rechtsgrundlage: § 32 StGB (Nothilfe); § 127 Abs. 1 StPO.",
+      "ref": "§ 32 StGB; § 127 Abs. 1 StPO"
     },
     "ar": {
       "q": "الحالة 1: يزعج رجلان سيدة عابرة, فيأتي حارس لنجدتها. الحالة 2: يريد محقق توقيف رجل يُشتبه في أنه سرق بضاعة قبل ساعتين. أي عبارتين تطابقان الوضع القانوني؟",
@@ -6475,8 +6475,8 @@
         0,
         2
       ],
-      "explanation": "Richtig sind zwei Aussagen: Der Inhaber übt sein Hausrecht aus und fordert den Gast zum Gehen auf; bleibt er, wird die Polizei gerufen. Und: Wer trotz Aufforderung des Berechtigten nicht geht, begeht Hausfriedensbruch. Rechtsgrundlage: § 903 BGB.",
-      "ref": "§ 903 BGB"
+      "explanation": "Richtig sind zwei Aussagen: Der Inhaber übt sein Hausrecht aus und fordert den Gast zum Gehen auf; bleibt er, wird die Polizei gerufen. Und: Wer trotz Aufforderung des Berechtigten nicht geht, begeht Hausfriedensbruch. Rechtsgrundlage: § 903 BGB; § 123 StGB.",
+      "ref": "§ 903 BGB; § 123 StGB"
     },
     "ar": {
       "q": "الحالة 1: يزعج ضيف في مطعم ضيوفاً آخرين ويرفض المغادرة رغم الطلب. الحالة 2: يبقى زائر في قاعة البيع بعد إغلاق المتجر ويتجاهل طلب المغادرة. أي استنتاجين من التالي ينطبقان؟",
@@ -6931,8 +6931,8 @@
         0,
         2
       ],
-      "explanation": "Richtig sind zwei Aussagen: Private dürfen keine Vernehmungen durchführen; wer dabei amtliche Befugnisse beansprucht, macht sich der Amtsanmaßung schuldig. Und: Widerstand gegen Vollstreckungsbeamte setzt einen Amtsträger bei einer Amtshandlung voraus; ein privater Wachmann kann sich darauf nicht berufen. Rechtsgrundlage: § 132 StGB.",
-      "ref": "§ 132 StGB"
+      "explanation": "Richtig sind zwei Aussagen: Private dürfen keine Vernehmungen durchführen; wer dabei amtliche Befugnisse beansprucht, macht sich der Amtsanmaßung schuldig. Und: Widerstand gegen Vollstreckungsbeamte setzt einen Amtsträger bei einer Amtshandlung voraus; ein privater Wachmann kann sich darauf nicht berufen. Rechtsgrundlage: § 132 StGB; § 113 StGB.",
+      "ref": "§ 132 StGB; § 113 StGB"
     },
     "ar": {
       "q": "الحالة 1: يسجل حارس إفادة شاهد ويرشده بشأن حقوقه. الحالة 2: يريد موظف أمن الإبلاغ عن ضيف بسبب المقاومة لأنه لم يمتثل لطلبه. أي استنتاجين من التالي ينطبقان؟",

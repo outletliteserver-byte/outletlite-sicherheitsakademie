@@ -67,6 +67,23 @@ in a leadership role.
 - `SK-R01-0047`, `0048`: reference for repeating the Sachkundeprüfung corrected
   to § 11 Abs. 6 BewachV.
 
+### Statutory reference corrections (second tranche)
+
+- `SK-R01-0056`–`0060`: Haftpflichtversicherung corrected from § 34a Abs. 1
+  Nr. 3 to Nr. 4 GewO; the management notification was tied to § 16 BewachV.
+- `SK-R01-0064`, `0066`: the prohibition to employ an unreliable person is
+  § 34a Abs. 4 GewO, not the general § 35 GewO.
+- `SK-R01-0110`: secret filming is § 201a StGB and the general right of
+  personality, not § 34a GewO.
+- `SK-R01-0112`, `0114`: visitor data processing is based on Art. 6 DSGVO and
+  § 4 BDSG; threats of violence on § 240 StGB.
+- `SK-R01-0146`–`0150`: the Bewacherregister procedure follows § 34a Abs. 1a
+  GewO and § 16 BewachV; the employment prohibition follows Abs. 4.
+- `SK-R01-0160`, `0162`: Nothilfe is § 32 StGB; § 34 StGB is justifying
+  necessity.
+- `SK-R01-0171`, `0183`: added the accompanying offences (§ 123 StGB,
+  § 113 StGB) to the reference.
+
 ## Limits
 
 All changed items preserve their stable IDs and correct-answer indices. The
