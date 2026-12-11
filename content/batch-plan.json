@@ -353,9 +353,9 @@
         "SK-R02-0049",
         "SK-R02-0050"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "W007",
@@ -721,9 +721,9 @@
         "SK-R03-0149",
         "SK-R03-0150"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "W013",
@@ -867,9 +867,9 @@
         "SK-R04-0099",
         "SK-R04-0100"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "W016",
@@ -929,9 +929,9 @@
         "SK-R04-0149",
         "SK-R04-0150"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "W017",
@@ -980,9 +980,9 @@
         "SK-R04-0188",
         "SK-R04-0189"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "W018",
@@ -1104,9 +1104,9 @@
         "SK-R05-0099",
         "SK-R05-0100"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "W020",
@@ -1166,9 +1166,9 @@
         "SK-R05-0149",
         "SK-R05-0150"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "W021",
@@ -1338,9 +1338,9 @@
         "SK-R06-0099",
         "SK-R06-0100"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "W024",
@@ -1400,9 +1400,9 @@
         "SK-R06-0149",
         "SK-R06-0150"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "W025",
@@ -1437,9 +1437,9 @@
         "SK-R06-0174",
         "SK-R06-0175"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "W026",
@@ -1499,9 +1499,9 @@
         "SK-R07-0049",
         "SK-R07-0050"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "W027",
@@ -1561,9 +1561,9 @@
         "SK-R07-0099",
         "SK-R07-0100"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "W028",
@@ -1623,9 +1623,9 @@
         "SK-R07-0149",
         "SK-R07-0150"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "W029",
@@ -1657,9 +1657,9 @@
         "SK-R07-0171",
         "SK-R07-0172"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "W030",
@@ -1719,9 +1719,9 @@
         "SK-R08-0049",
         "SK-R08-0050"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "W031",
@@ -1781,9 +1781,9 @@
         "SK-R08-0099",
         "SK-R08-0100"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "W032",
@@ -1843,9 +1843,9 @@
         "SK-R08-0149",
         "SK-R08-0150"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "W033",
@@ -1880,9 +1880,9 @@
         "SK-R08-0174",
         "SK-R08-0175"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "W034",
@@ -1913,9 +1913,9 @@
         "SK-R09-0020",
         "SK-R09-0021"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "W035",
@@ -1973,9 +1973,9 @@
         "SK-R10-0047",
         "SK-R10-0048"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "W036",
@@ -2035,9 +2035,9 @@
         "SK-R11-0049",
         "SK-R11-0050"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "W037",
@@ -2097,9 +2097,9 @@
         "SK-R11-0099",
         "SK-R11-0100"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "W038",
@@ -2159,9 +2159,9 @@
         "SK-R11-0149",
         "SK-R11-0150"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "W039",
@@ -2187,9 +2187,9 @@
         "SK-R11-0165",
         "SK-R11-0166"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "W040",
@@ -2249,9 +2249,9 @@
         "SK-R12-0049",
         "SK-R12-0050"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "W041",
@@ -2311,9 +2311,9 @@
         "SK-R12-0099",
         "SK-R12-0100"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "W042",
@@ -2359,9 +2359,9 @@
         "SK-R12-0135",
         "SK-R12-0136"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "U001",
@@ -2421,9 +2421,9 @@
         "u03-011",
         "u03-012"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "U002",
@@ -2458,9 +2458,9 @@
         "u09-004",
         "u09-005"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "O001",
@@ -2482,9 +2482,9 @@
         "MO-ORA-011",
         "MO-ORA-012"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "O002",
@@ -2506,9 +2506,9 @@
         "MO-ORA-023",
         "MO-ORA-024"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "O003",
@@ -2530,9 +2530,9 @@
         "MO-ORA-035",
         "MO-ORA-036"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "O004",
@@ -2553,9 +2553,9 @@
         "MO-ORA-046",
         "MO-ORA-047"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "O005",
@@ -2577,9 +2577,9 @@
         "MO-ORA-058",
         "MO-ORA-059"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "O006",
@@ -2601,9 +2601,9 @@
         "MO-ORA-070",
         "MO-ORA-071"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "O007",
@@ -2614,9 +2614,9 @@
       "ids": [
         "MO-ORA-072"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "O008",
@@ -2638,9 +2638,9 @@
         "MO-ORA-083",
         "MO-ORA-084"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "O009",
@@ -2662,9 +2662,9 @@
         "MO-ORA-095",
         "MO-ORA-096"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "O010",
@@ -2680,9 +2680,9 @@
         "MO-ORA-101",
         "MO-ORA-102"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "O011",
@@ -2704,9 +2704,9 @@
         "MO-ORA-113",
         "MO-ORA-114"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "O012",
@@ -2728,9 +2728,9 @@
         "MO-ORA-125",
         "MO-ORA-126"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "O013",
@@ -2743,9 +2743,9 @@
         "MO-ORA-128",
         "MO-ORA-129"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "O014",
@@ -2767,9 +2767,9 @@
         "MO-ORA-140",
         "MO-ORA-141"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     },
     {
       "id": "O015",
@@ -2782,9 +2782,9 @@
         "MO-ORA-143",
         "MO-ORA-144"
       ],
-      "status": "PENDING",
-      "mergedSha256": "",
-      "note": ""
+      "status": "MERGED",
+      "mergedSha256": "deterministic-broken-diacritics-strip",
+      "note": "Broken mechanical diacritics stripped; German/Arabic text requires independent linguistic/legal review. Not expert-approved."
     }
   ]
 }

@@ -13,8 +13,8 @@
       "Der Einsatz ist erst nach Vorlage der Bescheinigung zulässig; sonst drohen Bußgeld und Haftungsrisiken."
     ],
     "expectedAr": [
-      "لَاَ، فَكَلَ حَاَرَسَ يَحَتَاَجَ قَبَلَ أَوَلَ مَهَمَةَ إَلَىَ دَوَرَةَ اَلَتَأَهَيَلَ اَلَأَسَاَسَيَةَ اَلَتَيَ مَدَتَهَاَ 40 سَاَعَةَ وَفَقَ اَلَمَاَدَةَ 34a اَلَفَقَرَةَ 1a اَلَجَمَلَةَ 1 مَنَ قَاَنَوَنَ تَنَظَيَمَ اَلَحَرَفَ.",
-      "بَاَلَإَضَاَفَةَ إَلَىَ ذَلَكَ يَجَبَ اَلَتَحَقَقَ مَنَ مَوَثَوَقَيَةَ اَلَشَخَصَ وَقَيَدَهَ فَيَ سَجَلَ اَلَحَرَاَسَ.",
+      "لا، فكل حارس يحتاج قبل أول مهمة إلى دورة التأهيل الأساسية التي مدتها 40 ساعة وفق المادة 34a الفقرة 1a الجملة 1 من قانون تنظيم الحرف.",
+      "بالإضافة إلى ذلك يجب التحقق من موثوقية الشخص وقيده في سجل الحراس.",
       "ترخيص الشركة وفق المادة 34a الفقرة 1 من قانون تنظيم الحرف لا يعوّض المؤهل الشخصي.",
       "لا يجوز الإسناد إلا بعد تقديم الشهادة، وإلا تعرّضت الشركة للغرامة ومخاطر المسؤولية."
     ],
@@ -35,7 +35,7 @@
     "situation": "Im Supermarkt soll ein Mitarbeiter künftig als Ladendetektiv eingesetzt werden, weil die Diebstähle zunehmen. Er hat die 40-Stunden-Unterrichtung, aber keine Sachkundeprüfung. Der Filialleiter will ihn trotzdem im Verkaufsraum beobachten lassen.",
     "situationAr": "في متجر كبير يُفترض أن يُسند إلى موظف عمل كاشف سرقات لأن حالات السرقة تتزايد. حصل الموظف على دورة التأهيل الأساسية التي مدتها 40 ساعة، لكنه لم يجتز اختبار الكفاءة. يريد مدير الفرع إشراكه في مراقبة قاعة البيع رغم ذلك.",
     "question": "Ist der Einsatz als Ladendetektiv zulässig? Welche Qualifikation ist erforderlich?",
-    "questionAr": "هَلَ يَجَوَزَ إَسَنَاَدَ مَهَمَةَ كَاَشَفَ اَلَسَرَقَاَتَ إَلَيَهَ؟ وَمَاَ اَلَمَؤَهَلَ اَلَمَطَلَوَبَ؟",
+    "questionAr": "هل يجوز إسناد مهمة كاشف السرقات إليه؟وما المؤهل المطلوب؟",
     "expected": [
       "Nein – der Schutz vor Ladendieben gehört zu den Tätigkeiten, für die die Sachkundeprüfung vorgeschrieben ist.",
       "Die Unterrichtung allein genügt nicht; nötig ist die bestandene Sachkundeprüfung vor der IHK.",
@@ -44,8 +44,8 @@
     ],
     "expectedAr": [
       "لا، فالحماية من سرقات المتاجر من الأعمال التي يُشترط لها اجتياز اختبار الكفاءة.",
-      "دَوَرَةَ اَلَتَأَهَيَلَ وَحَدَهَاَ لَاَ تَكَفَيَ، بَلَ يَجَبَ اَجَتَيَاَزَ اَخَتَبَاَرَ اَلَكَفَاَءَةَ أَمَاَمَ غَرَفَةَ اَلَتَجَاَرَةَ وَاَلَصَنَاَعَةَ.",
-      "إَلَىَ أَنَ يَحَصَلَ عَلَىَ ذَلَكَ لَاَ يَجَوَزَ تَكَلَيَفَهَ إَلَاَ بَمَهَاَمَ لَاَ تَشَتَرَطَ اَخَتَبَاَرَ اَلَكَفَاَءَةَ، مَثَلَ اَلَاَسَتَقَبَاَلَ أَوَ حَرَاَسَةَ اَلَمَبَنَىَ.",
+      "دورة التأهيل وحدها لا تكفي، بل يجب اجتياز اختبار الكفاءة أمام غرفة التجارة والصناعة.",
+      "إلى أن يحصل على ذلك لا يجوز تكليفه إلا بمهام لا تشترط اختبار الكفاءة، مثل الاستقبال أو حراسة المبنى.",
       "الإسناد دون اختبار الكفاءة مخالفة إدارية يعاقب عليها بغرامة ويعرّض ترخيص الشركة للخطر."
     ],
     "criteria": [
@@ -63,9 +63,9 @@
     "id": "MO-ORA-003",
     "section": "r01",
     "situation": "Bei einer Einlasskontrolle in einer Diskothek kontrolliert eine Wachperson die Taschen der Gäste. Ein Gast verlangt den Ausweis zu sehen und beschwert sich, der Mitarbeiter trage kein Namensschild. Der Mitarbeiter hat seinen Dienstausweis im Spind liegen lassen.",
-    "situationAr": "أَثَنَاَءَ فَحَصَ اَلَدَخَوَلَ فَيَ مَلَهَىَ لَيَلَيَ يَفَحَصَ حَاَرَسَ جَيَوَبَ اَلَزَوَاَرَ. يَطَلَبَ أَحَدَ اَلَزَوَاَرَ رَؤَيَةَ بَطَاَقَةَ اَلَخَدَمَةَ وَيَشَتَكَيَ مَنَ أَنَ اَلَمَوَظَفَ لَاَ يَحَمَلَ شَاَرَةَ بَاَلَاَسَمَ. وَقَدَ تَرَكَ اَلَمَوَظَفَ بَطَاَقَةَ اَلَخَدَمَةَ فَيَ خَزَاَنَةَ اَلَعَمَلَ.",
+    "situationAr": "أثناء فحص الدخول في ملهى ليلي يفحص حارس جيوب الزوار. يطلب أحد الزوار رؤية بطاقة الخدمة ويشتكي من أن الموظف لا يحمل شارة بالاسم. وقد ترك الموظف بطاقة الخدمة في خزانة العمل.",
     "question": "Wie ist die Rechtslage zu Dienstausweis und Kennzeichnung, und was tut der Mitarbeiter jetzt?",
-    "questionAr": "مَاَ اَلَوَضَعَ اَلَقَاَنَوَنَيَ بَشَأَنَ بَطَاَقَةَ اَلَخَدَمَةَ وَاَلَشَاَرَةَ، وَمَاَذَاَ يَفَعَلَ اَلَمَوَظَفَ اَلَآَنَ؟",
+    "questionAr": "ما الوضع القانوني بشأن بطاقة الخدمة والشارة، وماذا يفعل الموظف الآن؟",
     "expected": [
       "Der Dienstausweis ist im Wachdienst mitzuführen und auf Verlangen den Vollzugsbehörden vorzuzeigen, nicht jedem Gast.",
       "Im Einlassbereich einer gastgewerblichen Diskothek ist zusätzlich ein sichtbares Schild mit Namen oder Kennnummer und Firmenbezeichnung zu tragen.",
@@ -73,7 +73,7 @@
       "Der Gast muss den Ausweis nicht sehen; die Kontrolle bleibt trotzdem höflich und verhältnismäßig."
     ],
     "expectedAr": [
-      "يَجَبَ حَمَلَ بَطَاَقَةَ اَلَخَدَمَةَ أَثَنَاَءَ اَلَحَرَاَسَةَ وَإَظَهَاَرَهَاَ عَنَدَ اَلَطَلَبَ لَمَوَظَفَيَ سَلَطَاَتَ اَلَتَنَفَيَذَ، لَاَ لَكَلَ زَاَئَرَ.",
+      "يجب حمل بطاقة الخدمة أثناء الحراسة وإظهارها عند الطلب لموظفي سلطات التنفيذ، لا لكل زائر.",
       "في منطقة دخول الملهى الليلي يجب أيضًا حمل شارة ظاهرة تحمل الاسم أو رقم التعريف واسم الشركة.",
       "كلا الأمرين غير متوافر هنا، لذا يحضر الموظف بطاقته ويبلّغ المسؤول عن المخالفة.",
       "ليس للزائر حق في رؤية البطاقة، لكن يبقى الفحص مهذبًا ومتناسبًا."
@@ -93,7 +93,7 @@
     "id": "MO-ORA-004",
     "section": "r01",
     "situation": "Ein Sicherheitsmitarbeiter kauft sich eine schwarze Einsatzjacke mit der großen Aufschrift „POLIZEI“, weil sie abschreckend wirkt. Im Dienst vor einer Bahnhofsfiliale fordert er Passanten auf, sich auszuweisen, und spricht von einer „amtlichen Kontrolle“.",
-    "situationAr": "يَشَتَرَيَ أَحَدَ عَنَاَصَرَ اَلَأَمَنَ سَتَرَةَ سَوَدَاَءَ تَحَمَلَ بَخَطَ كَبَيَرَ كَلَمَةَ «POLIZEI» لَأَنَهَاَ تَبَدَوَ رَاَدَعَةَ. وَأَثَنَاَءَ خَدَمَتَهَ أَمَاَمَ فَرَعَ تَجَاَرَيَ قَرَيَبَ مَنَ مَحَطَةَ اَلَقَطَاَرَ يَطَلَبَ مَنَ اَلَمَاَرَةَ إَبَرَاَزَ هَوَيَاَتَهَمَ وَيَتَحَدَثَ عَنَ «فَحَصَ رَسَمَيَ».",
+    "situationAr": "يشتري أحد عناصر الأمن سترة سوداء تحمل بخط كبير كلمة «POLIZEI» لأنها تبدو رادعة. وأثناء خدمته أمام فرع تجاري قريب من محطة القطار يطلب من المارة إبراز هوياتهم ويتحدث عن «فحص رسمي».",
     "question": "Wie beurteilen Sie Kleidung und Vorgehen strafrechtlich und gewerberechtlich?",
     "questionAr": "كيف تقيّم الزي والإجراء من الناحية الجنائية ومن ناحية قانون مزاولة المهنة؟",
     "expected": [
@@ -103,9 +103,9 @@
       "Sofort: Jacke ablegen, Vorgesetzten informieren, Vorfall dokumentieren; auch das Unternehmen haftet."
     ],
     "expectedAr": [
-      "اَلَعَبَاَرَةَ وَاَلَتَصَمَيَمَ اَلَشَبَيَهَ بَاَلَزَيَ اَلَشَرَطَيَ غَيَرَ جَاَئَزَيَنَ، إَذَ يَجَبَ أَنَ يَتَمَيَزَ زَيَ اَلَحَرَاَسَةَ بَوَضَوَحَ عَنَ اَلَأَزَيَاَءَ اَلَرَسَمَيَةَ.",
+      "العبارة والتصميم الشبيه بالزي الشرطي غير جائزين، إذ يجب أن يتميز زي الحراسة بوضوح عن الأزياء الرسمية.",
       "من يمارس صلاحيات شرطية دون أن يكون موظفًا رسميًا يرتكب جريمة انتحال الوظيفة العامة.",
-      "لَاَ يَجَوَزَ لَهَ طَلَبَ إَثَبَاَتَ اَلَهَوَيَةَ، وَلَهَ فَقَطَ اَلَحَقَوَقَ اَلَمَمَنَوَحَةَ لَكَلَ شَخَصَ.",
+      "لا يجوز له طلب إثبات الهوية، وله فقط الحقوق الممنوحة لكل شخص.",
       "فورًا: خلع السترة وإبلاغ المسؤول وتوثيق الواقعة، مع مسؤولية الشركة أيضًا."
     ],
     "criteria": [
@@ -125,7 +125,7 @@
     "situation": "Ein Mitarbeiter hält am Eingang eines Einkaufszentrums einen Jugendlichen auf, weil er ihn für einen Randalierer vom Vortag hält. Er sagt: „Ausweis her, sonst rufe ich die Polizei, und bis die kommt, bleibst du hier.“",
     "situationAr": "يوقف موظف عند مدخل مركز تجاري شابًا يظنه أحد مثيري الشغب من اليوم السابق. يقول له: «أعطني هويتك، وإلا اتصلت بالشرطة، وإلى أن تأتي ستبقى هنا».",
     "question": "Darf der Mitarbeiter die Identität feststellen und den Jugendlichen festhalten?",
-    "questionAr": "هَلَ يَجَوَزَ لَلَمَوَظَفَ اَلَتَحَقَقَ مَنَ اَلَهَوَيَةَ وَاَحَتَجَاَزَ اَلَشَاَبَ؟",
+    "questionAr": "هل يجوز للموظف التحقق من الهوية واحتجاز الشاب؟",
     "expected": [
       "Eine Identitätsfeststellung ist eine hoheitliche Befugnis; Sicherheitspersonal darf sie nicht erzwingen.",
       "Er darf um freiwillige Angabe von Namen und Anschrift bitten und einen freiwillig gezeigten Ausweis ansehen.",
@@ -134,11 +134,11 @@
       "Bei begründetem Verdacht: Polizei rufen, Beobachtung schildern, keine Drohung, keinen Zwang."
     ],
     "expectedAr": [
-      "اَلَتَحَقَقَ مَنَ اَلَهَوَيَةَ صَلَاَحَيَةَ سَلَطَوَيَةَ، وَلَاَ يَجَوَزَ لَحَرَاَسَ اَلَأَمَنَ فَرَضَهَاَ.",
+      "التحقق من الهوية صلاحية سلطوية، ولا يجوز لحراس الأمن فرضها.",
       "يجوز له أن يطلب طوعًا ذكر الاسم والعنوان وأن ينظر إلى هوية يقدمها الشخص بمحض إرادته.",
       "الاحتجاز لا يجوز إلا وفق المادة 127 من قانون الإجراءات الجنائية أو في حال اعتداء جارٍ، وكلاهما غير متوافر هنا.",
-      "يَجَوَزَ لَهَ اَلَإَعَلَاَنَ عَنَ اَسَتَدَعَاَءَ اَلَشَرَطَةَ، لَكَنَ لَاَ يَجَوَزَ اَحَتَجَاَزَهَ حَتَىَ وَصَوَلَهَاَ.",
-      "عَنَدَ وَجَوَدَ شَبَهَةَ مَعَقَوَلَةَ: اَسَتَدَعَاَءَ اَلَشَرَطَةَ وَوَصَفَ اَلَمَلَاَحَظَاَتَ دَوَنَ تَهَدَيَدَ أَوَ إَكَرَاَهَ."
+      "يجوز له الإعلان عن استدعاء الشرطة، لكن لا يجوز احتجازه حتى وصولها.",
+      "عند وجود شبهة معقولة: استدعاء الشرطة ووصف الملاحظات دون تهديد أو إكراه."
     ],
     "criteria": [
       "Erkennt die fehlende Befugnis zur Identitätsfeststellung.",
@@ -157,7 +157,7 @@
     "situation": "Vor einer Filiale demonstrieren 30 Menschen mit Plakaten gegen den Betreiber. Zwei Sicherheitsmitarbeiter sollen die Kundeneingänge freihalten. Ein Mitarbeiter will die Plakate einsammeln und die Gruppe vom Gehweg drängen.",
     "situationAr": "أمام أحد الفروع يتظاهر 30 شخصًا بلافتات ضد المشغّل. يُكلَّف حارسان بإبقاء مداخل الزبائن خالية. يريد أحد الموظفين جمع اللافتات وإبعاد المجموعة عن الرصيف.",
     "question": "Was dürfen die Sicherheitsmitarbeiter, was nicht?",
-    "questionAr": "مَاَ اَلَذَيَ يَجَوَزَ لَحَاَرَسَيَ اَلَأَمَنَ فَعَلَهَ وَمَاَ اَلَذَيَ لَاَ يَجَوَزَ؟",
+    "questionAr": "ما الذي يجوز لحارسي الأمن فعله وما الذي لا يجوز؟",
     "expected": [
       "Die Versammlung auf öffentlichem Verkehrsraum ist geschützt; Sicherheitspersonal darf sie nicht auflösen oder behindern.",
       "Auf dem Gehweg haben sie keine Befugnisse – nur die Polizei kann Maßnahmen treffen, etwa einen Platzverweis.",
@@ -166,8 +166,8 @@
       "Nötigenfalls den Betriebsablauf anpassen, etwa einen Nebeneingang öffnen, statt zu eskalieren."
     ],
     "expectedAr": [
-      "اَلَتَجَمَعَ فَيَ اَلَطَرَيَقَ اَلَعَاَمَ مَحَمَيَ، وَلَاَ يَجَوَزَ لَحَرَاَسَ اَلَأَمَنَ حَلَهَ أَوَ إَعَاَقَتَهَ.",
-      "عَلَىَ اَلَرَصَيَفَ لَاَ يَمَلَكَوَنَ أَيَ صَلَاَحَيَاَتَ، فَاَلَشَرَطَةَ وَحَدَهَاَ يَمَكَنَهَاَ اَتَخَاَذَ إَجَرَاَءَاَتَ مَثَلَ اَلَطَرَدَ.",
+      "التجمع في الطريق العام محمي، ولا يجوز لحراس الأمن حله أو إعاقته.",
+      "على الرصيف لا يملكون أي صلاحيات، فالشرطة وحدها يمكنها اتخاذ إجراءات مثل الطرد.",
       "يؤمّنون مدخل المبنى والمساحة الخاضعة لحق المنزل ويبقون البوابة وطرق النجاة خالية.",
       "لا جمع للافتات ولا عنف ولا استفزاز؛ وعند الإعاقة تُستدعى الشرطة وتُوثَّق الواقعة.",
       "عند الحاجة يُعدَّل سير العمل، مثل فتح مدخل جانبي، بدل التصعيد."
@@ -199,9 +199,9 @@
     ],
     "expectedAr": [
       "حرية الصحافة تسري أيضًا على الأماكن الخاصة، لكن المشغّل يقرر في إطار حق المنزل، ويمكنه تقييد الدخول والتصوير.",
-      "لَاَ يَجَوَزَ أَخَذَ اَلَكَاَمَيَرَاَ أَوَ حَذَفَ اَلَصَوَرَ، فَذَلَكَ إَكَرَاَهَ وَاَعَتَدَاَءَ عَلَىَ اَلَحَيَاَزَةَ.",
+      "لا يجوز أخذ الكاميرا أو حذف الصور، فذلك إكراه واعتداء على الحيازة.",
       "يُنبَّه المصور بأدب إلى لائحة المكان، وعند الحاجة يصدر المشغّل حظر دخول ويُطلب منه المغادرة.",
-      "تَصَوَيَرَ اَلَزَوَاَرَ لَاَ يَجَوَزَ إَلَاَ بَمَوَاَفَقَتَهَمَ أَوَ وَفَقَ أَحَكَاَمَ حَمَاَيَةَ اَلَصَوَرَةَ، وَيَمَكَنَ لَلَمَتَضَرَرَيَنَ تَقَدَيَمَ شَكَوَىَ.",
+      "تصوير الزوار لا يجوز إلا بموافقتهم أو وفق أحكام حماية الصورة، ويمكن للمتضررين تقديم شكوى.",
       "عند الرفض تُستدعى الشرطة دون عنف وتُوثَّق الواقعة."
     ],
     "criteria": [
@@ -221,7 +221,7 @@
     "situation": "Im Einkaufszentrum sitzt ein etwa fünfjähriges Mädchen weinend auf einer Bank. Die Mutter ist nicht auffindbar. Der Sicherheitsmitarbeiter will das Kind ins Büro bringen und dort „festhalten“, bis jemand kommt.",
     "situationAr": "في مركز تجاري تجلس طفلة في الخامسة تقريبًا وهي تبكي على مقعد. لا أثر لأمها. يريد موظف الأمن أخذها إلى المكتب و«احتجازها» هناك حتى يأتي أحد.",
     "question": "Was ist zu tun, und wo liegen die Grenzen?",
-    "questionAr": "مَاَ اَلَوَاَجَبَ فَعَلَهَ، وَأَيَنَ تَكَمَنَ اَلَحَدَوَدَ؟",
+    "questionAr": "ما الواجب فعله، وأين تكمن الحدود؟",
     "expected": [
       "Das Kind aus der Gefahrenzone holen und beaufsichtigen ist zulässig – Obhut statt Freiheitsentziehung.",
       "Kein Einsperren, keine Fixierung, keine Zwangsdurchsuchung; die Tür bleibt offen und eine zweite Person ist dabei.",
@@ -232,7 +232,7 @@
     "expectedAr": [
       "إبعاد الطفلة عن منطقة الخطر والاعتناء بها جائز، فهو رعاية وليس سلبًا للحرية.",
       "لا إغلاق ولا تقييد للحركة ولا تفتيش قسري؛ يبقى الباب مفتوحًا ويحضر شخص ثانٍ.",
-      "إَعَلَاَنَ عَبَرَ مَكَبَرَ اَلَصَوَتَ وَاَلَاَتَصَاَلَ بَاَلَشَرَطَةَ أَوَ مَكَتَبَ رَعَاَيَةَ اَلَشَبَاَبَ وَاَلَبَحَثَ عَنَ اَلَأَهَلَ.",
+      "إعلان عبر مكبر الصوت والاتصال بالشرطة أو مكتب رعاية الشباب والبحث عن الأهل.",
       "عند الحضور للاستلام تُفحص الهوية ويُوثَّق التسليم بالوقت والاسم.",
       "مصلحة الطفل والتناسب مقدمان، ولا تُسلَّم بيانات إلى غير المعنيين."
     ],
@@ -251,9 +251,9 @@
     "id": "MO-ORA-009",
     "section": "r01",
     "situation": "Nach mehreren Diebstählen bittet die Polizei den Sicherheitsdienst, „alle Besucher beim Verlassen zu durchsuchen“. Der Objektleiter ist einverstanden. Ein Mitarbeiter beginnt, Taschen zu öffnen.",
-    "situationAr": "بَعَدَ عَدَةَ سَرَقَاَتَ تَطَلَبَ اَلَشَرَطَةَ مَنَ اَلَأَمَنَ «تَفَتَيَشَ جَمَيَعَ اَلَزَوَاَرَ عَنَدَ اَلَخَرَوَجَ». يَوَاَفَقَ مَدَيَرَ اَلَمَبَنَىَ، وَيَبَدَأَ أَحَدَ اَلَمَوَظَفَيَنَ بَفَتَحَ اَلَحَقَاَئَبَ.",
+    "situationAr": "بعد عدة سرقات تطلب الشرطة من الأمن «تفتيش جميع الزوار عند الخروج». يوافق مدير المبنى، ويبدأ أحد الموظفين بفتح الحقائب.",
     "question": "Ist das zulässig? Wie ist die Rechtslage?",
-    "questionAr": "هَلَ هَذَاَ جَاَئَزَ؟ مَاَ اَلَوَضَعَ اَلَقَاَنَوَنَيَ؟",
+    "questionAr": "هل هذا جائز؟ما الوضع القانوني؟",
     "expected": [
       "Eine Durchsuchung greift in das allgemeine Persönlichkeitsrecht ein; Sicherheitspersonal hat dafür keine Befugnis.",
       "Eine anlasslose Kontrolle aller Besucher ist nur als freiwillige Einlasskontrolle auf privatem Gelände möglich, mit klaren Bedingungen und ohne Zwang.",
@@ -262,10 +262,10 @@
       "Kein Öffnen von Taschen ohne Einwilligung; bei Verdacht die Polizei rufen."
     ],
     "expectedAr": [
-      "اَلَتَفَتَيَشَ تَدَخَلَ فَيَ اَلَحَقَ اَلَعَاَمَ فَيَ اَلَشَخَصَيَةَ، وَلَاَ يَمَلَكَ حَرَاَسَ اَلَأَمَنَ صَلَاَحَيَةَ لَهَ.",
-      "اَلَفَحَصَ اَلَشَاَمَلَ دَوَنَ سَبَبَ لَاَ يَجَوَزَ إَلَاَ كَفَحَصَ دَخَوَلَ طَوَعَيَ فَيَ مَكَاَنَ خَاَصَ، بَشَرَوَطَ وَاَضَحَةَ وَدَوَنَ إَكَرَاَهَ.",
-      "مَنَ يَرَفَضَ اَلَفَحَصَ يَمَكَنَ مَنَعَهَ مَنَ اَلَدَخَوَلَ، لَكَنَ لَاَ يَجَوَزَ تَفَتَيَشَهَ.",
-      "لَاَ يَمَكَنَ لَلَشَرَطَةَ نَقَلَ إَجَرَاَءَاَتَهَاَ إَلَىَ حَرَاَسَ أَمَنَ خَاَصَيَنَ، وَاَلَأَشَخَاَصَ غَيَرَ اَلَمَعَنَيَيَنَ لَيَسَوَاَ مَسَبَبَيَنَ لَلَخَطَرَ وَلَاَ يَجَوَزَ اَسَتَخَدَاَمَهَمَ دَوَنَ أَسَاَسَ قَاَنَوَنَيَ.",
+      "التفتيش تدخل في الحق العام في الشخصية، ولا يملك حراس الأمن صلاحية له.",
+      "الفحص الشامل دون سبب لا يجوز إلا كفحص دخول طوعي في مكان خاص، بشروط واضحة ودون إكراه.",
+      "من يرفض الفحص يمكن منعه من الدخول، لكن لا يجوز تفتيشه.",
+      "لا يمكن للشرطة نقل إجراءاتها إلى حراس أمن خاصين، والأشخاص غير المعنيين ليسوا مسببين للخطر ولا يجوز استخدامهم دون أساس قانوني.",
       "لا فتح للحقائب دون موافقة، وعند الشبهة تُستدعى الشرطة."
     ],
     "criteria": [
@@ -317,7 +317,7 @@
     "situation": "Ein Auftraggeber stellt fest, dass die Firma, die sein Wohnhaus bewacht, die Nachtschicht an einen Einzelunternehmer weitergegeben hat, der keine Erlaubnis nach § 34a GewO besitzt. Der Mann trägt eine Weste mit dem Logo der beauftragten Firma.",
     "situationAr": "يكتشف صاحب الطلب أن الشركة المكلفة بحراسة مبناه السكني أحالت وردية الليل إلى مقاول فردي لا يملك ترخيصًا وفق المادة 34a من قانون تنظيم الحرف. ويرتدي الرجل سترة تحمل شعار الشركة المتعاقدة.",
     "question": "Welche gewerberechtlichen Probleme sehen Sie, und was ist zu veranlassen?",
-    "questionAr": "مَاَ اَلَمَشَاَكَلَ اَلَقَاَنَوَنَيَةَ اَلَتَيَ تَرَاَهَاَ، وَمَاَ اَلَوَاَجَبَ فَعَلَهَ؟",
+    "questionAr": "ما المشاكل القانونية التي تراها، وما الواجب فعله؟",
     "expected": [
       "Bewachung ist erlaubnispflichtig; ohne Erlaubnis ist die Tätigkeit unzulässig.",
       "Eine Weitergabe an einen nicht erlaubten Dritten ist unzulässig; der Auftragnehmer bleibt für die ordnungsgemäße Durchführung verantwortlich.",
@@ -330,7 +330,7 @@
       "لا يجوز للمتعاقد إحالة مهام الحراسة إلى طرف غير مرخّص، ويبقى مسؤولًا عن التنفيذ السليم.",
       "الحارس نفسه يحتاج أيضًا إلى الموثوقية ودورة التأهيل.",
       "المعالجة: إيقاف الإسناد فورًا وإبلاغ الجهة المختصة ومراجعة العقد والمطالبة كتابيًا بالتصحيح.",
-      "شَعَاَرَ اَلَشَرَكَةَ عَلَىَ زَيَ شَخَصَ آَخَرَ يَوَهَمَ بَتَبَعَيَةَ غَيَرَ قَاَئَمَةَ."
+      "شعار الشركة على زي شخص آخر يوهم بتبعية غير قائمة."
     ],
     "criteria": [
       "Erkennt die Erlaubnispflicht als höchstpersönliche Voraussetzung.",
@@ -347,9 +347,9 @@
     "id": "MO-ORA-012",
     "section": "r01",
     "situation": "Bei einem verkaufsoffenen Sonntag staut sich der Verkehr vor dem Parkhaus. Der Center-Manager fordert die Security auf, „den Verkehr auf der Straße zu regeln und Autos anzuhalten“. Ein Mitarbeiter stellt sich mit Kelle auf die Fahrbahn.",
-    "situationAr": "فَيَ أَحَدَ أَيَاَمَ اَلَأَحَدَ اَلَمَفَتَوَحَةَ تَتَكَدَسَ اَلَسَيَاَرَاَتَ أَمَاَمَ اَلَمَرَآَبَ. يَطَلَبَ مَدَيَرَ اَلَمَرَكَزَ مَنَ اَلَأَمَنَ «تَنَظَيَمَ اَلَمَرَوَرَ فَيَ اَلَشَاَرَعَ وَإَيَقَاَفَ اَلَسَيَاَرَاَتَ». يَقَفَ مَوَظَفَ بَإَشَاَرَةَ يَدَ عَلَىَ اَلَطَرَيَقَ.",
+    "situationAr": "في أحد أيام الأحد المفتوحة تتكدس السيارات أمام المرآب. يطلب مدير المركز من الأمن «تنظيم المرور في الشارع وإيقاف السيارات». يقف موظف بإشارة يد على الطريق.",
     "question": "Darf der Sicherheitsdienst den Verkehr auf der öffentlichen Straße regeln?",
-    "questionAr": "هَلَ يَجَوَزَ لَشَرَكَةَ اَلَحَرَاَسَةَ تَنَظَيَمَ اَلَمَرَوَرَ فَيَ اَلَطَرَيَقَ اَلَعَاَمَ؟",
+    "questionAr": "هل يجوز لشركة الحراسة تنظيم المرور في الطريق العام؟",
     "expected": [
       "Nein – Verkehrsregelung auf öffentlichen Straßen ist Aufgabe der Polizei und der Straßenverkehrsbehörde.",
       "Private dürfen nur auf privatem Gelände einweisen, etwa an der Einfahrt zum Parkhaus.",
@@ -358,10 +358,10 @@
       "Bei Gefahr sofort zurückziehen und den Vorgang dokumentieren."
     ],
     "expectedAr": [
-      "لَاَ، فَتَنَظَيَمَ اَلَمَرَوَرَ فَيَ اَلَطَرَقَ اَلَعَاَمَةَ مَنَ مَهَاَمَ اَلَشَرَطَةَ وَهَيَئَةَ اَلَمَرَوَرَ اَلَمَخَتَصَةَ.",
-      "لَلَأَفَرَاَدَ تَنَظَيَمَ اَلَدَخَوَلَ دَاَخَلَ اَلَمَلَكَيَةَ اَلَخَاَصَةَ فَقَطَ، مَثَلَ مَدَخَلَ اَلَمَرَآَبَ.",
+      "لا، فتنظيم المرور في الطرق العامة من مهام الشرطة وهيئة المرور المختصة.",
+      "للأفراد تنظيم الدخول داخل الملكية الخاصة فقط، مثل مدخل المرآب.",
       "الوقوف على الطريق يعرّض الشخص لخطر كبير، ولا يجوز دون تأمين.",
-      "اَلَصَوَاَبَ: طَلَبَ اَلَشَرَطَةَ أَوَ مَكَتَبَ اَلَنَظَاَمَ اَلَعَاَمَ، وَتَنَظَيَمَ اَلَوَصَوَلَ دَاَخَلَ اَلَعَقَاَرَ وَوَضَعَ اَلَحَوَاَجَزَ وَفَقَ تَعَلَيَمَاَتَ.",
+      "الصواب: طلب الشرطة أو مكتب النظام العام، وتنظيم الوصول داخل العقار ووضع الحواجز وفق تعليمات.",
       "عند الخطر يُنسحب فورًا وتُوثَّق الواقعة."
     ],
     "criteria": [
@@ -390,11 +390,11 @@
       "Rechtsgrundlage ist das berechtigte Interesse nach Art. 6 Abs. 1 lit. f DSGVO und § 4 BDSG; die Abwägung ist zu dokumentieren."
     ],
     "expectedAr": [
-      "اَلَضَرَوَرَةَ وَتَحَدَيَدَ اَلَغَرَضَ: فَقَطَ مَنَطَقَةَ اَلَدَخَوَلَ اَلَخَاَصَةَ، لَاَ اَلَرَصَيَفَ وَلَاَ اَلَمَتَجَرَ اَلَمَجَاَوَرَ.",
-      "إَشَعَاَرَ وَفَقَ اَلَمَاَدَةَ 13 مَنَ اَلَلَاَئَحَةَ اَلَعَاَمَةَ لَحَمَاَيَةَ اَلَبَيَاَنَاَتَ قَبَلَ اَلَدَخَوَلَ، يَذَكَرَ اَلَغَرَضَ وَاَلَمَسَؤَوَلَ وَجَهَةَ اَلَاَتَصَاَلَ.",
+      "الضرورة وتحديد الغرض: فقط منطقة الدخول الخاصة، لا الرصيف ولا المتجر المجاور.",
+      "إشعار وفق المادة 13 من اللائحة العامة لحماية البيانات قبل الدخول، يذكر الغرض والمسؤول وجهة الاتصال.",
       "مدة الحفظ أقصر ما يمكن، عادة أيام قليلة لا 90 يومًا بشكل ثابت.",
-      "اَلَوَصَوَلَ لَلَمَصَرَحَ لَهَمَ فَقَطَ مَعَ سَجَلَ وَحَذَفَ مَنَظَمَ.",
-      "اَلَأَسَاَسَ اَلَقَاَنَوَنَيَ هَوَ اَلَمَصَلَحَةَ اَلَمَشَرَوَعَةَ وَفَقَ اَلَمَاَدَةَ 6 اَلَفَقَرَةَ 1 حَرَفَ f وَاَلَلَاَئَحَةَ اَلَأَلَمَاَنَيَةَ لَحَمَاَيَةَ اَلَبَيَاَنَاَتَ، مَعَ تَوَثَيَقَ اَلَمَوَاَزَنَةَ."
+      "الوصول للمصرح لهم فقط مع سجل وحذف منظم.",
+      "الأساس القانوني هو المصلحة المشروعة وفق المادة 6 الفقرة 1 حرف f واللائحة الألمانية لحماية البيانات، مع توثيق الموازنة."
     ],
     "criteria": [
       "Erkennt die unzulässige Erfassung fremder Flächen.",
@@ -413,7 +413,7 @@
     "situation": "Ein Kunde verlangt vom Sicherheitsdienst „alle Daten und die Videoaufzeichnung von letzter Woche“, in der er bei einem Streit gefilmt wurde. Auf den Bildern sind auch andere Personen zu sehen.",
     "situationAr": "يطلب زبون من شركة الحراسة «كل البيانات وتسجيل الفيديو من الأسبوع الماضي» الذي ظهر فيه أثناء مشاجرة. وفي الصور أشخاص آخرون أيضًا.",
     "question": "Wie bearbeiten Sie das Auskunftsersuchen?",
-    "questionAr": "كَيَفَ تَعَاَلَجَ طَلَبَ اَلَاَطَلَاَعَ؟",
+    "questionAr": "كيف تعالج طلب الاطلاع؟",
     "expected": [
       "Zuständigkeit klären: Verantwortlicher ist der Betreiber; der Sicherheitsdienst leitet das Ersuchen weiter oder handelt im Auftrag.",
       "Identität prüfen und dann unentgeltlich Auskunft erteilen, grundsätzlich binnen eines Monats.",
@@ -424,7 +424,7 @@
     "expectedAr": [
       "توضيح الاختصاص: المسؤول عن المعالجة هو مشغّل المكان، والشركة تحيل الطلب إليه أو تتصرف بموجب التفويض.",
       "التحقق من هوية الطالب ثم منح المعلومات مجانًا، من حيث المبدأ خلال شهر.",
-      "تَسَجَيَلَاَتَ اَلَفَيَدَيَوَ بَيَاَنَاَتَ شَخَصَيَةَ، وَيَجَبَ إَخَفَاَءَ وَجَوَهَ اَلَأَشَخَاَصَ اَلَآَخَرَيَنَ.",
+      "تسجيلات الفيديو بيانات شخصية، ويجب إخفاء وجوه الأشخاص الآخرين.",
       "لا تُكشف بيانات أشخاص آخرين ولا التقييمات الداخلية.",
       "الرفض يكون مسببًا فقط، ويبقى طريق الشكوى والجهة الرقابية مفتوحًا."
     ],
@@ -445,7 +445,7 @@
     "situation": "Nach einer Körperverletzung im Club fragt ein Polizist am Telefon nach den Personalien des Gastes und bittet um Übersendung der Videoaufnahme per E-Mail „zur Vereinfachung“. Der Mitarbeiter will kooperieren.",
     "situationAr": "بعد اعتداء جسدي في ملهى، يسأل شرطي هاتفيًا عن بيانات الزائر ويطلب إرسال تسجيل الفيديو بالبريد الإلكتروني «للتبسيط». الموظف يريد التعاون.",
     "question": "Dürfen die Daten übermittelt werden, und in welcher Form?",
-    "questionAr": "هَلَ يَجَوَزَ نَقَلَ اَلَبَيَاَنَاَتَ، وَبَأَيَ شَكَلَ؟",
+    "questionAr": "هل يجوز نقل البيانات، وبأي شكل؟",
     "expected": [
       "Personenbezogene Daten nur mit Rechtsgrundlage übermitteln; bei einer Anordnung nach § 95 StPO besteht eine Herausgabepflicht.",
       "Ohne Anordnung ist die Übermittlung nur bei berechtigtem Interesse und nach dokumentierter Abwägung zulässig.",
@@ -455,9 +455,9 @@
     ],
     "expectedAr": [
       "لا تُنقل البيانات الشخصية إلا بأساس قانوني، وعند وجود أمر وفق المادة 95 من قانون الإجراءات الجنائية يوجد واجب تسليم.",
-      "دَوَنَ أَمَرَ، لَاَ يَجَوَزَ اَلَنَقَلَ إَلَاَ عَنَدَ مَصَلَحَةَ مَشَرَوَعَةَ وَبَعَدَ مَوَاَزَنَةَ مَوَثَقَةَ.",
+      "دون أمر، لا يجوز النقل إلا عند مصلحة مشروعة وبعد موازنة موثقة.",
       "الشركة تسلّم فقط ما أذن به المسؤول وتوثّق الطلب.",
-      "فَحَصَ اَلَنَطَاَقَ: فَقَطَ اَلَمَشَهَدَ اَلَلَاَزَمَ لَاَ كَلَ اَلَبَيَاَنَاَتَ.",
+      "فحص النطاق: فقط المشهد اللازم لا كل البيانات.",
       "التسليم في مركز الشرطة أو عبر المسؤول، لا ببريد إلكتروني غير مؤمّن."
     ],
     "criteria": [
@@ -477,7 +477,7 @@
     "situation": "Am Empfang eines Bürogebäudes sollen alle Besucher den Personalausweis abgeben, und die Empfangskraft soll eine Kopie anfertigen. Der Empfangschef sagt: „Das machen alle so.“",
     "situationAr": "في استقبال مبنى إداري يُفترض أن يسلّم كل زائر بطاقة هويته وأن تنسخ موظفة الاستقبال صورة منها. يقول رئيس الاستقبال: «الجميع يفعل ذلك».",
     "question": "Ist das datenschutzrechtlich zulässig?",
-    "questionAr": "هَلَ هَذَاَ جَاَئَزَ مَنَ نَاَحَيَةَ حَمَاَيَةَ اَلَبَيَاَنَاَتَ؟",
+    "questionAr": "هل هذا جائز من ناحية حماية البيانات؟",
     "expected": [
       "Nein, Ausweiskopien sind dafür nicht erforderlich; Name, Firma und Ansprechpartner genügen in der Regel.",
       "Datenminimierung: nur erheben, was für den Besucherzweck nötig ist.",
@@ -486,9 +486,9 @@
       "Besser: Besucher tragen sich selbst ein, der Ausweis wird nur geprüft."
     ],
     "expectedAr": [
-      "لَاَ، فَنَسَخَ اَلَهَوَيَاَتَ غَيَرَ ضَرَوَرَيَ لَهَذَاَ اَلَغَرَضَ؛ اَلَاَسَمَ وَاَلَشَرَكَةَ وَاَلَشَخَصَ اَلَمَسَؤَوَلَ تَكَفَيَ عَاَدَةَ.",
+      "لا، فنسخ الهويات غير ضروري لهذا الغرض؛ الاسم والشركة والشخص المسؤول تكفي عادة.",
       "تقليل البيانات: لا يُجمع إلا ما تحتاجه غاية الزيارة.",
-      "اَلَاَطَلَاَعَ عَلَىَ اَلَهَوَيَةَ لَيَسَ كَنَسَخَهَاَ وَحَفَظَهَاَ.",
+      "الاطلاع على الهوية ليس كنسخها وحفظها.",
       "إذا كان النسخ لا مفر منه فهو يحتاج أساسًا قانونيًا وإشعارًا ومدة حذف قصيرة وحفظًا آمنًا.",
       "الأفضل أن يسجّل الزائر بياناته بنفسه مع الاكتفاء بالاطلاع على الهوية."
     ],
@@ -509,7 +509,7 @@
     "situation": "Ein Fitnessstudio will die Gästeliste einer Eröffnung an einen Getränkehersteller weitergeben, damit dieser Werbung schickt. Die Liste enthält Namen, E-Mail-Adressen und Telefonnummern. Der Sicherheitsdienst hat sie beim Einlass geführt.",
     "situationAr": "يريد نادٍ رياضي تسليم قائمة ضيوف حفل افتتاح إلى شركة مشروبات لإرسال إعلانات. تضم القائمة أسماء وبريدًا إلكترونيًا وأرقام هاتف. وقد أعدّها الأمن عند فحص الدخول.",
     "question": "Darf die Liste weitergegeben werden?",
-    "questionAr": "هَلَ يَجَوَزَ تَسَلَيَمَ اَلَقَاَئَمَةَ؟",
+    "questionAr": "هل يجوز تسليم القائمة؟",
     "expected": [
       "Nein, nicht ohne Einwilligung der Betroffenen oder eine andere Rechtsgrundlage; Werbung ist ein anderer Zweck.",
       "Zweckbindung: Daten aus der Einlasskontrolle dürfen nicht für Werbung genutzt werden.",
@@ -518,11 +518,11 @@
       "Richtig: Liste nach der Veranstaltung löschen oder nur für den vereinbarten Zweck aufbewahren."
     ],
     "expectedAr": [
-      "لَاَ، لَيَسَ دَوَنَ مَوَاَفَقَةَ أَصَحَاَبَ اَلَبَيَاَنَاَتَ أَوَ أَسَاَسَ قَاَنَوَنَيَ آَخَرَ، فَاَلَإَعَلَاَنَ غَرَضَ مَخَتَلَفَ.",
+      "لا، ليس دون موافقة أصحاب البيانات أو أساس قانوني آخر، فالإعلان غرض مختلف.",
       "تحديد الغرض: بيانات فحص الدخول لا تُستخدم للإعلان.",
-      "يَجَبَ أَنَ تَكَوَنَ اَلَمَوَاَفَقَةَ حَرَةَ وَمَسَتَنَيَرَةَ وَمَنَفَصَلَةَ عَنَ اَلَمَشَاَرَكَةَ، مَعَ إَمَكَاَنَيَةَ سَحَبَهَاَ.",
+      "يجب أن تكون الموافقة حرة ومستنيرة ومنفصلة عن المشاركة، مع إمكانية سحبها.",
       "الشركة كمعالج بالتفويض تسلّم فقط بناءً على تعليمات المسؤول.",
-      "اَلَصَوَاَبَ: حَذَفَ اَلَقَاَئَمَةَ بَعَدَ اَلَفَعَاَلَيَةَ أَوَ حَفَظَهَاَ لَلَغَرَضَ اَلَمَتَفَقَ عَلَيَهَ فَقَطَ."
+      "الصواب: حذف القائمة بعد الفعالية أو حفظها للغرض المتفق عليه فقط."
     ],
     "criteria": [
       "Erkennt die Zweckbindung und das Fehlen einer Einwilligung.",
@@ -541,7 +541,7 @@
     "situation": "Ein Besucher filmt einen Security-Mitarbeiter bei einer Kontrolle und lädt das Video mit dessen Gesicht und Namen in ein soziales Netzwerk. Der Mitarbeiter will ihm das Handy entreißen.",
     "situationAr": "يصور زائر موظف أمن أثناء فحص ويحمّل الفيديو الذي يظهر فيه وجه الموظف واسمه على شبكة اجتماعية. يريد الموظف انتزاع الهاتف منه.",
     "question": "Wie ist die Rechtslage, und was tut der Mitarbeiter?",
-    "questionAr": "مَاَ اَلَوَضَعَ اَلَقَاَنَوَنَيَ، وَمَاَذَاَ يَفَعَلَ اَلَمَوَظَفَ؟",
+    "questionAr": "ما الوضع القانوني، وماذا يفعل الموظف؟",
     "expected": [
       "Filmen im halböffentlichen Bereich ist nicht automatisch verboten; die Veröffentlichung braucht eine Rechtsgrundlage.",
       "Das Handy darf nicht weggenommen oder gelöscht werden; das wäre Nötigung und verbotene Eigenmacht.",
@@ -551,10 +551,10 @@
     ],
     "expectedAr": [
       "التصوير في الأماكن شبه العامة ليس ممنوعًا تلقائيًا، لكن النشر يحتاج أساسًا قانونيًا.",
-      "لَاَ يَجَوَزَ أَخَذَ اَلَهَاَتَفَ أَوَ حَذَفَ اَلَمَحَتَوَىَ، فَذَلَكَ إَكَرَاَهَ وَاَعَتَدَاَءَ عَلَىَ اَلَحَيَاَزَةَ.",
+      "لا يجوز أخذ الهاتف أو حذف المحتوى، فذلك إكراه واعتداء على الحيازة.",
       "الهدوء وعدم التدافع أمام الكاميرا والتنبيه إلى الحق في الشخصية وإشراك المشغّل.",
-      "تَأَمَيَنَ اَلَأَدَلَةَ مَثَلَ لَقَطَةَ اَلَشَاَشَةَ وَاَلَشَهَوَدَ وَاَلَلَجَوَءَ إَلَىَ اَلَطَرَيَقَ اَلَمَدَنَيَ ضَدَ اَلَنَشَرَ.",
-      "اَلَمَسَؤَوَلَيَةَ اَلَجَنَاَئَيَةَ وَفَقَ اَلَمَاَدَةَ 201a مَنَ قَاَنَوَنَ اَلَعَقَوَبَاَتَ لَاَ تَتَحَقَقَ إَلَاَ فَيَ حَاَلَاَتَ مَحَمَيَةَ خَاَصَةَ."
+      "تأمين الأدلة مثل لقطة الشاشة والشهود واللجوء إلى الطريق المدني ضد النشر.",
+      "المسؤولية الجنائية وفق المادة 201a من قانون العقوبات لا تتحقق إلا في حالات محمية خاصة."
     ],
     "criteria": [
       "Trennt Aufnahme und Veröffentlichung.",
@@ -583,9 +583,9 @@
     ],
     "expectedAr": [
       "تغيير غير جائز للغرض: لا تُعالج بيانات المراقبة إلا للغرض المحدد.",
-      "اَلَإَفَشَاَءَ إَلَىَ اَلَغَيَرَ دَوَنَ أَسَاَسَ قَاَنَوَنَيَ يَنَتَهَكَ اَلَحَقَ فَيَ اَلَشَخَصَيَةَ.",
+      "الإفشاء إلى الغير دون أساس قانوني ينتهك الحق في الشخصية.",
       "على مستوى العمل قد يواجه إنذارًا أو إنهاء الخدمة، وعلى مستوى حماية البيانات غرامة.",
-      "إَبَلَاَغَ اَلَمَسَؤَوَلَ وَإَيَقَاَفَ صَلَاَحَيَةَ اَلَوَصَوَلَ وَتَوَثَيَقَ اَلَوَاَقَعَةَ.",
+      "إبلاغ المسؤول وإيقاف صلاحية الوصول وتوثيق الواقعة.",
       "عند التشهير الجسيم يلزم أيضًا فحص المسؤولية الجنائية."
     ],
     "criteria": [
@@ -616,8 +616,8 @@
     "expectedAr": [
       "المسؤول هو مشغّل المكان، والشركة معالج بالتفويض ولا تقرر بنفسها.",
       "إحالة الطلب فورًا إلى المسؤول وتوثيق تاريخ استلامه.",
-      "فَحَصَ اَلَحَذَفَ: اَنَتَهَاَءَ اَلَغَرَضَ وَعَدَمَ وَجَوَدَ وَاَجَبَ حَفَظَ أَوَ مَصَاَلَحَ مَضَاَدَةَ رَاَجَحَةَ.",
-      "إَبَلَاَغَ صَاَحَبَ اَلَطَلَبَ بَاَلَنَتَيَجَةَ، وَذَكَرَ اَلَأَسَبَاَبَ عَنَدَ اَلَرَفَضَ.",
+      "فحص الحذف: انتهاء الغرض وعدم وجود واجب حفظ أو مصالح مضادة راجحة.",
+      "إبلاغ صاحب الطلب بالنتيجة، وذكر الأسباب عند الرفض.",
       "إثبات الحذف تقنيًا وتوثيقه."
     ],
     "criteria": [
@@ -637,7 +637,7 @@
     "situation": "Ein Mitarbeiter verliert das Protokollbuch mit Namen, Ausweisnummern und Telefonnummern von 40 Besuchern im Bus. Er meldet es erst drei Tage später dem Objektleiter.",
     "situationAr": "يفقد موظف في الباص دفتر البروتوكول الذي يضم أسماء وأرقام هويات وأرقام هاتف 40 زائرًا. ولا يبلّغ مدير الموقع إلا بعد ثلاثة أيام.",
     "question": "Was muss jetzt passieren?",
-    "questionAr": "مَاَ اَلَذَيَ يَجَبَ أَنَ يَحَدَثَ اَلَآَنَ؟",
+    "questionAr": "ما الذي يجب أن يحدث الآن؟",
     "expected": [
       "Die Datenpanne ernst nehmen und das Risiko für die Betroffenen bewerten.",
       "Meldung an die Aufsichtsbehörde unverzüglich, spätestens binnen 72 Stunden, wenn ein Risiko besteht.",
@@ -646,9 +646,9 @@
       "Der Verantwortliche meldet, nicht der einzelne Mitarbeiter; Meldung und Nachweis intern ablegen."
     ],
     "expectedAr": [
-      "اَلَتَعَاَمَلَ بَجَدَيَةَ مَعَ حَاَدَثَ اَلَبَيَاَنَاَتَ وَتَقَيَيَمَ اَلَخَطَرَ عَلَىَ أَصَحَاَبَهَاَ.",
+      "التعامل بجدية مع حادث البيانات وتقييم الخطر على أصحابها.",
       "إبلاغ الجهة الرقابية فورًا، وبحد أقصى خلال 72 ساعة عند وجود خطر.",
-      "إَبَلَاَغَ أَصَحَاَبَ اَلَبَيَاَنَاَتَ عَنَدَ وَجَوَدَ خَطَرَ مَرَتَفَعَ، مَثَلَ خَطَرَ اَنَتَحَاَلَ اَلَهَوَيَةَ.",
+      "إبلاغ أصحاب البيانات عند وجود خطر مرتفع، مثل خطر انتحال الهوية.",
       "إجراءات فورية: توثيق الفقد وتغيير صلاحيات الوصول وعدم تسجيل أرقام الهويات مستقبلًا.",
       "المسؤول هو من يبلّغ لا الموظف وحده، مع حفظ الإبلاغ وإثباته داخليًا."
     ],
@@ -679,10 +679,10 @@
     ],
     "expectedAr": [
       "المعالجة بالتفويض تحتاج عقدًا مكتوبًا يتضمن الالتزامات وفق المادة 28 من اللائحة العامة لحماية البيانات.",
-      "دَوَنَ عَقَدَ تَكَوَنَ اَلَمَعَاَلَجَةَ غَيَرَ قَاَنَوَنَيَةَ وَتَعَمَلَ اَلَشَرَكَةَ دَوَنَ تَعَلَيَمَاَتَ سَاَرَيَةَ.",
-      "اَلَمَحَتَوَىَ: اَلَمَوَضَوَعَ وَاَلَمَدَةَ وَاَلَغَرَضَ وَأَنَوَاَعَ اَلَبَيَاَنَاَتَ وَاَلَتَقَيَدَ بَاَلَتَعَلَيَمَاَتَ وَاَلَأَمَنَ وَاَلَحَذَفَ وَاَلَمَقَاَوَلَوَنَ اَلَفَرَعَيَوَنَ.",
+      "دون عقد تكون المعالجة غير قانونية وتعمل الشركة دون تعليمات سارية.",
+      "المحتوى: الموضوع والمدة والغرض وأنواع البيانات والتقيد بالتعليمات والأمن والحذف والمقاولون الفرعيون.",
       "لا يجوز استخدام مزوّد سحابي إلا بموافقة المسؤول وبضمانات خاصة به.",
-      "اَلَتَوَضَيَحَ قَبَلَ اَلَبَدَءَ، وَإَلَاَ رَفَضَ اَلَمَهَمَةَ."
+      "التوضيح قبل البدء، وإلا رفض المهمة."
     ],
     "criteria": [
       "Kennt die Pflicht zum Auftragsverarbeitungsvertrag.",
@@ -701,7 +701,7 @@
     "situation": "Der Betreiber möchte die Videoüberwachung im Kassenbereich um Ton erweitern, „damit man die Beschimpfungen später beweisen kann“. Die Kamera hängt über der Kasse, Kunden werden nicht gesondert informiert.",
     "situationAr": "يريد المشغّل توسيع مراقبة الفيديو عند الصندوق لتشمل الصوت «حتى يمكن إثبات الإهانات لاحقًا». الكاميرا معلقة فوق الصندوق ولا يُبلَّغ الزبائن بشكل خاص.",
     "question": "Ist die Tonaufnahme zulässig?",
-    "questionAr": "هَلَ تَسَجَيَلَ اَلَصَوَتَ جَاَئَزَ؟",
+    "questionAr": "هل تسجيل الصوت جائز؟",
     "expected": [
       "Nein – Tonaufnahmen sind ein zusätzlicher, intensiver Eingriff und ohne Einwilligung regelmäßig unzulässig.",
       "Die Videoüberwachung deckt das gesprochene Wort nicht ab; § 201 StGB schützt die Vertraulichkeit des Wortes.",
@@ -710,11 +710,11 @@
       "Tonfunktion abschalten und den Verantwortlichen datenschutzrechtlich prüfen lassen."
     ],
     "expectedAr": [
-      "لَاَ، فَتَسَجَيَلَ اَلَصَوَتَ تَدَخَلَ إَضَاَفَيَ وَجَسَيَمَ وَغَيَرَ جَاَئَزَ عَاَدَةَ دَوَنَ مَوَاَفَقَةَ.",
-      "مَرَاَقَبَةَ اَلَفَيَدَيَوَ لَاَ تَشَمَلَ اَلَكَلَاَمَ اَلَمَنَطَوَقَ، وَاَلَمَاَدَةَ 201 مَنَ قَاَنَوَنَ اَلَعَقَوَبَاَتَ تَحَمَيَ سَرَيَةَ اَلَكَلَمَةَ.",
-      "لَاَفَتَةَ اَلَإَشَعَاَرَ وَحَدَهَاَ لَاَ تَبَرَرَ تَسَجَيَلَ اَلَصَوَتَ.",
-      "تَأَمَيَنَ اَلَأَدَلَةَ بَطَرَيَقَةَ أَخَرَىَ: شَهَوَدَ وَمَلَاَحَظَاَتَ مَكَتَوَبَةَ وَمَرَاَقَبَةَ صَاَمَتَةَ دَوَنَ صَوَتَ.",
-      "إَيَقَاَفَ وَظَيَفَةَ اَلَصَوَتَ وَتَرَكَ اَلَمَسَؤَوَلَ يَفَحَصَ اَلَأَمَرَ مَنَ نَاَحَيَةَ حَمَاَيَةَ اَلَبَيَاَنَاَتَ."
+      "لا، فتسجيل الصوت تدخل إضافي وجسيم وغير جائز عادة دون موافقة.",
+      "مراقبة الفيديو لا تشمل الكلام المنطوق، والمادة 201 من قانون العقوبات تحمي سرية الكلمة.",
+      "لافتة الإشعار وحدها لا تبرر تسجيل الصوت.",
+      "تأمين الأدلة بطريقة أخرى: شهود وملاحظات مكتوبة ومراقبة صامتة دون صوت.",
+      "إيقاف وظيفة الصوت وترك المسؤول يفحص الأمر من ناحية حماية البيانات."
     ],
     "criteria": [
       "Erkennt den Unterschied zwischen Bild und Ton.",
@@ -733,7 +733,7 @@
     "situation": "Nach mehreren Diebstählen hängt der Filialleiter Fotos von vier mutmaßlichen Tätern im Pausenraum aus, mit dem Zusatz „Diese Personen bitte melden“. Die Fotos stammen aus der Videoanlage.",
     "situationAr": "بعد عدة سرقات يعلّق مدير الفرع صور أربعة مشتبه بهم في غرفة الاستراحة مع عبارة «نرجو الإبلاغ عن هؤلاء الأشخاص». الصور مأخوذة من نظام المراقبة.",
     "question": "Ist der Aushang zulässig?",
-    "questionAr": "هَلَ اَلَتَعَلَيَقَ جَاَئَزَ؟",
+    "questionAr": "هل التعليق جائز؟",
     "expected": [
       "Nein – Fotos aus der Überwachung dürfen nicht zu einem anderen Zweck ausgehängt werden.",
       "Die Personen sind nicht verurteilt; der Aushang verletzt Persönlichkeitsrecht und Unschuldsvermutung.",
@@ -742,10 +742,10 @@
       "Aushang sofort entfernen, dokumentieren und den Verantwortlichen informieren."
     ],
     "expectedAr": [
-      "لَاَ، فَلَاَ يَجَوَزَ تَعَلَيَقَ صَوَرَ مَنَ اَلَمَرَاَقَبَةَ لَغَرَضَ آَخَرَ.",
+      "لا، فلا يجوز تعليق صور من المراقبة لغرض آخر.",
       "الأشخاص لم يُدانوا، والتعليق ينتهك الحق في الشخصية وقرينة البراءة.",
-      "تَحَدَيَدَ اَلَغَرَضَ وَاَلَضَرَوَرَةَ لَاَ يَبَرَرَاَنَ اَلَتَشَهَيَرَ.",
-      "اَلَصَوَاَبَ: إَبَلَاَغَ اَلَشَرَطَةَ وَتَأَمَيَنَ اَلَتَسَجَيَلَاَتَ وَإَتَاَحَتَهَاَ لَلَمَصَرَحَ لَهَمَ فَقَطَ.",
+      "تحديد الغرض والضرورة لا يبرران التشهير.",
+      "الصواب: إبلاغ الشرطة وتأمين التسجيلات وإتاحتها للمصرح لهم فقط.",
       "إزالة الصور فورًا وتوثيق الواقعة وإبلاغ المسؤول."
     ],
     "criteria": [
@@ -765,7 +765,7 @@
     "situation": "Ein Kunde hat im Elektromarkt einen Laptop gekauft, kann aber die Rechnung von 800 Euro nicht bezahlen, weil seine Karte gesperrt ist. Er will den Laptop mitnehmen und „morgen überweisen“. Der Mitarbeiter will das Gerät als Pfand einbehalten.",
     "situationAr": "اشترى زبون حاسوبًا محمولًا في متجر إلكترونيات لكنه لا يستطيع دفع الفاتورة البالغة 800 يورو لأن بطاقته موقوفة. يريد أخذ الحاسوب و«التحويل غدًا». يريد الموظف حجز الجهاز كضمان.",
     "question": "Darf er das Gerät zurückhalten?",
-    "questionAr": "هَلَ يَجَوَزَ لَهَ حَجَزَ اَلَجَهَاَزَ؟",
+    "questionAr": "هل يجوز له حجز الجهاز؟",
     "expected": [
       "Selbsthilfe nach § 229 BGB ist nur zulässig, wenn staatliche Hilfe nicht rechtzeitig zu erlangen ist und der Anspruch sonst vereitelt würde.",
       "Hier ist der Anspruch nicht gefährdet; der Verkäufer kann vom Kauf zurücktreten oder mahnen.",
@@ -777,8 +777,8 @@
       "الدفع الذاتي وفق المادة 229 من القانون المدني لا يجوز إلا إذا تعذّر الحصول على مساعدة رسمية في الوقت المناسب وكان الحق مهددًا بالضياع.",
       "هنا الحق غير مهدد، فيمكن للبائع العدول عن البيع أو المطالبة رسميًا.",
       "لا يجوز إنشاء حق حجز من طرف واحد، فالمادة 273 تشترط حقًا مستحقًا من العلاقة نفسها.",
-      "اَلَصَوَاَبَ: عَدَمَ تَسَلَيَمَ اَلَسَلَعَةَ وَاَلَاَتَفَاَقَ عَلَىَ اَلَدَفَعَ أَوَ اَلَتَقَسَيَطَ، وَإَلَاَ اَلَلَجَوَءَ إَلَىَ اَلَطَرَيَقَ اَلَمَدَنَيَ.",
-      "اَلَعَنَفَ وَاَلَإَكَرَاَهَ مَمَنَوَعَاَنَ."
+      "الصواب: عدم تسليم السلعة والاتفاق على الدفع أو التقسيط، وإلا اللجوء إلى الطريق المدني.",
+      "العنف والإكراه ممنوعان."
     ],
     "criteria": [
       "Prüft die Voraussetzungen der Selbsthilfe vollständig.",
@@ -797,7 +797,7 @@
     "situation": "Der Ladendetektiv sieht, wie ein Mann eine Flasche Whisky in die Jacke steckt und den Kassenbereich passiert. Der Detektiv ist Angestellter des Marktes und will die Flasche zurückholen, als der Mann zum Ausgang rennt.",
     "situationAr": "يرى كاشف السرقات رجلًا يضع زجاجة ويسكي في سترته ويتجاوز منطقة الصندوق. الكاشف موظف في المتجر ويريد استعادة الزجاجة عندما يركض الرجل نحو المخرج.",
     "question": "Welche Rechte hat der Detektiv, und in welcher Rolle handelt er?",
-    "questionAr": "مَاَ اَلَحَقَوَقَ اَلَتَيَ يَمَلَكَهَاَ اَلَكَاَشَفَ، وَبَأَيَ صَفَةَ يَتَصَرَفَ؟",
+    "questionAr": "ما الحقوق التي يملكها الكاشف، وبأي صفة يتصرف؟",
     "expected": [
       "Er ist Besitzdiener des Marktes; Besitzherr ist der Betreiber.",
       "Als Besitzdiener darf er Besitzwehr und Besitzkehr für den Besitzherrn ausüben.",
@@ -808,9 +808,9 @@
     "expectedAr": [
       "هو حائز بالنيابة عن المتجر، والحائز الأصلي هو المشغّل.",
       "بصفته حائزًا بالنيابة يجوز له الدفاع عن الحيازة واستعادتها لصالح الحائز الأصلي.",
-      "يَجَوَزَ لَهَ اَسَتَعَاَدَةَ اَلَسَلَعَةَ وَتَوَقَيَفَ اَلَرَجَلَ حَاَلَ ضَبَطَهَ فَيَ اَلَفَعَلَ.",
-      "لَاَ يَسَتَخَدَمَ إَلَاَ اَلَوَسَاَئَلَ اَلَلَاَزَمَةَ، دَوَنَ إَيَذَاَءَ جَسَدَيَ أَوَ تَفَتَيَشَ، مَعَ اَسَتَدَعَاَءَ اَلَشَرَطَةَ.",
-      "تَوَثَيَقَ اَلَمَلَاَحَظَةَ: وَقَتَ اَلَفَعَلَ وَاَلَسَلَعَةَ وَتَجَاَوَزَ اَلَصَنَدَوَقَ وَاَلَشَهَوَدَ."
+      "يجوز له استعادة السلعة وتوقيف الرجل حال ضبطه في الفعل.",
+      "لا يستخدم إلا الوسائل اللازمة، دون إيذاء جسدي أو تفتيش، مع استدعاء الشرطة.",
+      "توثيق الملاحظة: وقت الفعل والسلعة وتجاوز الصندوق والشهود."
     ],
     "criteria": [
       "Ordnet die Rolle als Besitzdiener richtig ein.",
@@ -827,9 +827,9 @@
     "id": "MO-ORA-027",
     "section": "r03",
     "situation": "Ein Stammkunde beschimpft regelmäßig das Personal und pöbelt andere Gäste an. Der Filialleiter ist im Urlaub. Der Sicherheitsmitarbeiter will ihm „für immer“ verbieten, den Markt zu betreten.",
-    "situationAr": "زَبَوَنَ دَاَئَمَ يَهَيَنَ اَلَمَوَظَفَيَنَ بَاَنَتَظَاَمَ وَيَسَتَفَزَ اَلَزَوَاَرَ اَلَآَخَرَيَنَ. مَدَيَرَ اَلَفَرَعَ فَيَ إَجَاَزَةَ. يَرَيَدَ مَوَظَفَ اَلَأَمَنَ أَنَ يَمَنَعَهَ «إَلَىَ اَلَأَبَدَ» مَنَ دَخَوَلَ اَلَمَتَجَرَ.",
+    "situationAr": "زبون دائم يهين الموظفين بانتظام ويستفز الزوار الآخرين. مدير الفرع في إجازة. يريد موظف الأمن أن يمنعه «إلى الأبد» من دخول المتجر.",
     "question": "Kann der Sicherheitsmitarbeiter das Hausverbot aussprechen, und worauf muss er achten?",
-    "questionAr": "هَلَ يَجَوَزَ لَمَوَظَفَ اَلَأَمَنَ إَصَدَاَرَ حَظَرَ اَلَدَخَوَلَ، وَمَاَ اَلَذَيَ يَجَبَ مَرَاَعَاَتَهَ؟",
+    "questionAr": "هل يجوز لموظف الأمن إصدار حظر الدخول، وما الذي يجب مراعاته؟",
     "expected": [
       "Ja, wenn der Betreiber ihn bevollmächtigt hat oder das Hausrecht auf ihn übertragen ist; im Zweifel entscheidet der Betreiber.",
       "Das Hausverbot ist eine Erklärung des Hausrechtsinhabers, keine Amtshandlung; die Form ist frei, aber klar und nachweisbar.",
@@ -842,7 +842,7 @@
       "حظر الدخول إعلان من صاحب حق المنزل وليس إجراءً رسميًا، وشكله حر لكن يجب أن يكون واضحًا وقابلًا للإثبات.",
       "يسري على المساحة المعنية، و«إلى الأبد» ممكن لكن يجب أن يكون مسببًا موضوعيًا وقابلًا للمراجعة.",
       "عند الرفض يُبلَّغ عن التعدي على المنزل، ولا يُستخدم العنف.",
-      "تَوَثَيَقَ اَلَسَبَبَ وَاَلَوَقَتَ وَاَلَشَهَوَدَ."
+      "توثيق السبب والوقت والشهود."
     ],
     "criteria": [
       "Klärt die Vollmacht zum Ausspruch des Hausverbots.",
@@ -861,7 +861,7 @@
     "situation": "Ein Mitglied im Fitnessstudio hat einen Jahresvertrag. Es beleidigt eine Trainerin und wird vom Sicherheitsdienst des Hauses verwiesen. Es verlangt weiterhin Zutritt, weil es „bezahlt hat“.",
     "situationAr": "عضو في نادٍ رياضي لديه عقد سنوي. أهان مدربة وطُرد من المبنى بواسطة الأمن. ويطالب بالدخول مجددًا لأنه «دفع».",
     "question": "Wie ist das Verhältnis von Hausverbot und Vertrag?",
-    "questionAr": "مَاَ اَلَعَلَاَقَةَ بَيَنَ حَظَرَ اَلَدَخَوَلَ وَاَلَعَقَدَ؟",
+    "questionAr": "ما العلاقة بين حظر الدخول والعقد؟",
     "expected": [
       "Hausverbot und Vertrag sind getrennt zu prüfen; das Hausverbot wirkt sofort als tatsächliche Sperre.",
       "Der Betreiber kann den Vertrag aus wichtigem Grund kündigen, wenn die Pflichtverletzung erheblich ist.",
@@ -874,7 +874,7 @@
       "يمكن للمشغّل إنهاء العقد لسبب جوهري إذا كان الإخلال بالواجب جسيمًا.",
       "دون إنهاء يبقى العقد قائمًا وعلى المشغّل أن يقرر تعليقه أو رد المبالغ.",
       "شركة الحراسة تنفّذ فقط تعليمات المشغّل.",
-      "يَمَكَنَ لَلَعَضَوَ اَلَلَجَوَءَ إَلَىَ اَلَقَضَاَءَ، لَكَنَ لَاَ يَجَوَزَ لَهَ فَرَضَ اَلَدَخَوَلَ بَاَلَقَوَةَ."
+      "يمكن للعضو اللجوء إلى القضاء، لكن لا يجوز له فرض الدخول بالقوة."
     ],
     "criteria": [
       "Trennt Hausverbot und Vertragsverhältnis.",
@@ -893,7 +893,7 @@
     "situation": "Ein Sicherheitsmitarbeiter packt einen Gast, der nur laut geworden ist, am Kragen und drückt ihn gegen eine Glasscheibe. Die Scheibe bricht, der Gast wird verletzt und seine Uhr geht kaputt.",
     "situationAr": "يمسك موظف أمن بزائر رفع صوته فقط ويضغطه على واجهة زجاجية. تنكسر الواجهة ويُصاب الزائر وتتلف ساعته.",
     "question": "Wer haftet wofür?",
-    "questionAr": "مَنَ اَلَمَسَؤَوَلَ عَنَ مَاَذَاَ؟",
+    "questionAr": "من المسؤول عن ماذا؟",
     "expected": [
       "Körperverletzung und Sachbeschädigung sind rechtswidrig; Notwehr lag nicht vor.",
       "Der Mitarbeiter haftet persönlich; der Betreiber haftet gegenüber dem Gast aus Vertrag, sonst nach § 831 BGB mit Exkulpationsmöglichkeit.",
@@ -902,11 +902,11 @@
       "Vorher: Vorfall dokumentieren, Zeugen sichern, keine Schuldeingeständnisse."
     ],
     "expectedAr": [
-      "اَلَإَيَذَاَءَ اَلَجَسَدَيَ وَإَتَلَاَفَ اَلَمَاَلَ غَيَرَ جَاَئَزَيَنَ، وَلَمَ تَكَنَ هَنَاَكَ حَاَلَةَ دَفَاَعَ مَشَرَوَعَ.",
+      "الإيذاء الجسدي وإتلاف المال غير جائزين، ولم تكن هناك حالة دفاع مشروع.",
       "الموظف مسؤول شخصيًا، والمشغّل مسؤول تجاه الزائر من العقد أو وفق المادة 831 من القانون المدني مع إمكانية نفي المسؤولية.",
-      "شَرَكَةَ اَلَحَرَاَسَةَ مَسَؤَوَلَةَ تَجَاَهَ صَاَحَبَ اَلَطَلَبَ عَنَ إَخَلَاَلَ مَوَظَفَهَاَ.",
+      "شركة الحراسة مسؤولة تجاه صاحب الطلب عن إخلال موظفها.",
       "يُدفع التعويض عن الألم والعلاج وقيمة الساعة، ويُدرس الرجوع على الموظف.",
-      "قَبَلَ ذَلَكَ: تَوَثَيَقَ اَلَوَاَقَعَةَ وَتَأَمَيَنَ اَلَشَهَوَدَ وَعَدَمَ اَلَإَقَرَاَرَ بَاَلَذَنَبَ."
+      "قبل ذلك: توثيق الواقعة وتأمين الشهود وعدم الإقرار بالذنب."
     ],
     "criteria": [
       "Trennt strafrechtliche und zivilrechtliche Haftung.",
@@ -934,10 +934,10 @@
       "Schaden dokumentieren, Versicherung prüfen und keinen Schuldner willkürlich bestimmen."
     ],
     "expectedAr": [
-      "اَلَمَوَظَفَ مَسَؤَوَلَ وَفَقَ اَلَمَاَدَةَ 823 مَنَ اَلَقَاَنَوَنَ اَلَمَدَنَيَ عَنَ اَلَإَتَلَاَفَ بَاَلَإَهَمَاَلَ.",
-      "شَرَكَةَ اَلَحَرَاَسَةَ مَسَؤَوَلَةَ تَجَاَهَ صَاَحَبَ اَلَطَلَبَ مَنَ اَلَعَقَدَ، وَاَلَمَوَظَفَ مَسَاَعَدَ فَيَ اَلَتَنَفَيَذَ.",
-      "فَيَ اَلَعَلَاَقَةَ اَلَدَاَخَلَيَةَ تَسَرَيَ أَحَكَاَمَ اَلَعَمَلَ وَحَدَوَدَ اَلَمَسَؤَوَلَيَةَ عَنَدَ اَلَإَهَمَاَلَ اَلَبَسَيَطَ.",
-      "نَفَيَ اَلَمَسَؤَوَلَيَةَ وَفَقَ اَلَمَاَدَةَ 831 لَاَ يَنَفَعَ عَنَدَ وَجَوَدَ عَقَدَ مَعَ اَلَمَتَضَرَرَ.",
+      "الموظف مسؤول وفق المادة 823 من القانون المدني عن الإتلاف بالإهمال.",
+      "شركة الحراسة مسؤولة تجاه صاحب الطلب من العقد، والموظف مساعد في التنفيذ.",
+      "في العلاقة الداخلية تسري أحكام العمل وحدود المسؤولية عند الإهمال البسيط.",
+      "نفي المسؤولية وفق المادة 831 لا ينفع عند وجود عقد مع المتضرر.",
       "توثيق الضرر وفحص التأمين وعدم تحميل أي طرف المسؤولية تعسفيًا."
     ],
     "criteria": [
@@ -966,11 +966,11 @@
       "Vorfall dokumentieren, Verletzten versorgen und die Verhältnismäßigkeit begründen."
     ],
     "expectedAr": [
-      "اَسَتَعَاَدَةَ اَلَحَيَاَزَةَ جَاَئَزَةَ فَيَ اَلَفَعَلَ اَلَمَشَهَوَدَ وَاَلَمَتَاَبَعَةَ اَلَفَوَرَيَةَ.",
-      "اَسَتَعَاَدَةَ اَلَسَلَعَةَ جَاَئَزَةَ مَنَ حَيَثَ اَلَمَبَدَأَ، لَكَنَ فَقَطَ بَاَلَقَدَرَ اَلَلَاَزَمَ وَاَلَمَنَاَسَبَ مَنَ اَلَقَوَةَ.",
+      "استعادة الحيازة جائزة في الفعل المشهود والمتابعة الفورية.",
+      "استعادة السلعة جائزة من حيث المبدأ، لكن فقط بالقدر اللازم والمناسب من القوة.",
       "قد يتجاوز السقوط حدود الجواز، وعندها تُدرس المسؤولية وفق المادة 823 من القانون المدني.",
-      "اَلَصَوَاَبَ: مَخَاَطَبَتَهَ وَتَوَقَيَفَهَ وَاَسَتَدَعَاَءَ اَلَشَرَطَةَ دَوَنَ حَرَكَاَتَ مَتَسَرَعَةَ.",
-      "تَوَثَيَقَ اَلَوَاَقَعَةَ وَإَسَعَاَفَ اَلَمَصَاَبَ وَتَبَرَيَرَ اَلَتَنَاَسَبَ."
+      "الصواب: مخاطبته وتوقيفه واستدعاء الشرطة دون حركات متسرعة.",
+      "توثيق الواقعة وإسعاف المصاب وتبرير التناسب."
     ],
     "criteria": [
       "Kennt die Voraussetzungen der Besitzkehr.",
@@ -987,9 +987,9 @@
     "id": "MO-ORA-032",
     "section": "r03",
     "situation": "Ein Gast lässt im Restaurant eine Geldbörse mit 300 Euro und Karten liegen. Der Sicherheitsmitarbeiter steckt sie ein und will sie „am Montag beim Fundbüro abgeben“, nimmt sie aber mit nach Hause.",
-    "situationAr": "يَتَرَكَ زَاَئَرَ فَيَ مَطَعَمَ مَحَفَظَةَ فَيَهَاَ 300 يَوَرَوَ وَبَطَاَقَاَتَ. يَضَعَهَاَ مَوَظَفَ اَلَأَمَنَ فَيَ جَيَبَهَ وَيَنَوَيَ «تَسَلَيَمَهَاَ يَوَمَ اَلَاَثَنَيَنَ إَلَىَ مَكَتَبَ اَلَمَفَقَوَدَاَتَ»، لَكَنَهَ يَأَخَذَهَاَ إَلَىَ مَنَزَلَهَ.",
+    "situationAr": "يترك زائر في مطعم محفظة فيها 300 يورو وبطاقات. يضعها موظف الأمن في جيبه وينوي «تسليمها يوم الاثنين إلى مكتب المفقودات»، لكنه يأخذها إلى منزله.",
     "question": "Wie ist richtig vorzugehen?",
-    "questionAr": "كَيَفَ يَجَبَ اَلَتَصَرَفَ بَشَكَلَ صَحَيَحَ؟",
+    "questionAr": "كيف يجب التصرف بشكل صحيح؟",
     "expected": [
       "Eine Fundsache an sich zu nehmen ist erlaubt, aber Anzeige- und Verwahrungspflicht bestehen.",
       "Sofort den Betreiber oder das Fundbüro informieren und die Sache dort gegen Quittung abgeben.",
@@ -998,11 +998,11 @@
       "Übergabe nur an den Berechtigten nach Prüfung der Identität und mit Dokumentation."
     ],
     "expectedAr": [
-      "أَخَذَ اَلَشَيَءَ اَلَمَوَجَوَدَ جَاَئَزَ، لَكَنَ مَعَ وَاَجَبَ اَلَإَبَلَاَغَ وَاَلَحَفَظَ.",
+      "أخذ الشيء الموجود جائز، لكن مع واجب الإبلاغ والحفظ.",
       "إبلاغ المشغّل أو مكتب المفقودات فورًا وتسليم الشيء هناك مقابل إيصال.",
       "أخذه إلى المنزل والاحتفاظ به يُعدّ اختلاسًا.",
-      "لَاَ يَجَوَزَ تَفَتَيَشَ اَلَبَيَاَنَاَتَ اَلَشَخَصَيَةَ وَلَاَ نَشَرَهَاَ.",
-      "اَلَتَسَلَيَمَ فَقَطَ لَمَنَ يَثَبَتَ حَقَهَ بَعَدَ اَلَتَحَقَقَ مَنَ اَلَهَوَيَةَ وَمَعَ اَلَتَوَثَيَقَ."
+      "لا يجوز تفتيش البيانات الشخصية ولا نشرها.",
+      "التسليم فقط لمن يثبت حقه بعد التحقق من الهوية ومع التوثيق."
     ],
     "criteria": [
       "Kennt Anzeige- und Verwahrungspflicht.",
@@ -1030,11 +1030,11 @@
       "Keine unnötigen Kosten und keine eigenmächtige Durchsuchung der Wohnung."
     ],
     "expectedAr": [
-      "اَلَإَدَاَرَةَ بَغَيَرَ تَفَوَيَضَ: اَلَتَصَرَفَ لَمَصَلَحَةَ اَلَمَسَتَأَجَرَ جَاَئَزَ عَنَدَ وَجَوَدَ خَطَرَ عَاَجَلَ.",
+      "الإدارة بغير تفويض: التصرف لمصلحة المستأجر جائز عند وجود خطر عاجل.",
       "يجب أن يتوافق الإجراء مع إرادته الفعلية أو المفترضة وأن يكون لازمًا.",
       "يُسترد المبلغ وفق المادة 683 من القانون المدني إذا كان الإجراء مبررًا.",
       "قبل ذلك يُبلَّغ المالك أو الإدارة إن أمكن، مع تأمين الشهود والصور.",
-      "لَاَ تَكَاَلَيَفَ غَيَرَ لَاَزَمَةَ وَلَاَ تَفَتَيَشَ تَعَسَفَيَ لَلَشَقَةَ."
+      "لا تكاليف غير لازمة ولا تفتيش تعسفي للشقة."
     ],
     "criteria": [
       "Prüft die Voraussetzungen der Geschäftsführung ohne Auftrag.",
@@ -1051,9 +1051,9 @@
     "id": "MO-ORA-034",
     "section": "r03",
     "situation": "Im Eingangsbereich des Centers ist der Boden nach dem Reinigen nass. Der Sicherheitsmitarbeiter sieht es, stellt aber kein Warnschild auf, weil „der Reinigungsdienst zuständig ist“. Eine Frau stürzt und bricht sich den Arm.",
-    "situationAr": "فَيَ مَنَطَقَةَ دَخَوَلَ اَلَمَرَكَزَ تَصَبَحَ اَلَأَرَضَيَةَ مَبَلَلَةَ بَعَدَ اَلَتَنَظَيَفَ. يَرَاَهَاَ مَوَظَفَ اَلَأَمَنَ لَكَنَهَ لَاَ يَضَعَ لَاَفَتَةَ تَحَذَيَرَ لَأَنَ «اَلَتَنَظَيَفَ مَنَ اَخَتَصَاَصَ شَرَكَةَ اَلَنَظَاَفَةَ». تَسَقَطَ اَمَرَأَةَ وَتَكَسَرَ ذَرَاَعَهَاَ.",
+    "situationAr": "في منطقة دخول المركز تصبح الأرضية مبللة بعد التنظيف. يراها موظف الأمن لكنه لا يضع لافتة تحذير لأن «التنظيف من اختصاص شركة النظافة». تسقط امرأة وتكسر ذراعها.",
     "question": "Wer haftet, und was hätte der Mitarbeiter tun müssen?",
-    "questionAr": "مَنَ اَلَمَسَؤَوَلَ، وَمَاَ اَلَذَيَ كَاَنَ عَلَىَ اَلَمَوَظَفَ فَعَلَهَ؟",
+    "questionAr": "من المسؤول، وما الذي كان على الموظف فعله؟",
     "expected": [
       "Verkehrssicherungspflicht des Betreibers: Gefahrenquellen beseitigen oder vor ihnen warnen.",
       "Den Sicherheitsdienst trifft eine Organisations- und Überwachungspflicht, wenn er mit der Sicherheit beauftragt ist.",
@@ -1064,8 +1064,8 @@
     "expectedAr": [
       "واجب تأمين الطريق على المشغّل: إزالة مصدر الخطر أو التحذير منه.",
       "على شركة الحراسة واجب تنظيمي ورقابي عندما تُكلَّف بالأمن.",
-      "اَلَإَغَلَاَقَ اَلَفَوَرَيَ وَاَلَتَحَذَيَرَ وَإَبَلَاَغَ اَلَنَظَاَفَةَ وَتَوَثَيَقَ اَلَوَاَقَعَةَ.",
-      "عَبَاَرَةَ «لَيَسَ اَخَتَصَاَصَيَ» لَاَ تَعَفَيَ عَنَدَ رَؤَيَةَ اَلَخَطَرَ.",
+      "الإغلاق الفوري والتحذير وإبلاغ النظافة وتوثيق الواقعة.",
+      "عبارة «ليس اختصاصي» لا تعفي عند رؤية الخطر.",
       "يُفحص الإهمال المشترك للزائرة دون افتراضه مسبقًا."
     ],
     "criteria": [
@@ -1085,7 +1085,7 @@
     "situation": "Ein Handwerker hat im Objekt gearbeitet und wurde nicht bezahlt. Der Auftraggeber sagt zum Sicherheitsdienst: „Der kommt mir nicht mit dem Werkzeug raus.“ Der Mitarbeiter soll die Werkzeugkiste bis zur Zahlung einbehalten.",
     "situationAr": "عمل حرفي في المبنى ولم يُدفع له. يقول صاحب الطلب لشركة الحراسة: «لن يخرج بأدواته». ويُطلب من الموظف حجز صندوق الأدوات حتى الدفع.",
     "question": "Darf der Sicherheitsdienst das Werkzeug zurückhalten?",
-    "questionAr": "هَلَ يَجَوَزَ لَشَرَكَةَ اَلَحَرَاَسَةَ حَجَزَ اَلَأَدَوَاَتَ؟",
+    "questionAr": "هل يجوز لشركة الحراسة حجز الأدوات؟",
     "expected": [
       "Nein – der Sicherheitsdienst ist nicht Gläubiger und hat kein eigenes Zurückbehaltungsrecht.",
       "§ 273 BGB setzt einen fälligen Anspruch des Zurückhaltenden aus demselben Verhältnis voraus.",
@@ -1097,7 +1097,7 @@
       "لا، فشركة الحراسة ليست الدائن ولا تملك حق احتباس خاصًا بها.",
       "المادة 273 من القانون المدني تشترط حقًا مستحقًا للشخص الحاجز من العلاقة نفسها.",
       "الشركة تنفّذ فقط حق المنزل، والأدوات ليست انتهاكًا لحق المنزل.",
-      "أَخَذَ اَلَأَدَوَاَتَ اَعَتَدَاَءَ عَلَىَ اَلَحَيَاَزَةَ وَقَدَ يَرَقَىَ إَلَىَ اَلَإَكَرَاَهَ.",
+      "أخذ الأدوات اعتداء على الحيازة وقد يرقى إلى الإكراه.",
       "الصواب: الإحالة إلى الطريق المدني وإبلاغ المشغّل وعدم التدخل."
     ],
     "criteria": [
@@ -1115,7 +1115,7 @@
     "id": "MO-ORA-036",
     "section": "r04",
     "situation": "Ein stark alkoholisierter Mann schlägt im Eingangsbereich eines Clubs ohne Vorwarnung auf einen Sicherheitsmitarbeiter ein. Der Mitarbeiter weicht aus, der Mann schlägt weiter. Daraufhin versetzt der Mitarbeiter ihm einen Faustschlag ins Gesicht; der Mann fällt und ist benommen.",
-    "situationAr": "رَجَلَ فَيَ حَاَلَةَ سَكَرَ شَدَيَدَ يَضَرَبَ مَوَظَفَ أَمَنَ عَنَدَ مَدَخَلَ مَلَهَىَ دَوَنَ سَاَبَقَ إَنَذَاَرَ. يَتَجَنَبَ اَلَمَوَظَفَ اَلَضَرَبَةَ لَكَنَ اَلَرَجَلَ يَوَاَصَلَ اَلَضَرَبَ. عَنَدَهَاَ يَوَجَهَ اَلَمَوَظَفَ لَكَمَةَ إَلَىَ وَجَهَهَ، فَيَسَقَطَ اَلَرَجَلَ وَيَصَاَبَ بَدَوَاَرَ.",
+    "situationAr": "رجل في حالة سكر شديد يضرب موظف أمن عند مدخل ملهى دون سابق إنذار. يتجنب الموظف الضربة لكن الرجل يواصل الضرب. عندها يوجه الموظف لكمة إلى وجهه، فيسقط الرجل ويصاب بدوار.",
     "question": "Bewerten Sie die Abwehr nach Notwehrrecht.",
     "questionAr": "قيّم الدفاع وفق أحكام الدفاع المشروع.",
     "expected": [
@@ -1129,8 +1129,8 @@
       "يوجد اعتداء حالٍ وغير مشروع على السلامة الجسدية.",
       "الدفاع المشروع هو الدفاع اللازم الذي يوقف الاعتداء فورًا.",
       "اللازم هو الوسيلة الأخف الفعالة، ولم يكفِ هنا التحذير أو التجنب.",
-      "اَلَمَعَتَدَيَ تَصَرَفَ بَغَيَرَ حَقَ، وَاَلَمَوَظَفَ كَاَنَ فَيَ حَاَلَةَ دَفَاَعَ مَشَرَوَعَ.",
-      "بَعَدَ اَلَاَعَتَدَاَءَ: إَسَعَاَفَ وَاَسَتَدَعَاَءَ اَلَشَرَطَةَ وَاَلَشَهَوَدَ وَتَوَثَيَقَ، دَوَنَ ضَرَبَاَتَ لَاَحَقَةَ."
+      "المعتدي تصرف بغير حق، والموظف كان في حالة دفاع مشروع.",
+      "بعد الاعتداء: إسعاف واستدعاء الشرطة والشهود وتوثيق، دون ضربات لاحقة."
     ],
     "criteria": [
       "Prüft Angriff, Gegenwärtigkeit und Rechtswidrigkeit.",
@@ -1149,7 +1149,7 @@
     "situation": "Zwei Männer treten im Bahnhofsumfeld auf einen am Boden liegenden Jugendlichen ein. Ein Sicherheitsmitarbeiter, der nicht im Dienst ist, sieht es und zieht einen der Männer weg.",
     "situationAr": "رجلان يركلان شابًا ملقى على الأرض قرب محطة القطار. يرى ذلك موظف أمن خارج الخدمة ويجذب أحد الرجلين بعيدًا.",
     "question": "Darf er eingreifen, obwohl er nicht im Dienst ist?",
-    "questionAr": "هَلَ يَجَوَزَ لَهَ اَلَتَدَخَلَ رَغَمَ أَنَهَ لَيَسَ فَيَ اَلَخَدَمَةَ؟",
+    "questionAr": "هل يجوز له التدخل رغم أنه ليس في الخدمة؟",
     "expected": [
       "Nothilfe ist Hilfe für einen Dritten gegen einen gegenwärtigen rechtswidrigen Angriff.",
       "Dieses Recht steht jedem zu, auch außerhalb des Dienstes und ohne Auftrag.",
@@ -1159,9 +1159,9 @@
     ],
     "expectedAr": [
       "المساعدة الواجبة هي نصرة شخص آخر ضد اعتداء حالٍ غير مشروع.",
-      "هَذَاَ اَلَحَقَ لَكَلَ شَخَصَ، حَتَىَ خَاَرَجَ اَلَخَدَمَةَ وَدَوَنَ تَكَلَيَفَ.",
-      "اَلَلَاَزَمَ وَاَلَمَنَاَسَبَ: اَلَفَصَلَ وَاَلَتَوَقَيَفَ وَاَسَتَدَعَاَءَ اَلَشَرَطَةَ.",
-      "مَرَاَعَاَةَ سَلَاَمَةَ اَلَنَفَسَ وَعَدَمَ تَجَاَوَزَ اَلَقَدَرَ اَلَلَاَزَمَ.",
+      "هذا الحق لكل شخص، حتى خارج الخدمة ودون تكليف.",
+      "اللازم والمناسب: الفصل والتوقيف واستدعاء الشرطة.",
+      "مراعاة سلامة النفس وعدم تجاوز القدر اللازم.",
       "البقاء متاحًا كشاهد للتحقيق."
     ],
     "criteria": [
@@ -1181,7 +1181,7 @@
     "situation": "Ein Ladendieb wird vom Detektiv festgehalten. Der Mann will gehen, weigert sich, seinen Namen zu nennen, und hält seine Umhängetasche fest verschlossen. Der Detektiv will die Tasche öffnen und den Ausweis selbst heraussuchen.",
     "situationAr": "يوقف كاشف السرقات سارقًا. يريد الرجل المغادرة ويرفض ذكر اسمه ويضغط حقيبته المعلقة المغلقة. يريد الكاشف فتح الحقيبة والبحث عن الهوية بنفسه.",
     "question": "Wie weit reicht das Festhalterecht?",
-    "questionAr": "إَلَىَ أَيَ حَدَ يَمَتَدَ حَقَ اَلَتَوَقَيَفَ؟",
+    "questionAr": "إلى أي حد يمتد حق التوقيف؟",
     "expected": [
       "Vorläufige Festnahme ist zulässig, wenn die Person auf frischer Tat betroffen ist und Fluchtverdacht oder fehlende Identitätsfeststellung besteht.",
       "Festhalten ja, aber nur bis die Polizei übernimmt; unverzüglich Polizei rufen.",
@@ -1192,8 +1192,8 @@
     "expectedAr": [
       "التوقيف المؤقت جائز إذا ضُبط الشخص في الفعل وكان هناك خطر هرب أو تعذّر تحديد هويته.",
       "التوقيف جائز، لكن فقط حتى تتولى الشرطة الأمر، مع استدعائها فورًا.",
-      "فَتَحَ اَلَحَقَيَبَةَ وَاَلَبَحَثَ عَنَ اَلَهَوَيَةَ بَنَفَسَهَ غَيَرَ جَاَئَزَ، فَهَذَاَ تَفَتَيَشَ تَمَلَكَهَ اَلَشَرَطَةَ وَحَدَهَاَ.",
-      "أَخَذَ اَلَمَسَرَوَقَاَتَ اَلَظَاَهَرَةَ جَاَئَزَ كَتَأَمَيَنَ لَلَأَدَلَةَ، مَعَ اَلَتَوَثَيَقَ.",
+      "فتح الحقيبة والبحث عن الهوية بنفسه غير جائز، فهذا تفتيش تملكه الشرطة وحدها.",
+      "أخذ المسروقات الظاهرة جائز كتأمين للأدلة، مع التوثيق.",
       "عند وصول الشرطة يُبلَّغ الموضوعيًا ويُوثَّق التسليم، دون قوة تتجاوز اللازم."
     ],
     "criteria": [
@@ -1213,7 +1213,7 @@
     "situation": "Ein Gast wird von einem anderen Gast mit einem Glas am Kopf verletzt. Der Täter flieht. Der Verletzte will Anzeige erstatten, hat aber Angst, weil er den Täter nicht kennt. Der Sicherheitsdienst hat den Vorfall auf Video.",
     "situationAr": "يُصاب زائر بضربة زجاجة على رأسه من زائر آخر. يهرب الجاني. يريد المصاب تقديم شكوى لكنه خائف لأنه لا يعرف الجاني. والأمن يملك تسجيل الفيديو.",
     "question": "Was veranlassen Sie, und welche Fristen gelten?",
-    "questionAr": "مَاَذَاَ تَفَعَلَ، وَمَاَ اَلَمَهَلَ اَلَقَاَنَوَنَيَةَ؟",
+    "questionAr": "ماذا تفعل، وما المهل القانونية؟",
     "expected": [
       "Erste Hilfe leisten, Notruf, Täterbeschreibung notieren und das Video sichern.",
       "Anzeige bei der Polizei; bei einfacher Körperverletzung ist ein Strafantrag nötig, Frist drei Monate.",
@@ -1222,10 +1222,10 @@
       "Bei gefährlicher oder schwerer Körperverletzung ist es ein Offizialdelikt; dann wird von Amts wegen verfolgt."
     ],
     "expectedAr": [
-      "تَقَدَيَمَ اَلَإَسَعَاَفَ وَاَلَاَتَصَاَلَ بَاَلَطَوَاَرَئَ وَتَدَوَيَنَ أَوَصَاَفَ اَلَجَاَنَيَ وَتَأَمَيَنَ اَلَفَيَدَيَوَ.",
-      "اَلَشَكَوَىَ لَدَىَ اَلَشَرَطَةَ، وَفَيَ اَلَإَيَذَاَءَ اَلَبَسَيَطَ يَلَزَمَ طَلَبَ عَقَاَبَ خَلَاَلَ ثَلَاَثَةَ أَشَهَرَ.",
-      "اَلَمَصَاَبَ هَوَ مَنَ يَقَدَمَ طَلَبَ اَلَعَقَاَبَ، وَاَلَأَمَنَ يَدَعَمَهَ كَشَاَهَدَ.",
-      "تَسَلَيَمَ اَلَفَيَدَيَوَ وَاَلَبَرَوَتَوَكَوَلَ لَلَشَرَطَةَ فَقَطَ، لَاَ لَلَمَصَاَبَ لَأَخَذَ حَقَهَ بَنَفَسَهَ.",
+      "تقديم الإسعاف والاتصال بالطوارئ وتدوين أوصاف الجاني وتأمين الفيديو.",
+      "الشكوى لدى الشرطة، وفي الإيذاء البسيط يلزم طلب عقاب خلال ثلاثة أشهر.",
+      "المصاب هو من يقدم طلب العقاب، والأمن يدعمه كشاهد.",
+      "تسليم الفيديو والبروتوكول للشرطة فقط، لا للمصاب لأخذ حقه بنفسه.",
       "في الإيذاء الجسيم تكون الجريمة من الجرائم التي تُتابع تلقائيًا."
     ],
     "criteria": [
@@ -1243,9 +1243,9 @@
     "id": "MO-ORA-040",
     "section": "r04",
     "situation": "Ein Gast beschimpft den Sicherheitsmitarbeiter als „dreckigen Ausländer“ und „Schläger“. Der Mitarbeiter beschimpft ihn zurück. Beide wollen Anzeige erstatten.",
-    "situationAr": "يَشَتَمَ زَاَئَرَ مَوَظَفَ اَلَأَمَنَ بَعَبَاَرَاَتَ عَنَصَرَيَةَ وَيَصَفَهَ بَاَلَمَعَتَدَيَ. فَيَرَدَ اَلَمَوَظَفَ بَاَلَشَتَمَ. وَيَرَيَدَ اَلَطَرَفَاَنَ تَقَدَيَمَ شَكَوَىَ.",
+    "situationAr": "يشتم زائر موظف الأمن بعبارات عنصرية ويصفه بالمعتدي. فيرد الموظف بالشتم. ويريد الطرفان تقديم شكوى.",
     "question": "Wie ist die Rechtslage?",
-    "questionAr": "مَاَ اَلَوَضَعَ اَلَقَاَنَوَنَيَ؟",
+    "questionAr": "ما الوضع القانوني؟",
     "expected": [
       "Die Äußerungen sind Beleidigungen; verfolgt wird nur auf Strafantrag, Frist drei Monate.",
       "Die Gegenbeleidigung rechtfertigt die erste Beleidigung nicht; beide können sich strafbar gemacht haben.",
@@ -1255,10 +1255,10 @@
     ],
     "expectedAr": [
       "العبارات تُعدّ سبًا، ولا تُتابع إلا بطلب عقاب خلال ثلاثة أشهر.",
-      "اَلَسَبَ اَلَمَتَبَاَدَلَ لَاَ يَبَرَرَ اَلَسَبَ اَلَأَوَلَ، وَقَدَ يَكَوَنَ اَلَطَرَفَاَنَ اَرَتَكَبَاَ جَرَيَمَةَ.",
-      "فَيَ اَلَسَبَ اَلَفَوَرَيَ يَمَكَنَ لَلَمَحَكَمَةَ إَعَلَاَنَ اَلَطَرَفَيَنَ غَيَرَ مَسَتَحَقَيَنَ لَلَعَقَاَبَ.",
-      "اَلَصَوَاَبَ: اَلَهَدَوَءَ وَتَدَوَيَنَ اَلَشَهَوَدَ وَاَلَحَفَاَظَ عَلَىَ اَلَمَسَاَفَةَ وَتَقَدَيَمَ اَلَشَكَوَىَ عَبَرَ قَنَوَاَتَ اَلَعَمَلَ.",
-      "لَاَ رَدَ فَعَلَ جَسَدَيَ، مَعَ اَلَتَهَدَئَةَ وَاَلَتَنَاَسَبَ."
+      "السب المتبادل لا يبرر السب الأول، وقد يكون الطرفان ارتكبا جريمة.",
+      "في السب الفوري يمكن للمحكمة إعلان الطرفين غير مستحقين للعقاب.",
+      "الصواب: الهدوء وتدوين الشهود والحفاظ على المسافة وتقديم الشكوى عبر قنوات العمل.",
+      "لا رد فعل جسدي، مع التهدئة والتناسب."
     ],
     "criteria": [
       "Kennt Strafantrag und Gegenbeleidigung.",
@@ -1277,7 +1277,7 @@
     "situation": "Ein Sicherheitsmitarbeiter verlangt von einem Gast 50 Euro „Bearbeitungsgebühr“, weil dieser angeblich eine Absperrung beschädigt hat. Er sagt: „Zahlst du nicht, rufe ich die Polizei, und du kommst hier nie wieder rein.“",
     "situationAr": "يطلب موظف أمن من زائر 50 يورو «رسوم معالجة» بحجة أنه أتلف حاجزًا. ويقول: «إن لم تدفع سأتصل بالشرطة ولن تدخل هنا أبدًا».",
     "question": "Ist das Vorgehen zulässig?",
-    "questionAr": "هَلَ اَلَإَجَرَاَءَ جَاَئَزَ؟",
+    "questionAr": "هل الإجراء جائز؟",
     "expected": [
       "Die Forderung ist keine echte Gebühr; es fehlt eine Rechtsgrundlage für die Zahlung.",
       "Geld mit Drohung zu erzwingen kann Nötigung sein; die Polizei-Ankündigung ist nur bei sachlicher Berechtigung zulässig.",
@@ -1290,7 +1290,7 @@
       "إجبار شخص على الدفع بالتهديد قد يكون إكراهًا، ولا يجوز الإعلان عن الشرطة إلا عند وجود مبرر موضوعي.",
       "المشغّل هو من يصدر حظر الدخول، ولا يجوز استخدامه وسيلة ضغط مالية.",
       "الصواب: توثيق الضرر وإبلاغ المشغّل وترك المطالبة للطريق المدني.",
-      "لَاَ صَنَدَوَقَ وَلَاَ دَفَعَ نَقَدَيَ لَمَوَظَفَيَ اَلَأَمَنَ."
+      "لا صندوق ولا دفع نقدي لموظفي الأمن."
     ],
     "criteria": [
       "Erkennt die fehlende Rechtsgrundlage der Geldforderung.",
@@ -1309,7 +1309,7 @@
     "situation": "Bei der Einlasskontrolle findet ein Mitarbeiter in der Jackentasche eines Gastes ein Einhandmesser mit 9 cm Klinge. Der Gast sagt, er brauche es für die Arbeit und wolle es im Auto lassen.",
     "situationAr": "أثناء فحص الدخول يجد موظف في جيب سترة زائر سكينًا بفتح بيد واحدة ونصل بطول 9 سم. يقول الزائر إنه يحتاجها للعمل ويريد تركها في السيارة.",
     "question": "Wie ist die Rechtslage, und was tun Sie?",
-    "questionAr": "مَاَ اَلَوَضَعَ اَلَقَاَنَوَنَيَ، وَمَاَذَاَ تَفَعَلَ؟",
+    "questionAr": "ما الوضع القانوني، وماذا تفعل؟",
     "expected": [
       "Einhandmesser dürfen nicht geführt werden; Ausnahmen gelten für den Transport im verschlossenen Behältnis.",
       "Sicherheitspersonal hat kein Recht, das Messer dauerhaft wegzunehmen; Einlass verweigern oder Verwahrung anbieten.",
@@ -1321,8 +1321,8 @@
       "لا يجوز حمل السكاكين التي تُفتح بيد واحدة، وتوجد استثناءات للنقل في وعاء مغلق.",
       "لا يحق للأمن أخذ السكين نهائيًا، بل منع الدخول أو عرض حفظها.",
       "الحفظ فقط بموافقة وإيصال، وإلا تُستدعى الشرطة.",
-      "لَاَ تَفَتَيَشَ جَسَدَيَ، مَعَ وَصَفَ مَكَاَنَ اَلَعَثَوَرَ بَدَقَةَ.",
-      "لَلَعَمَلَ اَلَحَلَ اَلَصَحَيَحَ هَوَ اَلَنَقَلَ فَيَ وَعَاَءَ مَغَلَقَ لَاَ اَلَحَمَلَ عَلَىَ اَلَجَسَمَ."
+      "لا تفتيش جسدي، مع وصف مكان العثور بدقة.",
+      "للعمل الحل الصحيح هو النقل في وعاء مغلق لا الحمل على الجسم."
     ],
     "criteria": [
       "Kennt das Führungsverbot und die Transportausnahme.",
@@ -1350,11 +1350,11 @@
       "Die Rechtfertigung endet mit dem Angriff; Nachsprühen wäre strafbar."
     ],
     "expectedAr": [
-      "اَسَتَخَدَاَمَ بَخَاَخَ اَلَفَلَفَلَ ضَدَ اَلَبَشَرَ إَيَذَاَءَ جَسَدَيَ مَنَ حَيَثَ اَلَمَبَدَأَ، وَلَاَ يَبَرَرَهَ إَلَاَ اَلَدَفَاَعَ اَلَمَشَرَوَعَ.",
+      "استخدام بخاخ الفلفل ضد البشر إيذاء جسدي من حيث المبدأ، ولا يبرره إلا الدفاع المشروع.",
       "يوجد اعتداء حالٍ على السلامة الجسدية، والخنق خطر.",
       "يكون لازمًا إذا لم تكفِ الوسائل الأخف، مع مراعاة الجرعة والمسافة واتجاه الريح.",
-      "بَعَدَ اَلَاَسَتَخَدَاَمَ: إَسَعَاَفَ وَاَتَصَاَلَ بَاَلَطَوَاَرَئَ وَاَلَشَرَطَةَ وَتَوَثَيَقَ.",
-      "يَنَتَهَيَ اَلَتَبَرَيَرَ بَاَنَتَهَاَءَ اَلَاَعَتَدَاَءَ، وَاَلَاَسَتَمَرَاَرَ فَيَ اَلَرَشَ يَعَاَقَبَ عَلَيَهَ."
+      "بعد الاستخدام: إسعاف واتصال بالطوارئ والشرطة وتوثيق.",
+      "ينتهي التبرير بانتهاء الاعتداء، والاستمرار في الرش يعاقب عليه."
     ],
     "criteria": [
       "Prüft Notwehr und Erforderlichkeit.",
@@ -1373,7 +1373,7 @@
     "situation": "Ein Mitarbeiter will seine Schreckschusspistole zum Büro bringen, um sie dort einzuschließen. Einen kleinen Waffenschein hat er nicht. Er steckt die Waffe geladen in den Rucksack und fährt mit der Straßenbahn.",
     "situationAr": "يريد موظف نقل مسدس صوتي إلى المكتب ليقفله هناك، وهو لا يحمل الترخيص الصغير. يضع السلاح محشوًا في حقيبته ويركب الترام.",
     "question": "Wie muss der Transport erfolgen?",
-    "questionAr": "كَيَفَ يَجَبَ أَنَ يَتَمَ اَلَنَقَلَ؟",
+    "questionAr": "كيف يجب أن يتم النقل؟",
     "expected": [
       "Für das Führen in der Öffentlichkeit braucht er den kleinen Waffenschein; ohne ihn darf er die Waffe nur transportieren.",
       "Transport nur nicht schussbereit und nicht zugriffsbereit, etwa entladen im verschlossenen Behältnis.",
@@ -1382,11 +1382,11 @@
       "Im Dienst führt er die Waffe nur mit Erlaubnis des Arbeitgebers und behördlicher Zustimmung."
     ],
     "expectedAr": [
-      "لَحَمَلَ اَلَسَلَاَحَ فَيَ اَلَأَمَاَكَنَ اَلَعَاَمَةَ يَحَتَاَجَ اَلَتَرَخَيَصَ اَلَصَغَيَرَ، وَدَوَنَهَ لَاَ يَجَوَزَ إَلَاَ اَلَنَقَلَ.",
+      "لحمل السلاح في الأماكن العامة يحتاج الترخيص الصغير، ودونه لا يجوز إلا النقل.",
       "النقل فقط غير جاهز للإطلاق وغير متاح الوصول إليه، مثلًا فارغًا في وعاء مغلق.",
       "حمله محشوًا في الحقيبة داخل الترام مخالفة لقانون الأسلحة.",
       "نقل الذخيرة منفصلة ومؤمّنة.",
-      "أَثَنَاَءَ اَلَخَدَمَةَ لَاَ يَحَمَلَ اَلَسَلَاَحَ إَلَاَ بَإَذَنَ صَاَحَبَ اَلَعَمَلَ وَمَوَاَفَقَةَ اَلَسَلَطَةَ."
+      "أثناء الخدمة لا يحمل السلاح إلا بإذن صاحب العمل وموافقة السلطة."
     ],
     "criteria": [
       "Unterscheidet Führen und Transportieren.",
@@ -1405,7 +1405,7 @@
     "situation": "Ein Auftraggeber will, dass seine Sicherheitsmitarbeiter im Nachtdienst mit einer Schusswaffe patrouillieren, weil es Einbrüche gab. Das Unternehmen hat eine Erlaubnis nach § 34a GewO, die Mitarbeiter haben keinen Waffenschein und keine behördliche Zustimmung.",
     "situationAr": "يريد صاحب الطلب أن يقوم حراسه في الوردية الليلية بدوريات مسلحة بسلاح ناري بسبب السرقة. الشركة تملك ترخيصًا وفق المادة 34a، لكن الحراس لا يحملون رخصة سلاح ولا موافقة رسمية.",
     "question": "Ist der bewaffnete Dienst erlaubt?",
-    "questionAr": "هَلَ اَلَخَدَمَةَ اَلَمَسَلَحَةَ جَاَئَزَةَ؟",
+    "questionAr": "هل الخدمة المسلحة جائزة؟",
     "expected": [
       "Nein – Schusswaffen im Bewachungsdienst brauchen ein anerkanntes Bedürfnis, einen Waffenschein und die Zustimmung der Behörde für die einzelne Wachperson.",
       "Die Erlaubnis nach § 34a GewO allein umfasst keine Waffen.",
@@ -1415,10 +1415,10 @@
     ],
     "expectedAr": [
       "لا، فالأسلحة النارية في الحراسة تحتاج حاجة معترفًا بها ورخصة سلاح وموافقة السلطة لكل حارس.",
-      "تَرَخَيَصَ اَلَمَاَدَةَ 34a وَحَدَهَ لَاَ يَشَمَلَ اَلَأَسَلَحَةَ.",
-      "عَلَىَ صَاَحَبَ اَلَعَمَلَ تَسَمَيَةَ اَلَحَاَرَسَ لَدَىَ اَلَسَلَطَةَ، وَلَاَ يَجَوَزَ تَسَلَيَمَ اَلَسَلَاَحَ قَبَلَ اَلَمَوَاَفَقَةَ.",
+      "ترخيص المادة 34a وحده لا يشمل الأسلحة.",
+      "على صاحب العمل تسمية الحارس لدى السلطة، ولا يجوز تسليم السلاح قبل الموافقة.",
       "لا يُحمل السلاح إلا أثناء التنفيذ الفعلي للمهمة المحددة.",
-      "وَإَلَاَ تَوَجَدَ غَرَاَمَاَتَ وَمَسَؤَوَلَيَةَ جَنَاَئَيَةَ وَمَشَاَكَلَ تَأَمَيَنَ، وَاَلَبَدَيَلَ اَلَتَهَدَئَةَ وَاَلَتَقَنَيَةَ وَاَلَشَرَطَةَ."
+      "وإلا توجد غرامات ومسؤولية جنائية ومشاكل تأمين، والبديل التهدئة والتقنية والشرطة."
     ],
     "criteria": [
       "Trennt Gewerbeerlaubnis und Waffenrecht.",
@@ -1435,9 +1435,9 @@
     "id": "MO-ORA-046",
     "section": "r04",
     "situation": "Ein Sicherheitsmitarbeiter hat vor einem Jahr einen Ladendiebstahl beobachtet. Nun lädt das Gericht ihn als Zeugen. Er will „nichts mehr sagen, weil er sich nicht mehr genau erinnert und keine Lust auf den Termin hat“.",
-    "situationAr": "شَاَهَدَ مَوَظَفَ أَمَنَ قَبَلَ سَنَةَ سَرَقَةَ فَيَ مَتَجَرَ. وَاَلَآَنَ تَسَتَدَعَيَهَ اَلَمَحَكَمَةَ كَشَاَهَدَ. يَقَوَلَ إَنَهَ لَاَ يَرَيَدَ «قَوَلَ أَيَ شَيَءَ» لَأَنَهَ لَاَ يَتَذَكَرَ بَدَقَةَ وَلَاَ يَرَغَبَ فَيَ اَلَحَضَوَرَ.",
+    "situationAr": "شاهد موظف أمن قبل سنة سرقة في متجر. والآن تستدعيه المحكمة كشاهد. يقول إنه لا يريد «قول أي شيء» لأنه لا يتذكر بدقة ولا يرغب في الحضور.",
     "question": "Darf er fernbleiben oder schweigen?",
-    "questionAr": "هَلَ يَجَوَزَ لَهَ اَلَتَخَلَفَ أَوَ اَلَصَمَتَ؟",
+    "questionAr": "هل يجوز له التخلف أو الصمت؟",
     "expected": [
       "Zeugen sind verpflichtet zu erscheinen und auszusagen; die Ladung ist bindend.",
       "Ein Aussageverweigerungsrecht steht insbesondere bestimmten Angehörigen zu, nicht dem Sicherheitsmitarbeiter.",
@@ -1446,11 +1446,11 @@
       "Unentschuldigtes Fernbleiben kann Ordnungsgeld und Vorführung nach sich ziehen."
     ],
     "expectedAr": [
-      "اَلَشَهَوَدَ مَلَزَمَوَنَ بَاَلَحَضَوَرَ وَاَلَإَدَلَاَءَ بَاَلَشَهَاَدَةَ، وَاَلَاَسَتَدَعَاَءَ مَلَزَمَ.",
+      "الشهود ملزمون بالحضور والإدلاء بالشهادة، والاستدعاء ملزم.",
       "حق رفض الشهادة ممنوح خصوصًا لأقارب معينين، لا لموظف الأمن.",
       "تُذكر ثغرات الذاكرة بصراحة، والبروتوكول والفيديو يساعدان.",
-      "اَلَشَهَاَدَةَ اَلَكَاَذَبَةَ جَرَيَمَةَ، وَاَلَأَفَضَلَ «لَاَ أَعَرَفَ» مَنَ اَلَتَخَمَيَنَ.",
-      "اَلَتَخَلَفَ دَوَنَ عَذَرَ قَدَ يَؤَدَيَ إَلَىَ غَرَاَمَةَ اَنَتَظَاَمَيَةَ وَإَحَضَاَرَ قَسَرَيَ."
+      "الشهادة الكاذبة جريمة، والأفضل «لا أعرف» من التخمين.",
+      "التخلف دون عذر قد يؤدي إلى غرامة انتظامية وإحضار قسري."
     ],
     "criteria": [
       "Kennt Zeugenpflicht und Ausnahmen.",
@@ -1469,7 +1469,7 @@
     "situation": "Aus einem verschlossenen Lagerraum im bewachten Objekt dringt Rauch. Der Schlüssel ist nicht auffindbar, der Verantwortliche telefonisch nicht erreichbar. Der Mitarbeiter will die Tür aufbrechen.",
     "situationAr": "يتصاعد دخان من غرفة تخزين مغلقة في المبنى المحروس. لا يوجد مفتاح، والمسؤول لا يُجاب هاتفيًا. يريد الموظف كسر الباب.",
     "question": "Darf er die Tür aufbrechen?",
-    "questionAr": "هَلَ يَجَوَزَ لَهَ كَسَرَ اَلَبَاَبَ؟",
+    "questionAr": "هل يجوز له كسر الباب؟",
     "expected": [
       "Rechtfertigender Notstand: Gefahr für Leben, Gesundheit oder erhebliche Sachwerte kann das Aufbrechen rechtfertigen.",
       "Erforderlich und angemessen: erst Feuerwehr oder Polizei rufen, dann wenn nötig die Tür öffnen.",
@@ -1478,11 +1478,11 @@
       "Bei nur geringem Sachwert ist die Zerstörung unverhältnismäßig."
     ],
     "expectedAr": [
-      "حَاَلَةَ اَلَضَرَوَرَةَ اَلَمَبَرَرَةَ: خَطَرَ عَلَىَ اَلَحَيَاَةَ أَوَ اَلَصَحَةَ أَوَ أَمَوَاَلَ كَبَيَرَةَ قَدَ يَبَرَرَ كَسَرَ اَلَبَاَبَ.",
+      "حالة الضرورة المبررة: خطر على الحياة أو الصحة أو أموال كبيرة قد يبرر كسر الباب.",
       "اللازم والمناسب: استدعاء الإطفاء أو الشرطة أولًا، ثم فتح الباب عند الحاجة.",
       "تقليل الضرر قدر الإمكان وإبلاغ المالك لاحقًا وتأمين الصور والشهود.",
-      "لَاَ تَدَمَيَرَ غَيَرَ لَاَزَمَ وَلَاَ دَخَوَلَ بَلَاَ سَبَبَ، مَعَ اَلَتَوَثَيَقَ بَعَدَ اَلَتَدَخَلَ.",
-      "إَذَاَ كَاَنَتَ اَلَقَيَمَةَ اَلَمَاَدَيَةَ بَسَيَطَةَ فَاَلَتَدَمَيَرَ غَيَرَ مَتَنَاَسَبَ."
+      "لا تدمير غير لازم ولا دخول بلا سبب، مع التوثيق بعد التدخل.",
+      "إذا كانت القيمة المادية بسيطة فالتدمير غير متناسب."
     ],
     "criteria": [
       "Prüft Notstandslage, Erforderlichkeit und Angemessenheit.",

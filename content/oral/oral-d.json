@@ -4,9 +4,9 @@
     "section": "r05",
     "level": 3,
     "situation": "Zwei Polizeibeamte erscheinen um 22 Uhr im Foyer eines Bürogebäudes und verlangen die Herausgabe der Festplatte mit den Videos aus der Eingangskamera. Ein richterlicher Beschluss liegt nicht vor. Der Wachmann ruft seinen Objektleiter an.",
-    "situationAr": "يَحَضَرَ شَرَطَيَاَنَ اَلَسَاَعَةَ اَلَعَاَشَرَةَ مَسَاَءَ إَلَىَ بَهَوَ مَبَنَىَ إَدَاَرَيَ وَيَطَلَبَاَنَ تَسَلَيَمَ اَلَقَرَصَ اَلَصَلَبَ اَلَذَيَ يَحَوَيَ تَسَجَيَلَاَتَ كَاَمَيَرَاَ اَلَمَدَخَلَ. وَلَاَ يَوَجَدَ قَرَاَرَ قَضَاَئَيَ بَذَلَكَ. وَيَتَصَلَ حَاَرَسَ اَلَأَمَنَ بَمَدَيَرَ اَلَمَوَقَعَ.",
+    "situationAr": "يحضر شرطيان الساعة العاشرة مساء إلى بهو مبنى إداري ويطلبان تسليم القرص الصلب الذي يحوي تسجيلات كاميرا المدخل. ولا يوجد قرار قضائي بذلك. ويتصل حارس الأمن بمدير الموقع.",
     "question": "Wie verhalten Sie sich bei der Beschlagnahme der Videoaufzeichnung, und welche Rechte und Grenzen gelten?",
-    "questionAr": "كَيَفَ تَتَصَرَفَ عَنَدَ مَصَاَدَرَةَ تَسَجَيَلَ اَلَفَيَدَيَوَ, وَمَاَ اَلَحَقَوَقَ وَاَلَحَدَوَدَ اَلَتَيَ تَنَطَبَقَ?",
+    "questionAr": "كيف تتصرف عند مصادرة تسجيل الفيديو, وما الحقوق والحدود التي تنطبق?",
     "expected": [
       "Polizeibeamte dürfen Beweismittel nach § 94 StPO sicherstellen, die Herausgabe erfolgt gegen Empfangsbescheinigung und mit Protokoll.",
       "Für die Durchsuchung von Räumen ist grundsätzlich eine richterliche Anordnung nach §§ 102 und 105 StPO erforderlich, bei Gefahr im Verzug entscheidet die Staatsanwaltschaft.",
@@ -14,10 +14,10 @@
       "Er leistet keinen Widerstand, öffnet aber keine Privaträume und löscht keine Daten, weil er sich sonst der Strafvereitelung nach § 258 StPO schuldig machen kann."
     ],
     "expectedAr": [
-      "يَجَوَزَ لَرَجَاَلَ اَلَشَرَطَةَ تَأَمَيَنَ اَلَأَدَلَةَ وَفَقَ اَلَمَاَدَةَ 94 مَنَ قَاَنَوَنَ اَلَإَجَرَاَءَاَتَ اَلَجَنَاَئَيَةَ, وَيَتَمَ اَلَتَسَلَيَمَ مَقَاَبَلَ إَيَصَاَلَ اَسَتَلَاَمَ مَعَ إَعَدَاَدَ مَحَضَرَ.",
+      "يجوز لرجال الشرطة تأمين الأدلة وفق المادة 94 من قانون الإجراءات الجنائية, ويتم التسليم مقابل إيصال استلام مع إعداد محضر.",
       "يُشترط من حيث المبدأ إذن قضائي لتفتيش الغرف وفق المادتين 102 و105 من قانون الإجراءات الجنائية, وفي حالة الخطر الوشيك تقرر النيابة العامة.",
       "يتحقق حارس الأمن من بطاقة الخدمة ومن القرار, ويدوّن الأسماء والوقت والأشياء المطلوبة, ويبلغ مدير الموقع فوراً.",
-      "لَاَ يَقَاَوَمَ اَلَشَرَطَةَ, لَكَنَهَ لَاَ يَفَتَحَ اَلَغَرَفَ اَلَخَاَصَةَ وَلَاَ يَحَذَفَ أَيَ بَيَاَنَاَتَ, لَأَنَهَ قَدَ يَقَعَ بَذَلَكَ تَحَتَ عَقَوَبَةَ إَعَاَقَةَ إَثَبَاَتَ وَفَقَ اَلَمَاَدَةَ 258 مَنَ قَاَنَوَنَ اَلَإَجَرَاَءَاَتَ اَلَجَنَاَئَيَةَ."
+      "لا يقاوم الشرطة, لكنه لا يفتح الغرف الخاصة ولا يحذف أي بيانات, لأنه قد يقع بذلك تحت عقوبة إعاقة إثبات وفق المادة 258 من قانون الإجراءات الجنائية."
     ],
     "criteria": [
       "Erkennt die Voraussetzungen der Sicherstellung nach § 94 StPO und die Zuständigkeit der Polizei.",
@@ -34,7 +34,7 @@
     "section": "r06",
     "level": 2,
     "situation": "Der Objektleiter stellt beim Schichtwechsel fest, dass zwei Mitarbeiter einer beauftragten Subunternehmerfirma weder Unterrichtungsnachweis noch Sachkundeprüfung vorlegen können. Sie stehen bereits seit vier Stunden im Empfangsdienst.",
-    "situationAr": "يَكَتَشَفَ مَدَيَرَ اَلَمَوَقَعَ عَنَدَ تَبَدَيَلَ اَلَوَرَدَيَةَ أَنَ مَوَظَفَيَنَ مَنَ شَرَكَةَ مَتَعَاَقَدَةَ مَنَ اَلَبَاَطَنَ لَاَ يَسَتَطَيَعَاَنَ تَقَدَيَمَ إَثَبَاَتَ اَلَتَدَرَيَبَ وَلَاَ شَهَاَدَةَ اَجَتَيَاَزَ اَخَتَبَاَرَ اَلَكَفَاَءَةَ. وَهَمَاَ يَعَمَلَاَنَ فَيَ خَدَمَةَ اَلَاَسَتَقَبَاَلَ مَنَذَ أَرَبَعَ سَاَعَاَتَ.",
+    "situationAr": "يكتشف مدير الموقع عند تبديل الوردية أن موظفين من شركة متعاقدة من الباطن لا يستطيعان تقديم إثبات التدريب ولا شهادة اجتياز اختبار الكفاءة. وهما يعملان في خدمة الاستقبال منذ أربع ساعات.",
     "question": "Wie bewerten Sie den Einsatz der beiden Subunternehmer, und welche Maßnahmen sind jetzt erforderlich?",
     "questionAr": "كيف تقيّم تشغيل الموظفين من الشركة المتعاقدة من الباطن, وما الإجراءات المطلوبة الآن?",
     "expected": [
@@ -47,7 +47,7 @@
       "تُعد خدمة الاستقبال مع التعامل مع الجمهور من الأعمال التي تتطلب شهادة اجتياز اختبار الكفاءة وفق المادة 34a من قانون الصناعة والتجارة.",
       "يجب إنهاء التشغيل فوراً لعدم إثبات المؤهل, ويُسحب الموظفان من الخدمة ويُستبدلان بعاملين مؤهلين.",
       "يجب إبلاغ العميل المتعاقد والجهة المختصة, لأن المخالفة وفق المادة 144 من قانون الصناعة والتجارة قد تُعاقب بغرامة إدارية.",
-      "عَلَىَ اَلَشَرَكَةَ اَلَمَتَعَاَقَدَةَ مَنَ اَلَبَاَطَنَ تَقَدَيَمَ اَلَإَثَبَاَتَاَتَ وَتَسَجَيَلَ عَمَاَلَهَاَ فَيَ سَجَلَ اَلَحَرَاَسَ وَفَقَ اَلَمَاَدَةَ 11b مَنَ قَاَنَوَنَ اَلَصَنَاَعَةَ وَاَلَتَجَاَرَةَ قَبَلَ إَعَاَدَةَ تَشَغَيَلَهَمَ."
+      "على الشركة المتعاقدة من الباطن تقديم الإثباتات وتسجيل عمالها في سجل الحراس وفق المادة 11b من قانون الصناعة والتجارة قبل إعادة تشغيلهم."
     ],
     "criteria": [
       "Erkennt die Qualifikationspflichten nach § 34a GewO und der BewachV.",
@@ -75,9 +75,9 @@
     ],
     "expectedAr": [
       "لا تُسمح المراقبة السرية للموظفين وفق المادة 26 من قانون حماية البيانات الاتحادي إلا عند وجود شبهة محددة وكإجراء أخير, وليس بشكل استباقي.",
-      "يَلَزَمَ إَجَرَاَءَ مَوَاَزَنَةَ مَصَاَلَحَ مَوَثَقَةَ, وَمَرَاَعَاَةَ اَلَمَاَدَةَ 6 مَنَ اَلَلَاَئَحَةَ اَلَعَاَمَةَ لَحَمَاَيَةَ اَلَبَيَاَنَاَتَ, وَمَشَاَرَكَةَ مَجَلَسَ اَلَعَمَاَلَ وَفَقَ اَلَمَاَدَةَ 87 مَنَ قَاَنَوَنَ تَنَظَيَمَ اَلَعَمَلَ.",
+      "يلزم إجراء موازنة مصالح موثقة, ومراعاة المادة 6 من اللائحة العامة لحماية البيانات, ومشاركة مجلس العمال وفق المادة 87 من قانون تنظيم العمل.",
       "تكون المراقبة العلنية والمعلَّمة أولى بالأولوية, لأن غرفة الاستراحة منطقة شديدة الحساسية وترتبط ارتباطاً قوياً بالشخصية.",
-      "فَيَ حَاَلَ اَلَمَخَاَلَفَةَ تَهَدَدَ غَرَاَمَاَتَ إَدَاَرَيَةَ وَفَقَ اَلَمَاَدَةَ 83 مَنَ اَلَلَاَئَحَةَ اَلَعَاَمَةَ لَحَمَاَيَةَ اَلَبَيَاَنَاَتَ, وَحَظَرَ اَسَتَخَدَاَمَ اَلَأَدَلَةَ, وَمَطَاَلَبَاَتَ تَعَوَيَضَ لَلَمَوَظَفَيَنَ وَفَقَ اَلَمَاَدَةَ 82 مَنَهَاَ."
+      "في حال المخالفة تهدد غرامات إدارية وفق المادة 83 من اللائحة العامة لحماية البيانات, وحظر استخدام الأدلة, ومطالبات تعويض للموظفين وفق المادة 82 منها."
     ],
     "criteria": [
       "Erkennt, dass eine heimliche Überwachung nur bei konkretem Verdacht und mit engen Grenzen zulässig ist.",
@@ -96,7 +96,7 @@
     "situation": "Beim Verlassen eines Einkaufszentrums bemerkt der Wachmann gegen 23 Uhr, dass der Generalschlüssel mit 40 Schlüsseln nicht mehr am Bund hängt. Er könnte im Gebäude oder auf dem Parkplatz verloren gegangen sein.",
     "situationAr": "عند مغادرته مركز تسوق حوالي الساعة الحادية عشرة مساء يلاحظ حارس الأمن أن المفتاح الرئيسي الشامل الذي يضم 40 مفتاحاً لم يعد معلقاً في حلقة المفاتيح. وقد يكون قد فُقد داخل المبنى أو في موقف السيارات.",
     "question": "Welche Sofortmaßnahmen ergreifen Sie nach dem Verlust des Generalschlüssels?",
-    "questionAr": "مَاَ اَلَإَجَرَاَءَاَتَ اَلَفَوَرَيَةَ اَلَتَيَ تَتَخَذَهَاَ بَعَدَ فَقَدَاَنَ اَلَمَفَتَاَحَ اَلَرَئَيَسَيَ اَلَشَاَمَلَ?",
+    "questionAr": "ما الإجراءات الفورية التي تتخذها بعد فقدان المفتاح الرئيسي الشامل?",
     "expected": [
       "Der Verlust wird sofort dem Objektleiter und dem Auftraggeber gemeldet und im Wachbuch mit Uhrzeit, Ort und Schlüsselnummer dokumentiert.",
       "Der mögliche Verlustbereich wird abgesucht, der Vorfall im System erfasst und der Zutritt über die betroffenen Türen bis zur Klärung besonders überwacht.",
@@ -106,7 +106,7 @@
     "expectedAr": [
       "يُبلَّغ مدير الموقع والعميل المتعاقد فوراً بفقدان المفتاح, ويُوثَّق الحادث في سجل الحراسة مع الوقت والمكان ورقم المفتاح.",
       "يُفتَّش النطاق المحتمل للفقدان, ويُسجَّل الحادث في النظام, وتُراقَب الأبواب المتأثرة بشكل خاص حتى توضيح الأمر.",
-      "عَنَدَ وَجَوَدَ خَطَرَ مَبَرَرَ يَجَبَ تَغَيَيَرَ نَظَاَمَ اَلَأَقَفَاَلَ أَوَ اَسَتَبَدَاَلَهَ فَيَ أَقَرَبَ وَقَتَ, لَأَنَ اَلَمَفَتَاَحَ اَلَرَئَيَسَيَ اَلَشَاَمَلَ يَفَتَحَ اَلَوَصَوَلَ إَلَىَ جَمَيَعَ اَلَمَنَاَطَقَ.",
+      "عند وجود خطر مبرر يجب تغيير نظام الأقفال أو استبداله في أقرب وقت, لأن المفتاح الرئيسي الشامل يفتح الوصول إلى جميع المناطق.",
       "تخضع مسائل المسؤولية للمادة 823 من القانون المدني ولعقد العمل, لذلك يجب إبلاغ شركة التأمين والإدارة التنفيذية فوراً."
     ],
     "criteria": [
@@ -137,7 +137,7 @@
       "يُعد هذا التعبير تمييزاً عنصرياً, ويخالف حظر التمييز في المادة 3 من قانون المساواة في المعاملة وكذلك المادة 3 من الدستور.",
       "يُسمح للزائر بالدخول فوراً, ويحصل على اعتذار وتوضيح موضوعي, ويُؤخذ طلبه على محمل الجد ويُوثَّق.",
       "يُبلَّغ مدير الموقع والإدارة التنفيذية بالحادث, ويُستمع إلى الموظف, ويُتخذ إجراء عمالي بتنبيه أو إنذار كتابي.",
-      "يَمَكَنَ لَلَزَاَئَرَ اَلَمَطَاَلَبَةَ بَحَقَوَقَهَ وَفَقَ اَلَمَاَدَةَ 21 مَنَ قَاَنَوَنَ اَلَمَسَاَوَاَةَ فَيَ اَلَمَعَاَمَلَةَ, لَذَلَكَ يَجَبَ حَفَظَ مَحَضَرَ اَلَمَحَاَدَثَةَ وَاَلَشَهَوَدَ وَتَسَلَسَلَ اَلَأَحَدَاَثَ بَدَقَةَ."
+      "يمكن للزائر المطالبة بحقوقه وفق المادة 21 من قانون المساواة في المعاملة, لذلك يجب حفظ محضر المحادثة والشهود وتسلسل الأحداث بدقة."
     ],
     "criteria": [
       "Erkennt den Verstoß gegen das AGG und benennt die Diskriminierung klar.",
@@ -156,7 +156,7 @@
     "situation": "Eine Mitarbeiterin teilt dem Objektleiter mit, dass sie schwanger ist. Im Dienstplan steht sie weiterhin für drei Nachtschichten von 22 bis 6 Uhr. Eine Gefährdungsbeurteilung wurde nicht angepasst.",
     "situationAr": "تُبلغ موظفة مدير الموقع بأنها حامل. ومع ذلك تظل مدرجة في جدول الخدمة لثلاث ورديات ليلية من الساعة العاشرة مساء حتى السادسة صباحاً. ولم يُحدَّث تقييم المخاطر.",
     "question": "Darf die schwangere Mitarbeiterin weiter im Nachtdienst eingesetzt werden, und was ist zu tun?",
-    "questionAr": "هَلَ يَجَوَزَ اَلَاَسَتَمَرَاَرَ فَيَ تَشَغَيَلَ اَلَمَوَظَفَةَ اَلَحَاَمَلَ فَيَ اَلَعَمَلَ اَلَلَيَلَيَ, وَمَاَ اَلَذَيَ يَجَبَ فَعَلَهَ?",
+    "questionAr": "هل يجوز الاستمرار في تشغيل الموظفة الحامل في العمل الليلي, وما الذي يجب فعله?",
     "expected": [
       "Schwangere dürfen nach § 8 MuSchG grundsätzlich nicht zwischen 20 und 6 Uhr beschäftigt werden, Ausnahmen gelten nur für bestimmte Branchen.",
       "Der Arbeitgeber muss die Gefährdungsbeurteilung unverzüglich anpassen und die werdende Mutter über die Schutzmaßnahmen belehren.",
@@ -167,7 +167,7 @@
       "لا يجوز من حيث المبدأ تشغيل الحوامل بين الساعة الثامنة مساء والسادسة صباحاً وفق المادة 8 من قانون حماية الأمومة, ولا تُطبق الاستثناءات إلا على قطاعات معينة.",
       "يجب على صاحب العمل تحديث تقييم المخاطر فوراً وتوعية الأم الحامل بإجراءات الحماية.",
       "يجب نقل الموظفة إلى مكان عمل نهاري مناسب, وفي حال استمرار الخطر يُطبق حظر تشغيل مع تعويض الأجر.",
-      "يَجَبَ تَوَثَيَقَ اَلَإَجَرَاَءَاَتَ وَمَشَاَرَكَةَ مَجَلَسَ اَلَعَمَاَلَ, وَاَلَإَبَلَاَغَ عَنَ اَلَحَمَلَ اَخَتَيَاَرَيَ لَكَنَهَ ضَرَوَرَيَ لَلَحَمَاَيَةَ."
+      "يجب توثيق الإجراءات ومشاركة مجلس العمال, والإبلاغ عن الحمل اختياري لكنه ضروري للحماية."
     ],
     "criteria": [
       "Erkennt das Nachtarbeitsverbot für Schwangere und die Pflicht zur Anpassung der Gefährdungsbeurteilung.",
@@ -225,9 +225,9 @@
     ],
     "expectedAr": [
       "يجب الإبلاغ عن العمل الإضافي, وفي حال العمل لدى منافس في نفس المنطقة تُعد مخالفة لحظر المنافسة التعاقدي.",
-      "يَوَضَحَ مَدَيَرَ اَلَمَوَقَعَ اَلَوَاَقَعَةَ بَعَدَ اَلَاَسَتَمَاَعَ إَلَىَ اَلَمَوَظَفَ, وَيَفَحَصَ أَوَقَاَتَ اَلَعَمَلَ وَأَوَقَاَتَ اَلَرَاَحَةَ وَتَضَاَرَبَ اَلَمَصَاَلَحَ اَلَمَحَتَمَلَ.",
-      "فَيَ حَاَلَ مَخَاَلَفَةَ جَسَيَمَةَ يَمَكَنَ اَلَنَظَرَ فَيَ إَنَذَاَرَ كَتَاَبَيَ أَوَ إَنَهَاَءَ فَوَرَيَ لَعَقَدَ اَلَعَمَلَ وَفَقَ اَلَمَاَدَةَ 626 مَنَ اَلَقَاَنَوَنَ اَلَمَدَنَيَ, حَسَبَ اَلَمَدَةَ وَاَلَخَطَوَرَةَ.",
-      "يَجَبَ إَبَلَاَغَ اَلَعَمَيَلَ اَلَمَتَعَاَقَدَ إَذَاَ تَعَلَقَ اَلَأَمَرَ بَبَيَاَنَاَتَ أَوَ مَعَرَفَةَ بَاَلَمَوَاَقَعَ, وَيَجَبَ فَحَصَ اَلَمَوَثَوَقَيَةَ وَفَقَ اَلَمَاَدَةَ 34a مَنَ قَاَنَوَنَ اَلَصَنَاَعَةَ وَاَلَتَجَاَرَةَ."
+      "يوضح مدير الموقع الواقعة بعد الاستماع إلى الموظف, ويفحص أوقات العمل وأوقات الراحة وتضارب المصالح المحتمل.",
+      "في حال مخالفة جسيمة يمكن النظر في إنذار كتابي أو إنهاء فوري لعقد العمل وفق المادة 626 من القانون المدني, حسب المدة والخطورة.",
+      "يجب إبلاغ العميل المتعاقد إذا تعلق الأمر ببيانات أو معرفة بالمواقع, ويجب فحص الموثوقية وفق المادة 34a من قانون الصناعة والتجارة."
     ],
     "criteria": [
       "Erkennt den Interessenkonflikt und die Anzeigepflicht bei Nebentätigkeiten.",
@@ -246,7 +246,7 @@
     "situation": "Ein Mann in dunkler Jacke mit der Aufschrift Polizei fordert im Einkaufszentrum von einem Jugendlichen den Ausweis und droht mit einer Festnahme. Ein echter Dienstausweis wird auf Nachfrage nicht gezeigt.",
     "situationAr": "رجل يرتدي سترة داكنة عليها كلمة بوليس يطلب في مركز تسوق من شاب إبراز هويته ويهدده بالاعتقال. وعند السؤال لا يُظهر بطاقة خدمة حقيقية.",
     "question": "Wie erkennen Sie die Amtsanmaßung, und wie handeln Sie in dieser Situation?",
-    "questionAr": "كَيَفَ تَتَعَرَفَ عَلَىَ اَنَتَحَاَلَ اَلَصَفَةَ اَلَرَسَمَيَةَ, وَكَيَفَ تَتَصَرَفَ فَيَ هَذَهَ اَلَحَاَلَةَ?",
+    "questionAr": "كيف تتعرف على انتحال الصفة الرسمية, وكيف تتصرف في هذه الحالة?",
     "expected": [
       "Wer sich ohne Befugnis als Polizeibeamter ausgibt und Amtshandlungen vornimmt, begeht Amtsanmaßung nach § 132 StGB.",
       "Der echte Polizeibeamte weist sich unaufgefordert mit Dienstausweis aus, ein fehlender Ausweis und Druckmittel sind typische Warnzeichen.",
@@ -254,10 +254,10 @@
       "Er greift nicht selbst ein, sondern übernimmt nur Notwehr oder Nothilfe nach § 32 StGB, wenn eine Person unmittelbar gefährdet wird."
     ],
     "expectedAr": [
-      "مَنَ يَنَتَحَلَ صَفَةَ شَرَطَيَ دَوَنَ صَلَاَحَيَةَ وَيَقَوَمَ بَأَعَمَاَلَ رَسَمَيَةَ يَرَتَكَبَ جَرَيَمَةَ اَنَتَحَاَلَ اَلَسَلَطَةَ وَفَقَ اَلَمَاَدَةَ 132 مَنَ اَلَقَاَنَوَنَ اَلَجَنَاَئَيَ.",
+      "من ينتحل صفة شرطي دون صلاحية ويقوم بأعمال رسمية يرتكب جريمة انتحال السلطة وفق المادة 132 من القانون الجنائي.",
       "يُظهر الشرطي الحقيقي بطاقة خدمته من تلقاء نفسه, وعدم إظهار البطاقة واستخدام أساليب الضغط من العلامات التحذيرية النموذجية.",
       "يبلغ موظف الأمن الشرطة فوراً على الرقم 110, ويراقب الرجل دون لفت الانتباه, ويدوّن مظهره ومركبته.",
-      "لَاَ يَتَدَخَلَ بَنَفَسَهَ, بَلَ يَقَتَصَرَ عَلَىَ اَلَدَفَاَعَ عَنَ اَلَنَفَسَ أَوَ مَسَاَعَدَةَ اَلَغَيَرَ وَفَقَ اَلَمَاَدَةَ 32 مَنَ اَلَقَاَنَوَنَ اَلَجَنَاَئَيَ إَذَاَ كَاَنَ شَخَصَ مَاَ فَيَ خَطَرَ مَبَاَشَرَ."
+      "لا يتدخل بنفسه, بل يقتصر على الدفاع عن النفس أو مساعدة الغير وفق المادة 32 من القانون الجنائي إذا كان شخص ما في خطر مباشر."
     ],
     "criteria": [
       "Erkennt die Merkmale der Amtsanmaßung nach § 132 StGB und die Warnzeichen.",
@@ -274,9 +274,9 @@
     "section": "r02",
     "level": 2,
     "situation": "Ein Mitarbeiter meldet am Morgen, dass in sein Auto auf dem Firmenparkplatz eingebrochen wurde. Die Seitenscheibe ist zertrümmert, ein Laptop und eine Geldbörse fehlen. Der Parkplatz ist videoüberwacht.",
-    "situationAr": "يَبَلَغَ مَوَظَفَ فَيَ اَلَصَبَاَحَ بَأَنَ سَيَاَرَةَ كَاَنَتَ وَاَقَفَةَ فَيَ مَوَقَفَ اَلَشَرَكَةَ قَدَ تَعَرَضَتَ لَلَاَقَتَحَاَمَ. اَلَزَجَاَجَ اَلَجَاَنَبَيَ مَحَطَمَ, وَحَاَسَوَبَ مَحَمَوَلَ وَمَحَفَظَةَ مَفَقَوَدَاَنَ. وَمَوَقَفَ اَلَسَيَاَرَاَتَ تَحَتَ مَرَاَقَبَةَ اَلَفَيَدَيَوَ.",
+    "situationAr": "يبلغ موظف في الصباح بأن سيارة كانت واقفة في موقف الشركة قد تعرضت للاقتحام. الزجاج الجانبي محطم, وحاسوب محمول ومحفظة مفقودان. وموقف السيارات تحت مراقبة الفيديو.",
     "question": "Welche Maßnahmen ergreifen Sie nach der Meldung des Diebstahls?",
-    "questionAr": "مَاَ اَلَإَجَرَاَءَاَتَ اَلَتَيَ تَتَخَذَهَاَ بَعَدَ اَلَإَبَلَاَغَ عَنَ اَلَسَرَقَةَ?",
+    "questionAr": "ما الإجراءات التي تتخذها بعد الإبلاغ عن السرقة?",
     "expected": [
       "Der Tatort wird abgesperrt und nicht verändert, damit Spuren wie Werkzeugabdrücke, Fingerabdrücke und Glasreste erhalten bleiben.",
       "Die Polizei wird über 110 verständigt, der Vorfall im Wachbuch mit Zeit, Ort und Schadenshöhe dokumentiert.",
@@ -304,7 +304,7 @@
     "section": "r03",
     "level": 3,
     "situation": "Ein Besucher legt am Empfang einen Firmenausweis vor, auf dem ein anderes Foto als sein Gesicht zu sehen ist. Die Nummer gehört zu einem Mitarbeiter, der laut System im Urlaub ist. Der Besucher will in die Serverräume.",
-    "situationAr": "يَقَدَمَ زَاَئَرَ عَنَدَ اَلَاَسَتَقَبَاَلَ بَطَاَقَةَ هَوَيَةَ لَشَرَكَةَ تَحَمَلَ صَوَرَةَ مَخَتَلَفَةَ عَنَ وَجَهَهَ. وَاَلَرَقَمَ يَعَوَدَ إَلَىَ مَوَظَفَ مَوَجَوَدَ فَيَ إَجَاَزَةَ حَسَبَ اَلَنَظَاَمَ. وَاَلَزَاَئَرَ يَرَيَدَ اَلَدَخَوَلَ إَلَىَ غَرَفَ اَلَخَوَاَدَمَ.",
+    "situationAr": "يقدم زائر عند الاستقبال بطاقة هوية لشركة تحمل صورة مختلفة عن وجهه. والرقم يعود إلى موظف موجود في إجازة حسب النظام. والزائر يريد الدخول إلى غرف الخوادم.",
     "question": "Wie beurteilen Sie die Lage, und welche Maßnahmen ergreifen Sie?",
     "questionAr": "كيف تقيّم الوضع, وما الإجراءات التي تتخذها?",
     "expected": [
@@ -336,7 +336,7 @@
     "situation": "Bei der Streife im Keller eines leerstehenden Gebäudeteils findet der Wachmann eine Kiste mit scharfer Munition und mehrere Patronenhülsen. Die Kiste ist beschädigt, einzelne Patronen liegen auf dem Boden.",
     "situationAr": "أثناء دورية في قبو جزء خالٍ من المبنى يعثر حارس الأمن على صندوق يحتوي ذخيرة حية وعدة أغلفة طلقات فارغة. والصندوق تالف, وبعض الطلقات ملقاة على الأرض.",
     "question": "Wie verhalten Sie sich beim Fund von Munition, und welche Vorschriften sind zu beachten?",
-    "questionAr": "كَيَفَ تَتَصَرَفَ عَنَدَ اَلَعَثَوَرَ عَلَىَ ذَخَيَرَةَ, وَمَاَ اَلَلَوَاَئَحَ اَلَتَيَ يَجَبَ مَرَاَعَاَتَهَاَ?",
+    "questionAr": "كيف تتصرف عند العثور على ذخيرة, وما اللوائح التي يجب مراعاتها?",
     "expected": [
       "Die Munition wird nicht berührt oder bewegt, der Fundort wird abgesperrt und der Bereich für Unbefugte gesperrt.",
       "Die Polizei wird über 110 verständigt, weil der Umgang mit Munition nach § 2 WaffG erlaubnispflichtig ist.",
@@ -374,7 +374,7 @@
       "Die Verarbeitung wird auf das notwendige Maß beschränkt und der Vorgang im Verzeichnis der Verarbeitungstätigkeiten dokumentiert."
     ],
     "expectedAr": [
-      "يَخَضَعَ اَلَحَذَفَ لَلَمَاَدَةَ 17 مَنَ اَلَلَاَئَحَةَ اَلَعَاَمَةَ لَحَمَاَيَةَ اَلَبَيَاَنَاَتَ, لَكَنَ وَاَجَبَ اَلَاَحَتَفَاَظَ وَفَقَ اَلَمَاَدَةَ 257 مَنَ اَلَقَاَنَوَنَ اَلَتَجَاَرَيَ وَاَلَمَاَدَةَ 147 مَنَ قَاَنَوَنَ اَلَضَرَاَئَبَ لَهَ اَلَأَوَلَوَيَةَ كَمَعَاَلَجَةَ قَاَنَوَنَيَةَ.",
+      "يخضع الحذف للمادة 17 من اللائحة العامة لحماية البيانات, لكن واجب الاحتفاظ وفق المادة 257 من القانون التجاري والمادة 147 من قانون الضرائب له الأولوية كمعالجة قانونية.",
       "تُحفظ البيانات لمدة المدة القانونية ثم تُحذف, ولا يجوز حذفها قبل ذلك.",
       "يُبلَّغ العميل بشفافية بالبيانات التي حُذفت وبالبيانات التي تبقى محفوظة بسبب واجبات قانونية.",
       "تُقيَّد المعالجة بالحد الضروري, وتُوثَّق الواقعة في سجل أنشطة المعالجة."
@@ -394,9 +394,9 @@
     "section": "r12",
     "level": 2,
     "situation": "Zwei Mitarbeiter der zuständigen Aufsichtsbehörde erscheinen unangekündigt in der Zentrale und verlangen Einsicht in Dienstanweisungen, Wachbücher und die Nachweise der eingesetzten Wachleute. Die Geschäftsführung ist nicht anwesend.",
-    "situationAr": "يَحَضَرَ مَوَظَفَاَنَ مَنَ اَلَجَهَةَ اَلَرَقَاَبَيَةَ اَلَمَخَتَصَةَ دَوَنَ إَشَعَاَرَ مَسَبَقَ إَلَىَ اَلَمَرَكَزَ اَلَإَدَاَرَيَ وَيَطَلَبَاَنَ اَلَاَطَلَاَعَ عَلَىَ تَعَلَيَمَاَتَ اَلَخَدَمَةَ وَسَجَلَاَتَ اَلَحَرَاَسَةَ وَإَثَبَاَتَاَتَ حَرَاَسَ اَلَأَمَنَ اَلَعَاَمَلَيَنَ. وَاَلَإَدَاَرَةَ اَلَتَنَفَيَذَيَةَ غَيَرَ مَوَجَوَدَةَ.",
+    "situationAr": "يحضر موظفان من الجهة الرقابية المختصة دون إشعار مسبق إلى المركز الإداري ويطلبان الاطلاع على تعليمات الخدمة وسجلات الحراسة وإثباتات حراس الأمن العاملين. والإدارة التنفيذية غير موجودة.",
     "question": "Wie verhalten Sie sich bei der Behördenkontrolle, und welche Unterlagen dürfen eingesehen werden?",
-    "questionAr": "كَيَفَ تَتَصَرَفَ فَيَ اَلَتَفَتَيَشَ اَلَسَلَطَوَيَ, وَمَاَ اَلَوَثَاَئَقَ اَلَتَيَ يَجَوَزَ اَلَاَطَلَاَعَ عَلَيَهَاَ?",
+    "questionAr": "كيف تتصرف في التفتيش السلطوي, وما الوثائق التي يجوز الاطلاع عليها?",
     "expected": [
       "Die Behörde darf nach § 34a GewO und § 21 BewachV die Dienstanweisung, Bücher und Nachweise prüfen, die Kontrolle wird höflich unterstützt.",
       "Die Kontrolleure weisen sich aus, Namen und Behörde werden notiert und die Geschäftsführung wird unverzüglich verständigt.",
@@ -426,7 +426,7 @@
     "situation": "Ein Besucher möchte den Gebetsraum barfuß betreten und legt seine Schuhe vor der Tür ab. Der Sicherheitsmitarbeiter verlangt, dass er die Schuhe wieder anzieht, weil die Hausordnung das Tragen von Schuhen vorschreibt. Es entsteht ein lauter Streit.",
     "situationAr": "يريد زائر دخول غرفة الصلاة حافياً ويضع حذاءه أمام الباب. ويطلب موظف الأمن منه إعادة ارتداء حذائه لأن لائحة المبنى تنص على ارتداء الأحذية. وينشأ جدال بصوت مرتفع.",
     "question": "Wie lösen Sie den kulturellen Konflikt, und welche Grundsätze beachten Sie?",
-    "questionAr": "كَيَفَ تَحَلَ اَلَنَزَاَعَ اَلَثَقَاَفَيَ, وَمَاَ اَلَمَبَاَدَئَ اَلَتَيَ تَرَاَعَيَهَاَ?",
+    "questionAr": "كيف تحل النزاع الثقافي, وما المبادئ التي تراعيها?",
     "expected": [
       "Der Mitarbeiter bleibt ruhig und respektvoll, spricht in kurzen Sätzen und erklärt die Regel sachlich, ohne den Glauben des Besuchers zu bewerten.",
       "Er sucht eine praktische Lösung, etwa einen anderen Raum oder eine Ausnahme mit Zustimmung des Hausherrn, statt auf seinem Recht zu beharren.",
