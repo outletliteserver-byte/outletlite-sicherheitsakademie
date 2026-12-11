@@ -3793,7 +3793,7 @@
       "track": "sachkunde",
       "kind": "written",
       "file": "content/questions/r01.json",
-      "contentSha256": "17e1d85b2847c4988525285a1ea5d3b395eda72434561420cd1fc665d9a58600",
+      "contentSha256": "efa9307230789aad8317535b181d2428864994d10e50817a95e8929c164aa597",
       "legal": {
         "status": "PENDING",
         "evidence": [],
@@ -3820,7 +3820,7 @@
       "track": "sachkunde",
       "kind": "written",
       "file": "content/questions/r01.json",
-      "contentSha256": "a6d65ad90496d18c36052f5b6977b9c08c1ececc14c58b26f8bc9e3fd6f56f6d",
+      "contentSha256": "dce520134156ea2ec43731a822c422bfa9805415049926c8b2c90067c5d6ec8a",
       "legal": {
         "status": "PENDING",
         "evidence": [],

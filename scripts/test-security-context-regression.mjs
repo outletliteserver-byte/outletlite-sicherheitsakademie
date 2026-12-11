@@ -12,5 +12,14 @@ for (const [id, answers] of [['SK-R01-0128', [1]], ['SK-R01-0129', [0, 2]]]) {
   assert.doesNotMatch(strip(q.ar.q), /قاذف/);
   assert.match(strip(q.ar.q), /موظف أمن/);
   assert.match(q.de.q, /Sicherheitsmitarbeiter/);
+  assert.match(q.de.options[answers.at(-1)], /Rechtfertigungsgrund/);
+  assert.match(q.de.explanation, /§ 32 StGB/);
+  assert.match(q.de.explanation, /Art\. 2 Abs\. 2 GG/);
+  assert.match(strip(q.ar.options[answers.at(-1)]), /سببا مبررا/);
+  assert.match(q.ar.explanation, /§ 32 StGB/);
+  if (id === 'SK-R01-0129') {
+    assert.match(q.de.explanation, /Art\. 19 Abs\. 4 GG/);
+    assert.match(q.ar.explanation, /Art\. 19 Abs\. 4 GG/);
+  }
 }
 console.log('PASS: security-personnel translation and answer keys');
